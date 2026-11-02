@@ -16,4 +16,4 @@ Repository-specific changes after import:
 
 Excluded from import: screenshots, Python bytecode, the Windows launcher, scratch directories and the original session-specific AGENTS.md. Historical reports may refer to those omitted files or to full logs retained outside this repository. References to such local artifacts are not claims that they are archived here.
 
-Validation records in results describe the original trial. `results/REPOSITORY-VALIDATION.json` describes packaging checks only. A fresh end-to-end rebuild remains a separate future verification.
+Historical validation records describe the original trial; `results/REPOSITORY-VALIDATION.json` remains the original packaging check. The dated `results/FRESH-REBUILD-2026-11-02.*` and `results/fresh-rebuild-20261102/` describe the actual fresh same-host rebuild and recipe repairs. Its `IMPORTED-FILES.json` separately records original and normalized hashes for newly imported evidence. Full local logs remain outside the repository. Existing Xcode/Homebrew were reused, so a clean dependency-installation test on the separate M2 laptop remains pending.

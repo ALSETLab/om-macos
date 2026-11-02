@@ -1,0 +1,15 @@
+from pathlib import Path
+import os, subprocess, shutil, json
+base=Path.home()/'Developer/om-macos-rebuild-20261102-01'
+repo=Path.home()/'Developer/om-macos-rebuild-repo-20261102-01'
+prefix=base/'install-gui-v1.27.2-apple-04'
+root=base/'nordic44-rebuild';root.mkdir()
+shutil.copy2(repo/'models/Nordic44-MinimalTearing.mos',root/'build.mos')
+env=dict(os.environ,OPENMODELICAHOME=str(prefix),OPENMODELICALIBRARY=str(base/'libraries'))
+env['PATH']='/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin'
+with (root/'build.log').open('w') as log:
+ subprocess.run([str(prefix/'bin/omc'),'build.mos'],cwd=root,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=300,check=True)
+exe=root/'Nordic44_MinimalTearing'
+assert exe.is_file()
+subprocess.run(['python3',str(repo/'scripts/check-openipsl.py'),'--root',str(base/'openipsl-acceptance'),'--install',str(prefix),'--nordic-exe',str(exe),'--libraries',str(base/'libraries')],env=env,check=True)
+assert json.loads((base/'openipsl-acceptance/summary.json').read_text())['status']=='PASS'

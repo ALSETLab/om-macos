@@ -1,0 +1,15 @@
+from pathlib import Path
+import hashlib,json,subprocess
+root=Path.home()/'Developer/om-macos-rebuild-20261102-01/qt-cocoa-6.12.0-fix01/downloads'
+root.mkdir(parents=True,exist_ok=False)
+records=[]
+for name,url,expected in [
+('qtbase-everywhere-src-6.12.0.tar.xz','https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz','a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307'),
+('b74d6cb3c5e8418602494ae549b60839d88ef858.patch','https://github.com/qt/qtbase/commit/b74d6cb3c5e8418602494ae549b60839d88ef858.patch','e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24')]:
+ path=root/name
+ subprocess.run(['/usr/bin/curl','--fail','--location','--silent','--show-error','--retry','2','--output',str(path),url],check=True)
+ actual=hashlib.sha256(path.read_bytes()).hexdigest()
+ if actual!=expected:raise RuntimeError('SHA256 mismatch: '+name)
+ records.append({'file':name,'url':url,'sha256':actual,'bytes':path.stat().st_size})
+ print('Verified '+name,flush=True)
+(root/'verified-downloads.json').write_text(json.dumps(records,indent=2)+'\n')

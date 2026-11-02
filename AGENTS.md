@@ -14,3 +14,5 @@ Read README.md, REBUILD.md, docs/UPSTREAM-HANDOFF.md and the relevant results be
 - Record new findings and relevant checks here. Do not publish upstream issues, PRs or messages unless the user requests them.
 
 Next scientific work is single-FMU input-discontinuity and initialization edge cases, then larger coupling only if supported by evidence. That work was paused at this checkpoint while preparing the repository.
+
+Fresh same-host rebuild completed 2026-11-02. Read results/FRESH-REBUILD-2026-11-02.txt/.json and docs/M2-LAPTOP-HANDOFF.md. The full recovery chain ran from new source/build/install/cache directories; existing Xcode/Homebrew and GUI preferences were reused. No clean-machine or M2-laptop result is claimed. Preserve original checkpoint-2026-11-01 and both dated evidence sets. New scientific stress testing remains paused.

@@ -12,8 +12,11 @@ import subprocess
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("prefix", type=Path)
 parser.add_argument("executables", nargs="*", type=Path)
+parser.add_argument("--forbid-prefix", action="append", type=Path, default=[],
+                    help="Reject dependencies below this prior build/install root (repeatable)")
 args = parser.parse_args()
 prefix = args.prefix.resolve()
+forbidden = [path.expanduser().resolve() for path in args.forbid_prefix]
 main = prefix / "bin/omc"
 host = subprocess.check_output(["sw_vers", "-productVersion"], text=True).strip()
 images = {}
@@ -94,8 +97,12 @@ def walk(path, executable, inherited=()):
         if resolved is None:
             problems.add(f"Unresolved {name} from {path} (context {executable})")
             continue
-        if "/om-macos-build/build-" in str(resolved) or "/om-macos-build/source-" in str(resolved):
+        canonical = resolved.resolve()
+        relative = canonical.relative_to(prefix.parent) if canonical.is_relative_to(prefix.parent) else None
+        if relative and relative.parts and relative.parts[0].startswith(("build-", "source-")):
             problems.add(f"Dependency outside installed runtime: {resolved}")
+        if any(canonical.is_relative_to(path) for path in forbidden):
+            problems.add(f"Dependency below forbidden prior root: {resolved}")
         if not system(resolved):
             walk(resolved, executable, rpaths)
 
@@ -119,6 +126,7 @@ for root in sorted(roots):
 record = {
     "status": "FAIL" if problems else "PASS", "host_os": host,
     "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+    "forbidden_prefixes": [str(p) for p in forbidden],
     "roots": [str(p) for p in sorted(roots)], "images": images,
     "dependency_edges": edges, "problems": sorted(problems),
 }

@@ -105,6 +105,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", required=True, type=Path)
     parser.add_argument("--install", required=True, type=Path)
+    parser.add_argument("--libraries", type=Path, default=Path.home()/".openmodelica/libraries")
     parser.add_argument("--nordic-exe", required=True, type=Path)
     parser.add_argument("--initial-screen", action="store_true",
                         help="Reproduce the original 1e-6/1e-8 screen, including its recorded limitations")
@@ -113,7 +114,9 @@ def main():
     env = dict(os.environ)
     env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
     env["OPENMODELICAHOME"] = str(args.install)
-    library = Path.home()/".openmodelica/libraries/OpenIPSL 3.2.0-dev"
+    libraries = args.libraries.expanduser().resolve()
+    env["OPENMODELICALIBRARY"] = str(libraries)
+    library = libraries/"OpenIPSL 3.2.0-dev"
     metadata = json.loads((library/"openmodelica.metadata.json").read_text())
     if metadata["sha"] != "9a595ebfe42696650108dbaa47b112cf7afb24e1":
         raise ValueError("Installed OpenIPSL revision has changed")

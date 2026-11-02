@@ -1,0 +1,83 @@
+{
+  "status": "PASS_SCOPED_SAME_HOST_REBUILD",
+  "date": "2026-11-02",
+  "starting_repository_commit": "bbe150ee1c80ce0f5d3c410721467dd2cd7a70d3",
+  "starting_checkpoint_files_verified": 208,
+  "host": {
+    "chip": "Apple M2 Pro",
+    "memory_gib": 32,
+    "macos": "27.2 (26B123)",
+    "xcode_sdk": "27.2",
+    "clang": "21.0.0",
+    "architecture": "arm64",
+    "build_jobs": 4
+  },
+  "repo": "/path/to/om-macos",
+  "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+  "fresh": [
+    "GitHub repository clone",
+    "CLI and GUI source checkouts and recursive submodules",
+    "build/install directories",
+    "ccache directory",
+    "Qt source/plugin build",
+    "pinned Modelica library source clones/installations",
+    "hash-locked FMPy environment and downloads",
+    "isolated Rust toolchain/Cargo cache and Modelica-FMI library",
+    "FMUs and imported models"
+  ],
+  "reused": [
+    "macOS/Xcode/SDK",
+    "Homebrew formula installations",
+    "existing user preferences and auto-loaded MSL for actual OMEdit sessions"
+  ],
+  "true_clean_machine": false,
+  "m2_laptop_validation": "PENDING; no action performed on second machine",
+  "cli_build_seconds": 348.58,
+  "gui_build_seconds": 549.46,
+  "acceptance": {
+    "cli": "Decay and vanilla MSL ChuaCircuit; independent FFI loading; installed Mach-O audit",
+    "gui": "Open/edit/save, visible Documentation, selected-row nested library navigation, simulation, numeric check, plotting, normal quit/relaunch; ps/lsof confirm new app/plugin",
+    "openipsl": "SMIB 1e-8/1e-10, IEEE9/IEEE14 1e-6/1e-8, Nordic44 workaround 1e-6/1e-7; all PASS",
+    "fmi_me": "Fresh native ARM64 export/FMPy ME; five re-imported ME runs and OMSimulator PASS",
+    "fmi_cs": "Five decay and five dual-interface SMIB Modelica-FMI runs PASS; three Rust tests including 25 fail/recover/step/free cycles PASS",
+    "fmi_cs_only": "Five FMPy and five Modelica-FMI runs; first output derivatives at seven smooth times PASS",
+    "coupled": "Two directGain cases, four communication steps, 24 cross-host/repetition runs PASS; finest reversed FMPy order included",
+    "gui_coupled": "Actual fresh GUI compilation, simulation and x plot PASS; CSV byte-identical to CLI"
+  },
+  "coupled_max_cross_host_error": 2.5590640717609858e-14,
+  "coupled_max_sampled_recurrence_error": 3.7810310438146644e-10,
+  "coupled_finest_max_continuous_error": 0.00274336846075085,
+  "recipe_repairs": [
+    "Explicit isolated library directory for FMI/OpenIPSL runners",
+    "Audit follows selected build root and rejects a prior prefix; retains Apple system shared-cache classification before canonicalizing symlinks",
+    "Qt packaging no longer copies stale /tmp logs or reports old build-attempt metadata",
+    "Pinned Modelica-FMI ZIP has mode0644 for its importer; add chmod u+x for the copied verified binary",
+    "Decay result checker command includes required --report"
+  ],
+  "preserved_failed_attempts": [
+    {
+      "stage": "gui-audit",
+      "cause": "Checker canonicalized Apple system-framework symlinks before classifying shared-cache system images; repaired checker and reran successfully"
+    },
+    {
+      "stage": "gui-decay-numeric",
+      "cause": "GUI Result File received an absolute path; OMEdit prepended the work directory. Corrected to a filename, reran simulation and numeric check successfully"
+    },
+    {
+      "stage": "cs-controls-rebuild",
+      "cause": "Official pinned ZIP stored importer mode0644; enabled user execution, preserved first attempt, rebuilt both fixtures successfully"
+    }
+  ],
+  "preservation": "Original four compiler/app/plugin SHA256 values and all Homebrew formula versions unchanged",
+  "limits": [
+    "Existing host dependencies: not a clean dependency-installation test",
+    "Same-compiler OpenIPSL consistency, not independent physical-reference validation",
+    "Nordic44 tighter 1e-8 limitation remains; not rerun",
+    "Separate ME/SMIB GUI variants were not individually rerun in this checkpoint; their CLI routes and new coupled GUI route were rerun",
+    "Full upstream regression suite, 3D animation, broad FMI compliance, FMI3, nonlinear/event-rich coupling, interpolation and algebraic loops remain unvalidated",
+    "New discontinuity/initialization stress research remains paused",
+    "Local absolute prefixes and Homebrew dependencies remain required; not a relocatable or bit-for-bit/offline guarantee"
+  ],
+  "full_local_evidence": "/Users/USER/Developer/om-macos-rebuild-20261102-01/rebuild-evidence",
+  "evidence_directory": "results/fresh-rebuild-20261102"
+}

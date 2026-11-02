@@ -1,0 +1,231 @@
+[
+  {
+    "origin": "gui-acceptance/interactive-summary.json",
+    "original_sha256": "492a9138261826e837848bb22ae05a5df3d4e7a7460992140b75d3c4f4413b8e",
+    "repository_path": "results/fresh-rebuild-20261102/gui-interactive.json",
+    "normalized_sha256": "8d2c211aa288e72c68e4f8d2122ad79bed5436bbd21f79fad003d5d8c042d13d"
+  },
+  {
+    "origin": "fmi-acceptance-20261101-01/final/summary.json",
+    "original_sha256": "a4d572c2d4eb3b25aa32d58355c074d81f395d5b1942004e6e3efaff40b67236",
+    "repository_path": "results/fresh-rebuild-20261102/fmi-export.json",
+    "normalized_sha256": "d255e43209cbeb4e9f47e5f5022a37cff3188bf144ba264b822f757e00f74a4f"
+  },
+  {
+    "origin": "fmi-repair-rebuild-01/acceptance/summary.json",
+    "original_sha256": "74fcc7a2bdc190ee4a6c29b4ca754ff836f68a4f550a3bf39603b8b109d72c65",
+    "repository_path": "results/fresh-rebuild-20261102/fmi-me.json",
+    "normalized_sha256": "9f518643b3a7524370a140c1c187d175bf6441006e6b996d68ce635c38cdcf41"
+  },
+  {
+    "origin": "cs-repair-20261101-01/repeated-acceptance/summary.json",
+    "original_sha256": "036366935d517daf301688ef85ef15bbc8e94261db64c17a4c4ae370e668317e",
+    "repository_path": "results/fresh-rebuild-20261102/fmi-cs.json",
+    "normalized_sha256": "b7110d851e524da5300319da29d22d4e03bd9571a68987d01bd053ef510971c8"
+  },
+  {
+    "origin": "cs-only-repair-20261101-01/final/summary.json",
+    "original_sha256": "a855a046e344c7a2b1fde269f9de51c9474943fe878f03ada14a605dec969341",
+    "repository_path": "results/fresh-rebuild-20261102/fmi-cs-only.json",
+    "normalized_sha256": "06ad397172ab065f6aef4f8ed04f29d5f958f8c61e886e5eaa7903df9297e6ee"
+  },
+  {
+    "origin": "coupled-cs-rebuild-01/summary.json",
+    "original_sha256": "8a345ee2984dd7482da94411bfe26036152186ee9040924c2b621695333bc5dc",
+    "repository_path": "results/fresh-rebuild-20261102/fmi-coupled.json",
+    "normalized_sha256": "e00b3acb6a1fbc7cb422f0d1c202aedc2fe1c945ac8f04660723613aed8af4a3"
+  },
+  {
+    "origin": "openipsl-acceptance/summary.json",
+    "original_sha256": "2db4c7fc3fe7398ed1a2305dffa87ce1570dff37bb3f1dbe50a937e55c82fe94",
+    "repository_path": "results/fresh-rebuild-20261102/openipsl.json",
+    "normalized_sha256": "5f58936c471c8bce12030979e1f0dee90021a145fcb5f04ce36589c46338060d"
+  },
+  {
+    "origin": "rebuild-evidence/final-preservation-audit.json",
+    "original_sha256": "ce13a75e68a0a85628610a46f9364534252b71af8b668c39203b5eafd704a1ab",
+    "repository_path": "results/fresh-rebuild-20261102/preservation.json",
+    "normalized_sha256": "ce13a75e68a0a85628610a46f9364534252b71af8b668c39203b5eafd704a1ab"
+  },
+  {
+    "origin": "rebuild-evidence/audit-forbidden-prefix-negative.json",
+    "original_sha256": "5600da0512914b59fe51728d1e179551bb7d145255b9e6b5668f91cb90235145",
+    "repository_path": "results/fresh-rebuild-20261102/audit-negative-control.json",
+    "normalized_sha256": "2ee60f592bb7018272fd965851bb82caeef36bba200743cb2deb362179339db5"
+  },
+  {
+    "origin": "qt-cocoa-6.12.0-fix01/manifest.json",
+    "original_sha256": "f4bdcf19ef786af5d335f9f40e87dbaaa867de72a07936807b69d91d4b8cecfe",
+    "repository_path": "results/fresh-rebuild-20261102/qt-package.json",
+    "normalized_sha256": "5e6836e1dbd5470b86ae2a8f914c30816a143096a591b1841882f1c31abba31a"
+  },
+  {
+    "origin": "cs-repair-20261101-01/library-sha256.json",
+    "original_sha256": "6953440236fd9865d253264c2aafee631a0d27e29fa873551dfef612f7837aef",
+    "repository_path": "results/fresh-rebuild-20261102/modelica-fmi-library.json",
+    "normalized_sha256": "6953440236fd9865d253264c2aafee631a0d27e29fa873551dfef612f7837aef"
+  },
+  {
+    "origin": "cs-repair-20261101-01/downloads/manifest.json",
+    "original_sha256": "fc44b203b6a60f9db60d359c4e16447788b2224ec7cc1f84b4ce085b5438e2e7",
+    "repository_path": "results/fresh-rebuild-20261102/modelica-fmi-downloads.json",
+    "normalized_sha256": "fc44b203b6a60f9db60d359c4e16447788b2224ec7cc1f84b4ce085b5438e2e7"
+  },
+  {
+    "origin": "logs/cli-v1.27.2-apple-03/decay-numerical.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "repository_path": "results/fresh-rebuild-20261102/cli-decay.json",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "origin": "logs/cli-v1.27.2-apple-03/msl-numerical.json",
+    "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+    "repository_path": "results/fresh-rebuild-20261102/cli-msl.json",
+    "normalized_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+  },
+  {
+    "origin": "logs/gui-v1.27.2-apple-04/decay-numerical.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "repository_path": "results/fresh-rebuild-20261102/gui-compiler-decay.json",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "origin": "logs/gui-v1.27.2-apple-04/msl-numerical.json",
+    "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+    "repository_path": "results/fresh-rebuild-20261102/gui-compiler-msl.json",
+    "normalized_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+  },
+  {
+    "origin": "rebuild-evidence/gui-decay-numeric-02.log",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "repository_path": "results/fresh-rebuild-20261102/gui-decay.json",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "origin": "rebuild-evidence/cli-ffi.log",
+    "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+    "repository_path": "results/fresh-rebuild-20261102/cli-ffi.log",
+    "normalized_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+  },
+  {
+    "origin": "rebuild-evidence/gui-ffi.log",
+    "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+    "repository_path": "results/fresh-rebuild-20261102/gui-ffi.log",
+    "normalized_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+  },
+  {
+    "origin": "rebuild-evidence/library-load-check.log",
+    "original_sha256": "5f98277ae30832b9fc7b05117bac82a773127a4d1b95b892f3dbd25d04734680",
+    "repository_path": "results/fresh-rebuild-20261102/library-load-check.log",
+    "normalized_sha256": "3cf3c8646c5e5d1bff7941b31b8bfb5b956d7b1a78cb9469a947a04b046e18df"
+  },
+  {
+    "origin": "rebuild-evidence/fmpy-restore.log",
+    "original_sha256": "e40b173ce7e35e219e95e29ae3ad353ba9b6acb5cf6ed2a57728a95bf39a7e85",
+    "repository_path": "results/fresh-rebuild-20261102/fmpy-restore.log",
+    "normalized_sha256": "0e01aa5d29ae349131d0716885882ed4fd52d6920eb19c181b4f181f9f0ab1b5"
+  },
+  {
+    "origin": "rebuild-evidence/cs-controls-rebuild.log",
+    "original_sha256": "b5d6cd41200c742b8977fa6a8f79ee36d0eb73d7a779b42f8017da5afcd0b3ff",
+    "repository_path": "results/fresh-rebuild-20261102/initial-importer-failure.log",
+    "normalized_sha256": "54b01ad84cea20f0d32d56677cfa085d4fd3da6d19aa8310c44b75eb36d7f59c"
+  },
+  {
+    "origin": "cs-repair-20261101-01/source-modelica-fmi/owner-lifetime-tests.log",
+    "original_sha256": "e1754ee7a6547be39a4ab5ac9f85e7ec0af3bbdf7525d28a5f6dd3d35b1750a9",
+    "repository_path": "results/fresh-rebuild-20261102/rust-owner-lifetime-tests.log",
+    "normalized_sha256": "aa4bb6ae3c3d7ad5f919cfc3a7114a5a719044123aa9d49470272cdd7e972864",
+    "additional_normalization": "Removed one extra trailing blank line; full original log hash retained."
+  },
+  {
+    "origin": "gui-acceptance/GuiDecay_gui.csv",
+    "original_sha256": "f17979f3683410a2a95eb8dc921e5a80a53f58aa2c0b8211a169a3c67c5d983c",
+    "repository_path": "results/fresh-rebuild-20261102/GuiDecay_gui.csv",
+    "normalized_sha256": "f17979f3683410a2a95eb8dc921e5a80a53f58aa2c0b8211a169a3c67c5d983c"
+  },
+  {
+    "origin": "gui-acceptance/Coupled_FMI_CS_res.csv",
+    "original_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "repository_path": "results/fresh-rebuild-20261102/Coupled_FMI_CS_gui.csv",
+    "normalized_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+  },
+  {
+    "origin": "coupled-cs-rebuild-01/modelica-fmi-d0.25-h0.0125.csv",
+    "original_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "repository_path": "results/fresh-rebuild-20261102/Coupled_FMI_CS_cli.csv",
+    "normalized_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+  },
+  {
+    "origin": "logs/cli-v1.27.2-apple-03/formula-versions.txt",
+    "original_sha256": "8cfccee3c3eb1134fc965585d0769bc45e991ad735a5b613662aec7d74ef1b94",
+    "repository_path": "results/fresh-rebuild-20261102/formula-versions.txt",
+    "normalized_sha256": "8cfccee3c3eb1134fc965585d0769bc45e991ad735a5b613662aec7d74ef1b94"
+  },
+  {
+    "origin": "rebuild-evidence/gui-audit.log",
+    "original_sha256": "4d63708d74624ebeca70b89232d3ea1faf192f33c9ed7c06597acd466063d054",
+    "repository_path": "results/fresh-rebuild-20261102/initial-gui-audit-failure.log",
+    "normalized_sha256": "0e06f8d05378dc2183920a7b103e986d5a8d0bccc349a5425699a4bcaee7c18d"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-check-libraries.py",
+    "original_sha256": "c3f23aef086c40ed499061f5a4b487fa270d8d1ab3eb27a12124d357e3cbe3de",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-check-libraries.py.txt",
+    "normalized_sha256": "c3f23aef086c40ed499061f5a4b487fa270d8d1ab3eb27a12124d357e3cbe3de"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-cs-build.py",
+    "original_sha256": "92041204262a65f82db9031dd6e9c4171d39c0d9fe8655a6a737b9f4d73ec2da",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-cs-build.py.txt",
+    "normalized_sha256": "92041204262a65f82db9031dd6e9c4171d39c0d9fe8655a6a737b9f4d73ec2da"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-cs-controls.py",
+    "original_sha256": "855e07b68dfa6f32be9c9b6faa1b128d1dae3ff40fc857b5a2b48ffe2808fbed",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-cs-controls.py.txt",
+    "normalized_sha256": "855e07b68dfa6f32be9c9b6faa1b128d1dae3ff40fc857b5a2b48ffe2808fbed"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-cs-prepare.py",
+    "original_sha256": "0cd6215d14d773920b2a5105eeceac9df5114c945ce40fe403cbeb0487aa423c",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-cs-prepare.py.txt",
+    "normalized_sha256": "0cd6215d14d773920b2a5105eeceac9df5114c945ce40fe403cbeb0487aa423c"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-fetch-qt.py",
+    "original_sha256": "0a13e6fdbbf86353191d321f897ba13d1aa7bdf0d01a03b2e1076e381dd01411",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-fetch-qt.py.txt",
+    "normalized_sha256": "0a13e6fdbbf86353191d321f897ba13d1aa7bdf0d01a03b2e1076e381dd01411"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-final-audit.py",
+    "original_sha256": "d62dc286f86590256b83a28ed0db7e12c4e09ff33e164b1c44818e9d8abe2ccd",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-final-audit.py.txt",
+    "normalized_sha256": "d62dc286f86590256b83a28ed0db7e12c4e09ff33e164b1c44818e9d8abe2ccd"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-libraries.py",
+    "original_sha256": "8ce662093c02d5a165a5d572d7295bead2db21ea6d535bf83ba62e704bda7c53",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-libraries.py.txt",
+    "normalized_sha256": "8ce662093c02d5a165a5d572d7295bead2db21ea6d535bf83ba62e704bda7c53"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-openipsl.py",
+    "original_sha256": "ce172f11ea0637113215bf26970259f7a490182ff3fd38efbf9c05db94bd6fc8",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-openipsl.py.txt",
+    "normalized_sha256": "ce172f11ea0637113215bf26970259f7a490182ff3fd38efbf9c05db94bd6fc8"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-python.py",
+    "original_sha256": "69c5f05911df3af499049ec5baaf0daa8638da9618138f28a851509d792e27cc",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-python.py.txt",
+    "normalized_sha256": "69c5f05911df3af499049ec5baaf0daa8638da9618138f28a851509d792e27cc"
+  },
+  {
+    "origin": "/private/tmp/om-rebuild-stage.py",
+    "original_sha256": "8f7bc3f4d8857dc410140b753d8c32615b862b88ae6158805f5702167134a175",
+    "repository_path": "results/fresh-rebuild-20261102/executed-helpers/om-rebuild-stage.py.txt",
+    "normalized_sha256": "8f7bc3f4d8857dc410140b753d8c32615b862b88ae6158805f5702167134a175"
+  }
+]

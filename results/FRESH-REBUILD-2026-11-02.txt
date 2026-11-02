@@ -1,0 +1,62 @@
+FRESH REPOSITORY REBUILD — 2026-11-02
+
+PASS within the documented scope on the existing Apple M2 Pro Mac.
+This is NOT a clean-machine/dependency-installation test. The separate M2
+laptop remains available for a later run; nothing was done on it here.
+
+Started from fresh GitHub clone at bbe150ee1c80ce0f5d3c410721467dd2cd7a70d3;
+verified all208 checkpoint checksums. Used new source/build/install/cache
+directories, fresh pinned Modelica sources, hash-locked Python downloads,
+isolated Rust/Cargo, rebuilt Qt Cocoa/Modelica-FMI libraries and new FMUs.
+Existing macOS27.2, Xcode/SDK27.2, Homebrew and GUI user preferences were
+reused. CLI/FMI loaded the freshly recovered isolated Modelica packages.
+
+Passed
+- CLI compilation348.58s; GUI compilation549.46s, four jobs each.
+- Decay/ChuaCircuit checks, independent FFI loading, installed dependency
+  audits: CLI12 roots/13 images/80 edges; GUI23 roots/74 images/6566 edges.
+  No dependency on the original build root. Deliberate forbidden-prefix
+  negative control correctly rejects five dependencies.
+- Actual OMEdit editing/saving, visible Documentation, selected-row nested
+  library expansion/collapse, decay simulation/plotting, clean quit/relaunch.
+  Decay maximum trajectory error2.7320617101977973e-8. Loaded app/plugin
+  paths independently verified as the fresh installation using ps/lsof.
+- OpenIPSL SMIB, IEEE9, IEEE14 and Nordic44 documented tolerance pairs;
+  Nordic44 rebuilt with its model-specific minimal-tearing/DAE workaround.
+- Fresh FMI2 ME export/FMPy, five repaired ME imports and OMSimulator.
+- Five decay and five dual-interface SMIB CS runs; three Rust lifetime
+  tests, including25 fail/recover/step/free cycles.
+- Genuine CS-only SMIB: five runs in each host; derivative checks at
+  seven smooth times.
+- Coupled linear FMUs: two cases/four steps/repetitions (24 host runs).
+  Maximum cross-host2.5590640717609858e-14, sampled-recurrence
+  3.7810310438146644e-10; finest continuous error0.00274336846075085.
+- Actual coupled GUI compilation/simulation/x plot; CSV byte-identical
+  to the fresh CLI result (SHA256 recorded with both files).
+- Original compiler/app/plugin hashes and Homebrew formula versions unchanged.
+
+Recipe corrections verified during this run
+- FMI/OpenIPSL runners accept an isolated --libraries directory.
+- Mach-O audit uses the selected root and --forbid-prefix. Preserve Apple
+  system-framework shared-cache classification before resolving symlinks.
+- Qt packager no longer imports stale temporary logs or old attempt claims.
+- Official pinned Modelica-FMI ZIP stores importer mode0644: chmod u+x the
+  copied verified binary before importing. The initial failed attempt remains.
+- Decay checker requires --report; the recovery guide now supplies it.
+- OMEdit Result File accepts a filename in this tested flow; an absolute
+  path was prepended to its working directory and failed. Corrected and rerun.
+
+Scope and evidence
+See FRESH-REBUILD-2026-11-02.json and fresh-rebuild-20261102/ for sanitized
+stage commands/statuses, successful/failed evidence, numerical summaries,
+original/normalized hashes and the GUI/CLI CSV pair. Dated executed-helpers
+are provenance snapshots, not an alternative to REBUILD.md.
+
+The old checkpoint tag remains intact. Full logs and binaries stay in the
+unsynced local build root. No upstream issue, PR or message was sent.
+This does not establish bit-identical binaries, offline recovery, general FMI
+compliance or a relocatable application. Individual ME/SMIB GUI variants were
+not rerun here; their CLI paths and the coupled GUI path were rerun. Earlier
+limitations and the paused new stress-test research remain unchanged.
+Next: follow docs/M2-LAPTOP-HANDOFF.md on the separate laptop after recording
+its starting dependencies. A second machine is not automatically a clean one.

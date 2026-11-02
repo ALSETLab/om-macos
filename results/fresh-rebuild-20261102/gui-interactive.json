@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "app_process": "27300 /Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+  "loaded_cocoa_plugins": [
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib"
+  ],
+  "open_edit_save": true,
+  "documentation_visibly_rendered": true,
+  "simulation_completed": true,
+  "x_trace_visibly_plotted": true,
+  "nested_selected_library_expansion_and_collapse": true,
+  "normal_quit_and_relaunch": true,
+  "gui_library_profile": "Existing user auto-loaded MSL; separate CLI/FMI checks use freshly restored isolated libraries.",
+  "first_simulation_attempt": "Absolute Result File entry was concatenated to working directory by OMEdit; corrected to GuiDecay_gui.csv.",
+  "sample_note": "macOS sample redacts user path; full app/plugin paths separately verified with ps and lsof.",
+  "coupled_fmi": {
+    "status": "PASS",
+    "gui_csv": "/Users/USER/Developer/om-macos-rebuild-20261102-01/gui-acceptance/Coupled_FMI_CS_res.csv",
+    "gui_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "cli_csv": "/Users/USER/Developer/om-macos-rebuild-20261102-01/coupled-cs-rebuild-01/modelica-fmi-d0.25-h0.0125.csv",
+    "cli_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "byte_identical_to_cli": true,
+    "x_trace_visibly_plotted": true,
+    "linked_to_fresh_modelica_fmi": true,
+    "settings": {
+      "stop": 5.00625,
+      "interval": 0.0125,
+      "tolerance": 1e-10,
+      "processors": 4,
+      "format": "csv",
+      "filter": "x|z|y"
+    }
+  }
+}

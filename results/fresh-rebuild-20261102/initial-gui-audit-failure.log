@@ -1,0 +1,31 @@
+lipo: file not found '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices'
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/audit-macho.py", line 125, in <module>
+    walk(root, executable, () if executable == root else main_rpaths)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/audit-macho.py", line 107, in walk
+    walk(resolved, executable, rpaths)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/audit-macho.py", line 107, in walk
+    walk(resolved, executable, rpaths)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/audit-macho.py", line 107, in walk
+    walk(resolved, executable, rpaths)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/audit-macho.py", line 82, in walk
+    info = metadata(path)
+  File "/path/to/om-macos/scripts/audit-macho.py", line 46, in metadata
+    archs = run("lipo", "-archs", key).split()
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/audit-macho.py", line 29, in run
+    return subprocess.check_output(cmd, text=True).strip()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 587, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 692, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ('lipo', '-archs', '/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/AuthenticationServices.framework/Versions/A/AuthenticationServices') returned non-zero exit status 1.

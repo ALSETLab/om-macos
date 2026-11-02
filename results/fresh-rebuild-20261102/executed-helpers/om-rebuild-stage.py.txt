@@ -1,0 +1,23 @@
+from pathlib import Path
+import datetime,json,os,subprocess,sys,time
+base=Path.home()/'Developer/om-macos-rebuild-20261102-01'
+repo=Path.home()/'Developer/om-macos-rebuild-repo-20261102-01'
+label=sys.argv[1]
+command=sys.argv[2:]
+if not command or any(c not in 'abcdefghijklmnopqrstuvwxyz0123456789-_' for c in label): raise SystemExit('Usage: stage-label command...')
+evidence=base/'rebuild-evidence'
+record=evidence/(label+'.json'); log=evidence/(label+'.log')
+if record.exists() or log.exists():raise SystemExit('Existing stage evidence preserved: '+label)
+env=dict(os.environ,OM_BUILD_ROOT=str(base),HOMEBREW_NO_AUTO_UPDATE='1',HOMEBREW_NO_ANALYTICS='1')
+info={'label':label,'command':command,'cwd':str(repo),'build_root':str(base),'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'RUNNING'}
+start=time.monotonic()
+with log.open('x') as stream:
+ proc=subprocess.Popen(['/usr/bin/caffeinate','-i',*command],cwd=repo,env=env,stdout=stream,stderr=subprocess.STDOUT)
+ info['pid']=proc.pid;record.write_text(json.dumps(info,indent=2)+'\n')
+ print(json.dumps({'stage':label,'pid':proc.pid,'log':str(log)}),flush=True)
+ status=proc.wait()
+info.update(exit_code=status,seconds=round(time.monotonic()-start,2),status='PASS' if status==0 else 'FAIL',finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
+record.write_text(json.dumps(info,indent=2)+'\n')
+print(json.dumps({'stage':label,'status':info['status'],'seconds':info['seconds'],'log':str(log)}),flush=True)
+if status:print('\n'.join(log.read_text(errors='replace').splitlines()[-30:]),flush=True)
+sys.exit(status)

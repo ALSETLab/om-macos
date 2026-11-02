@@ -40,7 +40,10 @@ Rebuild in a FRESH root (never overlay the accepted root)
      BASE/fmi-repair-20261101-01/Modelica-FMI-v0.0.11.zip
      SHA256 1fbdcf38908245addb8ed5ea34c86c5baa084af19004e6be1d779f3669775476
      Extract its FMI package into ROOT/install-modelica-fmi/FMI.
-     The CLI there is the official ARM64 release importer.
+     The CLI there is the official ARM64 release importer. The pinned ZIP
+     stores it with mode0644, so explicitly make this copied binary executable:
+       chmod u+x "$ROOT/install-modelica-fmi/FMI/Resources/Library/darwin64/modelica-fmi"
+     This missing execute bit was found in the fresh 2026-11-02 rebuild.
 
   3. Isolated Rust installation (already complete in the accepted root):
      Official installer:

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "purpose": "Negative control: deliberately forbid the selected install prefix; audit must reject it.",
+  "command": [
+    "python3",
+    "/path/to/om-macos/scripts/audit-macho.py",
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03",
+    "--forbid-prefix",
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03"
+  ],
+  "expected_nonzero_exit": 1,
+  "detected_forbidden_dependencies": 5,
+  "audit_result": "FAIL"
+}

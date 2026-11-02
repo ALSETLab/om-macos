@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,os,subprocess
+base=Path.home()/'Developer/om-macos-rebuild-20261102-01'
+root=base/'library-check';root.mkdir(exist_ok=False)
+script='getModelicaPath();\nloadModel(Modelica,{"4.0.0"},requireExactVersion=true); getErrorString();\nloadModel(OpenIPSL,{"3.2.0-dev"},requireExactVersion=true); getErrorString();\n'
+for name in ['Modelica','ModelicaServices','Complex','OpenIPSL']:script+=f'getVersion({name}); getSourceFile({name});\n'
+(root/'check.mos').write_text(script)
+env=dict(os.environ,OPENMODELICALIBRARY=str(base/'libraries'),OPENMODELICAHOME=str(base/'install-cli-v1.27.2-apple-03'))
+r=subprocess.run([str(base/'install-cli-v1.27.2-apple-03/bin/omc'),'check.mos'],cwd=root,env=env,text=True,capture_output=True,timeout=60)
+print(r.stdout);print(r.stderr)
+(root/'output.txt').write_text(r.stdout+r.stderr)
+assert r.returncode==0 and 'Error:' not in r.stdout+r.stderr
+for name in ['Modelica 4.0.0+maint.om','ModelicaServices 4.0.0+maint.om','Complex 4.0.0+maint.om','OpenIPSL 3.2.0-dev']:
+ assert json.dumps(str(base/'libraries'/name/'package.mo')) in r.stdout,name
+print('PASS: all four packages loaded from the fresh isolated library directory.')

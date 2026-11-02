@@ -23,6 +23,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--install", type=Path, required=True)
+    parser.add_argument("--libraries", type=Path, default=Path.home()/".openmodelica/libraries",
+                        help="Directory containing the pinned Modelica package installations")
     parser.add_argument("--check-omc-import", action="store_true",
                         help="Also run the known-unreliable OpenModelica re-import diagnostic")
     args = parser.parse_args()
@@ -36,7 +38,7 @@ def main():
     omc = install/"bin/omc"
     if not omc.is_file():
         parser.error("--install must contain bin/omc")
-    libraries = Path.home()/".openmodelica/libraries"
+    libraries = args.libraries.expanduser().resolve()
     expected = {
         "OpenIPSL 3.2.0-dev": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
         "Modelica 4.0.0+maint.om": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
@@ -54,8 +56,9 @@ def main():
     env.pop("PYTHONPATH", None)
     env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
     env["OPENMODELICAHOME"] = str(install)
+    env["OPENMODELICALIBRARY"] = str(libraries)
     report = {"status": "RUNNING", "root": str(root), "install": str(install),
-              "library_metadata": pins, "steps": [], "recipe_sha256": {}}
+              "library_directory": str(libraries), "library_metadata": pins, "steps": [], "recipe_sha256": {}}
 
     def run(label, command, directory, timeout):
         command = [str(part) for part in command]

@@ -1,0 +1,16 @@
+from pathlib import Path
+import hashlib,json,os,subprocess
+base=Path.home()/'Developer/om-macos-rebuild-20261102-01'
+old=Path.home()/'Developer/om-macos-build'
+repo=Path.home()/'Developer/om-macos-rebuild-repo-20261102-01'
+initial=json.loads((base/'rebuild-evidence/initial-state.json').read_text())
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+protected={n:{'before':v,'after':sha(old/n)} for n,v in initial['protected_original_sha256'].items()}
+assert all(r['before']==r['after'] for r in protected.values())
+formula_before=(base/'logs/cli-v1.27.2-apple-03/formula-versions.txt').read_text()
+formula_after=subprocess.check_output(['/opt/homebrew/bin/brew','list','--formula','--versions'],text=True)
+assert sorted(formula_before.splitlines())==sorted(formula_after.splitlines())
+scripts={str(p.relative_to(repo)):sha(p) for p in sorted((repo/'scripts').glob('*')) if p.is_file()}
+report={'status':'PASS','protected_original_binaries':protected,'homebrew_formulas_unchanged':True,'formula_versions':formula_after.splitlines(),'executed_repository_scripts_final_sha256':scripts,'scope':'Original four compiler/app/plugin files and Homebrew formula versions; not an exhaustive hash of every file on the machine.'}
+(base/'rebuild-evidence/final-preservation-audit.json').write_text(json.dumps(report,indent=2)+'\n')
+print('Original compiler/app/plugin hashes and Homebrew formula versions unchanged.')

@@ -1,0 +1,10 @@
+from pathlib import Path
+import subprocess
+base=Path.home()/'Developer/om-macos-rebuild-20261102-01'
+repo=Path.home()/'Developer/om-macos-rebuild-repo-20261102-01'
+for name,url,commit in [('library-source-msl','https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary.git','bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8'),('library-source-openipsl','https://github.com/OpenIPSL/OpenIPSL.git','9a595ebfe42696650108dbaa47b112cf7afb24e1')]:
+ path=base/name
+ if path.exists():raise RuntimeError('Existing source preserved: '+name)
+ subprocess.run(['git','clone','--no-checkout',url,str(path)],check=True)
+ subprocess.run(['git','-C',str(path),'checkout','--detach',commit],check=True)
+subprocess.run(['python3',str(repo/'scripts/restore-modelica-libraries.py'),'--msl-source',str(base/'library-source-msl'),'--openipsl-source',str(base/'library-source-openipsl'),'--destination',str(base/'libraries')],check=True)

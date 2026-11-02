@@ -29,3 +29,7 @@ The two `v1.27.2-fmi2-*-event-*` experiments must not be included in an accepted
 Follow [REBUILD.md](../REBUILD.md), then the relevant feature recipe. Preserve the version context, minimal fixture, original failure and repaired result together. General FMU import in the accepted OMEdit app is not globally fixed: ME wrappers explicitly select the isolated repaired archives. Modelica-FMI is a separate CS route.
 
 Pending work: single-FMU discontinuous input and initialization cases; broader event-rich/nonlinear coupling; full regression/FMI compliance; portable distribution. The user paused new stress testing while this checkpoint was prepared. No result here establishes those capabilities.
+
+## Fresh repository rebuild
+
+The 2026-11-02 same-host rebuild reproduced the documented CLI/GUI, OpenIPSL and FMI acceptance routes from fresh source and generated inputs. See [the dated report](../results/FRESH-REBUILD-2026-11-02.txt) for recipe corrections and exact scope. Existing Xcode/Homebrew dependencies were reused; the separate M2 laptop test remains pending.

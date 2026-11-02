@@ -1,6 +1,6 @@
 # Recreate the decay positive control
 
-This closes the historical recipe's dependency on a preserved FMU/resource hash. Use the original `models/DecayCS.mo` and `models/TestDecay.mo` included here. New GUIDs/resource hashes are expected. The following reconstruction commands have been assembled from the executed recipe; the complete fresh sequence has not been rerun during packaging.
+This closes the historical recipe's dependency on a preserved FMU/resource hash. Use the original `models/DecayCS.mo` and `models/TestDecay.mo` included here. New GUIDs/resource hashes are expected. The complete fresh reconstruction sequence passed on 2026-11-02, followed by five numerical repetitions and all three Rust ownership tests. The importer must have its executable bit restored as documented in the main CS recipe.
 
 Assume `PROJECT`, `BASE`, `OMC` and `PY` are set as in REBUILD.md, and the repaired Modelica-FMI package is at `$BASE/cs-repair-20261101-01/install-modelica-fmi/FMI`.
 
@@ -37,7 +37,7 @@ loadFile("ImportedDecay.mo"); loadFile("TestDecay.mo"); getErrorString();
 buildModel(TestDecay,startTime=0,stopTime=1,numberOfIntervals=1000,tolerance=1e-8,method="dassl",outputFormat="csv",variableFilter="x"); getErrorString();
 ```
 
-Run `"$OMC" build.mos` from that folder. Check the generated executable exists and `otool -L TestDecay` selects the repaired library. Run `./TestDecay -r=result.csv` and use `scripts/check-cs-results.py result.csv` to compare with exp(-t). Then `check-cs-repairs.py` can repeat this executable together with the rebuilt `accepted-smibcs/TestSMIBCS` as described in the main CS recipe.
+Run `"$OMC" build.mos` from that folder. Check the generated executable exists and `otool -L TestDecay` selects the repaired library. Run `./TestDecay -r=result.csv` and use `scripts/check-cs-results.py result.csv --report comparison.json` to compare with exp(-t). Then `check-cs-repairs.py` can repeat this executable together with the rebuilt `accepted-smibcs/TestSMIBCS` as described in the main CS recipe.
 
 For the Rust tests, find the fresh `accepted-decay/Resources/FMUs/<hash>/modelDescription.xml`. Set `MODELICA_FMI_TEST_DECAY_DIR` to that extracted FMU directory and `MODELICA_FMI_TEST_DECAY_GUID` to its XML `guid`. Use the isolated CARGO_HOME/RUSTUP_HOME/CARGO_TARGET_DIR from the main recipe, then run:
 

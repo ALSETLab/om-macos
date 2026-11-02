@@ -1,0 +1,70 @@
+{
+  "cli": {
+    "status": "PASS",
+    "host_os": "27.2",
+    "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+    "forbidden_prefixes": [
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "problems": [],
+    "roots": [
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/bin/omc",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/bin/omc-diff",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaExternalC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaIO.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaMatIO.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-cli-v1.27.2-apple-03/Decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-msl-cli-v1.27.2-apple-03/Chua"
+    ],
+    "image_count": 13,
+    "dependency_edge_count": 80,
+    "full_log_original_sha256": "2f495b48c4cf6e948ddf53cb85a02b5b29630e6ee7b2e4d1610415827d65cbf8"
+  },
+  "gui": {
+    "status": "PASS",
+    "host_os": "27.2",
+    "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+    "forbidden_prefixes": [
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "problems": [],
+    "roots": [
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit.app/Contents/MacOS/OMEdit",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMNotebook.app/Contents/MacOS/OMNotebook",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMPlot.app/Contents/MacOS/OMPlot",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMShell.app/Contents/MacOS/OMShell",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/bin/OMSimulator",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/bin/omc",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/bin/omc-diff",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaExternalC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaIO.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaMatIO.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libOMPlotLib.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libOMSimulator.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaCompiler.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libSimulationRuntimeC.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libomcgc.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libomqwt.6.1.5.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/lib/omc/libomsensplugin.dylib",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-gui-v1.27.2-apple-04/Decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-msl-gui-v1.27.2-apple-04/Chua"
+    ],
+    "image_count": 74,
+    "dependency_edge_count": 6566,
+    "full_log_original_sha256": "dd31f4180a7c816b7f4efd9f95205592d106870e3205011ae6f20fafc6d64517"
+  },
+  "initial_gui_checker_failure": {
+    "status": "FAIL",
+    "reason": "Canonicalizing system-framework symlinks before system-image classification sent a shared-cache image to lipo; corrected checker and successful rerun are recorded above.",
+    "full_log_original_sha256": "4d63708d74624ebeca70b89232d3ea1faf192f33c9ed7c06597acd466063d054"
+  }
+}

@@ -1,0 +1,16 @@
+"/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries"
+true
+""
+true
+""
+"4.0.0"
+"/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries/Modelica 4.0.0+maint.om/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries/ModelicaServices 4.0.0+maint.om/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries/Complex 4.0.0+maint.om/package.mo"
+"3.2.0-dev"
+"/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries/OpenIPSL 3.2.0-dev/package.mo"
+
+
+PASS: all four packages loaded from the fresh isolated library directory.

@@ -1,6 +1,6 @@
 # OpenModelica on Apple Silicon macOS
 
-Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Checkpoint: **2026-11-01**, OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
+Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Latest rebuild: **2026-11-02** (original checkpoint: 2026-11-01), OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
 
 Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
 
@@ -29,7 +29,9 @@ The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **refer
 
 ## Reproducibility boundary
 
-The original builds and simulations ran on the recorded Mac. Repository preparation added portable project discovery, fresh GUI checkout setup, missing decay inputs and recovery documentation. These packaging changes received static checks; **a complete clean-machine rebuild from this repository has not yet been run**. This is a reproducible recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The user's separate M2 laptop is the next environment; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
+
+The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **Clean-machine dependency installation and the M2 laptop run remain untested.** This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 

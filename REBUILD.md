@@ -1,5 +1,7 @@
 # Recover the recorded installation
 
+The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused; clean dependency installation and the [separate M2 laptop test](docs/M2-LAPTOP-HANDOFF.md) remain pending.
+
 Use a native ARM64 Mac, an unsynced build directory and a dedicated Bash session. These recipes recreate the recorded layout. Never run a checkout, patch or output-creation stage over an accepted directory. On the original Mac those directories already exist: choose a new root for a rebuild.
 
 The tested versions are macOS/SDK27.2, Xcode27.2, AppleClang21, CMake4.4.5, Ninja1.13.2, GNU Make4.4.1, ccache4.14.2, Boost1.92.0_1, gettext1.0, pkgconf3.0.10 and Corretto11.0.22. See the [CLI manifest](results/CLI-BUILD-MANIFEST.json) and [complete GUI dependency inventory](results/GUI-BUILD-MANIFEST.json). The recipes assume Homebrew at `/opt/homebrew` and Corretto at `/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home`.
@@ -33,7 +35,7 @@ bash scripts/run-cli-trial.sh smoke
 bash scripts/run-cli-trial.sh msl
 ```
 
-The checkout stage verifies v1.27.2 and all eight recursive gitlinks. `patch` applies exactly three accepted CLI patches. The MSL test fetches vanilla v4.0.0 at `6626538a236a34a390655b55d5e8c906bfe31772`; it is distinct from the package-manager MSL used later. Finish with the Mach-O and independent FFI probes documented at the end of the CLI recipe. A process exit0 alone does not prove Modelica translation/simulation succeeded.
+The checkout stage verifies v1.27.2 and all eight recursive gitlinks. `patch` applies exactly three accepted CLI patches. The MSL test fetches vanilla v4.0.0 at `6626538a236a34a390655b55d5e8c906bfe31772`; it is distinct from the package-manager MSL used later. Finish with the Mach-O and independent FFI probes documented at the end of the CLI recipe. A process exit0 alone does not prove Modelica translation/simulation succeeded. When auditing an isolated rebuild, pass `--forbid-prefix /absolute/path/to/previous-build-root` to `scripts/audit-macho.py` to detect accidental links to the old installation. Build/source-directory checks use the selected prefix location, not a fixed root name.
 
 ## 2. OMEdit and Qt Cocoa
 
@@ -62,11 +64,11 @@ cmake --build "$BASE/qt-cocoa-6.12.0-fix01/build03" --parallel 4
 python3 scripts/package-qt-cocoa-fix.py
 ```
 
-Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting.
+Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting. In Simulation Setup, use a filename in Result File; this version prepends its working directory even when an absolute path is entered. Preserve the generated CSV afterward for checking.
 
 ## 3. Installed Modelica libraries and FMPy
 
-The official package-manager command in `models/install-gui-msl.mos` originally installed MSL4.0.0+maint.om. OpenIPSL3.2.0-dev was installed at a recorded revision. A later package index may resolve the same version name to a different commit. Use [the pinned library recovery guide](docs/LIBRARY-RECOVERY.md) and compare metadata before validation.
+The official package-manager command in `models/install-gui-msl.mos` originally installed MSL4.0.0+maint.om. OpenIPSL3.2.0-dev was installed at a recorded revision. A later package index may resolve the same version name to a different commit. Use [the pinned library recovery guide](docs/LIBRARY-RECOVERY.md) and compare metadata before validation. For an isolated recovery, restore to `$BASE/libraries`, export `OPENMODELICALIBRARY="$BASE/libraries"`, and pass `--libraries "$BASE/libraries"` to the FMI/OpenIPSL runners. This avoids replacing existing packages.
 
 Create the Python environment at the layout expected by the downstream runners:
 
@@ -82,10 +84,10 @@ env -u PIP_INDEX_URL -u PIP_EXTRA_INDEX_URL -u PIP_FIND_LINKS \
   -r "$PROJECT/scripts/fmi-requirements.txt"
 "$PY" scripts/run-fmi-validation.py \
   --root "$BASE/fmi-acceptance-20261101-01/final" \
-  --install "$BASE/install-gui-v1.27.2-apple-04"
+  --install "$BASE/install-gui-v1.27.2-apple-04" --libraries "$BASE/libraries"
 ```
 
-This produces the ME FMU and native reference used by subsequent steps. The wheel lock is specific to native Python3.15.2 and FMPy0.3.32. The original installation passed; the later hash-locked reinstall command has not been rerun. `results/reference/SMIB-native.csv` preserves the original reference as evidence, but a rebuild should generate and inspect its own reference.
+This produces the ME FMU and native reference used by subsequent steps. The wheel lock is specific to native Python3.15.2 and FMPy0.3.32. The original installation passed, and the 2026-11-02 fresh rebuild successfully recreated this environment from the hash lock using fresh downloads. `results/reference/SMIB-native.csv` preserves the original reference as evidence, but a rebuild should generate and inspect its own reference.
 
 For daily-use OpenIPSL checks, see [the acceptance report](results/OPENIPSL-ACCEPTANCE.txt), `scripts/check-openipsl.py --help`, and [the Nordic44 recipe](plans/NORDIC44-RECOVERY.txt). Do not interpret the model-specific tearing settings as a universal compiler fix.
 
@@ -109,7 +111,7 @@ Only fmi4c architecture detection, the Python getTime signature, the Boolean-arr
 
 Follow [FMI-CS-REPAIR-RECIPE.txt](plans/FMI-CS-REPAIR-RECIPE.txt), using `$BASE/cs-repair-20261101-01` as a new root on a clean layout. It records official source/release URLs and hashes, isolated Rust1.99.1 setup, the owner-lifetime patch, `cargo build --locked`, library replacement/ID/signing, dual-interface SMIB export, compatibility packaging and import/build commands.
 
-Compare the extracted source Cargo.lock with `locks/modelica-fmi-v0.0.11-Cargo.lock` before building. Keep the official release importer; rebuild only `ModelicaFMI` in the isolated root. Step8 now links to [the fresh decay recipe](docs/DECAY-CS-REBUILD.md), so no old exported FMU or `26efb93` resource directory is needed. Run the three Rust lifetime tests and five decay/SMIB processes; inspect exit status and numerical checks.
+Compare the extracted source Cargo.lock with `locks/modelica-fmi-v0.0.11-Cargo.lock` before building. Keep the official release importer; rebuild only `ModelicaFMI` in the isolated root. The pinned ZIP stores the importer as mode0644; apply the documented `chmod u+x` to that copied binary before execution. Step8 now links to [the fresh decay recipe](docs/DECAY-CS-REBUILD.md), so no old exported FMU or `26efb93` resource directory is needed. Run the three Rust lifetime tests and five decay/SMIB processes; inspect exit status and numerical checks.
 
 The accepted SMIB CS-only route then runs separately:
 

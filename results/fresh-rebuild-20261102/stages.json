@@ -1,0 +1,706 @@
+[
+  {
+    "label": "cli-inventory",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "inventory"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:24:43.630604+00:00",
+    "status": "PASS",
+    "pid": 51824,
+    "exit_code": 0,
+    "seconds": 4.33,
+    "finished_utc": "2026-11-02T16:24:47.962309+00:00"
+  },
+  {
+    "label": "cli-checkout",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "checkout"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:25:51.522763+00:00",
+    "status": "PASS",
+    "pid": 52383,
+    "exit_code": 0,
+    "seconds": 70.45,
+    "finished_utc": "2026-11-02T16:27:01.974665+00:00"
+  },
+  {
+    "label": "cli-patch",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "patch"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:27:27.416823+00:00",
+    "status": "PASS",
+    "pid": 53179,
+    "exit_code": 0,
+    "seconds": 0.32,
+    "finished_utc": "2026-11-02T16:27:27.733862+00:00"
+  },
+  {
+    "label": "cli-configure",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "configure"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:27:38.463971+00:00",
+    "status": "PASS",
+    "pid": 53315,
+    "exit_code": 0,
+    "seconds": 17.38,
+    "finished_utc": "2026-11-02T16:27:55.839606+00:00"
+  },
+  {
+    "label": "qt-download",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-fetch-qt.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:28:05.375237+00:00",
+    "status": "PASS",
+    "pid": 57713,
+    "exit_code": 0,
+    "seconds": 2.69,
+    "finished_utc": "2026-11-02T16:28:08.062973+00:00"
+  },
+  {
+    "label": "cli-build",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "build"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:28:27.493251+00:00",
+    "status": "PASS",
+    "pid": 57831,
+    "exit_code": 0,
+    "seconds": 348.58,
+    "finished_utc": "2026-11-02T16:34:16.069013+00:00"
+  },
+  {
+    "label": "gui-source",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "source"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:28:58.028161+00:00",
+    "status": "PASS",
+    "pid": 60023,
+    "exit_code": 0,
+    "seconds": 93.5,
+    "finished_utc": "2026-11-02T16:30:31.523239+00:00"
+  },
+  {
+    "label": "gui-configure",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "configure"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:30:53.982204+00:00",
+    "status": "PASS",
+    "pid": 68826,
+    "exit_code": 0,
+    "seconds": 39.98,
+    "finished_utc": "2026-11-02T16:31:33.965436+00:00"
+  },
+  {
+    "label": "qt-prepare",
+    "command": [
+      "python3",
+      "scripts/prepare-qt-cocoa-fix.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:30:56.245948+00:00",
+    "status": "PASS",
+    "pid": 69375,
+    "exit_code": 0,
+    "seconds": 8.79,
+    "finished_utc": "2026-11-02T16:31:05.035208+00:00"
+  },
+  {
+    "label": "library-recovery",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-libraries.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:31:59.224601+00:00",
+    "status": "PASS",
+    "pid": 77211,
+    "exit_code": 0,
+    "seconds": 51.92,
+    "finished_utc": "2026-11-02T16:32:51.147672+00:00"
+  },
+  {
+    "label": "fmpy-restore",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/private/tmp/om-rebuild-python.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:33:20.597573+00:00",
+    "status": "PASS",
+    "pid": 82069,
+    "exit_code": 0,
+    "seconds": 8.72,
+    "finished_utc": "2026-11-02T16:33:29.317554+00:00"
+  },
+  {
+    "label": "qt-configure",
+    "command": [
+      "cmake",
+      "-S",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/qt-cocoa-6.12.0-fix01",
+      "-B",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/qt-cocoa-6.12.0-fix01/build03",
+      "-G",
+      "Ninja",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qtbase",
+      "-DCMAKE_OSX_ARCHITECTURES=arm64",
+      "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:33:26.455090+00:00",
+    "status": "PASS",
+    "pid": 82759,
+    "exit_code": 0,
+    "seconds": 2.03,
+    "finished_utc": "2026-11-02T16:33:28.482014+00:00"
+  },
+  {
+    "label": "gui-build",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "build"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:34:32.639172+00:00",
+    "status": "PASS",
+    "pid": 88093,
+    "exit_code": 0,
+    "seconds": 549.46,
+    "finished_utc": "2026-11-02T16:43:42.101132+00:00"
+  },
+  {
+    "label": "cli-install",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "install"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:34:33.219196+00:00",
+    "status": "PASS",
+    "pid": 88181,
+    "exit_code": 0,
+    "seconds": 2.65,
+    "finished_utc": "2026-11-02T16:34:35.871004+00:00"
+  },
+  {
+    "label": "cli-smoke",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "smoke"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:34:57.912422+00:00",
+    "status": "PASS",
+    "pid": 90403,
+    "exit_code": 0,
+    "seconds": 0.76,
+    "finished_utc": "2026-11-02T16:34:58.676701+00:00"
+  },
+  {
+    "label": "cli-msl",
+    "command": [
+      "/bin/bash",
+      "scripts/run-cli-trial.sh",
+      "msl"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:35:01.801883+00:00",
+    "status": "PASS",
+    "pid": 90591,
+    "exit_code": 0,
+    "seconds": 5.78,
+    "finished_utc": "2026-11-02T16:35:07.585120+00:00"
+  },
+  {
+    "label": "cli-ffi",
+    "command": [
+      "python3",
+      "scripts/probe-ffi.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:37:02.753468+00:00",
+    "status": "PASS",
+    "pid": 98055,
+    "exit_code": 0,
+    "seconds": 0.48,
+    "finished_utc": "2026-11-02T16:37:03.234726+00:00"
+  },
+  {
+    "label": "cli-audit",
+    "command": [
+      "python3",
+      "scripts/audit-macho.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-cli-v1.27.2-apple-03",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-cli-v1.27.2-apple-03/Decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-msl-cli-v1.27.2-apple-03/Chua",
+      "--forbid-prefix",
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:37:03.393030+00:00",
+    "status": "PASS",
+    "pid": 98092,
+    "exit_code": 0,
+    "seconds": 0.53,
+    "finished_utc": "2026-11-02T16:37:03.922618+00:00"
+  },
+  {
+    "label": "cs-prepare",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-cs-prepare.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:37:07.202174+00:00",
+    "status": "PASS",
+    "pid": 99823,
+    "exit_code": 0,
+    "seconds": 19.99,
+    "finished_utc": "2026-11-02T16:37:27.192023+00:00"
+  },
+  {
+    "label": "library-load-check",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-check-libraries.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:39:08.400875+00:00",
+    "status": "PASS",
+    "pid": 2349,
+    "exit_code": 0,
+    "seconds": 1.24,
+    "finished_utc": "2026-11-02T16:39:09.636573+00:00"
+  },
+  {
+    "label": "gui-install",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "install"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:44:55.634025+00:00",
+    "status": "PASS",
+    "pid": 16461,
+    "exit_code": 0,
+    "seconds": 2.87,
+    "finished_utc": "2026-11-02T16:44:58.500060+00:00"
+  },
+  {
+    "label": "qt-build",
+    "command": [
+      "cmake",
+      "--build",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/qt-cocoa-6.12.0-fix01/build03",
+      "--parallel",
+      "4"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:44:56.225979+00:00",
+    "status": "PASS",
+    "pid": 16528,
+    "exit_code": 0,
+    "seconds": 19.57,
+    "finished_utc": "2026-11-02T16:45:15.797807+00:00"
+  },
+  {
+    "label": "gui-smoke",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "smoke"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:45:45.251242+00:00",
+    "status": "PASS",
+    "pid": 16723,
+    "exit_code": 0,
+    "seconds": 0.71,
+    "finished_utc": "2026-11-02T16:45:45.965096+00:00"
+  },
+  {
+    "label": "gui-msl",
+    "command": [
+      "/bin/bash",
+      "scripts/run-gui-trial.sh",
+      "msl"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:45:45.905064+00:00",
+    "status": "PASS",
+    "pid": 16796,
+    "exit_code": 0,
+    "seconds": 1.34,
+    "finished_utc": "2026-11-02T16:45:47.242059+00:00"
+  },
+  {
+    "label": "qt-package",
+    "command": [
+      "python3",
+      "scripts/package-qt-cocoa-fix.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:46:10.549195+00:00",
+    "status": "PASS",
+    "pid": 16902,
+    "exit_code": 0,
+    "seconds": 0.09,
+    "finished_utc": "2026-11-02T16:46:10.635360+00:00"
+  },
+  {
+    "label": "cs-build",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-cs-build.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:46:15.704293+00:00",
+    "status": "PASS",
+    "pid": 16906,
+    "exit_code": 0,
+    "seconds": 22.8,
+    "finished_utc": "2026-11-02T16:46:38.500231+00:00"
+  },
+  {
+    "label": "gui-ffi",
+    "command": [
+      "python3",
+      "scripts/probe-ffi.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:46:43.979097+00:00",
+    "status": "PASS",
+    "pid": 17505,
+    "exit_code": 0,
+    "seconds": 0.56,
+    "finished_utc": "2026-11-02T16:46:44.538273+00:00"
+  },
+  {
+    "label": "gui-audit",
+    "command": [
+      "python3",
+      "scripts/audit-macho.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-gui-v1.27.2-apple-04/Decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-msl-gui-v1.27.2-apple-04/Chua",
+      "--forbid-prefix",
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:46:44.022648+00:00",
+    "status": "FAIL",
+    "pid": 17509,
+    "exit_code": 1,
+    "seconds": 1.09,
+    "finished_utc": "2026-11-02T16:46:45.111932+00:00"
+  },
+  {
+    "label": "gui-bundle",
+    "command": [
+      "python3",
+      "scripts/check-macos-bundle.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+      "--version",
+      "1.27.2"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:46:44.987163+00:00",
+    "status": "PASS",
+    "pid": 17660,
+    "exit_code": 0,
+    "seconds": 0.09,
+    "finished_utc": "2026-11-02T16:46:45.078793+00:00"
+  },
+  {
+    "label": "gui-audit-02",
+    "command": [
+      "python3",
+      "scripts/audit-macho.py",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-gui-v1.27.2-apple-04/Decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/test-msl-gui-v1.27.2-apple-04/Chua",
+      "--forbid-prefix",
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:47:32.586955+00:00",
+    "status": "PASS",
+    "pid": 17671,
+    "exit_code": 0,
+    "seconds": 2.0,
+    "finished_utc": "2026-11-02T16:47:34.582607+00:00"
+  },
+  {
+    "label": "gui-decay-numeric",
+    "command": [
+      "python3",
+      "scripts/check-numerical-result.py",
+      "decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/gui-acceptance/GuiDecay_gui.csv"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:52:39.343813+00:00",
+    "status": "FAIL",
+    "pid": 18065,
+    "exit_code": 1,
+    "seconds": 0.06,
+    "finished_utc": "2026-11-02T16:52:39.404641+00:00"
+  },
+  {
+    "label": "fmi-export-validation",
+    "command": [
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-fmi-validation.py",
+      "--root",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/final",
+      "--install",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/install-gui-v1.27.2-apple-04",
+      "--libraries",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:52:43.950529+00:00",
+    "status": "PASS",
+    "pid": 18071,
+    "exit_code": 0,
+    "seconds": 9.79,
+    "finished_utc": "2026-11-02T16:52:53.741514+00:00"
+  },
+  {
+    "label": "fmi-me-prepare",
+    "command": [
+      "python3",
+      "scripts/prepare-fmi-repairs.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+      "--output-directory",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-repair-rebuild-01"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:57:27.680082+00:00",
+    "status": "PASS",
+    "pid": 18673,
+    "exit_code": 0,
+    "seconds": 46.97,
+    "finished_utc": "2026-11-02T16:58:14.648733+00:00"
+  },
+  {
+    "label": "gui-decay-numeric-02",
+    "command": [
+      "python3",
+      "scripts/check-numerical-result.py",
+      "decay",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/gui-acceptance/GuiDecay_gui.csv"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:58:45.357378+00:00",
+    "status": "PASS",
+    "pid": 24976,
+    "exit_code": 0,
+    "seconds": 0.04,
+    "finished_utc": "2026-11-02T16:58:45.394507+00:00"
+  },
+  {
+    "label": "fmi-me-acceptance",
+    "command": [
+      "env",
+      "OPENMODELICALIBRARY=/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/check-fmi-repairs.py",
+      "--install",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-repair-rebuild-01/install-test",
+      "--fmu",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+      "--native",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/final/native/result.csv",
+      "--output-directory",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-repair-rebuild-01/acceptance"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:59:26.009048+00:00",
+    "status": "PASS",
+    "pid": 24998,
+    "exit_code": 0,
+    "seconds": 7.24,
+    "finished_utc": "2026-11-02T16:59:33.245690+00:00"
+  },
+  {
+    "label": "cs-controls-rebuild",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-cs-controls.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T16:59:30.114825+00:00",
+    "status": "FAIL",
+    "pid": 25088,
+    "exit_code": 1,
+    "seconds": 3.78,
+    "finished_utc": "2026-11-02T16:59:33.892289+00:00"
+  },
+  {
+    "label": "cs-controls-rebuild-02",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-cs-controls.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T17:01:14.201258+00:00",
+    "status": "PASS",
+    "pid": 25698,
+    "exit_code": 0,
+    "seconds": 15.05,
+    "finished_utc": "2026-11-02T17:01:29.249037+00:00"
+  },
+  {
+    "label": "cs-only-acceptance",
+    "command": [
+      "env",
+      "OPENMODELICALIBRARY=/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-cs-only-acceptance.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+      "--root",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-only-repair-20261101-01/final"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T17:01:17.219980+00:00",
+    "status": "PASS",
+    "pid": 26195,
+    "exit_code": 0,
+    "seconds": 16.33,
+    "finished_utc": "2026-11-02T17:01:33.545395+00:00"
+  },
+  {
+    "label": "cs-repeated-acceptance",
+    "command": [
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/check-cs-repairs.py",
+      "--root",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01",
+      "--reference",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/final/native/result.csv",
+      "--output",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/repeated-acceptance"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T17:02:04.870383+00:00",
+    "status": "PASS",
+    "pid": 27600,
+    "exit_code": 0,
+    "seconds": 1.95,
+    "finished_utc": "2026-11-02T17:02:06.823469+00:00"
+  },
+  {
+    "label": "coupled-cs-acceptance",
+    "command": [
+      "env",
+      "OPENMODELICALIBRARY=/Users/USER/Developer/om-macos-rebuild-20261102-01/libraries",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-coupled-cs.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+      "--root",
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/coupled-cs-rebuild-01",
+      "--restart-input-solver"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T17:02:09.480627+00:00",
+    "status": "PASS",
+    "pid": 27630,
+    "exit_code": 0,
+    "seconds": 18.64,
+    "finished_utc": "2026-11-02T17:02:28.119013+00:00"
+  },
+  {
+    "label": "openipsl-acceptance",
+    "command": [
+      "python3",
+      "/private/tmp/om-rebuild-openipsl.py"
+    ],
+    "cwd": "/path/to/om-macos",
+    "build_root": "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "started_utc": "2026-11-02T17:02:45.627816+00:00",
+    "status": "PASS",
+    "pid": 29687,
+    "exit_code": 0,
+    "seconds": 138.85,
+    "finished_utc": "2026-11-02T17:05:04.475691+00:00"
+  }
+]

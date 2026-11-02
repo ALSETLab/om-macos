@@ -1,0 +1,20 @@
+[
+  {
+    "name": "modelica-fmi-source.tar.gz",
+    "url": "https://codeload.github.com/modelica/Modelica-FMI/tar.gz/b6965107aabe4e9218c2c9bb661478e151746296",
+    "sha256": "df46a3e726a82ee5750f272c7960b39a8843634584554d84146e09893a8523b1",
+    "bytes": 47280
+  },
+  {
+    "name": "Modelica-FMI-v0.0.11.zip",
+    "url": "https://github.com/modelica/Modelica-FMI/releases/download/v0.0.11/Modelica-FMI.zip",
+    "sha256": "1fbdcf38908245addb8ed5ea34c86c5baa084af19004e6be1d779f3669775476",
+    "bytes": 3454746
+  },
+  {
+    "name": "rustup-init",
+    "url": "https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init",
+    "sha256": "f7c7e11eb2e07f006e532a8aaac77b32f4527d305ac386c0c633ca6133d35ca9",
+    "bytes": 11321792
+  }
+]
