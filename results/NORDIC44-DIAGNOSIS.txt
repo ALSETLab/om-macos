@@ -1,0 +1,80 @@
+Nordic44 failure investigation and recovery — 2026-11-01
+
+Outcome
+  OMEdit PID 92312 was responsive when inspected. Its main thread was in the
+  normal AppKit/Qt event wait; changing perspective and importing/plotting a
+  new result worked. No process was killed or restarted. This cannot exclude
+  a transient block earlier while translating or displaying the large model.
+
+  The Nordic44 simulation had terminated with exit 255 at time=0. The earlier
+  OpenIPSL TCSC_LagLimWindupGuard simulation had completed successfully.
+
+Observed failure
+  OpenIPSL 3.2.0-dev, package SHA 9a595ebfe42696650108dbaa47b112cf7afb24e1.
+  OpenIPSL.Examples.N44.Original.Nordic44_Original_Case.
+  OpenModelica v1.27.2-cmake, GUI profile04 / OMEdit-QtFix.app.
+  Runtime reports division by zero in transformer coefficients, then failure
+  of nonlinear initialization system 20993 and global equidistant homotopy.
+
+  The transformational debugger JSON confirms generated initial equation
+  7721 and initial-lambda0 equation 19933 divide by trafo_6000_6001.t.im.
+  This transformer has ANG1=0, and t=T1/T2*(cos(ANG1)+j*sin(ANG1)), so its
+  imaginary component is zero. The model equations do not explicitly divide
+  by that component alone. This supports an unsafe symbolic reduction as
+  the cause of this initialization failure. Other transformer zero
+  denominators are also reported in the original runtime log.
+
+Tests actually run here
+  Original executable, default nonlinear solver: fails at t=0 (0.406s).
+  Original executable, forced dense hybrid: fails at t=0 (1.345s).
+  Original executable, explicit IDA: fails at t=0 (0.410s).
+  Fresh translation with --daeMode --tearingMethod=minimalTearing:
+    native build passes (147.066s, four compilation processes requested).
+    IDA full 0..10s simulation passes (1.241s wall time).
+    initialization completes with 3 homotopy steps.
+    504 filtered CSV rows, all values finite.
+    276 solver steps, one state event, zero convergence test failures.
+    rerun requesting -s=dassl also passes; DAE mode uses IDA.
+  The runtime-solver cross-checks separate the translation workaround from
+  simply changing the integrator selection.
+
+Selected final values at t=10
+  bus_7020.v = 1.000011212793181
+  G1_bus6500.gENSAL.SPEED = -1.44964464223672e-05
+
+GUI outcome
+  Successful CSV imported in the running OMEdit session and bus_7020.v
+  visibly plotted from 0 to 10 seconds in Plot 2. Earlier TCSC Plot 1 remains.
+  The original failure log still appears in Messages; it belongs to the
+  earlier run. No successful GUI recompilation is claimed: the recovery
+  build/run used the same installed compiler separately, then the result
+  was imported through OMEdit's native File menu.
+
+Persistence and scope
+  The OpenIPSL model and transformer file hashes remain unchanged.
+  Global OMEdit settings, compiler installation, Homebrew and OS unchanged.
+  No new package installation or app rebuild was needed.
+  The workaround is model-specific and has not been made a global default.
+  The build emits an alias/start-value warning; IDA reports that it uses a
+  colored numerical Jacobian. Both were nonfatal in the successful run.
+  Completion and finite data are not independent physical-model validation.
+
+Evidence and reproduction
+  plans/NORDIC44-RECOVERY.txt — exact per-model flags and reproduction steps.
+  models/Nordic44-MinimalTearing.mos — exact successfully executed script.
+  results/NORDIC44-DIAGNOSIS.json — hashes, commands, timings, numeric checks.
+  results/NORDIC44-ORIGINAL-FAILURE.txt — original GUI log head and tail.
+  results/NORDIC44-OMEDIT-SAMPLE-EXCERPT.txt — read-only process sample excerpt.
+  results/NORDIC44-RECOVERY-RUNTIME.log — complete successful runtime output.
+  results/NORDIC44-RECOVERY.csv — filtered successful time series.
+  Full diagnostic build:
+    /Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing
+  Original runtime-only trial logs:
+    /private/tmp/om-nordic44-diagnosis-20261101
+
+External context checked, not treated as local test evidence
+  https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/solving.html
+    Describes nonlinear initialization and default homotopy attempts.
+  https://libraries.openmodelica.org/branches/master/OpenIPSL/OpenIPSL.html
+    Different compiler/library/OS combination; cannot establish this case's
+    status on this Mac. No result from that table is counted as a local pass.

@@ -1,0 +1,33 @@
+created 4383653024
+loaded b''
+Fatal Python error: Segmentation fault
+
+Current thread 0x00000001fe7fd300 (most recent call first):
+  File "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-ctypes.py", line 14 in <module>
+
+Current thread's C stack trace (most recent call first):
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _Py_DumpStack+0x44 [0x10509e3ac]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at faulthandler_dump_c_stack+0x58 [0x1050b4154]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at faulthandler_fatal_error+0x144 [0x1050b4008]
+  Binary file "/usr/lib/system/libsystem_platform.dylib", at _sigtramp+0x38 [0x19651e144]
+  Binary file "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib", at FMU_FMI2SetupExperiment+0x88 [0x109a2ba78]
+  Binary file "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib", at FMU_FMI2SetupExperiment+0x88 [0x109a2ba78]
+  Binary file "/usr/lib/libffi.dylib", at ffi_call_SYSV+0x50 [0x2574dc050]
+  Binary file "/usr/lib/libffi.dylib", at ffi_call_int+0x4f4 [0x2574e5614]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/lib-dynload/_ctypes.cpython-315-darwin.so", at _ctypes_callproc+0x2f4 [0x1047475a8]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/lib-dynload/_ctypes.cpython-315-darwin.so", at PyCFuncPtr_call+0x184 [0x104744944]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _PyObject_MakeTpCall+0x78 [0x104ef8d78]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _Py_VectorCallInstrumentation_StackRefSteal+0xb4 [0x10500d2a8]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _TAIL_CALL_CALL+0xd0 [0x105017560]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _PyEval_Vector+0x180 [0x10500cba8]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at PyEval_EvalCode+0xa0 [0x10500c984]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at run_mod+0xf4 [0x1051841c4]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _PyRun_File+0xb0 [0x105080b2c]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _PyRun_SimpleFile+0xe8 [0x105080078]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at _PyRun_AnyFile+0x50 [0x10507fd04]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at pymain_run_file_obj+0xa4 [0x1050aaef0]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at pymain_run_file+0x4c [0x1050aacb0]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at Py_RunMain+0x390 [0x1050aa3f4]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at pymain_main+0xec [0x1050aa8b8]
+  Binary file "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Python", at Py_BytesMain+0x2c [0x1050aa958]
+  Binary file "/usr/lib/dyld", at start+0x19fc [0x191480d7c]

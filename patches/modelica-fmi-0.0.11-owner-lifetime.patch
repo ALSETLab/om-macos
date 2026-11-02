@@ -1,0 +1,114 @@
+--- a/ModelicaFMI/src/common.rs
++++ b/ModelicaFMI/src/common.rs
+@@ -170,11 +170,13 @@
+         return;
+     }
+ 
++    // Break the instance -> FMU -> logger -> instance ownership cycle before
++    // releasing the external owner's Arc. Keep that owner alive throughout
++    // terminate/free callbacks, which can still write to the logger.
++    let fmu = unsafe { (&mut *(instance as *mut FMUInstance)).fmu.take() };
+     let instance = unsafe { Arc::from_raw(instance as *mut FMUInstance) };
+ 
+-    // let instance = unsafe { Box::from_raw(instance as *mut FMUInstance) };
+-
+-    match &instance.fmu {
++    match &fmu {
+         Some(FMU::FMI2(fmu)) => {
+             fmu.terminate();
+         }
+@@ -183,6 +185,8 @@
+         }
+         _ => (),
+     }
++    drop(fmu);
++    drop(instance);
+ }
+ 
+ macro_rules! handle_err {
+@@ -255,7 +259,12 @@
+ 
+     let logCalls = logFMICalls != 0;
+ 
+-    let instance_arc: Arc<FMUInstance> = unsafe { Arc::from_raw(instance as *mut FMUInstance) };
++    // FMU_Create's raw Arc belongs to the external object until FMU_Free.
++    // Borrow an additional strong reference for this call instead of consuming
++    // that owner; otherwise a failed load frees the object before error retrieval.
++    let instance_ptr = instance as *mut FMUInstance;
++    unsafe { Arc::increment_strong_count(instance_ptr) };
++    let instance_arc: Arc<FMUInstance> = unsafe { Arc::from_raw(instance_ptr) };
+ 
+     if fmiVersion == 2 {
+         let logger: Arc<dyn fmi_rs::fmi2::log::Logger> = instance_arc.clone();
+@@ -363,3 +372,71 @@
+ 
+     buffer.as_ptr() as *const c_char
+ }
++
++#[cfg(test)]
++mod owner_lifetime_tests {
++    use super::*;
++    use std::{ffi::CString, mem::ManuallyDrop, sync::Weak};
++
++    unsafe fn observe_owner(p: *mut c_void) -> Weak<FMUInstance> {
++        let owner = ManuallyDrop::new(unsafe { Arc::from_raw(p as *const FMUInstance) });
++        Arc::downgrade(&owner)
++    }
++
++    unsafe fn load(p: *mut c_void, directory: &str, guid: &str) {
++        let directory = CString::new(directory).unwrap();
++        let guid = CString::new(guid).unwrap();
++        unsafe { FMU_Load(p, directory.as_ptr(), 2, c"DecayCS".as_ptr(),
++            c"lifetime-test".as_ptr(), 1, guid.as_ptr(), 0, 0, 1, 0,
++            c"unused.log".as_ptr(), 0) };
++    }
++
++    #[test]
++    fn free_unloaded_object_releases_external_owner() {
++        let p = FMU_Create();
++        let owner = unsafe { observe_owner(p) };
++        assert_eq!(owner.strong_count(), 1);
++        FMU_Free(p);
++        assert!(owner.upgrade().is_none());
++    }
++
++    #[test]
++    fn failed_load_preserves_error_and_external_owner() {
++        let p = FMU_Create();
++        let owner = unsafe { observe_owner(p) };
++        unsafe { load(p, "/nonexistent-modelica-fmi-lifetime-test", "invalid-guid") };
++        assert_eq!(owner.strong_count(), 1);
++        let message = unsafe { CStr::from_ptr(FMU_getErrorMessage(p)) }.to_str().unwrap();
++        assert!(!message.is_empty(), "the failed load must retain its diagnostic");
++        unsafe { crate::fmi2::FMU_FMI2SetupExperiment(p, 1, 1e-8, 0.0, 1, 1.0) };
++        let message = unsafe { CStr::from_ptr(FMU_getErrorMessage(p)) }.to_str().unwrap();
++        assert!(message.contains("not instantiated"));
++        FMU_Free(p);
++        assert!(owner.upgrade().is_none());
++    }
++
++    #[test]
++    fn repeated_decay_lifecycle_releases_logger_cycle() {
++        let directory = std::env::var("MODELICA_FMI_TEST_DECAY_DIR").unwrap();
++        let guid = std::env::var("MODELICA_FMI_TEST_DECAY_GUID").unwrap();
++        for _ in 0..25 {
++            let p = FMU_Create();
++            let owner = unsafe { observe_owner(p) };
++            // Recover on the same external object after a missing binary.
++            unsafe { load(p, "/nonexistent-modelica-fmi-lifetime-test", &guid) };
++            assert_eq!(owner.strong_count(), 1);
++            assert!(!unsafe { CStr::from_ptr(FMU_getErrorMessage(p)) }.to_bytes().is_empty());
++            unsafe { load(p, &directory, &guid) };
++            assert_eq!(owner.strong_count(), 2); // external owner and FMU logger
++            unsafe {
++                crate::fmi2::FMU_FMI2SetupExperiment(p, 1, 1e-8, 0.0, 1, 1.0);
++                crate::fmi2::FMU_FMI2EnterInitializationMode(p);
++                crate::fmi2::FMU_FMI2ExitInitializationMode(p);
++                crate::fmi2::FMU_FMI2DoStep(p, 0.0, 0.001, 1);
++            }
++            assert!(unsafe { CStr::from_ptr(FMU_getErrorMessage(p)) }.to_bytes().is_empty());
++            FMU_Free(p);
++            assert!(owner.upgrade().is_none(), "FMU/logger cycle leaked the object");
++        }
++    }
++}

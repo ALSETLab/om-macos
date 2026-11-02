@@ -1,0 +1,14 @@
+--- a/OMEdit/OMEditGUI/main.cpp
++++ b/OMEdit/OMEditGUI/main.cpp
+@@ -222,6 +222,11 @@
+   // Set this before creating QApplication. Avoids web engine switch to Direct3DSurface. See issue #15822.
+   qputenv("QSG_RHI_BACKEND", "opengl");
+ #endif // #ifdef Q_OS_WIN
++#if defined(Q_OS_MACOS) && QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
++  // MainWindow contains QOpenGLWidget children. Qt Quick/WebEngine must use
++  // the same graphics API for composition within that top-level window.
++  qputenv("QSG_RHI_BACKEND", "opengl");
++#endif
+ #ifdef Q_OS_LINUX
+   qputenv("EGL_LOG_LEVEL", "fatal");
+ #endif // #ifdef Q_OS_LINUX

@@ -1,0 +1,140 @@
+{
+  "inspected_on": "2026-10-31",
+  "method": "Read-only GitHub git-tree and .gitmodules API inspection; no checkout. Gitlinks declared by each .gitmodules recursively.",
+  "repository": "OpenModelica/OpenModelica",
+  "tag": "v1.27.2",
+  "annotated_tag_object": "679fdd2811abb4935e61619e781c41e8de03dd8d",
+  "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "complete": true,
+  "submodules": [
+    {
+      "path": "OMCompiler/3rdParty",
+      "repository": "OpenModelica/OMCompiler-3rdParty",
+      "url": "https://github.com/OpenModelica/OMCompiler-3rdParty.git",
+      "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+      "parent_path": ".",
+      "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "declared_url": "../OMCompiler-3rdParty"
+    },
+    {
+      "path": "OMCompiler/Compiler/boot/bomc",
+      "repository": "OpenModelica/OMBootstrapping",
+      "url": "https://github.com/OpenModelica/OMBootstrapping.git",
+      "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+      "parent_path": ".",
+      "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "declared_url": "../OMBootstrapping.git"
+    },
+    {
+      "path": "OMOptim",
+      "repository": "OpenModelica/OMOptim",
+      "url": "https://github.com/OpenModelica/OMOptim.git",
+      "commit": "87f72d594906dac0597591c938f2008fc82160de",
+      "parent_path": ".",
+      "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "declared_url": "../OMOptim.git"
+    },
+    {
+      "path": "OMOptim/common",
+      "repository": "OpenModelica/OpenModelica-common",
+      "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+      "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+      "parent_path": "OMOptim",
+      "parent_commit": "87f72d594906dac0597591c938f2008fc82160de",
+      "declared_url": "../OpenModelica-common.git"
+    },
+    {
+      "path": "OMSens_Qt",
+      "repository": "OpenModelica/OMSens_Qt",
+      "url": "https://github.com/OpenModelica/OMSens_Qt.git",
+      "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+      "parent_path": ".",
+      "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "declared_url": "../OMSens_Qt.git"
+    },
+    {
+      "path": "OMSens_Qt/common",
+      "repository": "OpenModelica/OpenModelica-common",
+      "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+      "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+      "parent_path": "OMSens_Qt",
+      "parent_commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+      "declared_url": "https://github.com/OpenModelica/OpenModelica-common"
+    },
+    {
+      "path": "OMSimulator",
+      "repository": "OpenModelica/OMSimulator",
+      "url": "https://github.com/OpenModelica/OMSimulator.git",
+      "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+      "parent_path": ".",
+      "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "declared_url": "../OMSimulator.git"
+    },
+    {
+      "path": "OMSimulator/3rdParty",
+      "repository": "OpenModelica/OMSimulator-3rdParty",
+      "url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git",
+      "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+      "parent_path": "OMSimulator",
+      "parent_commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+      "declared_url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git"
+    }
+  ],
+  "module_metadata": [
+    {
+      "path": ".",
+      "repository": "OpenModelica/OpenModelica",
+      "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "gitmodules_blob": "dbf7b97176c00fe5bc9c84de3518da6a77101844"
+    },
+    {
+      "path": "OMOptim",
+      "repository": "OpenModelica/OMOptim",
+      "commit": "87f72d594906dac0597591c938f2008fc82160de",
+      "gitmodules_blob": "9dd137c2e28389f4b688b46f5158f3a03b26d961"
+    },
+    {
+      "path": "OMOptim/common",
+      "repository": "OpenModelica/OpenModelica-common",
+      "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+      "gitmodules_blob": null
+    },
+    {
+      "path": "OMSimulator",
+      "repository": "OpenModelica/OMSimulator",
+      "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+      "gitmodules_blob": "645d8e95df6eb9fa240e3d3760b119ce32d5fad0"
+    },
+    {
+      "path": "OMSimulator/3rdParty",
+      "repository": "OpenModelica/OMSimulator-3rdParty",
+      "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+      "gitmodules_blob": null
+    },
+    {
+      "path": "OMCompiler/3rdParty",
+      "repository": "OpenModelica/OMCompiler-3rdParty",
+      "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+      "gitmodules_blob": null
+    },
+    {
+      "path": "OMSens_Qt",
+      "repository": "OpenModelica/OMSens_Qt",
+      "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+      "gitmodules_blob": "fd52ea494d6a314aca546436d6d4674c3b06eb78"
+    },
+    {
+      "path": "OMSens_Qt/common",
+      "repository": "OpenModelica/OpenModelica-common",
+      "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+      "gitmodules_blob": null
+    },
+    {
+      "path": "OMCompiler/Compiler/boot/bomc",
+      "repository": "OpenModelica/OMBootstrapping",
+      "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+      "gitmodules_blob": null
+    }
+  ],
+  "errors": []
+}

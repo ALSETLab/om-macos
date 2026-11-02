@@ -1,0 +1,184 @@
+{
+  "research_date": "2026-10-31",
+  "timezone": "America/New_York",
+  "scope": "Read-only web/GitHub research; no Mac access or build.",
+  "method": "Official docs, upstream discussion/issue bodies and comments, source files, release metadata, and two community repositories. Searches are not exhaustive. Community successes remain third-party reports.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Upstream Apple Silicon discussion #9129",
+      "url": "https://github.com/OpenModelica/OpenModelica/discussions/9129",
+      "note": "M1 build history; visible comments reviewed, not every hidden reply.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S02",
+      "title": "Official Mac download/support page",
+      "url": "https://openmodelica.org/download/download-mac/",
+      "note": "Regular binary discontinuation and source-build/fallback guidance.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S03",
+      "title": "Community full build README",
+      "url": "https://github.com/maxschatz/openmodelica-build/blob/6661e8143eae9456d3135c9168571c23c79a3194/README.md",
+      "note": "Author-reported M4 Pro test; not independently reproduced.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S04",
+      "title": "Community arm64 compiler package",
+      "url": "https://github.com/yannrichet/openmodelica-macos-arm64",
+      "note": "README and root listing reviewed; binaries not downloaded or run.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S05",
+      "title": "Upstream announcement #16131",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/16131",
+      "note": "Author links packaged community build; closed 2026-07-25.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S06",
+      "title": "M2 Asahi Linux report #11849",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/11849",
+      "note": "Issue text returned by GitHub search. Linux evidence only.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S07",
+      "title": "Stable v1.27.2 release",
+      "url": "https://github.com/OpenModelica/OpenModelica/releases/tag/v1.27.2",
+      "note": "Latest-release API reports publication 2026-10-30T10:31:37Z; tag commit 4f2b2b1d9475214ff7fdcf234133226e426c3fb9.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S08",
+      "title": "Stable CMake build instructions",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/README.cmake.md",
+      "note": "Contains legacy macOS prose; compare with actual CMake source.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S09",
+      "title": "Stable top-level CMake source",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/CMakeLists.txt",
+      "note": "Qt6 default, C++17, GUI and ccache options.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S10",
+      "title": "Stable OMEdit dependencies",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/OMEdit/CMakeLists.txt",
+      "note": "Qt6/WebEngineWidgets and required OpenSceneGraph.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S11",
+      "title": "Development macOS build instructions",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/0188e137fe27e280df963e7d8dbd9bd67279aed2/OMCompiler/README-macOS.md",
+      "note": "Fetched from master; master commit recorded separately. Qt6/Quick3D, OpenMP hints, Rust result-file requirements. Intro retains stale no-Homebrew-GUI language.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S12",
+      "title": "Development OMEdit dependencies",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/0188e137fe27e280df963e7d8dbd9bd67279aed2/OMEdit/CMakeLists.txt",
+      "note": "Quick3D animation dependency replaces OSG.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S13",
+      "title": "Development Jenkins configuration",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/0188e137fe27e280df963e7d8dbd9bd67279aed2/Jenkinsfile",
+      "note": "Optional macos-arm64-gcc stage, node M1; not a verified passing run.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S14",
+      "title": "Blank animation issue #15156",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/15156",
+      "note": "Issue plus 92 comments retrieved; large diagnostic dumps reviewed selectively. Closed 2026-10-08. Key confirmations: #issuecomment-6067464792 and #issuecomment-6082814606.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S15",
+      "title": "Original macOS build-fix tracker #9145",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/9145",
+      "note": "Historical fixes for platform integration; closed 2022-07-02.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S16",
+      "title": "OMSimulator zlib failure #15108",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/15108",
+      "note": "Issue and comments; reporter confirms merged #15120 builds/runs.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S17",
+      "title": "Homebrew Qt6 build failure #15657 and fix",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/15657",
+      "note": "Fix PR https://github.com/OpenModelica/OpenModelica/pull/15658 verified merged 2026-05-27T20:36:24Z.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S18",
+      "title": "Homebrew installation requirements",
+      "url": "https://docs.brew.sh/Installation",
+      "note": "Apple Silicon default prefix and current supported macOS requirement.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S19",
+      "title": "Stable compiler feature flags",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/OMCompiler/CMakeLists.txt",
+      "note": "FORTRAN, OPTIMIZATION, MOO, COLPACK, CPP_RUNTIME and LAPACK options inspected.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S20",
+      "title": "Clang17/ColPack/OpenMP issue #15906",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/15906",
+      "note": "Still open. Later automated source-only audit is not a native compiler retest.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S21",
+      "title": "MacPorts Boost/OpenMP discovery #16687",
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/16687",
+      "note": "Issue and comments inspected; closed 2026-09-15.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S22",
+      "title": "Community build.sh audit",
+      "url": "https://github.com/maxschatz/openmodelica-build/blob/6661e8143eae9456d3135c9168571c23c79a3194/build.sh",
+      "note": "Read only; script blob 78ebe9ab30789706f75662f846646346bbbfbb53.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S23",
+      "title": "Official Codex CLI guide",
+      "url": "https://learn.chatgpt.com/docs/codex/cli",
+      "note": "Opened official page; installation and launching from project directory.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S24",
+      "title": "Official project/directory guidance",
+      "url": "https://learn.chatgpt.com/docs/projects",
+      "note": "Launch directory, --cd and durable AGENTS.md guidance.",
+      "accessed": "2026-10-31"
+    },
+    {
+      "id": "S25",
+      "title": "Older Homebrew tap",
+      "url": "https://github.com/traversaro/homebrew-modelica",
+      "note": "Repository metadata last updated 2018-06-18; not selected as a current recipe.",
+      "accessed": "2026-10-31"
+    }
+  ]
+}
+

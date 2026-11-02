@@ -1,0 +1,572 @@
+{
+  "status": "PASS_SCOPED_NATIVE_CLI_AND_GUI_ACCEPTANCE",
+  "date": "2026-11-01",
+  "profile": "gui-v1.27.2-apple-04",
+  "host_os": "27.2",
+  "host_build": "26B123",
+  "architecture": "arm64",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "compiler_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "source": {
+    "repository": "OpenModelica/OpenModelica",
+    "tag": "v1.27.2",
+    "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "submodules": [
+      {
+        "path": "OMCompiler/3rdParty",
+        "repository": "OpenModelica/OMCompiler-3rdParty",
+        "url": "https://github.com/OpenModelica/OMCompiler-3rdParty.git",
+        "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMCompiler-3rdParty"
+      },
+      {
+        "path": "OMCompiler/Compiler/boot/bomc",
+        "repository": "OpenModelica/OMBootstrapping",
+        "url": "https://github.com/OpenModelica/OMBootstrapping.git",
+        "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMBootstrapping.git"
+      },
+      {
+        "path": "OMOptim",
+        "repository": "OpenModelica/OMOptim",
+        "url": "https://github.com/OpenModelica/OMOptim.git",
+        "commit": "87f72d594906dac0597591c938f2008fc82160de",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMOptim.git"
+      },
+      {
+        "path": "OMOptim/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+        "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+        "parent_path": "OMOptim",
+        "parent_commit": "87f72d594906dac0597591c938f2008fc82160de",
+        "declared_url": "../OpenModelica-common.git"
+      },
+      {
+        "path": "OMSens_Qt",
+        "repository": "OpenModelica/OMSens_Qt",
+        "url": "https://github.com/OpenModelica/OMSens_Qt.git",
+        "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMSens_Qt.git"
+      },
+      {
+        "path": "OMSens_Qt/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+        "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+        "parent_path": "OMSens_Qt",
+        "parent_commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+        "declared_url": "https://github.com/OpenModelica/OpenModelica-common"
+      },
+      {
+        "path": "OMSimulator",
+        "repository": "OpenModelica/OMSimulator",
+        "url": "https://github.com/OpenModelica/OMSimulator.git",
+        "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMSimulator.git"
+      },
+      {
+        "path": "OMSimulator/3rdParty",
+        "repository": "OpenModelica/OMSimulator-3rdParty",
+        "url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git",
+        "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+        "parent_path": "OMSimulator",
+        "parent_commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+        "declared_url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git"
+      }
+    ],
+    "local_root_and_all_recursive_pins_verified": true,
+    "submodules_clean": true,
+    "status": [
+      "M OMCompiler/SimulationRuntime/CMakeLists.txt",
+      " M OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt",
+      " M OMEdit/OMEditGUI/CMakeLists.txt",
+      " M OMEdit/OMEditGUI/main.cpp",
+      " M cmake/omc_target_info.cmake",
+      "?? OMEdit/OMEditGUI/Info.cmake.plist.in"
+    ]
+  },
+  "patches": {
+    "patches/v1.27.2-guard-omsicpp.patch": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7",
+    "patches/v1.27.2-arm64-target-detection.patch": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a",
+    "patches/v1.27.2-macos-ffi-rpath.patch": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5",
+    "patches/v1.27.2-omedit-cmake-bundle.patch": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347",
+    "patches/v1.27.2-omedit-macos-rhi.patch": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480"
+  },
+  "source_diff_sha256": "2109aa24029db6a2347714dfdf314b3b616513ed2bcc2ecf4321c842e73964e7",
+  "source_diff_includes_new_plist_template": true,
+  "recipe": "plans/GUI-BUILD-RECIPE.txt",
+  "runner_sha256": "feb93d529c82f983ce3193a7ae4937f0be530b5b80d9a8c550e96c290202c1e0",
+  "executed_runner_sha256": "feb93d529c82f983ce3193a7ae4937f0be530b5b80d9a8c550e96c290202c1e0",
+  "cmake": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_C_COMPILER": "/usr/bin/clang",
+    "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+    "CMAKE_OSX_ARCHITECTURES": "arm64",
+    "CMAKE_OSX_SYSROOT": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+    "CMAKE_OSX_DEPLOYMENT_TARGET": "27.2",
+    "CMAKE_INSTALL_PREFIX": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04",
+    "CMAKE_DISABLE_FIND_PACKAGE_OpenMP": "TRUE",
+    "CMAKE_DISABLE_FIND_PACKAGE_OpenCL": "TRUE",
+    "Boost_DIR": "/opt/homebrew/opt/boost/lib/cmake/Boost-1.92.0",
+    "Intl_INCLUDE_DIR": "/opt/homebrew/opt/gettext/include",
+    "Intl_LIBRARY": "/opt/homebrew/opt/gettext/lib/libintl.dylib",
+    "Iconv_INCLUDE_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include",
+    "Iconv_LIBRARY": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libiconv.tbd",
+    "CURL_INCLUDE_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include",
+    "CURL_LIBRARY": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libcurl.tbd",
+    "BLA_VENDOR": "Apple",
+    "BLA_SIZEOF_INTEGER": "4",
+    "Java_JAVA_EXECUTABLE": "/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java",
+    "OM_USE_CCACHE": "ON",
+    "OM_ENABLE_GUI_CLIENTS": "ON",
+    "OM_ENABLE_ENCRYPTION": "OFF",
+    "OM_OMC_ENABLE_FORTRAN": "OFF",
+    "OM_OMC_ENABLE_MOO": "OFF",
+    "OM_OMC_ENABLE_OPTIMIZATION": "OFF",
+    "OM_OMC_ENABLE_PRIMME": "OFF",
+    "OM_OMC_ENABLE_COLPACK": "OFF",
+    "OM_OMC_ENABLE_CPP_RUNTIME": "OFF",
+    "OM_OMC_USE_LAPACK": "ON",
+    "CMAKE_PREFIX_PATH": "/opt/homebrew/opt/gettext;/opt/homebrew/opt/boost;/opt/homebrew/opt/qtbase;/opt/homebrew/opt/qtwebengine;/opt/homebrew/opt/qt5compat;/opt/homebrew/opt/qtsvg;/opt/homebrew/opt/qttools;/opt/homebrew/opt/qtdeclarative;/opt/homebrew/opt/qtshadertools;/opt/homebrew/opt/qtpositioning;/opt/homebrew/opt/qtwebchannel;/opt/homebrew/opt/open-scene-graph",
+    "CMAKE_IGNORE_PREFIX_PATH": "/usr/local;/opt/local;/opt/homebrew/opt/libiconv;/opt/homebrew/Cellar/libiconv",
+    "CMAKE_GENERATOR": "Ninja",
+    "CMAKE_MAKE_PROGRAM": "/opt/homebrew/opt/ninja/bin/ninja",
+    "OM_MACOS_APP_BUNDLE": "ON",
+    "OM_QT_MAJOR_VERSION": "6",
+    "OM_OMSHELL_ENABLE_TERMINAL": "OFF",
+    "OM_OMEDIT_ENABLE_TESTS": "OFF",
+    "Qt6_DIR": "/opt/homebrew/opt/qtbase/lib/cmake/Qt6",
+    "QT_ADDITIONAL_PACKAGES_PREFIX_PATH": "/opt/homebrew"
+  },
+  "cmake_cache_sha256": "55c4cfdcf4c68312184954390ca12af5306b746571ad87430b7306f0ff7a3e82",
+  "dependencies": {
+    "before_count": 62,
+    "after_count": 83,
+    "added": {
+      "dbus": "1.16.2_1",
+      "double-conversion": "3.4.0",
+      "gumbo-parser": "0.14.1",
+      "libb2": "0.98.1",
+      "litehtml": "0.10_1",
+      "md4c": "0.6.0",
+      "open-scene-graph": "3.6.5_2",
+      "qt5compat": "6.12.0_2",
+      "qtbase": "6.12.0_2",
+      "qtdeclarative": "6.12.0_1",
+      "qtpositioning": "6.12.0_1",
+      "qtserialport": "6.12.0_1",
+      "qtshadertools": "6.12.0_1",
+      "qtsvg": "6.12.0_1",
+      "qttools": "6.12.0_1",
+      "qtwebchannel": "6.12.0_1",
+      "qtwebengine": "6.11.2_1",
+      "sdl2-compat": "2.32.74",
+      "sdl3": "3.4.18",
+      "molten-vk": "1.4.2",
+      "vulkan-headers": "1.4.363.0"
+    },
+    "preexisting_versions_changed": {},
+    "final_formula_inventory": {
+      "autoconf": "2.73",
+      "automake": "1.19",
+      "bison": "3.8.2",
+      "blake3": "1.8.7",
+      "boost": "1.92.0_1",
+      "brotli": "1.2.1",
+      "ca-certificates": "2026-10-20",
+      "cairo": "1.18.6",
+      "ccache": "4.14.2",
+      "cmake": "4.4.5",
+      "dbus": "1.16.2_1",
+      "double-conversion": "3.4.0",
+      "flex": "2.6.4_2",
+      "fmt": "12.2.0",
+      "fontconfig": "2.18.3",
+      "freetype": "2.15.0",
+      "gcc": "16.2.0",
+      "gettext": "1.0",
+      "gh": "2.103.3",
+      "giflib": "6.1.3",
+      "glib": "2.90.1",
+      "gmp": "6.3.0",
+      "graphite2": "1.3.15",
+      "gumbo-parser": "0.14.1",
+      "harfbuzz": "15.0.0_1",
+      "hiredis": "1.5.0",
+      "icu4c@79": "79.1",
+      "isl": "0.28",
+      "jpeg-turbo": "3.2.1",
+      "json-c": "0.19",
+      "libb2": "0.98.1",
+      "libiconv": "1.19.1",
+      "libmpc": "1.4.1",
+      "libomp": "23.1.4",
+      "libpng": "1.6.59",
+      "libtiff": "4.7.2",
+      "libunistring": "1.5",
+      "libx11": "1.8.14",
+      "libxau": "1.0.12",
+      "libxcb": "1.17.0",
+      "libxdmcp": "1.1.5",
+      "libxext": "1.3.7",
+      "libxrender": "0.9.13",
+      "litehtml": "0.10_1",
+      "little-cms2": "2.19.1",
+      "lz4": "1.10.0",
+      "lzo": "2.10",
+      "m4": "1.4.21",
+      "make": "4.4.1",
+      "md4c": "0.6.0",
+      "mpdecimal": "4.0.1",
+      "mpfr": "4.2.2",
+      "ninja": "1.13.2",
+      "numpy": "2.5.4",
+      "open-scene-graph": "3.6.5_2",
+      "openblas": "0.3.34",
+      "openjdk": "27.0.1.0.3",
+      "openssl@4": "4.1.0",
+      "pcre2": "10.49",
+      "pixman": "0.46.4",
+      "pkgconf": "3.0.10",
+      "python@3.15": "3.15.2",
+      "qt5compat": "6.12.0_2",
+      "qtbase": "6.12.0_2",
+      "qtdeclarative": "6.12.0_1",
+      "qtpositioning": "6.12.0_1",
+      "qtserialport": "6.12.0_1",
+      "qtshadertools": "6.12.0_1",
+      "qtsvg": "6.12.0_1",
+      "qttools": "6.12.0_1",
+      "qtwebchannel": "6.12.0_1",
+      "qtwebengine": "6.11.2_1",
+      "readline": "8.3.6",
+      "sdl2-compat": "2.32.74",
+      "sdl3": "3.4.18",
+      "sqlite": "3.54.1",
+      "webp": "1.6.0",
+      "xorgproto": "2026.1",
+      "xxhash": "0.8.4",
+      "xz": "5.8.4",
+      "zstd": "1.5.7_1",
+      "molten-vk": "1.4.2",
+      "vulkan-headers": "1.4.363.0"
+    },
+    "inventory_logs": "/Users/USER/Developer/om-macos-build/logs/gui-v1.27.2-apple-01",
+    "additional_for_qt_plugin": {
+      "molten-vk": "1.4.2",
+      "vulkan-headers": "1.4.363.0"
+    }
+  },
+  "install_prefix": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04",
+  "app": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "omc_version": "v1.27.2-cmake",
+  "binary_sha256": {
+    "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc": "65376248dde6af2b786c1e854ac102f65cf0663fbc7551b2637168cde3cd54ab",
+    "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit.app/Contents/MacOS/OMEdit": "14eaabcd58f641ad57f295b624eb393126bc8b2511456faf1730a7d4461ecde6",
+    "/Users/USER/Developer/om-macos-build/test-gui-v1.27.2-apple-04/Decay": "ef9867e6c18df39be88a9759e519aae255aa1be76118ab86cda194ceba9b98bd",
+    "/Users/USER/Developer/om-macos-build/test-msl-gui-v1.27.2-apple-04/Chua": "cc82a3da21d682be56008182bd9a75b30ea2cc6da661ce2c9d2b68e986eefb5e",
+    "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit": "14eaabcd58f641ad57f295b624eb393126bc8b2511456faf1730a7d4461ecde6"
+  },
+  "stage_exit_codes": {
+    "prepare-rhi": 0,
+    "configure": 0,
+    "build": 0,
+    "install": 0,
+    "smoke": 0,
+    "msl": 0
+  },
+  "build_parallel_jobs": 4,
+  "build_steps": 5837,
+  "build_wall_seconds": 385.09,
+  "decay": {
+    "model": "decay",
+    "rows": 102,
+    "final_time": 1.0,
+    "final_value": 0.3678794523833791,
+    "expected_value": 0.36787944117144233,
+    "absolute_error": 1.1211936767896447e-08,
+    "maximum_trajectory_error": 2.7320617101977973e-08,
+    "acceptance_absolute_tolerance": 0.0001,
+    "status": "PASS"
+  },
+  "msl": {
+    "model": "msl",
+    "rows": 1002,
+    "final_time": 100.0,
+    "scope": "MSL functionality/finite-trajectory check, not a reference solution for chaotic dynamics",
+    "status": "PASS"
+  },
+  "msl_commit": "6626538a236a34a390655b55d5e8c906bfe31772",
+  "macho_audit": {
+    "status": "PASS",
+    "roots": 26,
+    "unique_non_system_images": 77,
+    "context_specific_dependency_edges": 7356,
+    "problems": [],
+    "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+    "additional_roots": "Fresh Decay/Chua simulators, QtWebEngineProcess and both SVG plugins; app-local Cocoa discovered within the install tree",
+    "report": "results/GUI-MACHO-AUDIT-QTFIX.json"
+  },
+  "ffi_probe": {
+    "status": "PASS",
+    "scope": "Independent dlopen of each FFI library, with compiler runtime preloaded and no DYLD overrides",
+    "results": [
+      {
+        "library": "libModelicaExternalC.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaMatIO.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaIO.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaStandardTables.dylib",
+        "status": "PASS",
+        "stderr": ""
+      }
+    ]
+  },
+  "bundle_metadata": {
+    "status": "PASS",
+    "scope": "Installed metadata and referenced files only; no launch or GUI validation",
+    "bundle": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+    "metadata": {
+      "CFBundleExecutable": "OMEdit",
+      "CFBundleIdentifier": "org.openmodelica.OMEdit",
+      "CFBundleName": "OMEdit",
+      "CFBundleIconFile": "omedit.icns",
+      "CFBundlePackageType": "APPL",
+      "CFBundleInfoDictionaryVersion": "6.0",
+      "CFBundleVersion": "1.27.2",
+      "CFBundleShortVersionString": "1.27.2",
+      "NSPrincipalClass": "NSApplication",
+      "CFBundleDocumentTypes": [
+        {
+          "CFBundleTypeExtensions": [
+            "mo"
+          ],
+          "CFBundleTypeIconFile": "omedit.icns",
+          "CFBundleTypeName": "Modelica Model",
+          "CFBundleTypeRole": "Editor",
+          "LSIsAppleDefaultForType": true
+        }
+      ]
+    },
+    "problems": []
+  },
+  "webengine_resources": {
+    "scope": "Resource presence and actual HTML rendering verified in the final app",
+    "root": "/opt/homebrew/opt/qtwebengine/lib/QtWebEngineCore.framework/Resources",
+    "resources": {
+      "qtwebengine_resources.pak": {
+        "exists": true,
+        "bytes": 2257745
+      },
+      "qtwebengine_resources_100p.pak": {
+        "exists": true,
+        "bytes": 97593
+      },
+      "qtwebengine_resources_200p.pak": {
+        "exists": true,
+        "bytes": 122010
+      },
+      "icudtl.dat": {
+        "exists": true,
+        "bytes": 10467680
+      },
+      "v8_context_snapshot.arm64.bin": {
+        "exists": true,
+        "bytes": 694221
+      },
+      "qtwebengine_locales/en-US.pak": {
+        "exists": true,
+        "bytes": 548593
+      }
+    }
+  },
+  "interactive_validation": {
+    "status": "PASS_SCOPED_ACCEPTANCE",
+    "authorization_missing": false,
+    "access": "Computer-use retry now succeeds",
+    "prior_profile03": {
+      "launch": "PASS",
+      "open_edit_save": "PASS",
+      "gui_simulation": "PASS",
+      "numerical_check": {
+        "model": "decay",
+        "rows": 102,
+        "final_time": 1.0,
+        "final_value": 0.3678794523833791,
+        "expected_value": 0.36787944117144233,
+        "absolute_error": 1.1211936767896447e-08,
+        "maximum_trajectory_error": 2.7320617101977973e-08,
+        "acceptance_absolute_tolerance": 0.0001,
+        "status": "PASS"
+      },
+      "plot_and_export": "PASS",
+      "documentation": "FAIL: black with Qt RHI/OpenGL mismatch"
+    },
+    "pending": [],
+    "report": "results/GUI-INTERACTIVE.txt",
+    "final_app": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+    "finder_launch": "PASS",
+    "library_loading_and_browsing": "PASS",
+    "documentation": "PASS: visible model and MSL block HTML/equation",
+    "simulation": "PASS",
+    "plotting": "PASS",
+    "clean_quit_and_relaunch": "PASS",
+    "numerical_check": {
+      "model": "decay",
+      "rows": 102,
+      "final_time": 1.0,
+      "final_value": 0.3678794523833791,
+      "expected_value": 0.36787944117144233,
+      "absolute_error": 1.1211936767896447e-08,
+      "maximum_trajectory_error": 2.7320617101977973e-08,
+      "acceptance_absolute_tolerance": 0.0001,
+      "status": "PASS"
+    },
+    "open_edit_save": "PASS: profile04 same executable; edited fixture reloaded in QtFix variant",
+    "terminal_ui_launch": "NOT_TESTED: computer-use tool does not support Terminal UI"
+  },
+  "cli_baseline": {
+    "profile": "cli-v1.27.2-apple-03",
+    "omc_sha256_unchanged": true
+  },
+  "prior_attempts": {
+    "gui-v1.27.2-apple-01": "Qt Svg discovery failed; fixed with QT_ADDITIONAL_PACKAGES_PREFIX_PATH in profile02",
+    "gui-v1.27.2-apple-02": "Build, numerical and static loading checks passed; bundle metadata invalid due to QMake plist placeholders. Corrected in profile03.",
+    "gui-v1.27.2-apple-03": "Build, compiler checks, actual launch/edit/simulation/plot passed. Documentation black due to mixed Qt graphics backends; fixed for testing in profile04."
+  },
+  "full_logs": "/Users/USER/Developer/om-macos-build/logs/gui-v1.27.2-apple-04",
+  "limitations": [
+    "No Terminal-window automation test: unsupported by computer-use tool. Actual Finder/LaunchServices launch and clean relaunch passed.",
+    "The installation depends on this Mac's Homebrew libraries and recorded absolute prefix; it is not a standalone redistributable app",
+    "ModelicaServices compatibility warning remains; visualization/platform services and 3D animation are untested",
+    "No full upstream regression suite, GUI unit suite, FMI workflow, optional optimization or C++ runtime acceptance was performed",
+    "Mach-O checks exclude system shared-cache internals, static archives and arbitrary dlopen-only dependencies; selected Qt plugin files are inspected statically and four FFI libraries are loaded independently",
+    "Rebuild or remove the local plugin before changing Homebrew qtbase version. It uses the installed Qt 6.12.0 private headers.",
+    "Nonfatal English translation-file and font-alias warnings remain; English UI and documentation are readable."
+  ],
+  "installed_gui_libraries": {
+    "Modelica": {
+      "convertFromVersion": [
+        "3.0.0",
+        "3.0.1",
+        "3.1.0",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "path": "Modelica",
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "ModelicaServices": "4.0.0"
+      },
+      "version": "4.0.0+maint.om",
+      "wasm": {
+        "2": {
+          "generation": 1,
+          "sha256": "28e4024ddc3add44af20f2f46270cd80c796e0cb50b12c8de395df18738b2f3d",
+          "systemLibraries": [
+            "libc"
+          ],
+          "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Modelica-wasm32-wasip1-81091880883ed119.zip"
+        }
+      },
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "Complex": {
+      "path": "Complex.mo",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "ModelicaServices": {
+      "path": "ModelicaServices",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    }
+  },
+  "runtime_variant": "qt-cocoa-6.12.0-fix01",
+  "qt_cocoa_fix": {
+    "status": "PASS",
+    "app": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+    "base_profile": "gui-v1.27.2-apple-04",
+    "qt_version": "6.12.0",
+    "qt_formula": "6.12.0_2",
+    "source_archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+    "upstream_fix_commit": "b74d6cb3c5e8418602494ae549b60839d88ef858",
+    "upstream_fix_patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+    "plugin_sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+    "homebrew_cocoa_sha256": "fd548e509173ecea0fd8a21deb7b996b032e77840251ac358d1921ee3b3654e6",
+    "qt_conf": "[Paths]\nPrefix = /opt/homebrew\nDocumentation = share/qt/doc\nHeaders = include\nLibraries = lib\nLibraryExecutables = share/qt/libexec\nBinaries = bin\nPlugins = \"/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns\",\"/opt/homebrew/share/qt/plugins\"\nQmlImports = share/qt/qml\nArchData = share/qt\nData = share/qt\nTranslations = share/qt/translations\nExamples = share/qt/examples\nTests = share/qt/tests\n",
+    "build_steps": 47,
+    "parallel_jobs": 4,
+    "added_dependencies": {
+      "molten-vk": "1.4.2",
+      "vulkan-headers": "1.4.363.0"
+    },
+    "private_abi_requirement": "Rebuild or remove the local plugin before changing Homebrew qtbase version. It uses the installed Qt 6.12.0 private headers.",
+    "source": "/Users/USER/Developer/om-macos-build/qt-cocoa-6.12.0-fix01",
+    "build": "build03",
+    "initial_attempts": {
+      "build": "Missing MoltenVK headers",
+      "build02": "Overstrict wrapper ASCII-cast flag removed"
+    },
+    "homebrew_backport_review": "Existing Homebrew backports modify md4c and forwarding headers, not Cocoa plugin source. Installed patched private headers are used.",
+    "interactive_checks": {
+      "library_expansion": "PASS: Modelica, Blocks, Continuous; collapse/reexpand and selected-row AX reads",
+      "library_block_open": "PASS: Integrator",
+      "library_documentation": "PASS: visible text and equation",
+      "gui_simulation": "PASS",
+      "gui_plot": "PASS",
+      "clean_quit": "PASS",
+      "finder_relaunch": "PASS: clean quit, Finder Open Finder item, running-app inventory, main window and automatic Modelica load observed"
+    },
+    "plugin_load_verified": true,
+    "output_log": "results/GUI-INTERACTIVE-OUTPUT-QTFIX.txt",
+    "recipe": "plans/QT-COCOA-FIX-RECIPE.txt",
+    "reviewed_fix": "Full merged patch, not the earlier proposed ownership guards",
+    "build_wrapper_sha256": "22e0df5aa94029e5b23737b1fd415379ddb3c74f41d1c75818eba2f69fccafd1"
+  }
+}

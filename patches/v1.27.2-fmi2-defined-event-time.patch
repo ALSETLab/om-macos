@@ -1,0 +1,31 @@
+# EXPERIMENT ONLY: did not fix the observed failure; excluded from accepted repairs.
+--- a/OMCompiler/SimulationRuntime/c/fmi/FMI2ModelExchange.c
++++ b/OMCompiler/SimulationRuntime/c/fmi/FMI2ModelExchange.c
+@@ -31,6 +31,7 @@
+ 
+ #include "FMICommon.h"
+ #include "FMI2Common.h"
++#include <float.h>
+ 
+ /*
+  * FMI version 2.0 ModelExchange functions
+@@ -99,7 +100,7 @@
+   }
+   FMI2ME->FMIToleranceControlled = fmi2_true;
+   FMI2ME->FMIRelativeTolerance = 0.001;
+-  FMI2ME->FMIEventInfo = malloc(sizeof(fmi2_event_info_t));
++  FMI2ME->FMIEventInfo = calloc(1, sizeof(fmi2_event_info_t));
+   FMI2ME->FMISolvingMode = fmi2_instantiated_mode;
+   return FMI2ME;
+ }
+@@ -282,7 +283,9 @@
+ double fmi2nextEventTime_OMC(void* in_fmi2me, double flowStates)
+ {
+   FMI2ModelExchange* FMI2ME = (FMI2ModelExchange*)in_fmi2me;
+-  return FMI2ME->FMIEventInfo->nextEventTime;
++  /* FMI 2.0: nextEventTime is undefined unless the flag is true. */
++  return FMI2ME->FMIEventInfo->nextEventTimeDefined
++    ? FMI2ME->FMIEventInfo->nextEventTime : DBL_MAX;
+ }
+ 
+ /*

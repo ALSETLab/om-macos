@@ -1,0 +1,1175 @@
+{
+  "date": "2026-11-01",
+  "description": "Original hashes identify local source bytes. copied_sha256 is after privacy normalization, before documented repository portability edits. Current file hashes are in SHA256SUMS.",
+  "normalization": [
+    "local project path -> /path/to/om-macos",
+    "local home path -> /Users/USER",
+    "per-user macOS temporary paths -> /private/tmp/REDACTED"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "origin": "project/.gitattributes",
+      "original_sha256": "3a148dc7d5ac19f6c990fb408c9348e745468aad326dc7925beebda1d7766c44",
+      "copied_sha256": "3a148dc7d5ac19f6c990fb408c9348e745468aad326dc7925beebda1d7766c44"
+    },
+    {
+      "path": "USAGE.txt",
+      "origin": "project/USAGE.txt",
+      "original_sha256": "cb125596192900fe8ec2babd09c79fe66f04446a825be7c94534cd6da128e512",
+      "copied_sha256": "e2e7898c456a18ecd8bd85200b97464e98263a6e6a0ade90043da891d718022d"
+    },
+    {
+      "path": "logs/README.txt",
+      "origin": "project/logs/README.txt",
+      "original_sha256": "76d26b1714e2a2ce2f3698159093ab08917ecf94d685ebe1bb05801a8cd751f7",
+      "copied_sha256": "76d26b1714e2a2ce2f3698159093ab08917ecf94d685ebe1bb05801a8cd751f7"
+    },
+    {
+      "path": "logs/coupled-cs-20261101/build.log",
+      "origin": "project/logs/coupled-cs-20261101/build.log",
+      "original_sha256": "e9beaf758c630aa3c4e27e35462fb9f629fe86bf3bbd5d9af00a304e307c274e",
+      "copied_sha256": "c27ae753fe032237bf0d15f8ac108b6665b85bf8d3c89de43c48d13371c19b86"
+    },
+    {
+      "path": "logs/coupled-cs-20261101/export.log",
+      "origin": "project/logs/coupled-cs-20261101/export.log",
+      "original_sha256": "6570e84a7940c44b88f56629f4928c40ae96ae62162c6f476b81eec34a7e0084",
+      "copied_sha256": "3e94290919c143f0a73b1bb87579f606a4dd2dfd6f957b9bbbe7f5e4c2fb8e4c"
+    },
+    {
+      "path": "logs/coupled-cs-20261101/fmpy-d0.25-h0.0125.log",
+      "origin": "project/logs/coupled-cs-20261101/fmpy-d0.25-h0.0125.log",
+      "original_sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+      "copied_sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea"
+    },
+    {
+      "path": "logs/coupled-cs-20261101/modelica-fmi-d0.25-h0.0125.log",
+      "origin": "project/logs/coupled-cs-20261101/modelica-fmi-d0.25-h0.0125.log",
+      "original_sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+      "copied_sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf"
+    },
+    {
+      "path": "logs/cs-only-repair-20261101/final-export-export.log",
+      "origin": "project/logs/cs-only-repair-20261101/final-export-export.log",
+      "original_sha256": "1c1e7198271d4b5eeaef830feb22b9fa52c2202a69647ce79030997cc3c5281a",
+      "copied_sha256": "db50c2c66221e7b347e3c991ae5cf9c4902b8d8da2784602cd1d08de21182546"
+    },
+    {
+      "path": "logs/cs-only-repair-20261101/final-import-build.log",
+      "origin": "project/logs/cs-only-repair-20261101/final-import-build.log",
+      "original_sha256": "c0771ccc620dc6780717051289969b62ac8456c79bd7ea97d306590ceebac4c7",
+      "copied_sha256": "3c198bc6917bf9a4673467e5bf22c75af3cb98faf618d99b05a83d4efb5cd689"
+    },
+    {
+      "path": "logs/cs-only-repair-20261101/final-output-derivatives.log",
+      "origin": "project/logs/cs-only-repair-20261101/final-output-derivatives.log",
+      "original_sha256": "d04054741a8989b118c62e9741ae3fd06dc8927b87368d7250248ea7deb0b013",
+      "copied_sha256": "d04054741a8989b118c62e9741ae3fd06dc8927b87368d7250248ea7deb0b013"
+    },
+    {
+      "path": "logs/cs-only-repair-20261101/output-never-export.log",
+      "origin": "project/logs/cs-only-repair-20261101/output-never-export.log",
+      "original_sha256": "b6263c315f9fe3bb5f42b32686f4f0cef367e24f19db9aeb65e26efef00630c4",
+      "copied_sha256": "e3d4b8189146cd43d644167ba1f2767b119e291fa38c48ee2a0ba0393cb4b4a0"
+    },
+    {
+      "path": "logs/cs-only-repair-20261101/physical-always-export.log",
+      "origin": "project/logs/cs-only-repair-20261101/physical-always-export.log",
+      "original_sha256": "fb4d95ed606f16b88e64440bff2fd7f021dc492967663b311d60a4f109dedcfc",
+      "copied_sha256": "699ff18fac9d484e9df5c9b3a9d6fa29ef6d8d7ea13dba1ac6334178b7094e87"
+    },
+    {
+      "path": "logs/cs-repair-20261101/cs-static-states-export.log",
+      "origin": "project/logs/cs-repair-20261101/cs-static-states-export.log",
+      "original_sha256": "bfca0556359f63714e14b49c323a433fb695b7eb27f9a159087bb77012fe151c",
+      "copied_sha256": "9b22bdc28a3c6e1cfd2adb494510baf70cf6e35343f048849acb017afbb1cd35"
+    },
+    {
+      "path": "logs/cs-repair-20261101/rust-build.log",
+      "origin": "project/logs/cs-repair-20261101/rust-build.log",
+      "original_sha256": "acaa9b423275370da047608be0f2f4bc9a467b6c8ca7f5555c9f9ac78b9c407e",
+      "copied_sha256": "6476e7daf30b3a3f67e7afa7100f7e4343d93f5efd438487f7935364e1fdc03c"
+    },
+    {
+      "path": "logs/cs-repair-20261101/rust-install.log",
+      "origin": "project/logs/cs-repair-20261101/rust-install.log",
+      "original_sha256": "039797c3d7d70425c2ea60e6062a4666b24699809aaba26a3ba7b2c22d205db0",
+      "copied_sha256": "93b1221f4bbb8d43e1c1a44ab540b1c9f6f5eeffd3936d938bc7186a357a5380"
+    },
+    {
+      "path": "logs/cs-repair-20261101/rust-tests.log",
+      "origin": "project/logs/cs-repair-20261101/rust-tests.log",
+      "original_sha256": "dea147d5050df67288cf7ee2ac1d42f2b48e7a3fdf5613415c0aab3f1030f7b0",
+      "copied_sha256": "8bcf99624a20fbc8320acaee6e9272ed61068de040b1ac10f6e8ad4e7720facc"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/cs-minimal-tearing-check.log",
+      "origin": "project/logs/fmi-repair-20261101/cs-minimal-tearing-check.log",
+      "original_sha256": "7aa47198bc1e0b1bf04e64572b3b00c856239c7262a774f7a07ab8e3e0a1d150",
+      "copied_sha256": "ee16d4a8d0491674f7988a745f03efdb9a7a0cede1a6cec818728ab30aa2d005"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/fmi-boolean-build.log",
+      "origin": "project/logs/fmi-repair-20261101/fmi-boolean-build.log",
+      "original_sha256": "8aa514ab90e8abee4ef0b9a1503813ae8ff94fd1d46d9893d1ddd2824bbcad37",
+      "copied_sha256": "4e24876c41868bef0bac94098a1471def5fc22718a7f037d8e3006d809496385"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/me-import-boolean-run0.log",
+      "origin": "project/logs/fmi-repair-20261101/me-import-boolean-run0.log",
+      "original_sha256": "dd70719abe2f6dd89dd03219219a342141a1afd8bace4ed46a8815168baeda90",
+      "copied_sha256": "dd70719abe2f6dd89dd03219219a342141a1afd8bace4ed46a8815168baeda90"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/modelica-fmi-ctypes.log",
+      "origin": "project/logs/fmi-repair-20261101/modelica-fmi-ctypes.log",
+      "original_sha256": "9570512290e950580314b5991692debc2cbaf2e096de40c626029e4194de1a57",
+      "copied_sha256": "8e98e0423a1de7a6cc85def8abce15992cbe598ff46cf95db1460117f0e39ecb"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/modelica-fmi-import-TestDecay02.log",
+      "origin": "project/logs/fmi-repair-20261101/modelica-fmi-import-TestDecay02.log",
+      "original_sha256": "5f135f6db9ee235bac45db9ac7b01474305d49ab129aa82b5e792ea81a291b5b",
+      "copied_sha256": "5f135f6db9ee235bac45db9ac7b01474305d49ab129aa82b5e792ea81a291b5b"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/modelica-fmi-import-TestSMIBCS02.log",
+      "origin": "project/logs/fmi-repair-20261101/modelica-fmi-import-TestSMIBCS02.log",
+      "original_sha256": "16a3dbeeba37756fadceae08c566aee98d165a0de4bd28bebc9b73dce5251e93",
+      "copied_sha256": "16a3dbeeba37756fadceae08c566aee98d165a0de4bd28bebc9b73dce5251e93"
+    },
+    {
+      "path": "logs/fmi-repair-20261101/oms-fixed02.log",
+      "origin": "project/logs/fmi-repair-20261101/oms-fixed02.log",
+      "original_sha256": "a3f291d8c7507f67f835514a2786740e0b89400b23f61da1e34c9326fffb7e9d",
+      "copied_sha256": "f2a1c55fda70738fed8f460ab28a5c6b4434d1318aebcc02e0c77819346a33d7"
+    },
+    {
+      "path": "models/CoupledCSReference.mo",
+      "origin": "project/models/CoupledCSReference.mo",
+      "original_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+      "copied_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13"
+    },
+    {
+      "path": "models/Coupled_FMI_CS.mo",
+      "origin": "project/models/Coupled_FMI_CS.mo",
+      "original_sha256": "c0e8b16dd139773a59057819c5696eaa0cea603b6a5bcaf60d2bdb9bea997c9e",
+      "copied_sha256": "efa035ed12ef3ced3e4dc083228236c9e7f551ea3b118d5be86e9f65f2fe9f07"
+    },
+    {
+      "path": "models/Decay.mo",
+      "origin": "project/models/Decay.mo",
+      "original_sha256": "3ce53eba25729b133da90a5e49383e122b40f4c7bcd07055da5edb2bce5ac78d",
+      "copied_sha256": "3ce53eba25729b133da90a5e49383e122b40f4c7bcd07055da5edb2bce5ac78d"
+    },
+    {
+      "path": "models/GuiDecay.mo",
+      "origin": "project/models/GuiDecay.mo",
+      "original_sha256": "53570839c5ee9813fe4e7f773f9600e0f9a7998abc50bb738016542c79c9b81b",
+      "copied_sha256": "53570839c5ee9813fe4e7f773f9600e0f9a7998abc50bb738016542c79c9b81b"
+    },
+    {
+      "path": "models/Nordic44-MinimalTearing.mos",
+      "origin": "project/models/Nordic44-MinimalTearing.mos",
+      "original_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+      "copied_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9"
+    },
+    {
+      "path": "models/Nordic44_Mac.mo",
+      "origin": "project/models/Nordic44_Mac.mo",
+      "original_sha256": "0cb3b6e39f743d8436b2edae34597f178d4fc8770690f817c4ee125d972972b4",
+      "copied_sha256": "0cb3b6e39f743d8436b2edae34597f178d4fc8770690f817c4ee125d972972b4"
+    },
+    {
+      "path": "models/OpenIPSL_SMIB_CS_FMU.mo",
+      "origin": "project/models/OpenIPSL_SMIB_CS_FMU.mo",
+      "original_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+      "copied_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2"
+    },
+    {
+      "path": "models/OpenIPSL_SMIB_FMU.mo",
+      "origin": "project/models/OpenIPSL_SMIB_FMU.mo",
+      "original_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+      "copied_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75"
+    },
+    {
+      "path": "models/README.txt",
+      "origin": "project/models/README.txt",
+      "original_sha256": "a352bbd9d93053cc1f2a0079936d410d81b4ddb92b846f15ae7d94e350dc6274",
+      "copied_sha256": "a352bbd9d93053cc1f2a0079936d410d81b4ddb92b846f15ae7d94e350dc6274"
+    },
+    {
+      "path": "models/SMIB_FMI_CS.mo",
+      "origin": "project/models/SMIB_FMI_CS.mo",
+      "original_sha256": "e46190c04a56ba1bb71179995757e708a76209ed2efae22b4c6806ae546fb639",
+      "copied_sha256": "ce483b472f0ef5d3740bf59332896ae0dbf7ab5b8aaf96ead0f72c192c44af94"
+    },
+    {
+      "path": "models/SMIB_FMI_CS_Only.mo",
+      "origin": "project/models/SMIB_FMI_CS_Only.mo",
+      "original_sha256": "e215de3b240bf445abfd92a78fa4e071728ebcea725de3bb8b0e50d7d2e3e5e8",
+      "copied_sha256": "9985ac77c8f68e05ccb4a39dc62d3de40a739cce231488710324afd278941acc"
+    },
+    {
+      "path": "models/fmi-export.mos",
+      "origin": "project/models/fmi-export.mos",
+      "original_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+      "copied_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43"
+    },
+    {
+      "path": "models/install-gui-msl.mos",
+      "origin": "project/models/install-gui-msl.mos",
+      "original_sha256": "f70cf1cbad910580a29db82659324cee32d3de08ea7cb4b81a2f9eff9fa9ed52",
+      "copied_sha256": "f70cf1cbad910580a29db82659324cee32d3de08ea7cb4b81a2f9eff9fa9ed52"
+    },
+    {
+      "path": "models/smoke.mos",
+      "origin": "project/models/smoke.mos",
+      "original_sha256": "b062e13df7411c312f93fbe5d07e22711f89e920cd922f5a8ca8de797ff8edb4",
+      "copied_sha256": "b062e13df7411c312f93fbe5d07e22711f89e920cd922f5a8ca8de797ff8edb4"
+    },
+    {
+      "path": "models/validate-decay.mos",
+      "origin": "project/models/validate-decay.mos",
+      "original_sha256": "41e831ceef7dd1e215882f9c0048b671eb42386c77d4cc1cccc177d1d2e642aa",
+      "copied_sha256": "41e831ceef7dd1e215882f9c0048b671eb42386c77d4cc1cccc177d1d2e642aa"
+    },
+    {
+      "path": "models/validate-msl.mos",
+      "origin": "project/models/validate-msl.mos",
+      "original_sha256": "6bebf3253f3f6281549e810d4d867efc3aab0c3435eab005ea1013810e28ee1a",
+      "copied_sha256": "6bebf3253f3f6281549e810d4d867efc3aab0c3435eab005ea1013810e28ee1a"
+    },
+    {
+      "path": "patches/FMI-PATCH-STATUS.txt",
+      "origin": "project/patches/FMI-PATCH-STATUS.txt",
+      "original_sha256": "e3d9cd35750b85c356f14c97a176e656bfea8ba18bc87e33f0ec8c9bce684df0",
+      "copied_sha256": "e3d9cd35750b85c356f14c97a176e656bfea8ba18bc87e33f0ec8c9bce684df0"
+    },
+    {
+      "path": "patches/README.txt",
+      "origin": "project/patches/README.txt",
+      "original_sha256": "a88ec6f9631624e908804e17504d93976ef62e0062c8a3eacc1d7745913967ec",
+      "copied_sha256": "a88ec6f9631624e908804e17504d93976ef62e0062c8a3eacc1d7745913967ec"
+    },
+    {
+      "path": "patches/coupled-StageA-initialization.patch",
+      "origin": "project/patches/coupled-StageA-initialization.patch",
+      "original_sha256": "56b1101919814d4289794236b83d21a90070d7d8e56fbb1459825d137bf2c479",
+      "copied_sha256": "56b1101919814d4289794236b83d21a90070d7d8e56fbb1459825d137bf2c479"
+    },
+    {
+      "path": "patches/coupled-StageA-input-restart.patch",
+      "origin": "project/patches/coupled-StageA-input-restart.patch",
+      "original_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "copied_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604"
+    },
+    {
+      "path": "patches/coupled-StageB-initialization.patch",
+      "origin": "project/patches/coupled-StageB-initialization.patch",
+      "original_sha256": "0584e31327f2af27e70fbc0c5f90e7fbcc2962e346a69ff1c73254938c09b9ea",
+      "copied_sha256": "0584e31327f2af27e70fbc0c5f90e7fbcc2962e346a69ff1c73254938c09b9ea"
+    },
+    {
+      "path": "patches/coupled-StageB-input-restart.patch",
+      "origin": "project/patches/coupled-StageB-input-restart.patch",
+      "original_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "copied_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604"
+    },
+    {
+      "path": "patches/modelica-fmi-0.0.11-owner-lifetime.patch",
+      "origin": "project/patches/modelica-fmi-0.0.11-owner-lifetime.patch",
+      "original_sha256": "4f15edf3d241291ffb4e1b8ac89cc91ffdea6d36be3e1dfdd1af5e44a12e89b9",
+      "copied_sha256": "4f15edf3d241291ffb4e1b8ac89cc91ffdea6d36be3e1dfdd1af5e44a12e89b9"
+    },
+    {
+      "path": "patches/oms-fmi4c-apple-arm64.patch",
+      "origin": "project/patches/oms-fmi4c-apple-arm64.patch",
+      "original_sha256": "226005a7cb3e4db69ebb353cad89931948c73137127c95a6f9fa602bea17c0fc",
+      "copied_sha256": "226005a7cb3e4db69ebb353cad89931948c73137127c95a6f9fa602bea17c0fc"
+    },
+    {
+      "path": "patches/oms-python-gettime-signature.patch",
+      "origin": "project/patches/oms-python-gettime-signature.patch",
+      "original_sha256": "2b4491d501c8d328d3dbbea6dc16fd6381b28496506348831b4977bf2f4d04dd",
+      "copied_sha256": "2b4491d501c8d328d3dbbea6dc16fd6381b28496506348831b4977bf2f4d04dd"
+    },
+    {
+      "path": "patches/qt-6.12.0-accessibility-lifetime.patch",
+      "origin": "project/patches/qt-6.12.0-accessibility-lifetime.patch",
+      "original_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+      "copied_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24"
+    },
+    {
+      "path": "patches/v1.27.2-arm64-target-detection.patch",
+      "origin": "project/patches/v1.27.2-arm64-target-detection.patch",
+      "original_sha256": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a",
+      "copied_sha256": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a"
+    },
+    {
+      "path": "patches/v1.27.2-fmi2-boolean-abi.patch",
+      "origin": "project/patches/v1.27.2-fmi2-boolean-abi.patch",
+      "original_sha256": "21786f78be00b378e4eb4a1cf94dc19c3f3a268a53f7685b03f960820bb228bc",
+      "copied_sha256": "21786f78be00b378e4eb4a1cf94dc19c3f3a268a53f7685b03f960820bb228bc"
+    },
+    {
+      "path": "patches/v1.27.2-fmi2-defined-event-time.patch",
+      "origin": "project/patches/v1.27.2-fmi2-defined-event-time.patch",
+      "original_sha256": "eee7b29c92df6ed7c052c37895ec86e68c1b02e0c681192f2de03551c4e36b52",
+      "copied_sha256": "eee7b29c92df6ed7c052c37895ec86e68c1b02e0c681192f2de03551c4e36b52"
+    },
+    {
+      "path": "patches/v1.27.2-fmi2-event-lifecycle.patch",
+      "origin": "project/patches/v1.27.2-fmi2-event-lifecycle.patch",
+      "original_sha256": "0f8e6c91ff05eeb238f19de7365e2223678811d7498fdd3223d4ab40829917ce",
+      "copied_sha256": "0f8e6c91ff05eeb238f19de7365e2223678811d7498fdd3223d4ab40829917ce"
+    },
+    {
+      "path": "patches/v1.27.2-guard-omsicpp.patch",
+      "origin": "project/patches/v1.27.2-guard-omsicpp.patch",
+      "original_sha256": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7",
+      "copied_sha256": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7"
+    },
+    {
+      "path": "patches/v1.27.2-macos-ffi-rpath.patch",
+      "origin": "project/patches/v1.27.2-macos-ffi-rpath.patch",
+      "original_sha256": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5",
+      "copied_sha256": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5"
+    },
+    {
+      "path": "patches/v1.27.2-omedit-cmake-bundle.patch",
+      "origin": "project/patches/v1.27.2-omedit-cmake-bundle.patch",
+      "original_sha256": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347",
+      "copied_sha256": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347"
+    },
+    {
+      "path": "patches/v1.27.2-omedit-macos-rhi.patch",
+      "origin": "project/patches/v1.27.2-omedit-macos-rhi.patch",
+      "original_sha256": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480",
+      "copied_sha256": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480"
+    },
+    {
+      "path": "plans/BUILD-PLAN.txt",
+      "origin": "project/plans/BUILD-PLAN.txt",
+      "original_sha256": "a235b60b6005c2877be467f93883295080c324dd8382a72fbefa21cf8c2b3d29",
+      "copied_sha256": "a235b60b6005c2877be467f93883295080c324dd8382a72fbefa21cf8c2b3d29"
+    },
+    {
+      "path": "plans/CLI-BUILD-RECIPE.md",
+      "origin": "project/plans/CLI-BUILD-RECIPE.md",
+      "original_sha256": "ebc3c0f34bde2e0bdb389ea0bd21dd59c8b50c94e26a17c59c40b2f69b982061",
+      "copied_sha256": "ebc3c0f34bde2e0bdb389ea0bd21dd59c8b50c94e26a17c59c40b2f69b982061"
+    },
+    {
+      "path": "plans/CLI-BUILD-RECIPE.txt",
+      "origin": "project/plans/CLI-BUILD-RECIPE.txt",
+      "original_sha256": "d8b89a62a4a5eebc449731147dbc013cc4866d785d0cc2b0b36a79e96b2f439b",
+      "copied_sha256": "634c16fddd316215d46f83b7def95bdb0c8cce692ca2d539b03893ff3c2973ca"
+    },
+    {
+      "path": "plans/FMI-COUPLED-NEXT.txt",
+      "origin": "project/plans/FMI-COUPLED-NEXT.txt",
+      "original_sha256": "ecfae1a22f318da6c73688ae34f7ce87884493e81c57732e9e258e2fe7d72549",
+      "copied_sha256": "ecfae1a22f318da6c73688ae34f7ce87884493e81c57732e9e258e2fe7d72549"
+    },
+    {
+      "path": "plans/FMI-COUPLED-RECIPE.txt",
+      "origin": "project/plans/FMI-COUPLED-RECIPE.txt",
+      "original_sha256": "0f3926c40fdf509189fbfc48a5de1b18e5738631ccf3a5036c7fc8a7fce2c446",
+      "copied_sha256": "b720a1d374631c1f1574e2b1e2f93e1c999c1f057124e6bc4b3621e7086d2c76"
+    },
+    {
+      "path": "plans/FMI-CS-ONLY-NEXT.txt",
+      "origin": "project/plans/FMI-CS-ONLY-NEXT.txt",
+      "original_sha256": "052d5a9aa2294b490a0721657a261b7520b066d6543138e7bd06ae5c65132efa",
+      "copied_sha256": "052d5a9aa2294b490a0721657a261b7520b066d6543138e7bd06ae5c65132efa"
+    },
+    {
+      "path": "plans/FMI-CS-ONLY-RECIPE.txt",
+      "origin": "project/plans/FMI-CS-ONLY-RECIPE.txt",
+      "original_sha256": "4c2abc5f8c9697a45a994b811f37d8917197ea187e5ea58263241b58f933077a",
+      "copied_sha256": "daabf2fceb59f2868fcf4d2a8626eb9b69f481ad5994231a8f458791b97ac080"
+    },
+    {
+      "path": "plans/FMI-CS-REPAIR-RECIPE.txt",
+      "origin": "project/plans/FMI-CS-REPAIR-RECIPE.txt",
+      "original_sha256": "37f5e918fa04ab4527d993befb85fd9f022c9cf0b60e6c53d7cf2537e4b102df",
+      "copied_sha256": "1a6faa43c4610dbadc3a90b17be969d98bb9239c9b1f2eace91de5834e32f324"
+    },
+    {
+      "path": "plans/FMI-IMPORT-REPAIR.txt",
+      "origin": "project/plans/FMI-IMPORT-REPAIR.txt",
+      "original_sha256": "1580b2cb9ccfe5aa240dd59fd3e0aee957f581db2c51d334a6d92e4af6701133",
+      "copied_sha256": "1580b2cb9ccfe5aa240dd59fd3e0aee957f581db2c51d334a6d92e4af6701133"
+    },
+    {
+      "path": "plans/FMI-REPAIR-RECIPE.txt",
+      "origin": "project/plans/FMI-REPAIR-RECIPE.txt",
+      "original_sha256": "a77b820582fe667dae928c617dd1cdb31567b5f634a4e4afd1ad5953dd00ac47",
+      "copied_sha256": "13ff3cdd2b9d7a33d0ccbc7550f4c69eaab5291c615eb6ebb322d5376cda02a6"
+    },
+    {
+      "path": "plans/FMI-VALIDATION-RECIPE.txt",
+      "origin": "project/plans/FMI-VALIDATION-RECIPE.txt",
+      "original_sha256": "cb8ff405fbfc4dc91e2a415eadab2ce255f65870b58a7a28fe800066d8f5bba0",
+      "copied_sha256": "cb8ff405fbfc4dc91e2a415eadab2ce255f65870b58a7a28fe800066d8f5bba0"
+    },
+    {
+      "path": "plans/GUI-BUILD-RECIPE.txt",
+      "origin": "project/plans/GUI-BUILD-RECIPE.txt",
+      "original_sha256": "b5a3c79b998cab5b683161c441cd81453d5a519d4cfeb3471271fde4a732263a",
+      "copied_sha256": "0b30d94c74a4beb967e8bf6c50dad4069223826446011c315bcf4b17c8bd8723"
+    },
+    {
+      "path": "plans/MAC-PREFLIGHT.txt",
+      "origin": "project/plans/MAC-PREFLIGHT.txt",
+      "original_sha256": "cabcc5228c4337aca519fa8775606458a51e6a9f93ae319225c3855f7e13c24f",
+      "copied_sha256": "cabcc5228c4337aca519fa8775606458a51e6a9f93ae319225c3855f7e13c24f"
+    },
+    {
+      "path": "plans/NORDIC44-RECOVERY.txt",
+      "origin": "project/plans/NORDIC44-RECOVERY.txt",
+      "original_sha256": "5237db73e734eec8c82063e901dcabeae977fbec4734c10a4f728f94328d55bd",
+      "copied_sha256": "ef5b9a67889ca29e14d351e6fbab03fe36f4fa78b16de546b208c5008d9cdbf8"
+    },
+    {
+      "path": "plans/QT-COCOA-FIX-RECIPE.txt",
+      "origin": "project/plans/QT-COCOA-FIX-RECIPE.txt",
+      "original_sha256": "74fd62d55d3d691fc2087a3340b9f86aec5a846c0cd2eefb06741fe55134f5f6",
+      "copied_sha256": "74fd62d55d3d691fc2087a3340b9f86aec5a846c0cd2eefb06741fe55134f5f6"
+    },
+    {
+      "path": "research/FMI-COUPLED-2026-11-01.txt",
+      "origin": "project/research/FMI-COUPLED-2026-11-01.txt",
+      "original_sha256": "0a8847af5bf994136d6e1aa3962aa21d896944df1de1fc07bc9ff27e73a4ee24",
+      "copied_sha256": "0a8847af5bf994136d6e1aa3962aa21d896944df1de1fc07bc9ff27e73a4ee24"
+    },
+    {
+      "path": "research/FMI-CS-ONLY-UPSTREAM.json",
+      "origin": "project/research/FMI-CS-ONLY-UPSTREAM.json",
+      "original_sha256": "bdbe81eeebf51069ed0031f3624c9422b9a699bc7120b50b501f4fa45c06e571",
+      "copied_sha256": "bdbe81eeebf51069ed0031f3624c9422b9a699bc7120b50b501f4fa45c06e571"
+    },
+    {
+      "path": "research/KNOWN-FAILURES.txt",
+      "origin": "project/research/KNOWN-FAILURES.txt",
+      "original_sha256": "41677767baea5810568ef3cfdf3908f8f6bd334f09fc5a5984b78a059c740bc4",
+      "copied_sha256": "41677767baea5810568ef3cfdf3908f8f6bd334f09fc5a5984b78a059c740bc4"
+    },
+    {
+      "path": "research/MODELICA-FMI-2026-11-01.txt",
+      "origin": "project/research/MODELICA-FMI-2026-11-01.txt",
+      "original_sha256": "77385c20cf1623a1d4ab7ff0f69c5b0d2be2bc1c450b3fc162697056eab9f193",
+      "copied_sha256": "77385c20cf1623a1d4ab7ff0f69c5b0d2be2bc1c450b3fc162697056eab9f193"
+    },
+    {
+      "path": "research/RECIPE-SOURCE-AUDIT-2026-10-31.json",
+      "origin": "project/research/RECIPE-SOURCE-AUDIT-2026-10-31.json",
+      "original_sha256": "017565a6be54044768bf277d6fcdd703bab8f603f474f3ff9fda70312d7784b5",
+      "copied_sha256": "017565a6be54044768bf277d6fcdd703bab8f603f474f3ff9fda70312d7784b5"
+    },
+    {
+      "path": "research/RESEARCH-2026-10-31.txt",
+      "origin": "project/research/RESEARCH-2026-10-31.txt",
+      "original_sha256": "ad9ba5f59778b57b8c7b87597978e03ced5e0aa1b8084d998b56b942b83db225",
+      "copied_sha256": "ad9ba5f59778b57b8c7b87597978e03ced5e0aa1b8084d998b56b942b83db225"
+    },
+    {
+      "path": "research/SOURCE-PINS-v1.27.2.json",
+      "origin": "project/research/SOURCE-PINS-v1.27.2.json",
+      "original_sha256": "03de486c5f9ea9aa41c6dbf57f8c4c69755254195e4743b22afcf42f75d8ad98",
+      "copied_sha256": "03de486c5f9ea9aa41c6dbf57f8c4c69755254195e4743b22afcf42f75d8ad98"
+    },
+    {
+      "path": "research/SOURCES.json",
+      "origin": "project/research/SOURCES.json",
+      "original_sha256": "a8d3cbf95f3bc08041a4f2c20d3a6927728ba74e7eb9a989f47df8468c9f84c7",
+      "copied_sha256": "a8d3cbf95f3bc08041a4f2c20d3a6927728ba74e7eb9a989f47df8468c9f84c7"
+    },
+    {
+      "path": "results/CLI-BUILD-MANIFEST.json",
+      "origin": "project/results/CLI-BUILD-MANIFEST.json",
+      "original_sha256": "e8df24e53e553ba9ee93f2f11407c6fb798b6ccefba610b1195cc8e81c8561f9",
+      "copied_sha256": "6d8cfcfe72ed8e35e65d7b4e1a0ce43dbb5bfd2c071326d1100b80916c521286"
+    },
+    {
+      "path": "results/CLI-DECAY.json",
+      "origin": "project/results/CLI-DECAY.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "copied_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/CLI-DECAY.log",
+      "origin": "project/results/CLI-DECAY.log",
+      "original_sha256": "c1b32ab1a927dd8fbf564929c9b9c2d7162a72b08028ae582bedf773bcffc5b4",
+      "copied_sha256": "90440c6b36a4626b96cfb9c1016e80fa4a3cbbd5f7483eeb388457a226eec071"
+    },
+    {
+      "path": "results/CLI-FFI-PROBE-02.json",
+      "origin": "project/results/CLI-FFI-PROBE-02.json",
+      "original_sha256": "b9293325f200d4f0094e173a7cfb6fc354c06a55f00eb286ae9227df4f278e14",
+      "copied_sha256": "16f302f6c97e9cb8bb65503c241f332ecffc18e6284f6b50092bea5a2223b155"
+    },
+    {
+      "path": "results/CLI-FFI-PROBE.json",
+      "origin": "project/results/CLI-FFI-PROBE.json",
+      "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+      "copied_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+    },
+    {
+      "path": "results/CLI-MACHO-AUDIT-02.json",
+      "origin": "project/results/CLI-MACHO-AUDIT-02.json",
+      "original_sha256": "41c28915b7c4389eaac829339ce8d45586ac233eda9014146f768b6830b4173e",
+      "copied_sha256": "f662535dd0d87f9e01ae2ccbd6f88c188562a72f87b4c3c95e0dd0a805560e68"
+    },
+    {
+      "path": "results/CLI-MACHO-AUDIT.json",
+      "origin": "project/results/CLI-MACHO-AUDIT.json",
+      "original_sha256": "076d1971f166ceb9b7dbab566a2d530fcdc230adec7f1af90d0bab2579b91aa0",
+      "copied_sha256": "b02bef741d03f7fe2900094e82708076ae7672f98669a323533e381e63e04cac"
+    },
+    {
+      "path": "results/CLI-MSL.json",
+      "origin": "project/results/CLI-MSL.json",
+      "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+      "copied_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+    },
+    {
+      "path": "results/CLI-MSL.log",
+      "origin": "project/results/CLI-MSL.log",
+      "original_sha256": "f539448f4a5d44ccf7f486f69b7c9495c9d113b1c0ae67478a0750dae97c15f5",
+      "copied_sha256": "764dd7dac1f74ece24f648b6d6c19a2cd9de384f91d59ff280f0c960509b2799"
+    },
+    {
+      "path": "results/CLI-TRIAL.txt",
+      "origin": "project/results/CLI-TRIAL.txt",
+      "original_sha256": "fdc61a28d6c5493c1d1bf990e408d35453eb7231d17b6a86b1242cbbc4a0c920",
+      "copied_sha256": "ca3cceffa9c7ca1750bde68a5ce66c3feca201764ead3ffffafd1f12306342f0"
+    },
+    {
+      "path": "results/FMI-ACCEPTANCE.json",
+      "origin": "project/results/FMI-ACCEPTANCE.json",
+      "original_sha256": "563fac98b5f0520da506b890ee380411011610f72f16430b2794f8fb78575c92",
+      "copied_sha256": "68b38376051a6fc6c7106852aa3752652aea39df31b2d3e7987643c8347bcd5f"
+    },
+    {
+      "path": "results/FMI-ACCEPTANCE.txt",
+      "origin": "project/results/FMI-ACCEPTANCE.txt",
+      "original_sha256": "1bd4325ff7c568b2e41b587396a63badcbfaf593378c1af082941281c73106b8",
+      "copied_sha256": "afb7f8d56b96a3dd25754271e0b664df9b2923881cbca6f729f834d32403ff65"
+    },
+    {
+      "path": "results/FMI-COUPLED.json",
+      "origin": "project/results/FMI-COUPLED.json",
+      "original_sha256": "39a6bb07b3fc9aae811c52de8de39f5711a138bdf4f20e46d5dc893231d5bea1",
+      "copied_sha256": "b868fecd03cfa48581437f806ecbfad6717e305f17fd8efa7c3d832cf6bb4944"
+    },
+    {
+      "path": "results/FMI-COUPLED.txt",
+      "origin": "project/results/FMI-COUPLED.txt",
+      "original_sha256": "e339a3c6cc9957928a3743ab72e5184a83c077e8514082f83e9fae202652569c",
+      "copied_sha256": "e339a3c6cc9957928a3743ab72e5184a83c077e8514082f83e9fae202652569c"
+    },
+    {
+      "path": "results/FMI-CS-ONLY.json",
+      "origin": "project/results/FMI-CS-ONLY.json",
+      "original_sha256": "24afc0e9bdafa435fab3453a5c46230d3f283951717ec61c6bc85888af02b295",
+      "copied_sha256": "d38d06d68b621318d5e6bbcd7861d90d5c6f9fe9bbe0024eb49162dc4e1cecce"
+    },
+    {
+      "path": "results/FMI-CS-ONLY.txt",
+      "origin": "project/results/FMI-CS-ONLY.txt",
+      "original_sha256": "834b9a4d8f6c9a492115ce5595ac54114bb45cb8f0fbcb1766f3cb17c3482d01",
+      "copied_sha256": "b13ce76231a6819ab5538563b40d9b172f18dd796dde74761b05c837c5b3a428"
+    },
+    {
+      "path": "results/FMI-CS-REPAIR.json",
+      "origin": "project/results/FMI-CS-REPAIR.json",
+      "original_sha256": "833d2546fb412b8dcaeb706cdc1a2197aedfa5f71dad1b690b916659e8812a23",
+      "copied_sha256": "08273fb3b81f6a95e4a95371e85cf2152855512f8f75b475bc49386279d16666"
+    },
+    {
+      "path": "results/FMI-CS-REPAIR.txt",
+      "origin": "project/results/FMI-CS-REPAIR.txt",
+      "original_sha256": "e5c67ab9f0b5945007ca683e0790dab57a4cdbe74f0ca1666c9a672a1ab9f926",
+      "copied_sha256": "579aeddd2a11e97d043a58d2c9b1fcdae54278ea5594f951c24bade06763f27c"
+    },
+    {
+      "path": "results/FMI-DEPENDENCIES.json",
+      "origin": "project/results/FMI-DEPENDENCIES.json",
+      "original_sha256": "02aacb0a63f7ee9f9ec7a87d54681bd68cfac17423248c3f5beb750e0f27fd8e",
+      "copied_sha256": "ce58736fdd604057a4cfcfde3e26622f92c215b1da48ddc812f6b6215f0823fe"
+    },
+    {
+      "path": "results/FMI-EXPORT.log",
+      "origin": "project/results/FMI-EXPORT.log",
+      "original_sha256": "c73d4dfdd4516aed0f0c31df700fbae8b8b055c93dbeccb0b392824481cdfaac",
+      "copied_sha256": "f99f592178d7f6c4a3844a3ad76cac95df401cfbb581fee804aa6cb7c376900f"
+    },
+    {
+      "path": "results/FMI-FMPY.log",
+      "origin": "project/results/FMI-FMPY.log",
+      "original_sha256": "c7460af6edb7057f9d5f9a2be4df2fb65796330961b85ff39a7d8d1a645f1570",
+      "copied_sha256": "c7460af6edb7057f9d5f9a2be4df2fb65796330961b85ff39a7d8d1a645f1570"
+    },
+    {
+      "path": "results/FMI-IMPORT-FAILURE.log",
+      "origin": "project/results/FMI-IMPORT-FAILURE.log",
+      "original_sha256": "07cc001352ecc39adde171fbba00b3cf3529d3f8d84dde623ea8e5367ac49c16",
+      "copied_sha256": "07cc001352ecc39adde171fbba00b3cf3529d3f8d84dde623ea8e5367ac49c16"
+    },
+    {
+      "path": "results/FMI-IMPORT-LINK-FAILURE.log",
+      "origin": "project/results/FMI-IMPORT-LINK-FAILURE.log",
+      "original_sha256": "db995de89065c47009a333f1d475942fd7d6d4633b87fc47b6e4dd8d67cac5c8",
+      "copied_sha256": "67ddd1a61241c4cb6019fe9d2bccf45c24ae4b235e16d511893eb26df9e4e0cf"
+    },
+    {
+      "path": "results/FMI-IMPORT-REPAIR.json",
+      "origin": "project/results/FMI-IMPORT-REPAIR.json",
+      "original_sha256": "8edabcc9555a91aa406e56194062b67fef29737021620b57269f65ee4095a54a",
+      "copied_sha256": "ac43a26b2e512720ab2a6b16afc3608dbc2270d6814081b456876ec96877824c"
+    },
+    {
+      "path": "results/FMI-IMPORT-REPAIR.txt",
+      "origin": "project/results/FMI-IMPORT-REPAIR.txt",
+      "original_sha256": "432a8c967b143f6965639ac15c2b45126145e446c0aebba739be020178d0240d",
+      "copied_sha256": "98542902ec6aa8a7bf499d83bc78b290c3ccac69d4658da4729b17e9752d4560"
+    },
+    {
+      "path": "results/FMI-NATIVE.log",
+      "origin": "project/results/FMI-NATIVE.log",
+      "original_sha256": "c105a406e6f074e9c522d08457fd946b80c970992fbefc7d119784faece4c9cf",
+      "copied_sha256": "c105a406e6f074e9c522d08457fd946b80c970992fbefc7d119784faece4c9cf"
+    },
+    {
+      "path": "results/FMI-RECIPE-REPRODUCTION.json",
+      "origin": "project/results/FMI-RECIPE-REPRODUCTION.json",
+      "original_sha256": "d3d71f3aa4bf9990912ae2d8289910f194563516dcacea10132b6f4804db7679",
+      "copied_sha256": "2b8e1a70179517e3b9650154266e96c5e8d66e0f9d75973dae6dd63c08359ef8"
+    },
+    {
+      "path": "results/GUI-BUILD-MANIFEST-03.json",
+      "origin": "project/results/GUI-BUILD-MANIFEST-03.json",
+      "original_sha256": "f3a632713b0c3731dc58d65246934e1f0e14e5ace712c21c40294b1c6155690d",
+      "copied_sha256": "5f14c850e4a4a3c1000c6e2a9d933f5292e8f4a432e45299f29f1fbb4bfbf0c1"
+    },
+    {
+      "path": "results/GUI-BUILD-MANIFEST.json",
+      "origin": "project/results/GUI-BUILD-MANIFEST.json",
+      "original_sha256": "9a98772dba48e6e43f866d347dc304ad6d876a60ca7b9709fd255c6705552990",
+      "copied_sha256": "08bbe5b7d9a3aaf3eeb7b9add0310ba2657594bdd2db393d58c9a9f84afa6ae4"
+    },
+    {
+      "path": "results/GUI-BUNDLE-METADATA-QTFIX.json",
+      "origin": "project/results/GUI-BUNDLE-METADATA-QTFIX.json",
+      "original_sha256": "09ce7bff87c580c79e482be74a15c1954d8452e31771139b681a5e9b1f77c6b6",
+      "copied_sha256": "cc1cec8f1509a0827ffb29060cabff9d3545b13face7f5e90371b5a3c6e2dea4"
+    },
+    {
+      "path": "results/GUI-BUNDLE-METADATA.json",
+      "origin": "project/results/GUI-BUNDLE-METADATA.json",
+      "original_sha256": "812314cb24311150d032fdea240efd1198aedc54807d4880460326cc35a5e00b",
+      "copied_sha256": "7782cbafbc089cb7df1b8a1d804a6098958460be3f75eb20961f9dc0ef99882e"
+    },
+    {
+      "path": "results/GUI-DECAY.json",
+      "origin": "project/results/GUI-DECAY.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "copied_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/GUI-DECAY.log",
+      "origin": "project/results/GUI-DECAY.log",
+      "original_sha256": "90178870b05e7ae0432afd20e9981933998a4b26243e0ea60a5bc166c19cccf9",
+      "copied_sha256": "96c2d9bb2a379597a280fe64bb69a4b26f2fd7a1c68ed46c2d342913ca4402ff"
+    },
+    {
+      "path": "results/GUI-FFI-PROBE.json",
+      "origin": "project/results/GUI-FFI-PROBE.json",
+      "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+      "copied_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+    },
+    {
+      "path": "results/GUI-INSTALLED-LIBRARIES.json",
+      "origin": "project/results/GUI-INSTALLED-LIBRARIES.json",
+      "original_sha256": "4d58d48bebf62c8bbb772ffaa13c71f4238c6172c46376ea30219214331e3c3e",
+      "copied_sha256": "4d58d48bebf62c8bbb772ffaa13c71f4238c6172c46376ea30219214331e3c3e"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY-04.csv",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY-04.csv",
+      "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "copied_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY-04.json",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY-04.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "copied_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY-QTFIX.csv",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY-QTFIX.csv",
+      "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "copied_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY-QTFIX.json",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY-QTFIX.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "copied_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY.csv",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY.csv",
+      "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "copied_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-DECAY.json",
+      "origin": "project/results/GUI-INTERACTIVE-DECAY.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "copied_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-EDIT-04.mo",
+      "origin": "project/results/GUI-INTERACTIVE-EDIT-04.mo",
+      "original_sha256": "fee9cab14a0c93a2e5f08f81ca46b1fc53586ae91b7057dd5953e211911efc4d",
+      "copied_sha256": "fee9cab14a0c93a2e5f08f81ca46b1fc53586ae91b7057dd5953e211911efc4d"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-EDIT.mo",
+      "origin": "project/results/GUI-INTERACTIVE-EDIT.mo",
+      "original_sha256": "5b765b1efab1b8659931a69f4fdee064f5189b2f8e51878842bca63fb1b6ec57",
+      "copied_sha256": "5b765b1efab1b8659931a69f4fdee064f5189b2f8e51878842bca63fb1b6ec57"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-OUTPUT-04.txt",
+      "origin": "project/results/GUI-INTERACTIVE-OUTPUT-04.txt",
+      "original_sha256": "fe6919bfc7279ad2c4e77a629e2d379f4b3d7d9c7b7af48ecd60368e77b60ea4",
+      "copied_sha256": "fe6919bfc7279ad2c4e77a629e2d379f4b3d7d9c7b7af48ecd60368e77b60ea4"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-OUTPUT-QTFIX.txt",
+      "origin": "project/results/GUI-INTERACTIVE-OUTPUT-QTFIX.txt",
+      "original_sha256": "58f16c9b31d929c763ac3f77b5d50ae242e00a4e735964ed1131a3c975aed414",
+      "copied_sha256": "a5b5a4570e907199ebbb4ee44938d96a42c5cf1693b219f0937b1f49858e6049"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-SIMULATION-04.log",
+      "origin": "project/results/GUI-INTERACTIVE-SIMULATION-04.log",
+      "original_sha256": "68a2a403e282745b73ba3d63479c4471a0266e741ed9df76b7aa770bf5831ad2",
+      "copied_sha256": "656eaeedb614d75987e6efa0a2d5558f45050eb2d2cf11cea99f8935c5b4efe9"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE-SIMULATION-QTFIX.log",
+      "origin": "project/results/GUI-INTERACTIVE-SIMULATION-QTFIX.log",
+      "original_sha256": "90549d5089fcd85807e68093d4a348985fd4e50fcbe8dd9d2fddfb68bc0645dc",
+      "copied_sha256": "f516499e5cee01507df079b743d575af0ed25fb856e53a0d1a08a6884d294724"
+    },
+    {
+      "path": "results/GUI-INTERACTIVE.txt",
+      "origin": "project/results/GUI-INTERACTIVE.txt",
+      "original_sha256": "243704b2bd5c83b4d183467e7b6e0a5a9d32c5a02006c68ebf6d611c878fbcbf",
+      "copied_sha256": "6d0f8420de720530f45c3c2640efd7eb630b19eebc62736bab0ce0d5163ed274"
+    },
+    {
+      "path": "results/GUI-MACHO-AUDIT-QTFIX.json",
+      "origin": "project/results/GUI-MACHO-AUDIT-QTFIX.json",
+      "original_sha256": "da094a51497bc7358dc76c688123d10822dba07a692190b7f428d1f50fa064d5",
+      "copied_sha256": "74474a8ac144998a03cb43be40653046fccc9cdb143afd73defcecc989c6848e"
+    },
+    {
+      "path": "results/GUI-MACHO-AUDIT.json",
+      "origin": "project/results/GUI-MACHO-AUDIT.json",
+      "original_sha256": "1d020681464c7e364a3c2aa0c8dc717266cf65b713036ab0a3df3d0af18a3c6f",
+      "copied_sha256": "b21dd5b59514b962c712b9f3402ccff3df1b06b84796829d9714ffb41a05b3f8"
+    },
+    {
+      "path": "results/GUI-MSL.json",
+      "origin": "project/results/GUI-MSL.json",
+      "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+      "copied_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+    },
+    {
+      "path": "results/GUI-MSL.log",
+      "origin": "project/results/GUI-MSL.log",
+      "original_sha256": "9695ab64a819d09633b569dc50a7954a9d581e233df736a89e480dab67e0906f",
+      "copied_sha256": "3b04a466dc0fd9a2047fd0884d2f71411765531c99dc7121f94f9de6b6310d67"
+    },
+    {
+      "path": "results/GUI-PACKAGE-INSTALL.log",
+      "origin": "project/results/GUI-PACKAGE-INSTALL.log",
+      "original_sha256": "5c63dad7310bc6d869d048620e7740c89dd9eef4b229c7d90ae10f2419e45a9f",
+      "copied_sha256": "890c2c5ced43960cc14cedc9d95bf2a556272469c8964be74d90c9c7d334dbe2"
+    },
+    {
+      "path": "results/GUI-QT-ACCESSIBILITY-CRASH.txt",
+      "origin": "project/results/GUI-QT-ACCESSIBILITY-CRASH.txt",
+      "original_sha256": "0f309c7bf5ed7945a147f6d44f40303ab55b8b9e172ece6c3dce7fc3f8fd57be",
+      "copied_sha256": "0f309c7bf5ed7945a147f6d44f40303ab55b8b9e172ece6c3dce7fc3f8fd57be"
+    },
+    {
+      "path": "results/GUI-QT-COCOA-FIX.json",
+      "origin": "project/results/GUI-QT-COCOA-FIX.json",
+      "original_sha256": "0e30daabea33e17a405db3e143eace72f75f0f75c850890c558c4c120bd69b8d",
+      "copied_sha256": "f1df70b6438ed27a4c7459191d02ac7ec84ceb380f8c32b6bc181dbea84b593b"
+    },
+    {
+      "path": "results/GUI-QT-LOADED-PLUGIN.txt",
+      "origin": "project/results/GUI-QT-LOADED-PLUGIN.txt",
+      "original_sha256": "d465614930fb19d37f02719987ea8cc2c7b73d479728c56abaad3b5c5f091f42",
+      "copied_sha256": "d465614930fb19d37f02719987ea8cc2c7b73d479728c56abaad3b5c5f091f42"
+    },
+    {
+      "path": "results/GUI-TRIAL.txt",
+      "origin": "project/results/GUI-TRIAL.txt",
+      "original_sha256": "cc23b61de06252ec31245ca59ef68b4dcc49da07c5dea87090e419fe56472563",
+      "copied_sha256": "4faec74b47a8d55c3d6313f0c6593fea624442c3b3d7de1c36b25b8d39d7b528"
+    },
+    {
+      "path": "results/GUI-WEBENGINE-RESOURCES.json",
+      "origin": "project/results/GUI-WEBENGINE-RESOURCES.json",
+      "original_sha256": "946332d618a5ed9c691b4c508e638558fc3ce55c836cdbb67d0d1bcefc74fda8",
+      "copied_sha256": "946332d618a5ed9c691b4c508e638558fc3ce55c836cdbb67d0d1bcefc74fda8"
+    },
+    {
+      "path": "results/MAC-POST-UPDATE.txt",
+      "origin": "project/results/MAC-POST-UPDATE.txt",
+      "original_sha256": "a1f9949daf9b1668481743ddf87a3493b0b0ec064f466240e14599ce28c4da2a",
+      "copied_sha256": "a1f9949daf9b1668481743ddf87a3493b0b0ec064f466240e14599ce28c4da2a"
+    },
+    {
+      "path": "results/MAC-PREFLIGHT.txt",
+      "origin": "project/results/MAC-PREFLIGHT.txt",
+      "original_sha256": "a0f317ba0f58cd07e31c8fe148b7119d7ee358f9ad36e7892e373afaa837a050",
+      "copied_sha256": "a0f317ba0f58cd07e31c8fe148b7119d7ee358f9ad36e7892e373afaa837a050"
+    },
+    {
+      "path": "results/MAC-RECIPE-PREPARATION.txt",
+      "origin": "project/results/MAC-RECIPE-PREPARATION.txt",
+      "original_sha256": "1240ae387f4b0281194b3b4a7c852ebbaf1b06323d3af5627981f0692988eaac",
+      "copied_sha256": "1240ae387f4b0281194b3b4a7c852ebbaf1b06323d3af5627981f0692988eaac"
+    },
+    {
+      "path": "results/NORDIC44-DIAGNOSIS.json",
+      "origin": "project/results/NORDIC44-DIAGNOSIS.json",
+      "original_sha256": "cad6dd2e0ee61b602e970a817dadaf45e132ac8576a67c11adcdd4878493759c",
+      "copied_sha256": "12e862301c353677c26336786df6a5e16e67370654076c18f0db85c972d79537"
+    },
+    {
+      "path": "results/NORDIC44-DIAGNOSIS.txt",
+      "origin": "project/results/NORDIC44-DIAGNOSIS.txt",
+      "original_sha256": "2522a3fa7fac028b2f96f384f795a2c9705dfdbc94ef112136b114b83373ac30",
+      "copied_sha256": "b92fdeb694ab1a689ce63b8618c63cd38f40af441c95a03f955da3be10fa2583"
+    },
+    {
+      "path": "results/NORDIC44-GUI.csv",
+      "origin": "project/results/NORDIC44-GUI.csv",
+      "original_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9",
+      "copied_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9"
+    },
+    {
+      "path": "results/NORDIC44-GUI.json",
+      "origin": "project/results/NORDIC44-GUI.json",
+      "original_sha256": "12d1318e8feb391cad407c8e96627645643ad7ad80d852c7111ea576df69a199",
+      "copied_sha256": "bc6f17f79641e89bfbe33c61c3090a82058e3dc23e4253243eec75afd604efc8"
+    },
+    {
+      "path": "results/NORDIC44-GUI.log",
+      "origin": "project/results/NORDIC44-GUI.log",
+      "original_sha256": "682d0529a4b7eb8b6766b5d40a4afbb6ff367b4b6f5ed6a42e6a453ea9fb1636",
+      "copied_sha256": "720974299b93dcda59bd7ab3bcd75d8b1d7c4f59e54c972bc24bcd26bf27af14"
+    },
+    {
+      "path": "results/NORDIC44-OMEDIT-SAMPLE-EXCERPT.txt",
+      "origin": "project/results/NORDIC44-OMEDIT-SAMPLE-EXCERPT.txt",
+      "original_sha256": "127230879ef5f0852a9516260c7897e68003c5ef921c6d6bbac3fdc01216f56d",
+      "copied_sha256": "127230879ef5f0852a9516260c7897e68003c5ef921c6d6bbac3fdc01216f56d"
+    },
+    {
+      "path": "results/NORDIC44-ORIGINAL-FAILURE.txt",
+      "origin": "project/results/NORDIC44-ORIGINAL-FAILURE.txt",
+      "original_sha256": "ffe3c4dc7a0630b31c07adb0e49e780ec3b7a64dd7a742a8e99929057eec3e7d",
+      "copied_sha256": "3620385f89167e068f798e43e7054aaca68db850677f39a516410981c5926785"
+    },
+    {
+      "path": "results/NORDIC44-RECOVERY-RUNTIME.log",
+      "origin": "project/results/NORDIC44-RECOVERY-RUNTIME.log",
+      "original_sha256": "61f7879f540c46df2c28963046c9f75254027ac06e53c0d22d35386eaf228bad",
+      "copied_sha256": "fd6bece0389bb47b8d846d86bf45af7c791a9c63b6b6518a1bf2fd6cba8f91bb"
+    },
+    {
+      "path": "results/NORDIC44-RECOVERY.csv",
+      "origin": "project/results/NORDIC44-RECOVERY.csv",
+      "original_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9",
+      "copied_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9"
+    },
+    {
+      "path": "results/OPENIPSL-ACCEPTANCE.json",
+      "origin": "project/results/OPENIPSL-ACCEPTANCE.json",
+      "original_sha256": "a132ac978163d6e3076a1f098efdc05c6f0beba47a58646571e5c5b1439475f7",
+      "copied_sha256": "5863e1b8c272a41387d85393b1d66318450b69860fcaf1af069955a78d04d8a2"
+    },
+    {
+      "path": "results/OPENIPSL-ACCEPTANCE.txt",
+      "origin": "project/results/OPENIPSL-ACCEPTANCE.txt",
+      "original_sha256": "216d9e7bd0a3300b7cd1ebacc1af9e4b0e61ec3fdf973164d912c3ae129689a8",
+      "copied_sha256": "3ffb32ae60956ee6f718c45ba371a2256a21609b7896eb48a5c5cd68602336b8"
+    },
+    {
+      "path": "results/README.txt",
+      "origin": "project/results/README.txt",
+      "original_sha256": "0252bf2ce2edb6b29d070a3c6213f58f53fb98d1b5ce35f2ad3067cefe9d564b",
+      "copied_sha256": "0252bf2ce2edb6b29d070a3c6213f58f53fb98d1b5ce35f2ad3067cefe9d564b"
+    },
+    {
+      "path": "results/RESUME-AFTER-OS-UPDATE.txt",
+      "origin": "project/results/RESUME-AFTER-OS-UPDATE.txt",
+      "original_sha256": "4e3bde641d633c9e40d66a0ecd76a8fb2288193c7aa01a7175fe0d0fdfe8a993",
+      "copied_sha256": "4e3bde641d633c9e40d66a0ecd76a8fb2288193c7aa01a7175fe0d0fdfe8a993"
+    },
+    {
+      "path": "scripts/audit-macho.py",
+      "origin": "project/scripts/audit-macho.py",
+      "original_sha256": "7259b03f50c3c0ae49958965c7f797787937b3421aa130343be54c2c0e553727",
+      "copied_sha256": "7259b03f50c3c0ae49958965c7f797787937b3421aa130343be54c2c0e553727"
+    },
+    {
+      "path": "scripts/check-cs-repairs.py",
+      "origin": "project/scripts/check-cs-repairs.py",
+      "original_sha256": "9203c4dd816b04fc081b8e6b23ea3567b57dc54410d0db1cae3a2fa8ef32525b",
+      "copied_sha256": "9203c4dd816b04fc081b8e6b23ea3567b57dc54410d0db1cae3a2fa8ef32525b"
+    },
+    {
+      "path": "scripts/check-cs-results.py",
+      "origin": "project/scripts/check-cs-results.py",
+      "original_sha256": "056c0516452a8518a54dba65d6a26dca0f26b5152c6cfd6e23b1245bd70375be",
+      "copied_sha256": "056c0516452a8518a54dba65d6a26dca0f26b5152c6cfd6e23b1245bd70375be"
+    },
+    {
+      "path": "scripts/check-fmi-repairs.py",
+      "origin": "project/scripts/check-fmi-repairs.py",
+      "original_sha256": "667a84480191a4da86ee001be2bf8132ede6ec4d1b5b1df5fa9e6f84dabc515e",
+      "copied_sha256": "667a84480191a4da86ee001be2bf8132ede6ec4d1b5b1df5fa9e6f84dabc515e"
+    },
+    {
+      "path": "scripts/check-fmu-fmpy.py",
+      "origin": "project/scripts/check-fmu-fmpy.py",
+      "original_sha256": "f28d4f60af7d67c6b7357f27e6c79fbd9d484f5cdc2c84f29a6959a06866cdc9",
+      "copied_sha256": "f28d4f60af7d67c6b7357f27e6c79fbd9d484f5cdc2c84f29a6959a06866cdc9"
+    },
+    {
+      "path": "scripts/check-macos-bundle.py",
+      "origin": "project/scripts/check-macos-bundle.py",
+      "original_sha256": "26fc44b2e72221d9d9c68a7aeef0231cd678afc3440c015fe4da994608917310",
+      "copied_sha256": "26fc44b2e72221d9d9c68a7aeef0231cd678afc3440c015fe4da994608917310"
+    },
+    {
+      "path": "scripts/check-numerical-result.py",
+      "origin": "project/scripts/check-numerical-result.py",
+      "original_sha256": "9cacf64e546a6b4ac10d0c0b8e34fde1fcaf1a721b6f6b60f96005836cf4f59d",
+      "copied_sha256": "9cacf64e546a6b4ac10d0c0b8e34fde1fcaf1a721b6f6b60f96005836cf4f59d"
+    },
+    {
+      "path": "scripts/check-openipsl.py",
+      "origin": "project/scripts/check-openipsl.py",
+      "original_sha256": "342e082eaa4a08317a15bc9f8ba497635c4167b428daf72be46fa05bb69f1976",
+      "copied_sha256": "342e082eaa4a08317a15bc9f8ba497635c4167b428daf72be46fa05bb69f1976"
+    },
+    {
+      "path": "scripts/fmi-requirements.txt",
+      "origin": "project/scripts/fmi-requirements.txt",
+      "original_sha256": "b096212375d011fe57528b979da2377dd9eeb046ff924cc495d288a8800ba5ac",
+      "copied_sha256": "b096212375d011fe57528b979da2377dd9eeb046ff924cc495d288a8800ba5ac"
+    },
+    {
+      "path": "scripts/macos-preflight.sh",
+      "origin": "project/scripts/macos-preflight.sh",
+      "original_sha256": "dabf4076d1bcf580919c09ec6c502136f2a90153f495d4ce88bb5803a34e603b",
+      "copied_sha256": "dabf4076d1bcf580919c09ec6c502136f2a90153f495d4ce88bb5803a34e603b"
+    },
+    {
+      "path": "scripts/package-qt-cocoa-fix.py",
+      "origin": "project/scripts/package-qt-cocoa-fix.py",
+      "original_sha256": "02750377674ea5884a62e00c13d52c8c84fcef09d047d851785a22e029ed959d",
+      "copied_sha256": "02750377674ea5884a62e00c13d52c8c84fcef09d047d851785a22e029ed959d"
+    },
+    {
+      "path": "scripts/prepare-arm64-fmu.py",
+      "origin": "project/scripts/prepare-arm64-fmu.py",
+      "original_sha256": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0",
+      "copied_sha256": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0"
+    },
+    {
+      "path": "scripts/prepare-fmi-repairs.py",
+      "origin": "project/scripts/prepare-fmi-repairs.py",
+      "original_sha256": "3e9a1fcf5c6053b51b43f089dad8ec70bf5bf5ddadc706927d91b688056f5eca",
+      "copied_sha256": "3e9a1fcf5c6053b51b43f089dad8ec70bf5bf5ddadc706927d91b688056f5eca"
+    },
+    {
+      "path": "scripts/prepare-qt-cocoa-fix.py",
+      "origin": "project/scripts/prepare-qt-cocoa-fix.py",
+      "original_sha256": "a6ce32bf02dcea71500b8ca49993d17d7e6ca50f6417d824e98b03749e811e10",
+      "copied_sha256": "a6ce32bf02dcea71500b8ca49993d17d7e6ca50f6417d824e98b03749e811e10"
+    },
+    {
+      "path": "scripts/probe-ffi.py",
+      "origin": "project/scripts/probe-ffi.py",
+      "original_sha256": "e1a684432da376fbcac11ec26deef82f6536fdb9774e1ad1a620428b7ddc3680",
+      "copied_sha256": "e1a684432da376fbcac11ec26deef82f6536fdb9774e1ad1a620428b7ddc3680"
+    },
+    {
+      "path": "scripts/qt-cocoa-CMakeLists.txt",
+      "origin": "project/scripts/qt-cocoa-CMakeLists.txt",
+      "original_sha256": "22e0df5aa94029e5b23737b1fd415379ddb3c74f41d1c75818eba2f69fccafd1",
+      "copied_sha256": "22e0df5aa94029e5b23737b1fd415379ddb3c74f41d1c75818eba2f69fccafd1"
+    },
+    {
+      "path": "scripts/record-gui-build.py",
+      "origin": "project/scripts/record-gui-build.py",
+      "original_sha256": "5bea2f54caba78665b13864743f2f4c6022e3f4c8b9317853765f3b7a3442951",
+      "copied_sha256": "5bea2f54caba78665b13864743f2f4c6022e3f4c8b9317853765f3b7a3442951"
+    },
+    {
+      "path": "scripts/reproduce-modelica-fmi-crash.py",
+      "origin": "project/scripts/reproduce-modelica-fmi-crash.py",
+      "original_sha256": "0a53b016a96a1160c26442f85edccb40d937b7dab6a0235788eb78c0eac3aa08",
+      "copied_sha256": "d0927bd6807eef97465e81b500d4f996c1feb1662852296da40d868567a5157a"
+    },
+    {
+      "path": "scripts/run-cli-trial.sh",
+      "origin": "project/scripts/run-cli-trial.sh",
+      "original_sha256": "67ab6a1ed7453700ef3159d90519ca980e26e49d597f4a31983fac5f5f3f98a5",
+      "copied_sha256": "aa61ccd205c18ea8ebb832f1e44a9153a41baacab11cfb7f4cae3df4d5a87f2e"
+    },
+    {
+      "path": "scripts/run-coupled-cs.py",
+      "origin": "project/scripts/run-coupled-cs.py",
+      "original_sha256": "3e6b7b999182deaf763163d632163adef77a6085840f171a251ce867ed5d3a2b",
+      "copied_sha256": "3e6b7b999182deaf763163d632163adef77a6085840f171a251ce867ed5d3a2b"
+    },
+    {
+      "path": "scripts/run-cs-only-acceptance.py",
+      "origin": "project/scripts/run-cs-only-acceptance.py",
+      "original_sha256": "757d26c1a75a353752937503447937698d9d5fb4f00a4d1da88af9cf62a4b96b",
+      "copied_sha256": "757d26c1a75a353752937503447937698d9d5fb4f00a4d1da88af9cf62a4b96b"
+    },
+    {
+      "path": "scripts/run-fmi-host.py",
+      "origin": "project/scripts/run-fmi-host.py",
+      "original_sha256": "4d42cdc1eee3a885d9973002fc5b9fc31ceadd643a30ce718e11cdc5acefe144",
+      "copied_sha256": "4d42cdc1eee3a885d9973002fc5b9fc31ceadd643a30ce718e11cdc5acefe144"
+    },
+    {
+      "path": "scripts/run-fmi-validation.py",
+      "origin": "project/scripts/run-fmi-validation.py",
+      "original_sha256": "7641d227fd84836eb2584d55a2968120ac2a074a08ab6d30d7a751469db8d73c",
+      "copied_sha256": "7641d227fd84836eb2584d55a2968120ac2a074a08ab6d30d7a751469db8d73c"
+    },
+    {
+      "path": "scripts/run-gui-trial.sh",
+      "origin": "project/scripts/run-gui-trial.sh",
+      "original_sha256": "feb93d529c82f983ce3193a7ae4937f0be530b5b80d9a8c550e96c290202c1e0",
+      "copied_sha256": "255c30133d0c83ee0ba91bec6c606615dea9effaf94f6ec5467a39618cdd73a2"
+    },
+    {
+      "path": "docs/CHECKPOINT-2026-11-01.md",
+      "origin": "project/README.md",
+      "original_sha256": "356af25f953fc2188746467f414966c3bdec53115dd05af6500fe05c3bb50d3b",
+      "copied_sha256": "2b0a8c2cc8346397ac0c77867f4d85b813857b4939d3f0b89bd83d53e59008db"
+    },
+    {
+      "path": "models/DecayCS.mo",
+      "origin": "build-root/fmi-repair-20261101-01/cs-export/DecayCS.mo",
+      "original_sha256": "11a33525b8c7683e6678fbaf2b213e9a4d865872a8144e83348b4e6430fac7b4",
+      "copied_sha256": "11a33525b8c7683e6678fbaf2b213e9a4d865872a8144e83348b4e6430fac7b4"
+    },
+    {
+      "path": "models/TestDecay.mo",
+      "origin": "build-root/cs-repair-20261101-01/accepted-decay/TestDecay.mo",
+      "original_sha256": "dd6c3254272b1dd5dc3bf493fc5567998ece2f8892dece671b1254b9f324a5a0",
+      "copied_sha256": "dd6c3254272b1dd5dc3bf493fc5567998ece2f8892dece671b1254b9f324a5a0"
+    },
+    {
+      "path": "locks/modelica-fmi-v0.0.11-Cargo.lock",
+      "origin": "build-root/cs-repair-20261101-01/source-modelica-fmi/Cargo.lock",
+      "original_sha256": "328aa5be2cf78d8e685c5051ca53188a1802b813bb959caee77fb573ba9ff292",
+      "copied_sha256": "328aa5be2cf78d8e685c5051ca53188a1802b813bb959caee77fb573ba9ff292"
+    },
+    {
+      "path": "results/reference/SMIB-native.csv",
+      "origin": "build-root/fmi-acceptance-20261101-01/final/native/result.csv",
+      "original_sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb",
+      "copied_sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb"
+    },
+    {
+      "path": "results/reference/Coupled_FMI_CS-GUI.csv",
+      "origin": "build-root/coupled-cs-20261101-05/gui/Coupled_FMI_CS_res.csv",
+      "original_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "copied_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "path": "results/reference/Coupled_FMI_CS-CLI.csv",
+      "origin": "build-root/coupled-cs-20261101-05/modelica-fmi-d0.25-h0.0125.csv",
+      "original_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "copied_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "path": "results/reference/Coupled_FMI_CS-FMPy.csv",
+      "origin": "build-root/coupled-cs-20261101-05/fmpy-d0.25-h0.0125.csv",
+      "original_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "copied_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433"
+    },
+    {
+      "path": "models/SMIB_FMI_ME.mo",
+      "origin": "build-root/user-models/SMIB_FMI_ME.mo",
+      "original_sha256": "793b477d2cb042c59b0dc6163a3706b371673e116a7c5e1b2b3dfe475933276d",
+      "copied_sha256": "c5077c656903a9070fdfb8ddaaf1d51990aead98c0f0846d547575948852aad6"
+    },
+    {
+      "path": "LICENSES/OpenModelica-OSMC-License.txt",
+      "origin": "build-root/source-gui-v1.27.2/OSMC-License.txt",
+      "original_sha256": "0839c8f6294b5082f6d04374e8d67f54a94f91db0dd1d97a1f81339b7283ab76",
+      "copied_sha256": "0839c8f6294b5082f6d04374e8d67f54a94f91db0dd1d97a1f81339b7283ab76"
+    },
+    {
+      "path": "LICENSES/OpenModelica-Runtime-License.txt",
+      "origin": "build-root/source-gui-v1.27.2/OSMC-Runtime-License.txt",
+      "original_sha256": "43735d6c2648f9020e809d295e4197289ab7cf66fdd2ec100e2de5178c78d61a",
+      "copied_sha256": "43735d6c2648f9020e809d295e4197289ab7cf66fdd2ec100e2de5178c78d61a"
+    },
+    {
+      "path": "LICENSES/fmi4c-MIT.txt",
+      "origin": "build-root/source-gui-v1.27.2/OMSimulator/3rdParty/fmi4c/LICENSE",
+      "original_sha256": "1789ebabe31787032382f197a3f8f7fd460499a7c02cbfd98f148f9aacffa96f",
+      "copied_sha256": "1789ebabe31787032382f197a3f8f7fd460499a7c02cbfd98f148f9aacffa96f"
+    },
+    {
+      "path": "LICENSES/Modelica-FMI-BSD-2-Clause.txt",
+      "origin": "build-root/cs-repair-20261101-01/source-modelica-fmi/LICENSE",
+      "original_sha256": "d25839a15e169132de51b4176a066b06dcff0cb5a51aff27289b81dedbb81214",
+      "copied_sha256": "d25839a15e169132de51b4176a066b06dcff0cb5a51aff27289b81dedbb81214"
+    },
+    {
+      "path": "LICENSES/Qt-LGPL-3.0-only.txt",
+      "origin": "Qt 6.12.0/LICENSES/LGPL-3.0-only.txt",
+      "original_sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+      "copied_sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "LICENSES/Qt-GPL-2.0-only.txt",
+      "origin": "Qt 6.12.0/LICENSES/GPL-2.0-only.txt",
+      "original_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "copied_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "LICENSES/Qt-GPL-3.0-only.txt",
+      "origin": "Qt 6.12.0/LICENSES/GPL-3.0-only.txt",
+      "original_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "copied_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    }
+  ]
+}

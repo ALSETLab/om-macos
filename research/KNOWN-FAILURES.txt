@@ -1,0 +1,47 @@
+KNOWN FAILURES AND COMMUNITY SCRIPT REVIEW
+Reviewed 2026-10-31. Status is the state retrieved that day.
+
+UPSTREAM FAILURES
+1. #9145 (closed, 2022): original macOS bundle paths, dylib suffix, libffi trampoline configuration, GC linker flag, Qt/OpenSceneGraph header ordering. The issue identifies fixes. Do not apply old manual header edits to current source without reproducing a failure. Update recursive submodules to the selected revision. [S15]
+
+2. Architecture/header/libiconv problems: official build docs show arm64 versus x86_64 link conflicts, _libiconv versus _iconv symbol differences, and generated simulations missing stdio.h. Diagnose PATH, package prefix, compiler, SDK and cached discovery. Use a new build directory instead of the docs' destructive git-clean examples. [S08, S11]
+
+3. #15108 (closed 2026-03-02): OpenModelica 1.26.1 on macOS 15.7.4 compiled the compiler but failed in OMSimulator's older zlib. Comments identify merged #15120 and the reporter confirms build/run success. This is a historical dependency failure, not an established current blocker. [S16]
+
+4. #15657 (closed 2026-05-27): M1/macOS 26.3.1 with Homebrew Qt6 stopped near 20%. #15658, "Fix OMSICpp factory", merged May 27. Useful evidence that GUI dependencies can configure, while another component breaks the build. [S17]
+
+5. #15906 (still open): Apple Clang 17 failure on removed std::random_shuffle and OpenMP shared-variable declarations. The original machine was Intel, so it is toolchain evidence, not an M2 result. A later automated source audit says the problematic constructs are gone from master; it explicitly did not compile with Apple Clang. Treat that as source evidence, not a successful macOS retest. The initial plan disables ColPack. [S20]
+
+6. #16687 (closed September 2026): Apple Silicon/macOS 26.6.2, MacPorts; Boost and OpenMP were not discovered from the prefix alone. Reporter succeeded with version-specific Boost_DIR, OpenMP_ROOT and libomp include hints. Do not copy the reported Boost 1.88 path onto a different installation. Comments discuss #15990 and #16124; they do not prove every subsequent configuration works. [S21]
+
+7. #15156 (closed October 2026): blank animation despite successful simulation. Discussion implicates OSG, Mesa/X11 versus native graphics, and graphics contexts. Later comments attribute working animation to Quick3D and a user confirms success. v1.27.2 still has OSG in inspected source; master has Quick3D. [S14]
+
+COMMUNITY BUILD SCRIPT: maxschatz/openmodelica-build
+Reviewed README and build.sh at repository HEAD 6661e8143eae9456d3135c9168571c23c79a3194 (2026-07-31). Build script blob: 78ebe9ab30789706f75662f846646346bbbfbb53. Nothing executed. [S03, S22]
+
+Useful features:
+- Defaults to OpenModelica v1.27.0, Release, Qt6 GUI, Fortran, optimization and C++ runtime; ColPack off.
+- Explicit compiler/prefix settings; recursive submodules; stage logs; an actual generated-code simulation.
+- Exact-match GUI patches fail when expected source blocks change.
+
+Material limits found in the script:
+- The OpenModelica tag is pinned, but Homebrew dependencies are not locked. Re-running months later does not reproduce the original dependency versions.
+- Installs missing Homebrew formulae by default. Even --minimal retains the base formula list, including gcc, boost and libomp.
+- Edits ~/.zshrc by default, writes env.sh, changes source and re-signs app bundles. The README's simple folder-removal claim does not cover installed Homebrew packages or that shell edit.
+- --clean removes its build/install directories; switching source version resets local changes and submodules. Preserve patches and use a dedicated checkout.
+- If CMakeCache.txt exists, changed profile flags are ignored unless reconfiguration is requested. Use separate clean profile directories.
+- GUI patches force OpenGL and add QtWebEngine --no-sandbox on macOS. That disables Chromium renderer isolation; it is a concrete tradeoff to review, not a universal fix to copy.
+- The smoke test looks for a result filename in textual output. A failure only warns and can still lead to successful script exit; it does not assert numerical correctness.
+- OMEdit rendering is a reported manual test, not automated verification in build.sh.
+- Source-text patches target the old OSG-era tree; --version master is not assurance of compatibility with current Quick3D source.
+
+Recommendation: use the script as an inspected reference, then compose a small recipe for the selected revision. Do not run its default full build blindly. If reused later, review every mutation and use --no-setup-shell; --skip-deps is appropriate only after prerequisites are separately installed and verified.
+
+SECOND COMMUNITY REPOSITORY
+yannrichet/openmodelica-macos-arm64 is principally a packaged arm64 installation with a smoke test, not equivalent to a full source-build recipe. It bundles/rewrites dynamic-library paths and describes ad-hoc signing. Its no-OMEdit limitation is real for that package, but its QtWebKit explanation should not be generalized to current Qt6 source. It lacks MSL and disables Fortran/MOO/optimization. [S04]
+
+M2 AND SUPPORT LIMITS
+#11849 reports M2 success after a quadmath workaround under Asahi Linux, not macOS. [S06]
+The official Mac download page still discontinues regular binaries; an October maintainer comment points to experimental Rust artifacts at build.openmodelica.org/omc/rust/latest/. That artifact directory could not be inspected through the web tool in this session. No claim is made about its current contents, signing, M2 compatibility or production suitability. [S02, S14]
+Searches and inspected discussion pages are not exhaustive, especially hidden discussion replies. "No clear M2 macOS report found" means the evidence gap remains; it does not assert none exists.
+

@@ -1,0 +1,17 @@
+
+Limited backtrace at point of segmentation fault
+0   libsystem_platform.dylib            0x000000019651e144 _sigtramp + 56
+1   libModelicaFMI.dylib                0x0000000104fb7630 FMU_FMI2SetReal + 128
+2   libModelicaFMI.dylib                0x0000000104fb7630 FMU_FMI2SetReal + 128
+3   TestSMIBCS                          0x0000000104e0f310 omc_FMI_FMI2_Functions_FMI2SetReal + 76
+4   TestSMIBCS                          0x0000000104e0fce4 TestSMIBCS_eqFunction_8 + 320
+5   TestSMIBCS                          0x0000000104e12970 TestSMIBCS_functionInitialEquations_0 + 76
+6   TestSMIBCS                          0x0000000104e129ac TestSMIBCS_functionInitialEquations + 32
+7   libSimulationRuntimeC.dylib         0x000000010530bd18 symbolic_initialization + 468
+8   libSimulationRuntimeC.dylib         0x000000010530b820 initialization + 836
+9   libSimulationRuntimeC.dylib         0x000000010533b500 initializeModel + 284
+10  libSimulationRuntimeC.dylib         0x000000010533c7c4 solver_main + 600
+11  libSimulationRuntimeC.dylib         0x00000001052dc588 _ZL10callSolverP4DATAP12threadData_sNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEES9_dS9_iPKc + 1016
+12  libSimulationRuntimeC.dylib         0x00000001052db7d4 startNonInteractiveSimulation + 2100
+13  libSimulationRuntimeC.dylib         0x00000001052df69c _main_SimulationRuntime + 200
+14  TestSMIBCS                          0x0000000104e0ed7c main + 652

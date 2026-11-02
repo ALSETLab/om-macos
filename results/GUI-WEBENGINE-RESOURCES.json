@@ -1,0 +1,30 @@
+{
+  "scope": "Presence only; GUI resource discovery/rendering untested",
+  "root": "/opt/homebrew/opt/qtwebengine/lib/QtWebEngineCore.framework/Resources",
+  "resources": {
+    "qtwebengine_resources.pak": {
+      "exists": true,
+      "bytes": 2257745
+    },
+    "qtwebengine_resources_100p.pak": {
+      "exists": true,
+      "bytes": 97593
+    },
+    "qtwebengine_resources_200p.pak": {
+      "exists": true,
+      "bytes": 122010
+    },
+    "icudtl.dat": {
+      "exists": true,
+      "bytes": 10467680
+    },
+    "v8_context_snapshot.arm64.bin": {
+      "exists": true,
+      "bytes": 694221
+    },
+    "qtwebengine_locales/en-US.pak": {
+      "exists": true,
+      "bytes": 548593
+    }
+  }
+}

@@ -1,0 +1,17 @@
+
+Limited backtrace at point of segmentation fault
+0   libsystem_platform.dylib            0x000000019651e144 _sigtramp + 56
+1   libModelicaFMI.dylib                0x0000000102453a78 FMU_FMI2SetupExperiment + 136
+2   libModelicaFMI.dylib                0x0000000102453a78 FMU_FMI2SetupExperiment + 136
+3   TestDecay                           0x0000000102393158 omc_FMI_FMI2_Functions_FMI2SetupExperiment + 36
+4   TestDecay                           0x00000001023938f0 TestDecay_eqFunction_4 + 312
+5   TestDecay                           0x0000000102393980 TestDecay_functionInitialEquations_0 + 76
+6   TestDecay                           0x00000001023939bc TestDecay_functionInitialEquations + 32
+7   libSimulationRuntimeC.dylib         0x0000000102877d18 symbolic_initialization + 468
+8   libSimulationRuntimeC.dylib         0x0000000102877820 initialization + 836
+9   libSimulationRuntimeC.dylib         0x00000001028a7500 initializeModel + 284
+10  libSimulationRuntimeC.dylib         0x00000001028a87c4 solver_main + 600
+11  libSimulationRuntimeC.dylib         0x0000000102848588 _ZL10callSolverP4DATAP12threadData_sNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEES9_dS9_iPKc + 1016
+12  libSimulationRuntimeC.dylib         0x00000001028477d4 startNonInteractiveSimulation + 2100
+13  libSimulationRuntimeC.dylib         0x000000010284b69c _main_SimulationRuntime + 200
+14  TestDecay                           0x0000000102392ce4 main + 652

@@ -1,0 +1,38 @@
+# OpenModelica on Apple Silicon macOS
+
+Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Checkpoint: **2026-11-01**, OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
+
+Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
+
+| Accepted local scope | Evidence |
+| --- | --- |
+| Native CLI, Decay analytical check, pinned MSL ChuaCircuit, Mach-O/FFI loading | [CLI results](results/CLI-TRIAL.txt), [manifest](results/CLI-BUILD-MANIFEST.json) |
+| OMEdit open/edit/save, library browsing, Documentation, simulation, plotting, Finder relaunch | [GUI acceptance](results/GUI-INTERACTIVE.txt), [manifest](results/GUI-BUILD-MANIFEST.json) |
+| OpenIPSL SMIB, IEEE9, IEEE14 and a model-specific Nordic44 workaround | [OpenIPSL results](results/OPENIPSL-ACCEPTANCE.txt) |
+| FMI2 ME export and isolated OMSimulator/OpenModelica import repairs | [ME results](results/FMI-IMPORT-REPAIR.txt) |
+| Modelica-FMI v0.0.11 ownership repair and native ARM64 CS import | [CS results](results/FMI-CS-REPAIR.txt) |
+| Genuine CS-only SMIB with explicit physical-state selection | [CS-only results](results/FMI-CS-ONLY.txt) |
+| Two coupled linear CS-only FMUs in FMPy, Modelica-FMI and OMEdit | [Coupled results](results/FMI-COUPLED.txt) |
+
+The coupled case covers two real-input dependency cases, four communication steps, repeated runs and an analytical reference. Maximum cross-host difference is 2.56e-14; continuous-time error converges at first order. These results do not establish general FMI compliance, nonlinear/event-rich coupling, FMI3, input interpolation, or algebraic-loop support. Nordic44 at tolerance 1e-8 still times out after its t=2 event. The full upstream regression suite and 3D animation were not validated.
+
+## Repository contents
+
+- `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.
+- `plans/`, `research/`: chronological recipes, source references and exact recursive source pins. Earlier limitations can be superseded by later results; this README and REBUILD.md are the entry points.
+- `results/`, `logs/`: compact successful and failed evidence, plus selected numerical CSVs. They are intentionally tracked.
+- `locks/`: the Modelica-FMI Cargo lock and recorded Modelica package metadata. Python wheel hashes are in `scripts/fmi-requirements.txt`; toolchain inventories are in the build manifests.
+- `provenance/`: source-file hashes, privacy transformations and checksums for this snapshot.
+- `LICENSES/`, [third-party notices](THIRD_PARTY_NOTICES.md): original upstream notices; no blanket relicensing of upstream code.
+
+The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **reference snapshots**. Their resource paths have been normalized and their FMU GUIDs belong to the original exports. Regenerate them using the recipes before running on another installation. The source fixtures and validation runners are the reproducible inputs.
+
+## Reproducibility boundary
+
+The original builds and simulations ran on the recorded Mac. Repository preparation added portable project discovery, fresh GUI checkout setup, missing decay inputs and recovery documentation. These packaging changes received static checks; **a complete clean-machine rebuild from this repository has not yet been run**. This is a reproducible recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+
+Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
+
+The tested app depends on the local install prefix and Homebrew libraries. It is not a relocatable app bundle. Historical machine paths are normalized to `/Users/USER` and `/path/to/om-macos`; they are evidence labels, not commands to paste unchanged.
+
+Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 -c provenance/SHA256SUMS` to verify the checkpoint. See [provenance notes](provenance/README.md).

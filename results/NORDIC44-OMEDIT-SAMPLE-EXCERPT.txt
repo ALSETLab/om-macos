@@ -1,0 +1,92 @@
+Analysis of sampling OMEdit (pid 92312) every 1 millisecond
+Process:         OMEdit [92312]
+Path:            /Users/USER/*/OMEdit-QtFix.app/Contents/MacOS/OMEdit
+Load Address:    0x1001d0000
+Identifier:      org.openmodelica.OMEdit
+Version:         1.27.2 (1.27.2)
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  launchd [1]
+Target Type:     live task (Roots Present)
+
+Date/Time:       2026-11-01 01:16:16.464 -0500
+Launch Time:     2026-11-01 01:11:12.744 -0500
+OS Version:      macOS 27.2 (26B123)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         3.2G
+Physical footprint (peak):  3.6G
+Idle exit:                  untracked
+----
+
+Call graph:
+    1627 Thread_763180   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 1627 start  (in dyld) + 6652  [0x191480d7c]
+    +   1627 main  (in OMEdit) + 480  [0x1001ddfbc]
+    +     1627 QCoreApplication::exec()  (in QtCore) + 220  [0x10381fb58]
+    +       1627 QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>)  (in QtCore) + 484  [0x103826d40]
+    +         1627 QCocoaEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>)  (in libqcocoa.dylib) + 2004  [0x109351548]
+    +           1627 -[NSApplication run]  (in AppKit) + 396  [0x19b3b6920]
+    +             1627 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 344  [0x19bb5a0e8]
+    +               1627 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 832  [0x19bb5a5f8]
+    +                 1627 _DPSNextEvent  (in AppKit) + 576  [0x19b3c359c]
+    +                   1627 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 292  [0x19b7048c0]
+    +                     1627 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x1a0059db8]
+    +                       1627 ReceiveNextEventCommon  (in HIToolbox) + 492  [0x19fed396c]
+    +                         1627 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19fed05e0]
+    +                           1627 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 536  [0x1957f2c10]
+    +                             1627 __CFRunLoopRun  (in CoreFoundation) + 1172  [0x195718310]
+    +                               1627 __CFRunLoopServiceMachPort  (in CoreFoundation) + 160  [0x195719ac8]
+    +                                 1627 mach_msg  (in libsystem_kernel.dylib) + 24  [0x19150ffac]
+    +                                   1627 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x191518a28]
+    +                                     1627 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x1915228e0]
+    +                                       1627 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x19150fc20]
+    1627 Thread_763204
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+    +           1627 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x1915551b4]
+    +             1627 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19151350c]
+    1627 Thread_763205
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+    +           1627 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x1915551b4]
+    +             1627 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19151350c]
+    1627 Thread_763206
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+    +           1627 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x1915551b4]
+    +             1627 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19151350c]
+    1627 Thread_763207
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+    +           1627 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x1915551b4]
+    +             1627 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19151350c]
+    1627 Thread_763208
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+    +           1627 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x1915551b4]
+    +             1627 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x19151350c]
+    1627 Thread_763209
+    + 1627 thread_start  (in libsystem_pthread.dylib) + 8  [0x19154fcd0]
+    +   1627 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x191554ce4]
+    +     1627 GC_mark_thread  (in libomcgc.dylib) + 168  [0x101f0b2dc]
+    +       1627 GC_help_marker  (in libomcgc.dylib) + 80  [0x101f0120c]
+    +         1627 GC_wait_marker  (in libomcgc.dylib) + 28  [0x101f0d0c8]
+
+Full sample: /private/tmp/omedit-user-example-hang.sample.txt

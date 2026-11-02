@@ -1,0 +1,11 @@
+// Future validation only: run in an isolated directory containing Decay.mo.
+// Inspect errors, result file and x_final; this is not a pass/fail harness.
+getVersion();
+loadFile("Decay.mo");
+getErrorString();
+simulate(Decay, stopTime=1.0, tolerance=1e-8, numberOfIntervals=100, outputFormat="mat");
+getErrorString();
+x_final := val(x, 1.0, "Decay_res.mat");
+getErrorString();
+// Expected x_final: 0.3678794412, absolute error < 1e-4.
+

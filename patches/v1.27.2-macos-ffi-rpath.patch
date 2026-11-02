@@ -1,0 +1,19 @@
+--- a/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
++++ b/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
+@@ -171,6 +171,16 @@
+        )
+ 
+ # Install the shared libs to a directory 'ffi' within the lib dir.
++# The FFI libraries load sibling libraries and the runtime in their parent.
++# The global executable-oriented install RPATH does not cover this directory.
++if(APPLE)
++  set_target_properties(ModelicaExternalC_shared
++                        ModelicaMatIO_shared
++                        ModelicaIO_shared
++                        ModelicaStandardTables_shared
++                        PROPERTIES INSTALL_RPATH "@loader_path;@loader_path/..")
++endif()
++
+ # This is so that they are not on the normal link path of simulation executables.
+ # We do not want to have them for anything other than FFI based for constant
+ # evaluation by omc (They are only loaded never linked)

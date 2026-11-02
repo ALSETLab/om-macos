@@ -1,0 +1,3 @@
+info:    Logging information has been saved to "/private/tmp/REDACTED"
+ 
+[QtWarning] Cell requested for row 0 is out of bounds for table with 0 rows! Resizing table model.

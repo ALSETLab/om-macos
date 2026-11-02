@@ -1,0 +1,89 @@
+OMEDIT LOCAL GUI TRIAL — AUTHORIZED 2026-10-31
+
+Purpose: build v1.27.2 OMEdit on this Mac, using a separate checkout and isolated
+installation, then validate the graphical modeling workflow. Active progress:
+results/GUI-TRIAL.txt. Staged commands: scripts/run-gui-trial.sh. Never edit the
+runner while a stage is active. Inspect each stage's log and exit status.
+
+Root: /Users/USER/Developer/om-macos-build
+Source: source-gui-v1.27.2 (independent of the CLI checkout)
+Active profile: gui-v1.27.2-apple-04; build/install/log directories under root.
+Profile 01 retains the failed initial Qt module-discovery configuration.
+Profile 02 built and passed numerical/library checks, but its OMEdit bundle
+metadata was malformed. Profile 03 adds the CMake-specific plist fix below.
+Source commit: 4f2b2b1d9475214ff7fdcf234133226e426c3fb9; eight recursive gitlinks
+must match research/SOURCE-PINS-v1.27.2.json before patching. Reapply the three
+accepted CLI patches: OMSICpp option guard, ARM64 target detection, FFI RPATH.
+For the GUI also apply patches/v1.27.2-omedit-cmake-bundle.patch. The upstream
+CMake target incorrectly configures the QMake plist's @EXECUTABLE@ and @ICON@
+placeholders to empty strings. The separate CMake template uses documented
+MACOSX_BUNDLE properties and preserves the QMake template. Verify the generated
+and installed CFBundleExecutable, identifier, version, icon and actual files.
+
+Retain AppleClang 21, Xcode/SDK 27.2, arm64 target 27.2, Release, Ninja, ccache,
+Corretto JDK 11, Boost config, gettext, Apple SDK curl/iconv and Accelerate.
+Enable OM_ENABLE_GUI_CLIENTS, OM_MACOS_APP_BUNDLE and OM_QT_MAJOR_VERSION=6.
+Keep optional Fortran/MOO/optimization/ColPack/PRIMME/C++ runtime/OpenMP/OpenCL
+off. Disable the optional OMShell terminal. Four build jobs initially.
+Enabling GUI builds companion clients and OMSimulatorLib required by OMEdit;
+this is not acceptance of every OMSimulator/FMI feature.
+
+Required Homebrew packages were installed with auto-update, analytics and
+post-install cleanup disabled:
+  brew install qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph
+The before/after version inventories and pre-install JSON metadata are preserved
+in profile 01 logs. No existing formula versions changed during installation.
+Qt base is 6.12.0_2; Qt WebEngine is 6.11.2_1; OSG is 3.6.5_2. The mixed
+module release numbers are Homebrew's published dependency set; actual CMake
+configuration/linking/runtime tests must establish compatibility here.
+Initial selected binary checks show native arm64 and compatible minimum OS.
+Use explicit Qt module prefixes in CMAKE_PREFIX_PATH and Qt6_DIR, plus
+QT_ADDITIONAL_PACKAGES_PREFIX_PATH=/opt/homebrew for Qt module discovery. Do not mix
+MacPorts, Intel Homebrew, or another Qt version into the profile.
+
+Configuration review: all requested flags consumed; actual Qt components and
+OSG resolved; no unwanted Fortran/OpenMP/OpenCL; SDK iconv/curl preserved.
+For new failures, retain logs, inspect the first real error, and use a fresh
+profile when changing source/toolchain options. Never fake discovery checks.
+
+Acceptance:
+1. Installed omc version, Decay analytic CSV and pinned MSL ChuaCircuit match
+   the accepted CLI baseline. Independent numerical checker must pass.
+2. Native architecture and recursive non-system dylib loading for OMEdit and
+   its helper processes; proper Qt plugins, WebEngine resources and runtime
+   paths. Diagnose observed problems before patching or packaging.
+3. Launch from Terminal, then Finder/LaunchServices without relying on shell
+   environment. Open/edit/save a dedicated test model, load a recorded library,
+   render Documentation, simulate, and plot results in the actual GUI.
+4. If animation is exercised, record OSG rendering independently. Known
+   upstream #15156 discusses blank animation; current development Quick3D
+   changes must not be assumed present in this pinned OSG release.
+5. Preserve normal WebEngine renderer isolation. Use Qt's documented deployment
+   and signing requirements if a concrete failure calls for local packaging;
+   do not default to --no-sandbox or global environment changes.
+
+Fresh primary references checked 2026-10-31:
+- Local pinned OMEdit/CMakeLists.txt, OMEditLIB/OMEditGUI CMake files, top-level
+  CMake and OMSimulator dependency files.
+- https://github.com/OpenModelica/OpenModelica/issues/15156 (closed)
+- https://formulae.brew.sh/formula/qtwebengine
+- https://formulae.brew.sh/formula/qtbase
+- https://doc.qt.io/QT-6/qtwebengine-deploying.html
+- https://doc.qt.io/qt-6/macos-deployment.html
+- https://cmake.org/cmake/help/latest/prop_tgt/MACOSX_BUNDLE_INFO_PLIST.html
+  (rechecked 2026-11-01 for the observed bundle metadata defect)
+
+PROFILE04 INTERACTIVE RENDERING FIX — 2026-11-01
+Apply patches/v1.27.2-omedit-macos-rhi.patch after the four existing patches.
+It selects Qt Quick OpenGL on macOS/Qt6 before QApplication because MainWindow
+creates QOpenGLWidget children and one top-level window must use one API.
+Profile03 GUI editing/simulation/plotting passed; Documentation was black with
+QQuickWidget QRhi/OpenGL composition warnings. No security workaround is used.
+Primary reference: https://doc.qt.io/qt-6/qquickwidget.html#graphics-api-support
+
+FINAL ACCEPTANCE — 2026-11-01
+Profile04 built/installed and all scoped compiler/GUI checks passed. Deliver
+Applications/OMEdit-QtFix.app, which adds the isolated Cocoa accessibility fix
+specified in QT-COCOA-FIX-RECIPE.txt. The unmodified Homebrew Cocoa plugin crashed
+under selected-row accessibility traversal; the final app variant passed that
+workflow. Full evidence and limits: results/GUI-INTERACTIVE.txt.

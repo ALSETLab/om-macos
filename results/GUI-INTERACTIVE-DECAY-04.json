@@ -1,0 +1,11 @@
+{
+  "model": "decay",
+  "rows": 102,
+  "final_time": 1.0,
+  "final_value": 0.3678794523833791,
+  "expected_value": 0.36787944117144233,
+  "absolute_error": 1.1211936767896447e-08,
+  "maximum_trajectory_error": 2.7320617101977973e-08,
+  "acceptance_absolute_tolerance": 0.0001,
+  "status": "PASS"
+}

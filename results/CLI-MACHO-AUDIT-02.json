@@ -1,0 +1,915 @@
+{
+  "status": "FAIL",
+  "host_os": "27.2",
+  "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+  "roots": [
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc-diff",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaExternalC.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaMatIO.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib",
+    "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+    "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua"
+  ],
+  "images": {
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libOpenModelicaCompiler.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libcurl.4.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libiconv.2.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libc++.1.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "/usr/lib/libcurl.4.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libiconv.2.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libc++.1.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [],
+      "dependencies": [
+        {
+          "name": "/usr/lib/libiconv.2.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.0"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc-diff": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaExternalC.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libModelicaMatIO.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaMatIO.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libModelicaIO.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libModelicaMatIO.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "@loader_path/../lib/omc",
+        "@loader_path/../../../../lib/omc"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libc++.1.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib//omc",
+        "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libSimulationRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    },
+    "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua": {
+      "architectures": [
+        "arm64"
+      ],
+      "rpaths": [
+        "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib//omc",
+        "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib"
+      ],
+      "dependencies": [
+        {
+          "name": "@rpath/libSimulationRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libOpenModelicaRuntimeC.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "@rpath/libomcgc.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib",
+          "command": "LC_LOAD_DYLIB"
+        },
+        {
+          "name": "/usr/lib/libSystem.B.dylib",
+          "command": "LC_LOAD_DYLIB"
+        }
+      ],
+      "minimum_os": [
+        "27.2"
+      ]
+    }
+  },
+  "dependency_edges": [
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaCompiler.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libcurl.4.dylib",
+      "resolved": "/usr/lib/libcurl.4.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libiconv.2.dylib",
+      "resolved": "/usr/lib/libiconv.2.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib",
+      "resolved": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libiconv.2.dylib",
+      "resolved": "/usr/lib/libiconv.2.dylib"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "resolved": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+      "resolved": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaCompiler.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libc++.1.dylib",
+      "resolved": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib",
+      "resolved": "/opt/homebrew/opt/gettext/lib/libintl.8.dylib"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libiconv.2.dylib",
+      "resolved": "/usr/lib/libiconv.2.dylib"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "resolved": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+      "resolved": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    },
+    {
+      "image": "/opt/homebrew/Cellar/gettext/1.0/lib/libintl.8.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libcurl.4.dylib",
+      "resolved": "/usr/lib/libcurl.4.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libiconv.2.dylib",
+      "resolved": "/usr/lib/libiconv.2.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libc++.1.dylib",
+      "resolved": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc-diff",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc-diff",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaExternalC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaExternalC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaExternalC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libModelicaMatIO.dylib",
+      "resolved": null
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaMatIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaMatIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaMatIO.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libModelicaIO.dylib",
+      "resolved": null
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libModelicaMatIO.dylib",
+      "resolved": null
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libc++.1.dylib",
+      "resolved": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libSimulationRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/usr/lib/libc++.1.dylib",
+      "resolved": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-cli-v1.27.2-apple-02-clean/Decay",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libSimulationRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/usr/lib/libc++.1.dylib",
+      "resolved": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libSimulationRuntimeC.dylib",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libOpenModelicaRuntimeC.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libOpenModelicaRuntimeC.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "@rpath/libomcgc.dylib",
+      "resolved": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/libomcgc.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib",
+      "resolved": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib"
+    },
+    {
+      "image": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "executable_context": "/Users/USER/Developer/om-macos-build/test-msl-explicit-cli-v1.27.2-apple-02/Chua",
+      "dependency": "/usr/lib/libSystem.B.dylib",
+      "resolved": "/usr/lib/libSystem.B.dylib"
+    }
+  ],
+  "problems": [
+    "Unresolved @rpath/libModelicaIO.dylib from /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib (context /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc)",
+    "Unresolved @rpath/libModelicaMatIO.dylib from /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib (context /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc)",
+    "Unresolved @rpath/libModelicaMatIO.dylib from /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib (context /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/bin/omc)"
+  ]
+}

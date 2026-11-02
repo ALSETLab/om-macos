@@ -1,0 +1,101 @@
+SMIB FMI 2 CS-ONLY ACCEPTANCE — 2026-11-01
+
+PASS: model-specific state-selection workaround
+  SMIB now runs as a genuine Co-Simulation-only FMU. Its XML has a
+  CoSimulation element and no ModelExchange element. Five FMPy runs and
+  five Modelica-FMI runs pass; each host produces identical CSVs across
+  its runs. The separate SMIB_FMI_CS_Only example also compiled, simulated
+  and visibly plotted voltage directly in OMEdit. Its CSV is byte-identical
+  to the five Modelica-FMI CLI results.
+
+  Saved user model:
+  /Users/USER/Developer/om-macos-build/user-models/SMIB_FMI_CS_Only.mo
+  Export source:
+  /Users/USER/Developer/om-macos-build/user-models/OpenIPSL_SMIB_CS_FMU.mo
+  Working root:
+  /Users/USER/Developer/om-macos-build/cs-only-repair-20261101-01
+  Accepted artifacts are under final/. See USAGE.txt and
+  plans/FMI-CS-ONLY-RECIPE.txt. The earlier dual-interface example remains.
+
+What changed and what the evidence establishes
+  The export wrapper applies StateSelect.always to G1.machine.delta,
+  G1.machine.e2d and G1.machine.e2q. Physical equations and parameter values
+  are inherited unchanged from OpenIPSL's SMIB_AVR_PSS example.
+
+  The original CS-only export has 12 states, with three entries belonging
+  to a dynamically selected state set. The new wrapper also has 12 states,
+  retaining rotor angle and the two subtransient voltages explicitly.
+  This avoids that dynamic state set and its failing nonlinear evaluation.
+  Merely setting the three outputs to StateSelect.never did not help:
+  that separate trial still exited -11. Retaining the physical states
+  passed with the same original model/class name before the final wrapper
+  was saved under its distinct name, isolating the state-selection change.
+
+  Local source inspection shows introduceOutputRealDerivatives is added
+  only for FMI2 CS-only export (SimCodeMain.mo:1434). OpenModelica issue
+  #9782 discusses output derivatives changing state selection. It is related
+  evidence, not a reproduction of this SMIB failure. Current master still
+  contains that pass. See research/FMI-CS-ONLY-UPSTREAM.json for the audit.
+  https://github.com/OpenModelica/OpenModelica/issues/9782
+
+  This is NOT a general compiler source fix. The unmodified SMIB wrapper's
+  CS-only export remains failing. The tested workaround is explicit in the
+  new model; no original library file, compiler or app was changed.
+
+Numerical checks
+  All simulations cover 0..10 s with 1 ms communication/output interval
+  and FMU CVODE tolerance 1e-8. Check complete finite output at 10001 regular
+  post-sample times; compare 9995 points excluding +/-1 ms around native
+  fault events near 0.5 and 0.57 s. The criteria and reference are unchanged:
+    max error <= 1e-6 + 1e-4 * peak absolute native value, per signal.
+
+                          FMPy             Modelica-FMI / OMEdit
+    voltage [pu]          1.71711644e-7     1.47016525e-7
+    rotorAngle [rad]      6.89917194e-7     5.11043904e-7
+    speed [pu]            1.06214482e-8     1.10777809e-8
+
+  Modelica-FMI CSVs contain pre/post sample-event rows; use the last value
+  at each regular time, including t=0. The initial zero/pre-update value
+  can produce a vertical segment at the start of the plot. This comparison
+  uses the same native compiler/model reference, not an independent power-
+  system solution.
+
+Output derivative check
+  The CS-only FMU advertises first output derivatives. A separate FMPy
+  process called fmi2GetRealOutputDerivatives for voltage, angle and speed
+  at t=0.1, 0.25, 0.75, 1, 2, 5 and 9 s. All are finite and agree with
+  central differences using h=1e-4 s, under the screening limit
+    abs error <= 1e-4 + 1e-3 * abs(central difference).
+  Largest observed difference is about 3.87e-7 for voltage derivative.
+  Rotor-angle derivatives also match 2*pi*fn*(speed-1), with maximum error
+  about 1.55e-12 (limit 1e-10). The check uses the exported machine frequency.
+  Discontinuities and input interpolation are outside this derivative check.
+
+  Initial harness run requested a non-exported w_b variable and raised a
+  Python KeyError after both sets of five simulations had passed. The
+  checker was corrected to use 2*pi*G1.machine.fn, confirmed against the
+  installed OpenIPSL baseMachine definition. Only the derivative check was
+  rerun; it passed. The original failed harness report/log is retained in
+  final/summary-initial-checker-error.json and the corresponding log.
+
+Reproduction and isolation
+  scripts/run-cs-only-acceptance.py exports from the saved source in a fresh
+  directory, checks CS-only XML/state structure, makes an ARM64 compatibility
+  copy, imports with the existing patched Modelica-FMI package, builds the
+  wrapper, runs five processes per host, and checks output derivatives.
+  Exact commands, hashes, trajectories and derivative values are in
+  results/FMI-CS-ONLY.json and the full working root.
+
+  Reused OpenModelica v1.27.2, the installed pinned MSL/OpenIPSL, FMPy0.3.32,
+  and the previously patched Modelica-FMI0.0.11 library. No dependencies
+  were installed/updated; no compiler/app rebuild was needed. The existing
+  ARM64 directory compatibility copy remains necessary for fmi-rs0.2.0.
+  Accepted compiler, OMEdit executable, Cocoa plugin and prior dual-interface
+  user model hashes are unchanged. No upstream issue or message was posted.
+
+Remaining scope
+  A universal repair for the original state-selection/output-derivative
+  behavior remains unresolved. FMI3, coupled FMUs, input interpolation and
+  other platforms are not accepted by this work. The next interoperability
+  phase should test two small coupled FMI2 CS units against an analytic and
+  monolithic reference before extending to larger coupled models or FMI3.

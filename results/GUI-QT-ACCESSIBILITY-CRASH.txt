@@ -1,0 +1,82 @@
+Analysis of sampling OMEdit (pid 88222) every 1 millisecond
+Process:         OMEdit [88222]
+Path:            /Users/USER/*/OMEdit.app/Contents/MacOS/OMEdit
+Load Address:    0x102c18000
+Identifier:      org.openmodelica.OMEdit
+Version:         1.27.2 (1.27.2)
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  launchd [1]
+Target Type:     live task (Roots Present)
+
+Date/Time:       2026-11-01 01:03:02.737 -0400
+Launch Time:     2026-11-01 00:59:27.916 -0400
+OS Version:      macOS 27.2 (26B123)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         860.5M
+Physical footprint (peak):  892.7M
+Idle exit:                  untracked
+----
+
+Call graph:
+    710 Thread_698525   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 710 start  (in dyld) + 6652  [0x191480d7c]
+    +   710 main  (in OMEdit) + 480  [0x102c25fbc]
+    +     710 QCoreApplication::exec()  (in QtCore) + 220  [0x1065ebb58]
+    +       710 QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>)  (in QtCore) + 484  [0x1065f2d40]
+    +         710 QCocoaEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>)  (in libqcocoa.dylib) + 2036  [0x10bc48cbc]
+    +           710 -[NSApplication run]  (in AppKit) + 396  [0x19b3b6920]
+    +             710 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 344  [0x19bb5a0e8]
+    +               710 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 832  [0x19bb5a5f8]
+    +                 710 _DPSNextEvent  (in AppKit) + 576  [0x19b3c359c]
+    +                   710 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 292  [0x19b7048c0]
+    +                     710 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x1a0059db8]
+    +                       710 ReceiveNextEventCommon  (in HIToolbox) + 492  [0x19fed396c]
+    +                         710 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19fed05e0]
+    +                           710 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 536  [0x1957f2c10]
+    +                             710 __CFRunLoopRun  (in CoreFoundation) + 2208  [0x19571871c]
+    +                               710 __CFRunLoopDoSource1  (in CoreFoundation) + 604  [0x195719e24]
+    +                                 710 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE1_PERFORM_FUNCTION__  (in CoreFoundation) + 60  [0x195719efc]
+    +                                   710 mshMIGPerform  (in HIServices) + 216  [0x1a36f0eec]
+    +                                     710 _XCopyHierarchy  (in HIServices) + 584  [0x1a3736a74]
+    +                                       710 _AXXMIGCopyHierarchy  (in HIServices) + 1588  [0x1a37145a4]
+    +                                         710 __AXCopyAttributeValueForHierarchy  (in HIServices) + 156  [0x1a3716440]
+    +                                           710 GetAttributeValueCount  (in AppKit) + 180  [0x19b71d8a0]
+    +                                             710 -[NSObject(NSAccessibilityInternal) _accessibilityArrayAttributeCount:clientError:]  (in AppKit) + 120  [0x19b719fb0]
+    +                                               710 -[NSObject(NSObjectAccessibilityAttributeAccessAdditions) accessibilityArrayAttributeCount:]  (in AppKit) + 76  [0x19b718ed0]
+    +                                                 710 _NSAccessibilityEntryPointValueForAttribute  (in AppKit) + 224  [0x19b60bff4]
+    +                                                   710 NSAccessibilityPerformEntryPointObject  (in AppKit) + 44  [0x19c686a6c]
+    +                                                     710 ___NSAccessibilityEntryPointValueForAttribute_block_invoke.772  (in AppKit) + 1520  [0x19c6886b0]
+    +                                                       710 -[NSAccessibilityAttributeAccessorInfo getAttributeValue:forObject:]  (in AppKit) + 60  [0x19b44197c]
+    +                                                         710 -[QMacAccessibilityElement accessibilitySelectedChildren]  (in libqcocoa.dylib) + 236  [0x10bcb033c]
+    +                                                           710 _sigtramp  (in libsystem_platform.dylib) + 56  [0x19651e144]
+    +                                                             710 signalHandler(int)  (in OMEdit) + 1564  [0x102c258f4]
+    +                                                               710 CrashReportDialog::CrashReportDialog(QString, bool)  (in OMEdit) + 364  [0x102f8b35c]
+    +                                                                 710 CrashReportDialog::createGDBBacktrace()  (in OMEdit) + 1464  [0x102f8c8e0]
+    +                                                                   710 QDialog::exec()  (in QtWidgets) + 428  [0x1060a4270]
+    +                                                                     710 QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>)  (in QtCore) + 484  [0x1065f2d40]
+    +                                                                       710 QCocoaEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>)  (in libqcocoa.dylib) + 1928  [0x10bc48c50]
+    +                                                                         710 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 344  [0x19bb5a0e8]
+    +                                                                           710 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 832  [0x19bb5a5f8]
+    +                                                                             710 _DPSNextEvent  (in AppKit) + 576  [0x19b3c359c]
+    +                                                                               710 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 292  [0x19b7048c0]
+    +                                                                                 710 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x1a0059db8]
+    +                                                                                   710 ReceiveNextEventCommon  (in HIToolbox) + 492  [0x19fed396c]
+    +                                                                                     710 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19fed05e0]
+    +                                                                                       710 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 536  [0x1957f2c10]
+    +                                                                                         710 __CFRunLoopRun  (in CoreFoundation) + 2208  [0x19571871c]
+    +                                                                                           710 __CFRunLoopDoSource1  (in CoreFoundation) + 604  [0x195719e24]
+    +                                                                                             710 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE1_PERFORM_FUNCTION__  (in CoreFoundation) + 60  [0x195719efc]
+    +                                                                                               710 mshMIGPerform  (in HIServices) + 216  [0x1a36f0eec]
+    +                                                                                                 710 _XCopyMultipleAttributeValues  (in HIServices) + 444  [0x1a373669c]
+    +                                                                                                   710 _AXXMIGCopyMultipleAttributeValues  (in HIServices) + 428  [0x1a3711c84]
+    +                                                                                                     710 CopyMultipleAttributeValues  (in AppKit) + 880  [0x19b71e434]
+    +                                                                                                       710 CopyAppKitUIElementAttributeValueNoCatch  (in AppKit) + 92  [0x19b71f960]
+    +                                                                                                         710 -[NSObject(NSAccessibilityInternal) _accessibilityValueForAttribute:clientError:]  (in AppKit) + 272  [0x19b719b30]
+    +                                                                                                           710 _NSAccessibilityEntryPointValueForAttribute  (in AppKit) + 224  [0x19b60bff4]
+    +                                                                                                             710 NSAccessibilityPerformEntryPointObject  (in AppKit) + 44  [0x19c686a6c]
+    +                                                                                                               710 ___NSAccessibilityEntryPointValueForAttribute_block_invoke.772  (in AppKit) + 1520  [0x19c6886b0]
+    +                                                                                                                 710 -[NSAccessibilityAttributeAccessorInfo getAttributeValue:forObject:]  (in AppKit) + 60  [0x19b44197c]
+    +                                                                                                                   710 -[QMacAccessibilityElement accessibilitySelectedChildren]  (in libqcocoa.dylib) + 184  [0x10bcb0308]

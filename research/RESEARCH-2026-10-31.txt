@@ -1,0 +1,36 @@
+OPENMODELICA ON macOS APPLE SILICON
+Decision brief • researched 2026-10-31 • research/setup only
+
+RECOMMENDATION
+A controlled native-build trial on the Mac mini is justified once authorized. Native omc and OMEdit are demonstrably possible on Apple Silicon. M2 macOS success remains unverified in the sources inspected; expect the macOS/SDK/dependency combination to matter more than M1 versus M2. Begin with a small compiler-only profile, then add the GUI. This is a feasibility finding, not a tested installation recipe.
+
+WHAT THE EVIDENCE ESTABLISHES
+• Upstream discussion #9129 records native M1 builds and OMEdit opening in 2022; it also records simulation crashes. ARM64 support itself was already present. This establishes feasibility, not present-day reliability. [S01]
+• The official download page still says regular Mac binary releases stopped after 1.16, but explicitly supports building from source on M1 and x86 starting with 1.20.0-dev. Docker and a self-created Linux VM are fallback routes. [S02]
+• maxschatz/openmodelica-build reports an end-to-end v1.27.0 build on M4 Pro, macOS 26.6, Apple Clang 21, Qt 6.11.1, GCC 16.1 and CMake 4.4.1, verified 2026-07-31. It reports simulation plus OMEdit and its Documentation panel rendering. Other configurations are explicitly untested. [S03]
+• yannrichet/openmodelica-macos-arm64 reports a July 2026 arm64 compiler build on macOS 15.7.4. It is a Debug build without OMEdit or bundled Modelica Standard Library, with several optional features disabled. Upstream issue #16131 links it. [S04, S05]
+• The explicit M2 example found, issue #11849, uses Asahi Linux on an M2 MacBook Air. It reports successful models in OMEdit after an Ipopt/quadmath workaround; it does not establish macOS compatibility. No clear M2-native-macOS end-to-end report was found in the inspected material. [S06]
+
+VERSION CHOICE MATTERS
+Latest stable at retrieval: v1.27.2, released 2026-10-30. Its resolved commit is 4f2b2b1d9475214ff7fdcf234133226e426c3fb9. [S07]
+The stable CMake source defaults to Qt 6 and still requires OpenSceneGraph for OMEdit. Its README retains older Qt5/WebKit and Homebrew-no-GUI guidance, so the prose is not fully aligned with the source. [S08–S10]
+Inspected master, commit 0188e137fe27e280df963e7d8dbd9bd67279aed2, uses Qt Quick3D instead of OpenSceneGraph. Its macOS instructions describe Rust 1.85+ for the result-file library; missing Cargo disables that facility and Arrow results. These are development-branch requirements, not blanket requirements for 1.27.2. [S11, S12]
+Recommendation: assess v1.27.2 first as a pinned stable baseline. Keep the community-tested 1.27.0 recipe as a comparison. Consider pinned master if stable GUI problems require the newer rendering implementation. None has been tested on the user's Mac.
+
+DEPENDENCIES AND CONSTRAINTS
+Use a native arm64 terminal and one coherent dependency installation: Homebrew normally /opt/homebrew; MacPorts normally /opt/local. Avoid Intel/Rosetta libraries or conda/toolchain paths leaking into discovery. Specify clang and clang++ explicitly; inspect the selected SDK. Xcode Command Line Tools are needed again when omc compiles generated simulation code. [S08, S11, S18]
+Core prerequisites include CMake, build tools, Java for parser generation, and ccache (or explicitly disable its use). Stable OMEdit requires Qt6 Widgets/WebEngineWidgets/Core5Compat/Svg and OpenSceneGraph; additional Qt components are resolved by its CMake files. Boost matters for the optional C++ runtime. [S08–S10, S19]
+For the first trial, disable Fortran, MOO, optimization, ColPack and the C++ runtime. This retains a basic C simulation route while deferring optional-feature validation. Current flags are ENABLE_OPTIMIZATION and ENABLE_MOO; the old ENABLE_IPOPT flag alone is not an adequate current recipe. [S19]
+Fortran is not categorically impossible on Apple Silicon: the community recipe reports it working. Upstream remains conservative, while the current optional Mac CI stage specifies GCC/G++/gfortran and disables ColPack. Treat this as build configuration evidence, not proof of a passing M2 CI run. [S03, S13]
+Upstream's current MacPorts Qt6 recipe calls for macOS 14+ for WebEngine. Current Homebrew documentation lists macOS 15+ for its supported installation. Determine the Mac mini's OS before choosing packages. [S11, S18]
+
+OMEDIT: YES, WITH SEPARATE ACCEPTANCE TESTS
+A native GUI is feasible; the old claim that Homebrew cannot build OMEdit is overbroad for Qt6. However, successful linking or opening a window does not prove documentation rendering, simulation, plotting or 3D animation. Stable OpenSceneGraph and development Quick3D builds need different checks. [S03, S10, S12]
+Issue #15156 documents blank animation and library/context conflicts. It closed in October after the Quick3D change, with a user confirming a rebuild worked. Do not assume that fix is backported into stable: inspected 1.27.2 still uses OSG. [S10, S14]
+
+WHAT TO EXPECT NEXT
+Check the Mac's chip, OS, RAM, free disk, SDK and existing package manager first. Budget at least 25–30 GB free as a planning allowance, not a measured requirement. The community author's estimate is ~15 GB and 40–90 minutes on their setup; M2 time and memory demands are unknown. Start with modest parallelism and measure. [S03]
+Known trouble includes mixed architectures/libiconv, missing headers/OpenMP, Boost discovery, older OMSimulator zlib, ColPack/C++17 and GUI rendering. The companion KNOWN-FAILURES.txt records issue status and the community-script audit.
+Acceptance must include native executable architecture, a numerical smoke simulation, a pinned MSL example, and GUI editing/documentation/plotting/animation if required. FMI export and optimization require their own tests.
+No Mac access, package installation, source checkout or build occurred in this phase. Source URLs and commit details are in SOURCES.json.
+

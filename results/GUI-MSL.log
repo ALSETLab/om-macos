@@ -1,0 +1,29 @@
+true
+true
+true
+true
+true
+true
+"4.0.0"
+"/Users/USER/Developer/om-macos-build/MSL-4.0.0/Modelica/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-build/MSL-4.0.0/ModelicaServices/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-build/MSL-4.0.0/Complex.mo"
+"Warning: This version of ModelicaServices does not appear to be patched for use with OpenModelica, consider using a version distributed by OpenModelica instead to avoid compatibility issues.
+"
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-build/test-msl-gui-v1.27.2-apple-04/Chua_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 100.0, numberOfIntervals = 1000, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'Chua', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.004499094,
+    timeBackend = 0.022558528,
+    timeSimCode = 0.0066922660000000005,
+    timeTemplates = 0.003696027,
+    timeCompile = 0.30756215600000003,
+    timeSimulation = 0.25713088500000003,
+    timeTotal = 0.6023234150000001
+end SimulationResult;
+""

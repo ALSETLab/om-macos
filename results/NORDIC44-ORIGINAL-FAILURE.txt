@@ -1,0 +1,35 @@
+Captured 2026-11-01. Original GUI runtime output, head and tail.
+Source: /private/tmp/REDACTED
+SHA256: e2072eb7a98dc46d20bb413cb689d5c4dd94401d9880b57585dcba6a4053ce1c
+
+<p>/private/tmp/REDACTED -port=53463 -logFormat=xmltcp -startTime=0 -stopTime=10 -stepSize=0.02 -tolerance=1e-06 -s=dassl -outputFormat=mat -variableFilter=.* -r=/private/tmp/REDACTED -w -lv=LOG_STDOUT,LOG_ASSERT,LOG_STATS -inputPath=/private/tmp/REDACTED -outputPath=/private/tmp/REDACTED</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 0 (8781), because density of 0.01 remains under threshold of 0.10.</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 1 (20993), because density of 0.01 remains under threshold of 0.10.</p>
+LOG_STDOUT		| info	 | <p>The maximum density for using sparse solvers can be specified using the runtime flag '&lt;-nlssMaxDensity=value&gt;'.</p>
+LOG_STDOUT		| warning	 | <p>Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_6000_6001.t.im</p>
+LOG_DIVISION		| warning	 | <p>division leads to inf or nan at time 0, (a=43.9815) / (b=0), where divisor b is: trafo_6000_6001.t.im</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_6700_6701.t.im</p>
+LOG_DIVISION		| warning	 | <p>division leads to inf or nan at time 0, (a=2.0125e-15) / (b=0), where divisor b is: trafo_6700_6701.t.im</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_5601_6001.t.re * trafo_5601_6001.Ym.im - trafo_5601_6001.Ym.re * trafo_5601_6001.t.im</p>
+LOG_DIVISION		| warning	 | <p>division leads to inf or nan at time 0, (a=-43.9815) / (b=0), where divisor b is: trafo_5601_6001.t.re * trafo_5601_6001.Ym.im - trafo_5601_6001.Ym.re * trafo_5601_6001.t.im</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_3249_3701.t.im * trafo_3249_3701.Ym.re - trafo_3249_3701.Ym.im * trafo_3249_3701.t.re</p>
+LOG_DIVISION		| warning	 | <p>division leads to inf or nan at time 0, (a=-2.54077) / (b=0), where divisor b is: trafo_3249_3701.t.im * trafo_3249_3701.Ym.re - trafo_3249_3701.Ym.im * trafo_3249_3701.t.re</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_3244_3245.t.im * trafo_3244_3245.Ym.re - trafo_3244_3245.Ym.im * trafo_3244_3245.t.re</p>
+LOG_DIVISION		| warning	 | <p>division leads to inf or nan at time 0, (a=0.136021) / (b=0), where divisor b is: trafo_3244_3245.t.im * trafo_3244_3245.Ym.re - trafo_3244_3245.Ym.im * trafo_3244_3245.t.re</p>
+LOG_DIVISION		| warning	 | <p>solver will try to handle division by zero at time 0: trafo_6000_6001.t.im</p>
+
+... middle omitted ...
+
+|		| |	 | | <p>[708] Real line_5603_5610.vr.re(start=0.832723, nominal=1)</p>
+|		| |	 | | <p>[709] Real line_5603_5610.ir.im(start=-0.126851, nominal=1)</p>
+|		| |	 | | <p>[710] Real line_5603_5610.vr.im(start=0.417343, nominal=1)</p>
+|		| |	 | | <p>[711] Real line_5600_5620.ir.re(start=-0.701333, nominal=1)</p>
+|		| |	 | | <p>[712] Real line_5600_5620.ir.im(start=-0.247084, nominal=1)</p>
+|		| |	 | | <p>[713] Real line_5600_5620.vr.im(start=0.547743, nominal=1)</p>
+|		| |	 | | <p>[714] Real line_5600_5620.vr.re(start=0.846476, nominal=1)</p>
+|		| |	 | | <p>[715] Real line_5102_5103.vr.re(start=0, nominal=1)</p>
+LOG_ASSERT		| debug	 | <p>Solving non-linear system 20993 failed at time=0. For more information please use -lv LOG_NLS.</p>
+LOG_ASSERT		| error	 | <p>Failed to solve the initialization problem with global homotopy with equidistant step size.</p>
+LOG_ASSERT		| debug	 | <p>Unable to solve initialization problem.</p>
+LOG_ASSERT		| info	 | <p>simulation terminated by an assertion at initialization</p>

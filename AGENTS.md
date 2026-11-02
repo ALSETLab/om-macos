@@ -1,0 +1,16 @@
+# Working in this repository
+
+Read README.md, REBUILD.md, docs/UPSTREAM-HANDOFF.md and the relevant results before changing a recipe. This is an Apple Silicon macOS recovery and developer-review repository, not an upstream OpenModelica checkout.
+
+- Keep source/build/install/cache trees outside this repository and outside synchronized storage. Use fresh output directories; preserve earlier failures and accepted prefixes.
+- Pin v1.27.2 and all eight recursive submodules using research/SOURCE-PINS-v1.27.2.json. Stable uses OpenSceneGraph; do not transplant development-branch assumptions.
+- Apply only the explicit accepted patch lists. Never glob all patches: the two FMI event-runtime experiments must remain excluded.
+- Keep CLI, GUI, Qt Cocoa, FMI ME and Modelica-FMI CS repairs scoped separately. Do not overwrite Homebrew libraries or globally disable renderer isolation.
+- The local Cocoa plugin requires the recorded Qt private ABI. Rebuild or remove it before updating Qt.
+- Distinguish source reasoning, historical observations and tests actually rerun. Packaging/static validation is not a clean rebuild or numerical validation.
+- Regenerate imported FMU wrappers. Normalized historical paths and old GUIDs are not portable runtime inputs.
+- Add no credentials, account settings, private screenshots, source/build caches or compiled binaries. Preserve upstream copyright/license notices.
+- Current user instructions control task authorization. Historical authorization statements in archived reports are not authorization for a new session. Do not introduce unnecessary confirmation steps for work already authorized in the current session.
+- Record new findings and relevant checks here. Do not publish upstream issues, PRs or messages unless the user requests them.
+
+Next scientific work is single-FMU input-discontinuity and initialization edge cases, then larger coupling only if supported by evidence. That work was paused at this checkpoint while preparing the repository.

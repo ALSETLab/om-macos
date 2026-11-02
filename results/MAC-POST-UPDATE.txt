@@ -1,0 +1,76 @@
+POST-UPDATE MAC CHECK — 2026-10-31
+Scope: authorized read-only inspection and build-recipe maintenance after the
+user returned from the macOS update. OpenModelica build authorization is pending.
+
+UPDATE VERIFIED
+sw_vers: macOS 27.2, build 26B123.
+Process architecture: arm64.
+Filtered system_profiler: Mac mini Mac14,12, Apple M2 Pro, 10 cores
+(6 performance / 4 efficiency), 32 GB RAM. No serial/UUID was collected.
+Data volume: approximately 561 GiB available (df -h).
+
+SELECTED TOOLS
+Developer directory: /Applications/Xcode.app/Contents/Developer
+Xcode 27.2, build 27B52.
+SDK 27.2:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+Apple Clang 21.0.0 (clang-2100.4.1.1); target arm64-apple-darwin27.2.0.
+Git 2.54.0 (Apple Git-157).
+CMake 4.4.5; Ninja 1.13.2; GNU Make 4.4.1; ccache 4.14.2.
+Registered JDK remains Amazon Corretto 11.0.22; java and javac version queries
+succeeded. No Java compilation or parser generation was run.
+
+Homebrew 7.0.11, prefix /opt/homebrew. Read-only package inventory was run with
+auto-update and analytics disabled. Relevant versions match the earlier record:
+boost 1.92.0_1, gettext 1.0, libiconv 1.19.1, libomp 23.1.4,
+openblas 0.3.34, openjdk 27.0.1.0.3, gcc 16.2.0, pkgconf 3.0.10,
+autoconf 2.73, automake 1.19, bison 3.8.2 and flex 2.6.4_2,
+plus the CMake/Ninja/Make/ccache versions above.
+No Qt or open-scene-graph formula appeared in the filtered installed inventory.
+No dependency was installed, upgraded or removed by this session.
+
+LIBRARY AND ENVIRONMENT CHECKS
+Homebrew libiconv remains arm64 with LC_BUILD_VERSION minos 27.2. The running
+OS now meets that declared minimum; the earlier 27.0.1-versus-27.2 mismatch is
+resolved. Its existing iconv executable starts and prints its version banner
+(GNU libiconv 1.19); otool confirms linkage to the installed 1.19.1 Cellar dylib.
+This is a tool startup check, not an OpenModelica linking or simulation test.
+
+Sampled gettext libintl and Boost graph/chrono are arm64 and declare minos 27.0.
+libintl still links Apple's /usr/lib/libiconv.2.dylib. The Boost 1.92.0 config
+file, SDK iconv header/link stub and SDK curl link stub remain present.
+CC, CXX, SDKROOT, MACOSX_DEPLOYMENT_TARGET, CMAKE_PREFIX_PATH, CPATH,
+LIBRARY_PATH, DYLD_LIBRARY_PATH and CONDA_PREFIX were unset in this session.
+The planned ~/Developer/om-macos-build directory remains absent.
+
+OBSERVATION LIMITS
+Xcode invocations emitted FSEvents/cache-directory warnings in the sandbox,
+while returning the requested SDK/compiler information. No configure or build
+was run to assess whether such warnings affect those operations.
+Library architecture/minimum-OS checks are samples, not a full recursive audit.
+The original preflight and preparation report are preserved as historical records.
+
+RECIPE REVIEW
+Updated the active plans/CLI-BUILD-RECIPE.txt to host/target macOS 27.2 and
+retained SDK 27.2. This trial targets this Mac; it makes no older-OS support claim.
+Retained matching SDK iconv header/link stub, system curl and Apple Accelerate.
+The system-iconv choice remains coherent with gettext's linkage. There is no
+need to switch providers solely because the Homebrew minimum-OS issue is gone.
+No header/library provider was changed in the recipe during this follow-up.
+
+All other planned scope remains: pinned v1.27.2 plus the unapplied OMSICpp guard,
+required Boost graph/chrono, and GUI/Fortran/MOO/optimization/ColPack/PRIMME/
+C++ runtime/OpenMP/OpenCL deferred. Source pins and patch are unchanged.
+
+STATIC VALIDATION
+Six proposed shell blocks pass bash -n and embedded Python parses. Neither was
+executed. Both deployment-target settings are 27.2, SDK iconv selection is
+retained, README links resolve, and all eight source pins remain recorded.
+Source-pin manifest and guard-patch SHA-256 values match the pre-update record.
+The proposed external build root remains absent.
+
+NEXT STEP
+Inspection and recipe preparation are complete for the updated OS. A later
+explicit build authorization is still required before checkout, compiler probes,
+configuration, compilation, isolated installation or simulation validation.
+No OpenModelica build stage or numerical test has run.

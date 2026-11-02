@@ -1,0 +1,106 @@
+FMI 2 CO-SIMULATION REPAIR — 2026-11-01
+
+Later same-day checkpoint: a separate state-constrained SMIB wrapper now
+passes CS-only export. See results/FMI-CS-ONLY.txt and
+plans/FMI-CS-ONLY-RECIPE.txt. The dual-interface artifacts and recipe below
+remain valid; the unmodified original wrapper still fails CS-only export.
+
+PASS within the tested native Mac scope
+  Modelica-FMI now runs the analytic decay example and OpenIPSL SMIB.
+  Five separate runs of each model exit successfully with identical CSVs
+  within each case. The saved SMIB_FMI_CS model compiled and simulated
+  directly in OMEdit; its voltage curve was visibly plotted. The actual
+  GUI CSV is byte-identical to the five CLI SMIB results.
+
+  Working root:
+  /Users/USER/Developer/om-macos-build/cs-repair-20261101-01
+  Patched library: install-modelica-fmi/FMI/package.mo under that root.
+  Saved model: ~/Developer/om-macos-build/user-models/SMIB_FMI_CS.mo
+  Finder shortcut: ~/Applications/OpenModelica Mac/FMI Library
+  See USAGE.txt and plans/FMI-CS-REPAIR-RECIPE.txt.
+
+Three distinct issues
+  1. FMU platform directory: OpenModelica exports this ARM64 FMI2 binary
+     under binaries/darwin64. fmi-rs 0.2.0 selects aarch64-darwin on this
+     host. A copied FMU now contains the same binary in both directories.
+     Merely adding that directory made the release library's decay and
+     dual-interface SMIB simulations work. The input FMU is preserved.
+     This does not add x86_64 support; both copies are ARM64.
+
+  2. Modelica-FMI lifetime error: FMU_Load reconstructed an Arc from the
+     external object's raw pointer without retaining the external owner's
+     reference. On the missing-binary path, the last Arc was dropped and
+     the object freed before error retrieval. This hid the load diagnostic
+     and led to subsequent setup/parameter calls accessing freed storage.
+     The local patch retains an additional reference during Load. Free
+     takes the FMU out of the instance before releasing it, breaking the
+     FMU/logger ownership cycle while keeping the logger alive during
+     termination/free callbacks. Three Rust tests pass, covering unloaded
+     destruction, readable failed-load/setup errors, and 25 cycles of
+     failure, recovery, initialization, stepping and complete owner release.
+     Patch: patches/modelica-fmi-0.0.11-owner-lifetime.patch
+
+  3. SMIB CS-only export: fresh single-export and paired-export processes
+     still produce failing CS-only FMUs in FMPy (exit -11). The prior
+     minimalTearing trial reported an initialization error instead.
+     A dummyDerivatives trial failed translation (no FMU was produced);
+     its later FileNotFoundError was not a simulation result.
+     Exporting fmuType="me_cs" works through BOTH interfaces. Accepted
+     runs explicitly use CoSimulation in FMPy and Modelica-FMI's CS block.
+     Source inspection finds introduceOutputRealDerivatives added only
+     for the CS-only path at SimCodeMain.mo:1434. Generated state/init
+     equations also differ. This narrows the investigation; it does not
+     establish a complete compiler fix. Use the tested dual export.
+
+Numerical evidence
+  Step/output interval 0.001 s; internal FMU CVODE tolerance 1e-8.
+  Decay, 0..1 s: 1001 post-sample values; max error against exp(-t)
+    1.9577377718960065e-8 (limit 1e-6).
+  SMIB, 0..10 s: 10001 regular post-sample values. Compare 9995 points,
+  excluding +/-1 ms around native fault events near 0.5 and 0.57 s.
+  Modelica-FMI CLI and GUI maximum differences from native reference:
+    voltage     9.091120911630668e-8 pu
+    rotorAngle  2.8914555905146244e-7 rad
+    speed       6.039358013687490e-9 pu
+  Criterion per signal: max error <= 1e-6 + 1e-4 * peak absolute reference.
+  FMPy CS maximum voltage difference: 1.475004975937111e-7 pu.
+  FMPy ME maximum voltage difference: 2.3122885894899525e-7 pu.
+  Both pass all three signal checks. No interpolation across faults.
+
+  Modelica-FMI uses discrete sample events. Raw output includes zero values
+  before its t=0 initialization update and pre/post pairs at later samples.
+  The checker retains the final event iteration at each regular time.
+  The raw plot can therefore show a vertical line at t=0. The fault-event
+  exclusions come from the native reference, not every sample event.
+  The wrapper has no continuous states: its outer solver label does not
+  describe the FMU's internal CVODE integration. Runtime step-count stats
+  are not used as numerical evidence.
+
+Source, packages and isolation
+  Modelica-FMI v0.0.11 tag commit:
+    b6965107aabe4e9218c2c9bb661478e151746296
+  Annotated tag object: 93b7d329b6e6853460fe05a572620d7aed6f97ba
+  Rust 1.99.1 (58cf8f9c3 2026-10-13), minimal profile, installed under
+  the working root with dedicated CARGO_HOME/RUSTUP_HOME; no shell startup
+  changes. Cargo --locked, four jobs, deployment target macOS 27.2.
+  Cargo.lock SHA256:
+    328aa5be2cf78d8e685c5051ca53188a1802b813bb959caee77fb573ba9ff292
+  fmi-rs stays at 0.2.0. Registry dependencies and toolchain stay isolated.
+  No Homebrew formula was installed or updated in this follow-up.
+  New dylib is ARM64, minOS/SDK 27.2, links system iconv/libSystem only;
+  absolute local install ID and ad-hoc signature verified. It is not a
+  portable redistributable package. The importer remains the release CLI.
+  Source/archive/toolchain/binary hashes and results: FMI-CS-REPAIR.json.
+
+  Accepted OpenModelica compiler/app and the earlier ME repair are retained.
+  No global Modelica library installation or upstream post was made.
+  LLDB launch timed out without a useful trace; its confirmed orphan
+  debugserver was stopped. Diagnosis came from source, controlled owned-
+  allocation probes, directory isolation and regression tests.
+
+Limits and next scope
+  This accepts the stated FMI2 CS models on this Mac, not general FMI
+  conformance, all OpenIPSL models, FMI3, coupled FMUs or other platforms.
+  CS-only compiler failure remains open; the dual-interface workaround is
+  saved and tested. FMI3 common-code ownership paths were not exercised.
+  Historical failed-baseline scripts and reports remain unchanged.

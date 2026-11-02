@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "date": "2026-11-01",
+  "scope": "Repository preparation only; no compiler, simulation, dependency install or stress-test run",
+  "patch_applicability": [
+    {
+      "patch": "v1.27.2-guard-omsicpp.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "v1.27.2-arm64-target-detection.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "v1.27.2-macos-ffi-rpath.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "v1.27.2-omedit-cmake-bundle.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "v1.27.2-omedit-macos-rhi.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "v1.27.2-fmi2-boolean-abi.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "oms-fmi4c-apple-arm64.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "oms-python-gettime-signature.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "modelica-fmi-0.0.11-owner-lifetime.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    },
+    {
+      "patch": "qt-6.12.0-accessibility-lifetime.patch",
+      "status": "PASS",
+      "check": "applies to pinned pristine files in temporary tree"
+    }
+  ],
+  "modelica_fmi_cargo_lock_matches_pinned_archive": true,
+  "original_coupled_gui_cli_csv_identical": true,
+  "full_clean_rebuild": "NOT_RUN",
+  "excluded_event_patches_applied": false,
+  "static_checks": {
+    "status": "PASS",
+    "scope": "Static repository checks only; no build or numerical rerun",
+    "counts": {
+      "python": 21,
+      "shell": 3,
+      "json": 39,
+      "markdown_links": 78,
+      "files": 209
+    },
+    "errors": []
+  },
+  "privacy_review": {
+    "local_home_paths": "normalized",
+    "credentials_pattern_scan": "PASS",
+    "URL_embedded_credentials": "none detected",
+    "machine_serial_uuid_labels": "none detected",
+    "email_addresses": "only upstream Qt patch attribution",
+    "screenshots": "excluded"
+  }
+}

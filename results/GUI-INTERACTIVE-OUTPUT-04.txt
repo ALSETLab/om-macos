@@ -1,0 +1,33 @@
+[QtWarning] Populating font family aliases took 135 ms. Replace uses of missing font family "Sans-serif" with one that exists to avoid this cost. 
+[QtWarning] Cell requested for row 0 is out of bounds for table with 0 rows! Resizing table model.
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found
+sh: addr2line: command not found

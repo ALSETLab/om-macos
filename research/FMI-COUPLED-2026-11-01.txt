@@ -1,0 +1,52 @@
+COUPLED FMI2 SOURCE/PROTOCOL AUDIT — 2026-11-01
+
+Read pinned local sources and refreshed upstream primary references before
+the new experiment. These observations are distinct from the local numerical
+evidence in results/FMI-COUPLED.txt/.json.
+
+Modelica-FMI
+  Reviewed the v0.0.11 template and current main through the connected GitHub
+  read API. Both show input setters before the conditional doStep branch.
+  At the t=0 sample, doStep is skipped and output getters follow setters.
+  The template also exits Initialization Mode without setting input values.
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/modelica-fmi/templates/FMI2CS.mo.askama
+  https://github.com/modelica/Modelica-FMI/blob/main/modelica-fmi/templates/FMI2CS.mo.askama
+  The existing patched shared library is reused; the importer is unchanged.
+  Correct only the new generated wrappers. Explicit u_start values are
+  sufficient for this known linear initial condition, not a generic coupled
+  initialization solver. No upstream issue was posted.
+
+FMI2 call order
+  Read the official FMI2 specification, Section4.2.3, printed page104.
+  In Step Mode, setting inputs and then querying outputs requires doStep
+  between those operations. Initialization Mode permits the dependency
+  calculations needed to establish initial values. The new generated
+  wrappers and FMPy master use the appropriate ordering.
+  https://fmi-standard.org/assets/releases/FMI_for_ModelExchange_and_CoSimulation_v2.0.pdf
+  FMI3 documentation appeared in search results but was not used as the
+  governing specification for this FMI2 test.
+
+OpenModelica and solver history
+  Local pinned v1.27.2 fmu2_model_interface.c initializes its solver during
+  instantiate. SetupExperiment stores tolerance in the instance; the CVODE
+  initial setup uses simulationInfo tolerance from the exported model.
+  fmi2SetReal updates values and invalidates cached equations but does not
+  request a CVODE restart after changed inputs. cvode_solver_fmi_step only
+  reinitializes for didEventStep or its first integration call. The new
+  FMUs mark changed real inputs in CS Step Mode using that existing path.
+  https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/OMCompiler/SimulationRuntime/fmi/export/openmodelica/fmu2_model_interface.c
+  https://github.com/OpenModelica/OpenModelica/blob/v1.27.2/OMCompiler/SimulationRuntime/c/simulation/solver/cvode_solver.c
+
+  SUNDIALS documents restarting integration at right-hand-side discontinuities
+  with CVodeReInit, which rebuilds solution history. This supports the local
+  repair's mechanism; the numerical tests, rather than documentation alone,
+  establish its behavior for these two exported models.
+  https://sundials.readthedocs.io/en/v7.2.0/cvode/Usage/
+  https://computing.llnl.gov/projects/sundials/usage-notes
+
+Scope remains narrow
+  The runtime patch only has acceptance for changed real inputs under a
+  zero-order hold in these two linear CS-only FMUs. Other variable types,
+  input derivatives/interpolation, nonlinear events and general initialization
+  need separate evidence. Keep the original compiler, app and earlier working
+  examples unchanged while investigating those cases.

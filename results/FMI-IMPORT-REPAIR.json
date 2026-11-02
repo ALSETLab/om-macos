@@ -1,0 +1,1419 @@
+{
+  "date": "2026-11-01",
+  "status": "PASS_SCOPED_ME_REPAIRS; CO_SIMULATION_NOT_ACCEPTED",
+  "host": {
+    "architecture": "arm64",
+    "os": "macOS 27.2",
+    "sdk": "27.2"
+  },
+  "root": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01",
+  "source_pins": {
+    "OpenModelica": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "OMSimulator": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+    "OMSimulator_3rdParty": "d688271c317d4093620076e9d5a1a4030d036446"
+  },
+  "accepted_patches": {
+    "oms-fmi4c-apple-arm64.patch": "226005a7cb3e4db69ebb353cad89931948c73137127c95a6f9fa602bea17c0fc",
+    "oms-python-gettime-signature.patch": "2b4491d501c8d328d3dbbea6dc16fd6381b28496506348831b4977bf2f4d04dd",
+    "v1.27.2-fmi2-boolean-abi.patch": "21786f78be00b378e4eb4a1cf94dc19c3f3a268a53f7685b03f960820bb228bc"
+  },
+  "zlib_repair": "Merge original libfmilib.a and profile04 OMCompiler/3rdParty/zlib/libzlib.a using Apple libtool -static; isolated prefix only",
+  "event_runtime_modified": false,
+  "event_iteration_limit_override": false,
+  "extra_lz_flag": false,
+  "artifacts": {
+    "install-test/lib/omc/libOMSimulator.dylib": "1e3b33135ee234b7d707be6c4356a3b22eb7f5732831f5526dbe6ac300cff700",
+    "install-test/lib/omc/OMSimulator/capi.py": "922d6c82043bce39ff1bc550b5e7a78fb0be6c971aa8285925e663e914526058",
+    "install-test/lib/omc/libOpenModelicaFMIRuntimeC.a": "5eccd99e90344bb8d6b7b45fe229d1aae8416e667e3a46976d6e12b07d4975c6",
+    "install-test/lib/omc/libfmilib.a": "f97b44e2916086609d67e028bf5ebcd6d88cec8bc1aadfb6c3a6aee41822635a",
+    "cs-export/DecayCS.fmu": "26efb9382b7578d9a7093a59df7c097e954e39c924081e9c5abfa669a4b5d63c",
+    "cs-export/SMIB_CS.fmu": "e8a56f1d75217c86e7b41c25f073df32ec4a65d0b8cfb1532209c1065394238f",
+    "Modelica-FMI-v0.0.11.zip": "1fbdcf38908245addb8ed5ea34c86c5baa084af19004e6be1d779f3669775476",
+    "Modelica-FMI-v0.0.10.zip": "049df9de5c2d161c60048636ee93d6d8406e8a9a15402f8ead75c0c8869e805c"
+  },
+  "binary_audit": {
+    "install-test/lib/omc/libOMSimulator.dylib": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test/lib/omc/libOMSimulator.dylib: Mach-O 64-bit dynamically linked shared library arm64\n",
+      "dependencies": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test/lib/omc/libOMSimulator.dylib:\n\t@rpath/libOMSimulator.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n\t/usr/lib/libcurl.4.dylib (compatibility version 7.0.0, current version 9.0.0)\n\t/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1226.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2200.32.0)\n\t/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5027.1.8)\n",
+      "build_version": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test/lib/omc/libOMSimulator.dylib:\nLoad command 10\n      cmd LC_BUILD_VERSION\n  cmdsize 32\n platform MACOS\n    minos 27.2\n      sdk 27.2\n   ntools 1\n     tool LD\n  version 27106.1\n"
+    },
+    "modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib: Mach-O 64-bit dynamically linked shared library arm64\n",
+      "dependencies": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib:\n\t/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1345.120.2)\n",
+      "build_version": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib:\nLoad command 9\n      cmd LC_BUILD_VERSION\n  cmdsize 32\n platform MACOS\n    minos 11.0\n      sdk 14.5\n   ntools 1\n     tool LD\n  version 1053.12\n"
+    }
+  },
+  "commands": {
+    "oms_configure": {
+      "command": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/source-oms",
+        "-B",
+        "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/build-oms",
+        "-G",
+        "Ninja",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2",
+        "-DCMAKE_INSTALL_PREFIX=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-oms",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DOM_OMS_ENABLE_TESTSUITE=OFF",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER_LAUNCHER=",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER="
+      ],
+      "exit_code": 0,
+      "seconds": 16.976563958
+    },
+    "oms_build": {
+      "command": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/build-oms",
+        "--target",
+        "OMSimulatorLib",
+        "-j4"
+      ],
+      "exit_code": 0,
+      "seconds": 20.110556083000002
+    },
+    "boolean_compile": {
+      "command": [
+        "/usr/bin/clang",
+        "-I/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include",
+        "-O3",
+        "-arch",
+        "arm64",
+        "-isysroot",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-mmacosx-version-min=27.2",
+        "-fPIC",
+        "-Werror=implicit-function-declaration",
+        "-Werror=incompatible-pointer-types",
+        "-Werror=vla",
+        "-Wpedantic",
+        "-pedantic-errors",
+        "-Werror=c++20-extensions",
+        "-Werror=c23-extensions",
+        "-Werror=c++23-extensions",
+        "-c",
+        "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/source-fmi-runtime/FMI2Common.c",
+        "-o",
+        "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/FMI2Common.c.o"
+      ],
+      "includes_experimental_event_patch": false
+    },
+    "me_runs": [
+      {
+        "name": "build",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test/bin/omc",
+          "import.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 1.377
+      },
+      {
+        "name": "run0",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result0.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 1.065
+      },
+      {
+        "name": "run1",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result1.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.71
+      },
+      {
+        "name": "run2",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result2.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.659
+      },
+      {
+        "name": "run3",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result3.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.665
+      },
+      {
+        "name": "run4",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result4.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.71
+      }
+    ]
+  },
+  "comparisons": {
+    "me_run0": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result0.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "me_run1": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result1.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "me_run2": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result2.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "me_run3": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result3.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "me_run4": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/me-import-boolean/result4.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "oms": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/oms-fixed02/result.csv",
+      "sha256": "501ba00a1da7b535bbc18498397a8882f8676c06edfcea3de55006f87d2d9124",
+      "rows": 10001,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 2.990469754049485e-07,
+            "rms_error": 8.692761488527622e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 1.4387009477090373e-06,
+            "rms_error": 5.03423920397943e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 2.3277820559997053e-08,
+            "rms_error": 8.518334711445913e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "gui_wrapper_cli": {
+      "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/gui-model-check/result.csv",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    "gui": {
+      "file": "/private/tmp/REDACTED",
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "rows": 10008,
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    }
+  },
+  "repeatable_runner": {
+    "status": "PASS",
+    "install": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test",
+    "fmu": "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+    "fmu_sha256": "f1b1adb6f5f0e6f91d796c9dce582e45e14c1f90c9c2620f4bdb999808966931",
+    "native": "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/native/result.csv",
+    "commands": [
+      {
+        "name": "build",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test/bin/omc",
+          "import.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 1.496
+      },
+      {
+        "name": "me-0",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result0.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 1.03
+      },
+      {
+        "name": "me-1",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result1.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.65
+      },
+      {
+        "name": "me-2",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result2.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.656
+      },
+      {
+        "name": "me-3",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result3.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.652
+      },
+      {
+        "name": "me-4",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/SMIB_imported",
+          "-lv=LOG_STATS,LOG_EVENTS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result4.csv"
+        ],
+        "exit_code": 0,
+        "seconds": 0.654
+      },
+      {
+        "name": "oms",
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+          "/path/to/om-macos/scripts/run-fmi-host.py",
+          "--install",
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/install-test",
+          "--fmu",
+          "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+          "--output-directory",
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/oms"
+        ],
+        "exit_code": 0,
+        "seconds": 0.549
+      }
+    ],
+    "results": [
+      {
+        "name": "me-0",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result0.csv",
+        "rows": 10008,
+        "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000000088,
+            0.5000000000015028,
+            0.5700000000000063,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 6.32567289660102e-08,
+              "rms_error": 1.2989663470684366e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 2.580695059872795e-07,
+              "rms_error": 6.336776605732755e-08,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 3.5572952361562216e-09,
+              "rms_error": 1.029074809966729e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      },
+      {
+        "name": "me-1",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result1.csv",
+        "rows": 10008,
+        "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000000088,
+            0.5000000000015028,
+            0.5700000000000063,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 6.32567289660102e-08,
+              "rms_error": 1.2989663470684366e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 2.580695059872795e-07,
+              "rms_error": 6.336776605732755e-08,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 3.5572952361562216e-09,
+              "rms_error": 1.029074809966729e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      },
+      {
+        "name": "me-2",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result2.csv",
+        "rows": 10008,
+        "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000000088,
+            0.5000000000015028,
+            0.5700000000000063,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 6.32567289660102e-08,
+              "rms_error": 1.2989663470684366e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 2.580695059872795e-07,
+              "rms_error": 6.336776605732755e-08,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 3.5572952361562216e-09,
+              "rms_error": 1.029074809966729e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      },
+      {
+        "name": "me-3",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result3.csv",
+        "rows": 10008,
+        "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000000088,
+            0.5000000000015028,
+            0.5700000000000063,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 6.32567289660102e-08,
+              "rms_error": 1.2989663470684366e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 2.580695059872795e-07,
+              "rms_error": 6.336776605732755e-08,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 3.5572952361562216e-09,
+              "rms_error": 1.029074809966729e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      },
+      {
+        "name": "me-4",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/model-exchange/result4.csv",
+        "rows": 10008,
+        "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000000088,
+            0.5000000000015028,
+            0.5700000000000063,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 6.32567289660102e-08,
+              "rms_error": 1.2989663470684366e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 2.580695059872795e-07,
+              "rms_error": 6.336776605732755e-08,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 3.5572952361562216e-09,
+              "rms_error": 1.029074809966729e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      },
+      {
+        "name": "oms",
+        "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/repeatable-check/oms/result.csv",
+        "rows": 10001,
+        "sha256": "501ba00a1da7b535bbc18498397a8882f8676c06edfcea3de55006f87d2d9124",
+        "comparison": {
+          "pass": true,
+          "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+          "compared_points": 9995,
+          "regular_points": 10001,
+          "events_excluded_with_0.001s_margin": [
+            0.5000000000015028,
+            0.570000000001578
+          ],
+          "signals": {
+            "voltage": {
+              "max_abs_error": 2.990469754049485e-07,
+              "rms_error": 8.692761488527622e-08,
+              "reference_peak": 1.047357159626681,
+              "absolute_limit": 0.00010573571596266812,
+              "pass": true
+            },
+            "rotorAngle": {
+              "max_abs_error": 1.4387009477090373e-06,
+              "rms_error": 5.03423920397943e-07,
+              "reference_peak": 2.010339297377166,
+              "absolute_limit": 0.00020203392973771662,
+              "pass": true
+            },
+            "speed": {
+              "max_abs_error": 2.3277820559997053e-08,
+              "rms_error": 8.518334711445913e-09,
+              "reference_peak": 1.008973563694382,
+              "absolute_limit": 0.0001018973563694382,
+              "pass": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "gui": {
+    "status": "PASS",
+    "app": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+    "model": "/Users/USER/Developer/om-macos-build/user-models/SMIB_FMI_ME.mo",
+    "model_sha256": "793b477d2cb042c59b0dc6163a3706b371673e116a7c5e1b2b3dfe475933276d",
+    "observed": "Loaded model, initialization and simulation finished successfully, 0..10 s DASSL 1e-8, CSV step .001, voltage plot visible; saved experiment .001 and filter",
+    "result_copy": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/gui-verified/SMIB_FMI_ME_res.csv",
+    "limitation": "Local absolute FMU-directory and archive paths; unchanged GUI built-in importer still uses original runtime unless wrapper annotations select repaired archives"
+  },
+  "accepted_baseline_preserved": [
+    {
+      "path": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc",
+      "sha256": "65376248dde6af2b786c1e854ac102f65cf0663fbc7551b2637168cde3cd54ab",
+      "matches_previous_manifest": true
+    },
+    {
+      "path": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit.app/Contents/MacOS/OMEdit",
+      "sha256": "14eaabcd58f641ad57f295b624eb393126bc8b2511456faf1730a7d4461ecde6",
+      "matches_previous_manifest": true
+    },
+    {
+      "path": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+      "sha256": "14eaabcd58f641ad57f295b624eb393126bc8b2511456faf1730a7d4461ecde6",
+      "matches_previous_manifest": true
+    }
+  ],
+  "qt_plugin_matches_previous_manifest": true,
+  "dependencies": {
+    "installed_or_updated_packages": [],
+    "existing_python_environment": "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/fmpy-venv",
+    "new_downloads": [
+      "Modelica-FMI official releases 0.0.11 and 0.0.10 (isolated)",
+      "fmi-rs 0.2.0 crate (source inspection only)"
+    ]
+  },
+  "co_simulation": {
+    "export": {
+      "command": [
+        "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc",
+        "export.mos"
+      ],
+      "exit_code": 0,
+      "seconds": 9.236,
+      "fmus": [
+        "DecayCS.fmu",
+        "SMIB_CS.fmu"
+      ]
+    },
+    "decay_fmpy": {
+      "status": "PASS",
+      "rows": 1001,
+      "max_error_vs_exp_minus_t": 1.9577377718960065e-08,
+      "limit": 1e-06,
+      "interval": [
+        0.0,
+        1.0
+      ]
+    },
+    "smib_fmpy": "SIGSEGV during initial output sampling: fmi2GetReal -> functionODE -> nonlinear system residual -> non-finite diagnostic; CVODE and Euler-resource variant both fail",
+    "smib_minimal_tearing": {
+      "export_command": [
+        "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc",
+        "export.mos"
+      ],
+      "export_exit": 0,
+      "fmpy_exit": 1
+    },
+    "smib_minimal_tearing_error": "fmi2ExitInitializationMode status 3, linear system 825 fails at time 0",
+    "modelica_fmi_releases": [
+      "v0.0.11",
+      "v0.0.10"
+    ],
+    "modelica_fmi_runtime": [
+      {
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-import/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-import/TestDecay02.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit_code": -11
+      },
+      {
+        "command": [
+          "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-import/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-import/TestSMIBCS02.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit_code": -11
+      }
+    ],
+    "independent_modelica_fmi_repro": "ctypes FMU_Create/FMULoad succeed; FMI2SetupExperiment segfaults for DecayCS, both releases; precise root cause unresolved",
+    "modelica_fmi_install_name": {
+      "install_name": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-01/modelica-fmi-v0.0.11/FMI/Resources/Library/darwin64/libModelicaFMI.dylib",
+      "reason": "OpenModelica adds external library search paths at link time but no corresponding runtime rpath; absolute local ID supports normal and GUI launches.",
+      "sha256": "562ce1a781269472850fa5fc23e7b6ddef93b6000866d9ff9d1fe33aec4e9c64"
+    },
+    "acceptance": "NOT ACCEPTED; no FMI 3 or coupled-FMU test"
+  },
+  "limitations": [
+    "Scoped SMIB ME acceptance only; not full FMI compliance or regression suite",
+    "Earlier event-time and event-lifecycle patch experiments failed and are excluded",
+    "Mac-local runtime/FMU path dependencies; not a redistributable installer",
+    "Modelica-FMI and OpenModelica SMIB CS failures remain unresolved"
+  ],
+  "fresh_recipe_reproduction": {
+    "root": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+    "prepare": {
+      "status": "BUILT_NOT_YET_VALIDATED",
+      "commands": [
+        {
+          "name": "patch-loader",
+          "command": [
+            "/usr/bin/patch",
+            "-p1",
+            "-i",
+            "/path/to/om-macos/patches/oms-fmi4c-apple-arm64.patch"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/source-oms",
+          "exit_code": 0,
+          "seconds": 0.009
+        },
+        {
+          "name": "oms-configure",
+          "command": [
+            "/opt/homebrew/bin/cmake",
+            "-S",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/source-oms",
+            "-B",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/build-oms",
+            "-G",
+            "Ninja",
+            "-DCMAKE_BUILD_TYPE=Release",
+            "-DCMAKE_OSX_ARCHITECTURES=arm64",
+            "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2",
+            "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+            "-DCMAKE_INSTALL_PREFIX=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-oms",
+            "-DCMAKE_C_COMPILER=/usr/bin/clang",
+            "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+            "-DOM_OMS_ENABLE_TESTSUITE=OFF",
+            "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+            "-DCMAKE_C_COMPILER_LAUNCHER=",
+            "-DCMAKE_CXX_COMPILER_LAUNCHER="
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 19.504
+        },
+        {
+          "name": "oms-build",
+          "command": [
+            "/opt/homebrew/bin/cmake",
+            "--build",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/build-oms",
+            "--target",
+            "OMSimulatorLib",
+            "-j4"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 27.986
+        },
+        {
+          "name": "patch-python",
+          "command": [
+            "/usr/bin/patch",
+            "-p1",
+            "-i",
+            "/path/to/om-macos/patches/oms-python-gettime-signature.patch"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test/lib/omc/OMSimulator",
+          "exit_code": 0,
+          "seconds": 0.004
+        },
+        {
+          "name": "patch-boolean",
+          "command": [
+            "/usr/bin/patch",
+            "-p5",
+            "-i",
+            "/path/to/om-macos/patches/v1.27.2-fmi2-boolean-abi.patch"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/source-fmi-runtime",
+          "exit_code": 0,
+          "seconds": 0.004
+        },
+        {
+          "name": "fmi-build",
+          "command": [
+            "/usr/bin/clang",
+            "-I/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include",
+            "-O3",
+            "-arch",
+            "arm64",
+            "-isysroot",
+            "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+            "-mmacosx-version-min=27.2",
+            "-fPIC",
+            "-Werror=implicit-function-declaration",
+            "-Werror=incompatible-pointer-types",
+            "-Werror=vla",
+            "-Wpedantic",
+            "-pedantic-errors",
+            "-Werror=c++20-extensions",
+            "-Werror=c23-extensions",
+            "-Werror=c++23-extensions",
+            "-c",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/source-fmi-runtime/FMI2Common.c",
+            "-o",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/FMI2Common.c.o"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 0.075
+        },
+        {
+          "name": "fmi-archive",
+          "command": [
+            "/usr/bin/ar",
+            "-r",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test/lib/omc/libOpenModelicaFMIRuntimeC.a",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/FMI2Common.c.o"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 0.016
+        },
+        {
+          "name": "fmi-index",
+          "command": [
+            "/usr/bin/ranlib",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test/lib/omc/libOpenModelicaFMIRuntimeC.a"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 0.012
+        },
+        {
+          "name": "fmil-zlib",
+          "command": [
+            "/usr/bin/libtool",
+            "-static",
+            "-o",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/libfmilib-with-zlib.a",
+            "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/lib/omc/libfmilib.a",
+            "/Users/USER/Developer/om-macos-build/build-gui-v1.27.2-apple-04/OMCompiler/3rdParty/zlib/libzlib.a"
+          ],
+          "cwd": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02",
+          "exit_code": 0,
+          "seconds": 0.013
+        }
+      ],
+      "base": "/Users/USER/Developer/om-macos-build",
+      "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+      "artifacts": {
+        "lib/omc/libOMSimulator.dylib": "42b82e2312bc2f25f488194289fad85a91c38fbec8fd58d6d7820b2bf49a27c0",
+        "lib/omc/OMSimulator/capi.py": "922d6c82043bce39ff1bc550b5e7a78fb0be6c971aa8285925e663e914526058",
+        "lib/omc/libOpenModelicaFMIRuntimeC.a": "442e9a48209657d7ee3b56c873b81e311358cc3cd66fbf656a3bb6e6f5f9be59",
+        "lib/omc/libfmilib.a": "c0001c991f7bb5ff2b32befae84ef2e6870cd1465a15ca082647b14cc70d0578"
+      },
+      "install": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test",
+      "event_runtime_changes": false,
+      "packages_installed": []
+    },
+    "acceptance": {
+      "status": "PASS",
+      "install": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test",
+      "fmu": "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+      "fmu_sha256": "f1b1adb6f5f0e6f91d796c9dce582e45e14c1f90c9c2620f4bdb999808966931",
+      "native": "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/native/result.csv",
+      "commands": [
+        {
+          "name": "build",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test/bin/omc",
+            "import.mos"
+          ],
+          "exit_code": 0,
+          "seconds": 2.457
+        },
+        {
+          "name": "me-0",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/SMIB_imported",
+            "-lv=LOG_STATS,LOG_EVENTS",
+            "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result0.csv"
+          ],
+          "exit_code": 0,
+          "seconds": 0.958
+        },
+        {
+          "name": "me-1",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/SMIB_imported",
+            "-lv=LOG_STATS,LOG_EVENTS",
+            "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result1.csv"
+          ],
+          "exit_code": 0,
+          "seconds": 0.653
+        },
+        {
+          "name": "me-2",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/SMIB_imported",
+            "-lv=LOG_STATS,LOG_EVENTS",
+            "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result2.csv"
+          ],
+          "exit_code": 0,
+          "seconds": 0.674
+        },
+        {
+          "name": "me-3",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/SMIB_imported",
+            "-lv=LOG_STATS,LOG_EVENTS",
+            "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result3.csv"
+          ],
+          "exit_code": 0,
+          "seconds": 0.655
+        },
+        {
+          "name": "me-4",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/SMIB_imported",
+            "-lv=LOG_STATS,LOG_EVENTS",
+            "-r=/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result4.csv"
+          ],
+          "exit_code": 0,
+          "seconds": 0.659
+        },
+        {
+          "name": "oms",
+          "command": [
+            "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+            "/path/to/om-macos/scripts/run-fmi-host.py",
+            "--install",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/install-test",
+            "--fmu",
+            "/Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+            "--output-directory",
+            "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/oms"
+          ],
+          "exit_code": 0,
+          "seconds": 0.76
+        }
+      ],
+      "results": [
+        {
+          "name": "me-0",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result0.csv",
+          "rows": 10008,
+          "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000000088,
+              0.5000000000015028,
+              0.5700000000000063,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 6.32567289660102e-08,
+                "rms_error": 1.2989663470684366e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 2.580695059872795e-07,
+                "rms_error": 6.336776605732755e-08,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 3.5572952361562216e-09,
+                "rms_error": 1.029074809966729e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        },
+        {
+          "name": "me-1",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result1.csv",
+          "rows": 10008,
+          "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000000088,
+              0.5000000000015028,
+              0.5700000000000063,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 6.32567289660102e-08,
+                "rms_error": 1.2989663470684366e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 2.580695059872795e-07,
+                "rms_error": 6.336776605732755e-08,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 3.5572952361562216e-09,
+                "rms_error": 1.029074809966729e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        },
+        {
+          "name": "me-2",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result2.csv",
+          "rows": 10008,
+          "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000000088,
+              0.5000000000015028,
+              0.5700000000000063,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 6.32567289660102e-08,
+                "rms_error": 1.2989663470684366e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 2.580695059872795e-07,
+                "rms_error": 6.336776605732755e-08,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 3.5572952361562216e-09,
+                "rms_error": 1.029074809966729e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        },
+        {
+          "name": "me-3",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result3.csv",
+          "rows": 10008,
+          "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000000088,
+              0.5000000000015028,
+              0.5700000000000063,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 6.32567289660102e-08,
+                "rms_error": 1.2989663470684366e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 2.580695059872795e-07,
+                "rms_error": 6.336776605732755e-08,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 3.5572952361562216e-09,
+                "rms_error": 1.029074809966729e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        },
+        {
+          "name": "me-4",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/model-exchange/result4.csv",
+          "rows": 10008,
+          "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000000088,
+              0.5000000000015028,
+              0.5700000000000063,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 6.32567289660102e-08,
+                "rms_error": 1.2989663470684366e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 2.580695059872795e-07,
+                "rms_error": 6.336776605732755e-08,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 3.5572952361562216e-09,
+                "rms_error": 1.029074809966729e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        },
+        {
+          "name": "oms",
+          "file": "/Users/USER/Developer/om-macos-build/fmi-repair-20261101-02/acceptance/oms/result.csv",
+          "rows": 10001,
+          "sha256": "501ba00a1da7b535bbc18498397a8882f8676c06edfcea3de55006f87d2d9124",
+          "comparison": {
+            "pass": true,
+            "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+            "compared_points": 9995,
+            "regular_points": 10001,
+            "events_excluded_with_0.001s_margin": [
+              0.5000000000015028,
+              0.570000000001578
+            ],
+            "signals": {
+              "voltage": {
+                "max_abs_error": 2.990469754049485e-07,
+                "rms_error": 8.692761488527622e-08,
+                "reference_peak": 1.047357159626681,
+                "absolute_limit": 0.00010573571596266812,
+                "pass": true
+              },
+              "rotorAngle": {
+                "max_abs_error": 1.4387009477090373e-06,
+                "rms_error": 5.03423920397943e-07,
+                "reference_peak": 2.010339297377166,
+                "absolute_limit": 0.00020203392973771662,
+                "pass": true
+              },
+              "speed": {
+                "max_abs_error": 2.3277820559997053e-08,
+                "rms_error": 8.518334711445913e-09,
+                "reference_peak": 1.008973563694382,
+                "absolute_limit": 0.0001018973563694382,
+                "pass": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "scripts_sha256": {
+    "prepare-fmi-repairs.py": "3e9a1fcf5c6053b51b43f089dad8ec70bf5bf5ddadc706927d91b688056f5eca",
+    "check-fmi-repairs.py": "667a84480191a4da86ee001be2bf8132ede6ec4d1b5b1df5fa9e6f84dabc515e",
+    "run-fmi-host.py": "4d42cdc1eee3a885d9973002fc5b9fc31ceadd643a30ce718e11cdc5acefe144",
+    "reproduce-modelica-fmi-crash.py": "0a53b016a96a1160c26442f85edccb40d937b7dab6a0235788eb78c0eac3aa08"
+  }
+}

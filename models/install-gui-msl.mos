@@ -1,0 +1,8 @@
+installPackage(Modelica, "4.0.0", exactMatch=true);
+getErrorString();
+loadModel(Modelica, {"4.0.0"}, requireExactVersion=true);
+getVersion(Modelica);
+getSourceFile(Modelica);
+getVersion(ModelicaServices);
+getSourceFile(ModelicaServices);
+getErrorString();

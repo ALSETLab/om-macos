@@ -1,0 +1,100 @@
+FMI IMPORT REPAIRS AND MODELICA-FMI TRIAL — 2026-11-01
+
+Outcome
+  PASS within scoped FMI 2 Model Exchange acceptance: repaired native
+  OMSimulator, repeated OpenModelica re-import, direct OMEdit simulation
+  and voltage plotting. The Modelica-FMI Co-Simulation trial was completed
+  but is NOT accepted: its setup fails, and SMIB CS export fails separately.
+
+What changed
+  All repairs are isolated under:
+  /Users/USER/Developer/om-macos-build/fmi-repair-20261101-01
+  The accepted profile04 compiler/app and its Qt plugin were not replaced.
+  Recorded executable/plugin hashes still match their previous manifest.
+  No Homebrew or Python packages were installed/updated for this follow-up.
+
+  OMSimulator's fmi4c selected Linux/32-bit on this Apple Silicon Mac.
+  Added ARM64 detection, Darwin platform names and the .dylib extension.
+  The next failure was the Python oms_getTime ctypes declaration: it omitted
+  the output double pointer. Correcting the signature eliminated that crash.
+
+  OpenModelica's ME wrapper passes int-sized external-C Boolean arrays,
+  but FMI2Common.c treated them as signed-char arrays. This left output
+  bytes unwritten and caused spurious discrete changes/event iteration
+  failures. Corrected get/set to use int arrays. The failure is now absent
+  with the default event limit, without -mei=100 or event-lifecycle changes.
+
+  FMIL's copied static archive lacked its zlib implementation. Combined the
+  original archive with the already built profile04 static zlib. The tested
+  import now links without an additional -lz flag. This is an isolated
+  archive packaging repair, not a change to the system zlib installation.
+
+Numerical evidence
+  FMU: OpenIPSL_SMIB_FMU.fmu from the previously accepted FMI 2 ME export.
+  Native reference: the previously recorded SMIB DASSL result at 1e-8.
+  Five consecutive repaired importer runs completed with exit code 0.
+  Each has 10008 finite rows, including 10001 regular 1 ms samples over
+  0..10 s. The five CSV files are byte-identical. The GUI-generated result
+  and wrapper CLI result are byte-identical to these five runs too.
+
+  Maximum absolute difference against native reference:
+                       Re-import / OMEdit        OMSimulator
+    voltage [pu]       6.3256728966e-8           2.9904697540e-7
+    rotorAngle [rad]   2.5806950599e-7           1.4387009477e-6
+    speed [pu]         3.5572952362e-9           2.3277820560e-8
+
+  Criterion: max error <= 1e-6 + 1e-4 * peak absolute native value.
+  Compared 9995 of 10001 grid points; excluded documented 1 ms margins
+  around fault/event discontinuities. Complete time range, finite values,
+  successful process completion and numerical limits are all required.
+  The new repeatable runner also passed five fresh ME runs plus OMSimulator.
+  A second fresh prefix built by the saved preparation script also passed
+  five ME runs and OMSimulator. See fmi-repair-20261101-02/acceptance.
+  This is a scoped interoperability check, not physical-reference validation
+  or the full upstream FMI test suite.
+
+OMEdit workflow
+  Accepted app: install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app.
+  Saved model:
+  /Users/USER/Developer/om-macos-build/user-models/SMIB_FMI_ME.mo
+  Loaded, compiled, initialized and simulated successfully. Re-simulated
+  with DASSL, tolerance 1e-8, CSV, 0..10 s and stepSize 0.001. Plotted
+  voltage with its fault dip and recovery visibly rendered. The model was
+  saved with the 1 ms experiment interval and three-signal filter.
+  Original GUI import is not globally changed: this wrapper explicitly
+  links the repaired static archives. It also depends on the preserved
+  extracted FMU directory. See USAGE.txt and the repair recipe.
+
+Modelica-FMI feedback and actual tests
+  Reviewed the official repository and v0.0.11 release. Added its FMI 2/3
+  Co-Simulation route to the plan; it is distinct from Model Exchange.
+  Downloaded Mac binaries are ARM64. Importer-generated models compile.
+  Corrected an isolated release-dylib install-name problem so the generated
+  executable could load it, but the runtime still crashes during setup.
+  The small decay example also crashes through direct ctypes, independently
+  of OpenModelica. The prior v0.0.10 release reproduces this failure.
+
+  Positive control: native DecayCS export runs in FMPy, 1001 samples,
+  maximum error 1.9577377719e-8 against exp(-t).
+  SMIB CS export crashes in FMPy during initial output sampling; changing
+  solver-resource flags does not fix it. Minimal tearing instead reports
+  initialization failure (linear system 825, fmi2ExitInitializationMode
+  status 3). Neither SMIB CS nor Modelica-FMI is accepted for daily use.
+  Exact setup-crash root cause remains unresolved. FMI 3/coupled FMUs
+  were not tested. No upstream issue or message was posted.
+
+Reproduction and next work
+  plans/FMI-REPAIR-RECIPE.txt describes the working ME build and test route.
+  scripts/prepare-fmi-repairs.py builds a new isolated prefix.
+  scripts/check-fmi-repairs.py requires clean exits and matching numerics.
+  research/MODELICA-FMI-2026-11-01.txt records review, sources and failure
+  separation; scripts/reproduce-modelica-fmi-crash.py preserves the small
+  standalone reproducer. Next CS work should start with that small native
+  setup crash, then independently minimize SMIB CS initialization.
+
+  Full logs/builds/results remain outside Dropbox in the investigation root.
+  Compact evidence, pins, commands, hashes and limits are recorded in
+  results/FMI-IMPORT-REPAIR.json and logs/fmi-repair-20261101.
+  patches/FMI-PATCH-STATUS.txt distinguishes accepted repairs from two
+  unsuccessful event experiments. Those experiments are not in the accepted
+  archive and must not be applied when reproducing the working recipe.

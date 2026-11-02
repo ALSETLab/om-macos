@@ -1,0 +1,25 @@
+MAC PREFLIGHT — reusable read-only checklist
+Completed locally on 2026-10-31; see results/MAC-PREFLIGHT.txt and
+results/MAC-RECIPE-PREPARATION.txt. Inspection remains authorized. No remote
+access or Windows-chat relay is needed. Build authorization is still pending.
+Post-update refresh completed: macOS 27.2 (26B123); latest evidence is in
+results/MAC-POST-UPDATE.txt. Earlier reports preserve the pre-update state.
+
+For a later inventory refresh, run from this project:
+  bash scripts/macos-preflight.sh
+
+The helper only prints a bounded inventory. It does not install packages, update a package manager, clone sources, run cmake configure, or compile.
+Save selected output to logs/ after checking it for private paths. Do not collect serial numbers, credentials or a full environment dump.
+
+Record:
+- Chip model, native arm64 versus translated shell, macOS version.
+- Memory, free disk and intended local build location outside Dropbox.
+- Xcode/CLT selection and SDK version/path.
+- Existing Homebrew/MacPorts prefixes and relevant installed versions.
+- C/C++ compilers, CMake, make/Ninja, Java, ccache, optional gfortran/Rust.
+- Existing conda/Rosetta/Intel paths that could affect discovery.
+- Whether OMEdit/3D animation, FMU export, C++ runtime or optimization are actually needed.
+
+Then choose one package ecosystem, one source revision and a feature profile.
+If a required tool is missing, record that; do not install it during preflight.
+

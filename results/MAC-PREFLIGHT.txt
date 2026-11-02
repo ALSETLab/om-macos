@@ -1,0 +1,84 @@
+MAC PREFLIGHT — 2026-10-31
+Scope: user-authorized read-only inspection of this Mac; report write only.
+
+METHOD AND LIMITS
+Read AGENTS.md, README.md, all three research files and plans/BUILD-PLAN.txt.
+Reviewed scripts/macos-preflight.sh: inventory/version queries only; Homebrew
+auto-update and analytics disabled; no installer, checkout or build commands.
+Ran with bash; exit 0. SHA-256 of reviewed script:
+dabf4076d1bcf580919c09ec6c502136f2a90153f495d4ce88bb5803a34e603b
+Exit 0 does not mean all probes succeeded: sandbox denied hardware sysctl
+queries. Filtered system_profiler SPHardwareDataType supplied chip/RAM/model;
+serial numbers and hardware UUIDs were not recorded. Rosetta sysctl was also
+unavailable; uname and sampled executable architectures establish arm64 here.
+Supplemented with read-only Xcode, JDK, package inventory, file and disk queries.
+
+HARDWARE / OS / STORAGE — OBSERVED HERE
+Mac mini, model Mac14,12; Apple M2 Pro; 10 CPU cores (6 performance, 4 efficiency).
+Memory: 32 GB (system_profiler).
+macOS: 27.0.1, build 26A434; process architecture: arm64.
+Data volume holding this project: 926 GiB total, 323 GiB used, 576 GiB available
+(df -h, rounded). Later df -k: 604000000 KiB available (~576 GiB).
+This exceeds the plan's 25–30 GB allowance, which is not a measured build minimum.
+
+DEVELOPER TOOLS — OBSERVED HERE
+Selected directory: /Applications/Xcode.app/Contents/Developer
+Xcode: 27.2, build 27B52.
+CLT package receipt: com.apple.pkg.CLTools_Executables 27.2.0.0.1792721180.
+Selected macOS SDK: 27.2, at
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+Apple Clang: 21.0.0 (clang-2100.4.1.1), target arm64-apple-darwin27.0.0.
+Git: 2.54.0 (Apple Git-157).
+CMake: 4.4.5; Ninja: 1.13.2; ccache: 4.14.2; pkg-config: 3.0.10.
+PATH make: /usr/bin/make, GNU Make 3.81.
+Homebrew GNU Make 4.4.1 also installed (opt/make/libexec/gnubin/make).
+gfortran: Homebrew GCC 16.2.0 (optional for the proposed initial profile).
+Default Java: /usr/bin/java resolves registered arm64 Amazon Corretto 11.0.22.
+Homebrew OpenJDK 27.0.1.0.3 is installed and runs directly from its opt prefix,
+but is not the registered/default JDK. Select a JDK explicitly for a later build;
+neither has been tested with OpenModelica parser generation here.
+Cargo and rustc: not on PATH; no exhaustive search of custom installations.
+
+PACKAGE ECOSYSTEM — OBSERVED HERE
+Homebrew 7.0.11, prefix /opt/homebrew; executable present and on PATH.
+No /usr/local/bin/brew or /opt/local/bin/port; port absent from PATH.
+No conventional MacPorts installation detected; custom locations not ruled out.
+Relevant installed formulae: cmake 4.4.5, ninja 1.13.2, ccache 4.14.2,
+openjdk 27.0.1.0.3, gcc 16.2.0, boost 1.92.0_1, libomp 23.1.4,
+openblas 0.3.34, pkgconf 3.0.10, autoconf 2.73, automake 1.19,
+bison 3.8.2, flex 2.6.4_2, libiconv 1.19.1, gettext 1.0, make 4.4.1.
+No Qt formulae or open-scene-graph in complete installed-formula inventory.
+file -L confirms arm64 for CMake, Ninja, ccache, gfortran, Homebrew Java,
+OpenBLAS and libomp. This is a sample, not a complete linked-library audit.
+No conda or /opt/local PATH entries observed. /usr/local/bin is on PATH;
+its presence alone does not establish Intel-library contamination.
+CC, CXX, SDKROOT, MACOSX_DEPLOYMENT_TARGET, CMAKE_PREFIX_PATH, CPATH,
+LIBRARY_PATH, DYLD_LIBRARY_PATH and CONDA_PREFIX were unset.
+
+GAPS AND RECOMMENDED NEXT STEP — ASSESSMENT, NOT BUILD VALIDATION
+No obvious core CLI prerequisite is missing from the recorded project checklist.
+Actual completeness and compatibility remain unverified without reviewing all
+dependencies/options at the selected revision and later configuring/building.
+Qt6 (including WebEngineWidgets/Core5Compat/Svg) and OpenSceneGraph are missing
+from Homebrew for the planned v1.27.2 OMEdit profile; defer GUI dependencies.
+Cargo/Rust are absent from PATH; the prior research assigns them to the inspected
+master result-file facility, not a mandatory v1.27.2 prerequisite.
+
+Recommend retaining native Homebrew and preparing the conservative CLI-only
+v1.27.2 recipe first, with explicit Apple clang/clang++, SDK and JDK choices,
+and optional Fortran/MOO/optimization/ColPack/C++ runtime disabled.
+Before any separately authorized checkout/build, recheck upstream stable source,
+the candidate commit 4f2b2b1d9475214ff7fdcf234133226e426c3fb9 and all recursive
+submodule pins. Use an unsynced location such as ~/Developer/om-macos-build;
+start with 2–4 jobs and measure memory. Do not infer a working build from inventory.
+
+Web check this session: Homebrew's current installation documentation confirms
+/opt/homebrew for Apple Silicon and macOS 15+ / Xcode-or-CLT requirements:
+https://docs.brew.sh/Installation
+Attempts to refresh v1.27.2 README.cmake.md and OMCompiler/CMakeLists.txt through
+the web tool failed (cache miss); OpenModelica dependency/version recommendations
+above therefore rely on the dated local research, not a successful fresh audit.
+
+No packages installed/upgraded, shell settings changed, OpenModelica sources
+cloned, build configured/compiled, or simulations run. Only inventory/version
+commands were executed. Native M2 macOS OpenModelica operation remains untested.

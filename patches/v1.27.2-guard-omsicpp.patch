@@ -1,0 +1,14 @@
+diff --git a/OMCompiler/SimulationRuntime/CMakeLists.txt b/OMCompiler/SimulationRuntime/CMakeLists.txt
+--- a/OMCompiler/SimulationRuntime/CMakeLists.txt
++++ b/OMCompiler/SimulationRuntime/CMakeLists.txt
+@@ -22,7 +22,9 @@
+ endif()
+ omc_add_subdirectory(OMSI)
+ omc_add_subdirectory(OMSIC)
+-omc_add_subdirectory(OMSICpp)
++if(OM_OMC_ENABLE_CPP_RUNTIME)
++  omc_add_subdirectory(OMSICpp)
++endif()
+ 
+ # omc_add_subdirectory(opc)
+ 

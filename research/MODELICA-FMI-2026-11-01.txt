@@ -1,0 +1,113 @@
+MODELICA-FMI REVIEW AND LOCAL TRIAL — 2026-11-01
+
+LATEST CHECKPOINT — CS-only model workaround also accepted
+  A distinct SMIB wrapper with StateSelect.always on generator delta/e2d/e2q
+  passes genuine CS-only export, repeated FMPy/Modelica-FMI runs, output
+  derivative checks and actual OMEdit simulation/plotting. No compiler
+  source fix is claimed; the original unmodified export still fails.
+  Read results/FMI-CS-ONLY.txt/.json, plans/FMI-CS-ONLY-RECIPE.txt and
+  research/FMI-CS-ONLY-UPSTREAM.json. The prior accepted route remains.
+
+EARLIER CHECKPOINT — original failure narrative below is historical
+  The precise local failure is now isolated: fmi-rs 0.2.0 expects the ARM64
+  binaries/aarch64-darwin directory, and Modelica-FMI's FMU_Load consumed
+  the external object's Arc owner on error, hiding the diagnostic and
+  leaving a freed pointer. A scoped source/lifetime patch and copied FMU
+  platform directory pass decay and SMIB, repeated tests and actual OMEdit
+  simulation/voltage plotting. SMIB requires me_cs export through its CS
+  interface; CS-only export remains failing. Full evidence and recipe:
+    results/FMI-CS-REPAIR.txt/.json
+    plans/FMI-CS-REPAIR-RECIPE.txt
+  Release v0.0.11's annotated tag was verified to target commit
+  b6965107aabe4e9218c2c9bb661478e151746296, now pinned explicitly.
+  Rust 1.99.1 and locked dependencies were installed only in the isolated
+  cs-repair root. FMI3 and coupled FMUs remain untested. No upstream post.
+
+HISTORICAL INITIAL REVIEW AND FAILURE BASELINE
+
+User feedback incorporated
+  https://github.com/modelica/Modelica-FMI
+  This is a Modelica library and command-line importer for FMI 2/3
+  Co-Simulation. It is a useful additional interoperability route to evaluate.
+  It does not replace the Model Exchange host used by our accepted SMIB FMU.
+  Added to plans/FMI-IMPORT-REPAIR.txt and tested locally, without replacing
+  the working GUI/CLI installation or adding it to global Modelica libraries.
+
+Inspected upstream evidence
+  Release v0.0.11, published 2026-09-24:
+  https://github.com/modelica/Modelica-FMI/releases/tag/v0.0.11
+  Official Modelica-FMI.zip SHA256:
+  1fbdcf38908245addb8ed5ea34c86c5baa084af19004e6be1d779f3669775476
+  This matched the release asset's digest. Repository head at inspection:
+  b6965107aabe4e9218c2c9bb661478e151746296 (head is recorded separately
+  from the release archive, not assumed to be its release commit).
+  Reviewed README, release metadata, Mac build workflow, Rust importer,
+  FMI2CS template, external-object constructor and Rust FMI2 wrappers.
+  The macos-14 job produces darwin64 output; actual downloaded binaries
+  were ARM64. libModelicaFMI.dylib declares minimum macOS 11.0 / SDK 14.5,
+  linking only system iconv and libSystem. These checks alone do not prove
+  that its runtime behavior works on macOS 27.2.
+
+  Source references:
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/.github/workflows/build.yml
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/modelica-fmi/src/main.rs
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/modelica-fmi/templates/FMI2CS.mo.askama
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/ModelicaFMI/src/common.rs
+  https://github.com/modelica/Modelica-FMI/blob/v0.0.11/ModelicaFMI/src/fmi2.rs
+
+Local execution
+  Root: ~/Developer/om-macos-build/fmi-repair-20261101-01
+  Downloaded release is in modelica-fmi-v0.0.11. The importer generates
+  ImportedDecay.mo and ImportedSMIBCS.mo and extracts each FMU into
+  modelica-fmi-import/Resources/FMUs/<hash prefix>. Both imported models
+  compile with OpenModelica v1.27.2, but execution does not pass.
+
+  The release dylib originally identified itself by a GitHub runner build
+  path. An @rpath ID still failed in the generated executable because its
+  loader paths did not include this external library directory. Setting the
+  isolated copy's ID to its absolute local path and ad-hoc signing it fixed
+  library loading. The original binary is preserved; hashes/commands are in
+  modelica-fmi-final-install-name.json. This is a local test adjustment,
+  not a redistributable packaging fix.
+
+Separate observed failures
+  1. Modelica-FMI: TestDecay segfaults in FMU_FMI2SetupExperiment;
+     TestSMIBCS segfaults in parameter-setting (FMU_FMI2SetReal).
+     A small ctypes reproducer with explicit C argument declarations also
+     crashes in SetupExperiment using DecayCS. Thus the failure reproduces
+     independently of OpenModelica-generated wrapper code and OMEdit.
+     v0.0.10 reproduces the same independent decay failure. Its official ZIP
+     SHA256 is 049df9de5c2d161c60048636ee93d6d8406e8a9a15402f8ead75c0c8869e805c.
+     The fmi-rs 0.2.0 source was inspected; a precise root cause is not yet
+     established. No Rust toolchain was installed, and no source fix is claimed.
+
+  2. OpenModelica SMIB Co-Simulation export: FMPy loads the ARM64 FMU,
+     then crashes during initial output sampling. The stack reaches
+     fmi2GetReal, functionODE, a nonlinear residual and a non-finite-value
+     diagnostic. An Euler resource-flags variant also fails. Exporting
+     with minimalTearing changes this into a reported initialization error:
+     linear system 825 fails at time 0, fmi2ExitInitializationMode status 3.
+     Neither variant is accepted. This failure is separate from item 1.
+
+Positive control
+  The exported DecayCS FMU runs successfully in FMPy 0.3.32/CVODE, with
+  1001 finite samples over 0..1 s and maximum error against exp(-t) of
+  1.9577377718960065e-8. This confirms a basic native CS export/host path
+  and provides a small passing FMU for isolating the Modelica-FMI failure.
+
+Reproduction and evidence
+  scripts/reproduce-modelica-fmi-crash.py is a standalone diagnostic that
+  intentionally reproduces the crash. Run it only in a separate process
+  with the existing fmpy-venv/bin/python. Its paths select the preserved
+  v0.0.11 trial. Full generated models, binaries, XML, logs and scripts are
+  retained under the investigation root; compact logs are in logs/fmi-repair-20261101.
+  results/FMI-IMPORT-REPAIR.json records artifact hashes and outcomes.
+  No issue or message has been posted upstream.
+
+Next work for this route
+  Debug the small DecayCS ctypes failure at the native call boundary;
+  separately minimize the SMIB CS initialization failure. Rebuild a local
+  Modelica-FMI source variant only when a concrete defect is isolated.
+  Require decay then SMIB numerical success before accepting the library
+  or exercising it in the GUI. FMI 3, coupled FMUs and other platforms are
+  still outside tested scope. The repaired ME workflow is available now.

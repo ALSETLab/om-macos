@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-01",
+  "openmodelica_master": {
+    "commit": "df4cfba7ac1685d840a320a99da6a83372ee0759",
+    "url": "https://github.com/OpenModelica/OpenModelica/commit/df4cfba7ac1685d840a320a99da6a83372ee0759"
+  },
+  "related_issue": {
+    "url": "https://github.com/OpenModelica/OpenModelica/issues/9782",
+    "title": "FMU output causality messed up",
+    "state_at_inspection": "open",
+    "scope": "Related discussion of output derivatives changing state selection; not an exact SMIB reproducer."
+  },
+  "stable_source": {
+    "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "pass_file": "OMCompiler/Compiler/SimCode/SimCodeMain.mo",
+    "line": 1434,
+    "pass": "introduceOutputRealDerivatives",
+    "implementation": "OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo:1840"
+  },
+  "master_inspection": "CS-only output derivative pre-optimization pass remains present.",
+  "upstream_posts_made": false
+}

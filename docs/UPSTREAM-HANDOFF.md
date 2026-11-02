@@ -1,0 +1,31 @@
+# Developer handoff: native macOS v1.27.2
+
+The original host was an M2 Pro, macOS27.2, Xcode/SDK27.2, AppleClang21. Root source is `4f2b2b1d9475214ff7fdcf234133226e426c3fb9`; [recursive pins](../research/SOURCE-PINS-v1.27.2.json) and [GUI toolchain manifest](../results/GUI-BUILD-MANIFEST.json) fix the context. No upstream issue or PR was submitted by this work.
+
+| Failure or limitation | Scoped change | Local evidence |
+| --- | --- | --- |
+| OMSICpp built despite C++ runtime OFF | `v1.27.2-guard-omsicpp.patch` | CLI configuration/build |
+| Explicit arm64 rejected by target detection | `v1.27.2-arm64-target-detection.patch` | CLI profile02/03 |
+| Installed FFI dylibs cannot resolve sibling libraries | `v1.27.2-macos-ffi-rpath.patch` | [FFI probe](../results/CLI-FFI-PROBE.json), [Mach-O audit](../results/CLI-MACHO-AUDIT.json) |
+| CMake app bundle has empty QMake placeholders | `v1.27.2-omedit-cmake-bundle.patch` | [Bundle audit](../results/GUI-BUNDLE-METADATA.json) |
+| Qt Quick and QOpenGLWidget graphics API mismatch | `v1.27.2-omedit-macos-rhi.patch` | Visible Documentation and simulation/plotting |
+| Selected-row accessibility traversal crashes in Cocoa | Merged Qt fix `b74d6cb...`, app-local plugin | [Crash excerpt](../results/GUI-QT-ACCESSIBILITY-CRASH.txt), [GUI acceptance](../results/GUI-INTERACTIVE.txt) |
+| OMSimulator chooses wrong platform on Apple ARM64 | `oms-fmi4c-apple-arm64.patch` | Rebuilt OMSimulator executes SMIB ME |
+| Python `oms_getTime` lacks output pointer | `oms-python-gettime-signature.patch` | Same accepted OMSimulator runner |
+| FMI2 external-C Boolean arrays use incompatible storage | `v1.27.2-fmi2-boolean-abi.patch` | Five clean ME imports, GUI and native comparison; [ME evidence](../results/FMI-IMPORT-REPAIR.json) |
+| FMIL static archive lacks zlib at final link | Merge existing static zlib into isolated FMIL archive | [ME recipe](../plans/FMI-REPAIR-RECIPE.txt); no extra `-lz` or event-limit override |
+| Modelica-FMI 0.0.11 failed-load/owner lifetime and cleanup | `modelica-fmi-0.0.11-owner-lifetime.patch` | Three Rust tests, 25 recovery cycles, repeated decay/SMIB, GUI |
+| fmi-rs expects `aarch64-darwin`, export contains `darwin64` | Compatibility copy retains both directories with identical ARM64 binaries | [Packaging helper](../scripts/prepare-arm64-fmu.py) |
+| SMIB CS-only export introduces failing dynamic state selection | Explicitly retain three physical machine states in wrapper | [CS-only source](../models/OpenIPSL_SMIB_CS_FMU.mo), five runs/host and derivatives; model-specific workaround |
+| Coupled changed real inputs leave CVODE history stale | FMU-local `fmi2SetReal` changed-input restart patches | [Coupled evidence](../results/FMI-COUPLED.json), sampled recurrence and host agreement |
+| Generated coupled wrappers set inputs at t=0 Step Mode | Set `u_start` during initialization, skip t=0 setter | Source/protocol finding; corrected wrappers validated in coupled runs |
+
+The coupled exporter needs explicit tolerance1e-12 because CVODE is constructed before the host's setupExperiment tolerance is available. These fixes are scoped to the newly generated FMUs and wrappers; they were not installed as a compiler-wide repair. `run-coupled-cs.py --restart-input-solver` regenerates the patches against fresh exported source.
+
+The two `v1.27.2-fmi2-*-event-*` experiments must not be included in an accepted patch set. Exact excluded names are [listed here](../patches/FMI-PATCH-STATUS.txt). They did not solve the failure; the accepted ME archive retains original FMI2ModelExchange.c.
+
+## Reproduce before proposing upstream changes
+
+Follow [REBUILD.md](../REBUILD.md), then the relevant feature recipe. Preserve the version context, minimal fixture, original failure and repaired result together. General FMU import in the accepted OMEdit app is not globally fixed: ME wrappers explicitly select the isolated repaired archives. Modelica-FMI is a separate CS route.
+
+Pending work: single-FMU discontinuous input and initialization cases; broader event-rich/nonlinear coupling; full regression/FMI compliance; portable distribution. The user paused new stress testing while this checkpoint was prepared. No result here establishes those capabilities.

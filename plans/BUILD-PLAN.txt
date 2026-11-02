@@ -1,0 +1,111 @@
+BUILD AND VALIDATION PLAN — CURRENT CHECKPOINT 2026-11-01
+Steps 1–5 are complete: native CLI profile cli-v1.27.2-apple-03 passed both
+numerical tests and the installed-library/FFI checks. See results/CLI-TRIAL.txt.
+Step 6 complete within scoped acceptance: profile04 + isolated Cocoa fix passes
+open/edit/save, library loading/browsing, visible Documentation, GUI simulation
+and plotting, clean quit and Finder relaunch. Compiler-driven numerical checks,
+Mach-O audit and FFI checks also pass. Terminal UI automation was unsupported;
+no Terminal-window test is claimed. See results/GUI-INTERACTIVE.txt and
+plans/QT-COCOA-FIX-RECIPE.txt. Optional step7 capabilities remain separate.
+
+Daily-use follow-up completed 2026-11-01: saved Nordic44_Mac settings and
+direct OMEdit compilation/simulation/plotting pass; Finder launcher and
+USAGE.txt are available. Four representative OpenIPSL cases completed the
+documented tolerance-consistency checks. Nordic44's 1e-8 event timeout is
+retained as a limitation. See results/OPENIPSL-ACCEPTANCE.txt. This does not
+claim the full library suite or optimization capability.
+
+Scoped FMI follow-up completed 2026-11-01: native ARM64 FMI 2 Model
+Exchange export passes FMPy; isolated repairs now pass OMSimulator and
+repeated OpenModelica re-import, plus direct OMEdit simulation/plotting.
+See results/FMI-IMPORT-REPAIR.txt and plans/FMI-REPAIR-RECIPE.txt.
+The accepted compiler/app installation remains unchanged.
+
+Modelica-FMI / CS follow-up completed within scope: the ARM64 directory
+mismatch and external-owner lifetime defect are isolated and repaired in
+a local package. Decay and SMIB pass repeated runs and numerical checks;
+SMIB also passes actual OMEdit compilation/simulation/voltage plotting.
+The original wrapper uses the dual-interface export through CS. A separate
+CS-only wrapper now passes by retaining three physical generator states;
+see results/FMI-CS-ONLY.txt and plans/FMI-CS-ONLY-RECIPE.txt. The original
+default state-selection failure remains an open compiler issue. See results/FMI-CS-REPAIR.txt/.json and
+plans/FMI-CS-REPAIR-RECIPE.txt. Rust and its locked dependencies were
+installed only in the new isolated root; accepted app/ME artifacts remain.
+Small linear coupled FMI2 CS units now pass independently referenced checks,
+step refinement, repetitions and actual OMEdit plotting. See
+results/FMI-COUPLED.txt and plans/FMI-COUPLED-RECIPE.txt. Local changed-input
+solver-history and wrapper-initialization fixes remain inside this new example.
+FMI3, larger nonlinear/event-rich coupling and portability are future scope.
+
+ORIGINAL PRE-BUILD PROPOSAL BELOW — HISTORICAL STATUS STATEMENTS ARE SUPERSEDED
+
+LOCAL MAC CHECKPOINT — 2026-10-31
+Read-only inspection and recipe preparation are now authorized on this Mac.
+Inventory is in results/MAC-PREFLIGHT.txt; supplemental dependency findings are
+in results/MAC-RECIPE-PREPARATION.txt. The staged commands and concrete toolchain
+choices are in plans/CLI-BUILD-RECIPE.txt. All eight recursive submodule pins
+are recorded in research/SOURCE-PINS-v1.27.2.json from remote metadata inspection.
+The recipe supersedes the generic CLI settings below. No checkout, dependency
+installation, configure, compilation or simulation has occurred.
+Post-update refresh: macOS 27.2 (26B123) is verified; Xcode/SDK 27.2 and checked
+dependency versions are unchanged. See results/MAC-POST-UPDATE.txt. The current
+CLI recipe targets macOS 27.2 and retains the Apple SDK iconv selection.
+
+1. Read-only inventory
+Completed: Apple M2 Pro Mac mini, 32 GB RAM, native arm64 process. Use results/MAC-PREFLIGHT.txt and the supplemental result for evidence. Refresh relevant inventory before the authorized build.
+
+2. Choose a pinned baseline
+Primary candidate: v1.27.2, commit 4f2b2b1d9475214ff7fdcf234133226e426c3fb9.
+Comparison: community-reported v1.27.0.
+Development alternative: inspect current master afresh, record a commit, and evaluate Qt Quick3D/Rust changes separately. Today's inspected master was 0188e137fe27e280df963e7d8dbd9bd67279aed2.
+Verify the release tag/commit and recursive submodule revisions at trial time.
+
+3. Plan storage and dependencies
+Use a local, unsynced Mac directory such as ~/Developer/om-macos-build with source/, build-cli/, build-gui/, install-cli/, install-gui/ and logs/.
+The Dropbox folder holds the plan and compact evidence only. No checkout or binaries have been created here.
+Select Homebrew if the existing native installation and OS fit; MacPorts is a valid upstream-documented alternative. Avoid mixing their libraries.
+Budget 25–30 GB free initially; this is an allowance, not a measured minimum. Start with 2–4 jobs on a constrained machine and increase only after observing memory.
+
+4. Establish the C-runtime compiler first
+Proposed CMake intent, to be reconciled with selected source and dependencies:
+  CMAKE_BUILD_TYPE=Release
+  CMAKE_C_COMPILER=clang
+  CMAKE_CXX_COMPILER=clang++
+  CMAKE_OSX_ARCHITECTURES=arm64
+  CMAKE_INSTALL_PREFIX=<isolated absolute install-cli directory>
+  CMAKE_PREFIX_PATH=<selected native dependency prefix>
+  OM_ENABLE_GUI_CLIENTS=OFF
+  OM_OMC_ENABLE_FORTRAN=OFF
+  OM_OMC_ENABLE_OPTIMIZATION=OFF
+  OM_OMC_ENABLE_MOO=OFF
+  OM_OMC_ENABLE_COLPACK=OFF
+  OM_OMC_ENABLE_CPP_RUNTIME=OFF
+  OM_USE_CCACHE=ON if installed, otherwise OFF
+
+These are proposal settings, not a verified command. Do not treat unused-CMake-variable warnings as harmless: confirm the options were recognized. Choose the SDK/deployment target to match the selected dependency packages, not an invented universal minimum.
+
+5. Validate compiler and simulation
+Record command lines, exit codes, commit/submodule inventory, package versions and CMakeCache.txt.
+Check file/lipo architecture for omc, the generated simulator and linked non-system libraries; inspect otool -L if loading fails.
+Copy models/Decay.mo and models/smoke.mos into an isolated test directory and run the selected omc there.
+Require successful compilation, nonempty result file, successful simulation and x(1) approximately exp(-1)=0.3678794412 (absolute tolerance 1e-4). A version banner or returned filename alone does not pass.
+The smoke script prints x_final and errors; an operator must inspect them. It is not an automated pass/fail harness.
+Then install/load a recorded Modelica Standard Library version and test a representative MSL example. Keep package installation distinct from the core compiler test.
+
+6. Add OMEdit in a separate profile
+Retain the working CLI baseline. For v1.27.2 use Qt6 plus OSG; for current master use the actual Qt Quick3D requirements.
+Build/install the GUI profile. Test native architecture; terminal and Finder launches; open/save/edit; library loading; Documentation panel; simulation; plot; and 3D animation if needed.
+Diagnose actual Qt/signing/library errors before using community patches. Do not disable WebEngine isolation as a default workaround.
+Compare generated C simulation results to the CLI baseline.
+
+7. Optional capabilities
+Only after baseline success: C++ runtime/Boost, Fortran and MOO/Ipopt optimization, FMU export/import, OMSimulator and external Modelica libraries. Verify each with a targeted example.
+FMUs and external binaries are platform-specific; check macOS arm64 support for each required library.
+Use a fresh build directory for changes in source version, compiler, architecture or package ecosystem.
+
+8. Decision record
+GO: compiler and needed GUI functions pass on this exact Mac with a reproducible revision and dependency record.
+LIMITED GO: command-line simulation works but optional GUI/optimization remains problematic; retain the working profile.
+RECONSIDER: basic generated-code simulation fails repeatedly or required dependencies demand an unacceptable OS/toolchain change. Evaluate Linux container/ARM Linux VM as a separately approved fallback.
+No duration or full-suite pass rate is promised. Upstream notes that some tests assume Linux.
+

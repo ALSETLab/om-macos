@@ -1,0 +1,7 @@
+{
+  "model": "msl",
+  "rows": 1002,
+  "final_time": 100.0,
+  "scope": "MSL functionality/finite-trajectory check, not a reference solution for chaotic dynamics",
+  "status": "PASS"
+}

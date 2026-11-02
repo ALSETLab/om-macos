@@ -1,0 +1,85 @@
+ISOLATED QT COCOA ACCESSIBILITY FIX — VALIDATED 2026-11-01
+
+Purpose
+GUI profile04 fixes Documentation rendering but Homebrew Qt 6.12.0_2 crashes
+under selected-row accessibility traversal. The sampled stack enters
+QMacAccessibilityElement::accessibilitySelectedChildren and OMEdit's signal
+handler. Qt's merged QTBUG-149612 fix removes native ownership of interfaces
+owned by the accessibility cache/item view. It is not an accessibility-disable
+workaround. The full merged patch differs from the earlier proposed guards.
+
+Primary references checked 2026-11-01
+https://qt-project.atlassian.net/browse/QTBUG-149612
+https://github.com/qt/qtbase/commit/b74d6cb3c5e8418602494ae549b60839d88ef858
+https://doc.qt.io/qt-6/qt-conf.html
+https://formulae.brew.sh/api/formula/qtbase.json
+https://download.qt.io/official_releases/qt/6.12/
+Homebrew offers 6.12.0_2; Qt's release directory lists 6.12.0, not 6.12.1 yet.
+The local backport avoids replacing the system Qt installation.
+
+Inputs
+Root: ~/Developer/om-macos-build/qt-cocoa-6.12.0-fix01
+Official archive: downloads/qtbase-everywhere-src-6.12.0.tar.xz
+URL: https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz
+SHA256: a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307
+Fix: downloads/b74d6cb3c5e8418602494ae549b60839d88ef858.patch
+URL: https://github.com/qt/qtbase/commit/b74d6cb3c5e8418602494ae549b60839d88ef858.patch
+SHA256: e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24
+Compact copy: patches/qt-6.12.0-accessibility-lifetime.patch
+Qt runtime/private headers: Homebrew qtbase 6.12.0_2, arm64.
+Additional build dependencies installed without auto-update/cleanup:
+  molten-vk 1.4.2; vulkan-headers 1.4.363.0
+Existing Homebrew backports were inspected: md4c and framework forwarding
+headers, not Cocoa source. The installed patched private headers are used.
+
+Preparation / build
+The exact helpers are scripts/prepare-qt-cocoa-fix.py,
+scripts/qt-cocoa-CMakeLists.txt and scripts/package-qt-cocoa-fix.py.
+Preparation verifies both hashes, safely extracts official source, checks and
+applies the full upstream patch. It rejects an existing source tree. Packaging
+rejects an existing target app. Use a fresh isolated root/app for reproduction;
+do not rerun preparation or packaging against the completed directories.
+The CMake adapter retains upstream Cocoa source/resource/feature lists and
+links the existing Qt Core/Gui private and public frameworks. It builds only
+the platform plugin; it does not rebuild or overwrite Homebrew Qt.
+
+Executed final configuration:
+cmake -S ~/Developer/om-macos-build/qt-cocoa-6.12.0-fix01 \
+  -B ~/Developer/om-macos-build/qt-cocoa-6.12.0-fix01/build03 -G Ninja \
+  -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qtbase \
+  -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=27.2
+cmake --build ~/Developer/om-macos-build/qt-cocoa-6.12.0-fix01/build03 --parallel 4
+47 steps completed. First attempt lacked MoltenVK headers; build02 used an
+overstrict ASCII-cast flag in the adapter. Final build03 fixes both. Preserve
+those logs as build-recipe diagnostics, not upstream source failures.
+
+Packaging
+Copy profile04 Applications/OMEdit.app to Applications/OMEdit-QtFix.app.
+Copy only built libqcocoa.dylib into Contents/PlugIns/platforms/.
+Write Contents/Resources/qt.conf with original Homebrew QLibraryInfo paths,
+except Plugins is a comma-separated list with app-local PlugIns first and
+/opt/homebrew/share/qt/plugins second. This is Qt's documented multi-path
+support. No shell startup, global library path, security setting, renderer
+sandbox or installed Homebrew binary is modified.
+The app retains its OpenModelica identity; use its full path because earlier
+builds share that bundle identifier.
+
+Validation actually run
+- Bundle metadata/referenced files PASS.
+- Native dependency audit PASS: 26 roots, 77 images, 7,356 context edges.
+- Process sample confirms app-local Cocoa plugin loaded; original Homebrew
+  Cocoa plugin hash unchanged.
+- Modelica > Blocks > Continuous expansion, collapse/reexpansion, selected-row
+  accessibility reads, opening Integrator and visible Documentation PASS.
+- Open saved GuiDecay fixture; simulate via GUI; independently check CSV;
+  select/plot x; observe Documentation simultaneously: PASS.
+- x(1)=0.3678794523833791, final error 1.1211936767896447e-8; 102 rows.
+- Clean quit and Finder relaunch; main window and automatic libraries PASS.
+The full Qt upstream test suite was not run. See results/GUI-INTERACTIVE.txt.
+
+Important maintenance constraint
+This plugin uses Qt PRIVATE ABI and is tied to the recorded Qt 6.12.0_2 build.
+Before upgrading qtbase, either rebuild the plugin against the new private
+headers or remove the override once a validated Qt release contains the fix.
+Do not silently load this plugin against a different Qt release. The accepted
+app is local to this Mac and prefix, not a standalone redistributable bundle.

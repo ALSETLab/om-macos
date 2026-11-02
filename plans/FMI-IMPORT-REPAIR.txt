@@ -1,0 +1,50 @@
+FMI IMPORT REPAIR AND MODELICA-FMI PLAN — 2026-11-01
+
+Executed checkpoint — updated after CS repair
+  Steps 1–5 now pass within the stated native Mac scope. The ME repair
+  remains accepted as recorded in results/FMI-IMPORT-REPAIR.txt/.json.
+  Modelica-FMI CS now passes after the local lifetime fix and ARM64
+  directory adjustment. Decay and SMIB pass five runs each; actual OMEdit
+  compilation/simulation/voltage plotting passes with identical CSV.
+  The original SMIB wrapper uses fmuType="me_cs" through the CS interface.
+  A new wrapper with explicit physical-state selection now passes CS-only
+  export too; see results/FMI-CS-ONLY.txt and plans/FMI-CS-ONLY-RECIPE.txt.
+  A universal compiler source fix remains future work. Read
+  results/FMI-CS-REPAIR.txt/.json and plans/FMI-CS-REPAIR-RECIPE.txt.
+  FMI3, coupled FMUs and portability remain outside acceptance.
+
+User feedback incorporated
+  Review https://github.com/modelica/Modelica-FMI and test it as an
+  additional route for FMUs inside Modelica. Upstream currently supports
+  FMI 2.0/3.0 Co-Simulation; it does not replace the Model Exchange host
+  used in our existing acceptance. Keep those interfaces distinct.
+
+Execution order
+  1. Pin/audit a Modelica-FMI release and its Mac binaries. Inspect the
+     library/importer implementation before running it. Keep it outside
+     the global package installation and outside Dropbox.
+  2. Repair OMSimulator's missing Apple/ARM64 loader detection in an
+     isolated source/build. Run the existing ME FMU and compare outputs.
+  3. Diagnose/fix OpenModelica ME re-import's zlib linkage and event
+     iteration behavior in an isolated runtime/model build. Require
+     repeated successful process completion and matching trajectories.
+  4. Export FMI 2.0 Co-Simulation, starting with a small analytic example
+     and then the same OpenIPSL SMIB. Validate in FMPy, import through
+     Modelica-FMI, compile/run in OpenModelica, and compare numerics.
+  5. Exercise the working import route in OMEdit, including simulation
+     and plotting. Preserve the accepted app until changes have passed.
+
+Acceptance
+  Native ARM64 binaries with audited dependencies/deployment version;
+  bounded runs, clean exits, complete finite trajectories and recorded
+  event handling; explicit numerical thresholds; repeated import/run
+  completion. Report unsupported features and actual failures separately.
+  Do not infer FMI 3 support on this installation from upstream claims.
+  Record all source pins, local patches, commands and dependency changes.
+
+Evidence boundary
+  The repository README advertises tool independence and CS support.
+  Its build workflow includes a macos-14 job and darwin64 output. Those
+  are upstream source claims; actual compatibility here needs testing.
+  Existing FMPy ME acceptance remains in results/FMI-ACCEPTANCE.txt.
+  New findings and artifacts will be recorded separately.

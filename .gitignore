@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+/work/*
+/src/
+/source*/
+/build*/
+/install*/
+/.cache/
+*.o
+*.a
+*.dylib
+*.fmu
+*.mat
+*.app/
+# Compact results and diagnostic .log files are deliberately versioned.

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "app": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "base_profile": "gui-v1.27.2-apple-04",
+  "qt_version": "6.12.0",
+  "qt_formula": "6.12.0_2",
+  "source_archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+  "upstream_fix_commit": "b74d6cb3c5e8418602494ae549b60839d88ef858",
+  "upstream_fix_patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+  "plugin_sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+  "homebrew_cocoa_sha256": "fd548e509173ecea0fd8a21deb7b996b032e77840251ac358d1921ee3b3654e6",
+  "qt_conf": "[Paths]\nPrefix = /opt/homebrew\nDocumentation = share/qt/doc\nHeaders = include\nLibraries = lib\nLibraryExecutables = share/qt/libexec\nBinaries = bin\nPlugins = \"/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns\",\"/opt/homebrew/share/qt/plugins\"\nQmlImports = share/qt/qml\nArchData = share/qt\nData = share/qt\nTranslations = share/qt/translations\nExamples = share/qt/examples\nTests = share/qt/tests\n",
+  "build_steps": 47,
+  "parallel_jobs": 4,
+  "added_dependencies": {
+    "molten-vk": "1.4.2",
+    "vulkan-headers": "1.4.363.0"
+  },
+  "private_abi_requirement": "Rebuild or remove the local plugin before changing Homebrew qtbase version. It uses the installed Qt 6.12.0 private headers.",
+  "source": "/Users/USER/Developer/om-macos-build/qt-cocoa-6.12.0-fix01",
+  "build": "build03",
+  "initial_attempts": {
+    "build": "Missing MoltenVK headers",
+    "build02": "Overstrict wrapper ASCII-cast flag removed"
+  },
+  "homebrew_backport_review": "Existing Homebrew backports modify md4c and forwarding headers, not Cocoa plugin source. Installed patched private headers are used.",
+  "interactive_checks": {
+    "library_expansion": "PASS: Modelica, Blocks, Continuous; collapse/reexpand and selected-row AX reads",
+    "library_block_open": "PASS: Integrator",
+    "library_documentation": "PASS: visible text and equation",
+    "gui_simulation": "PASS",
+    "gui_plot": "PASS",
+    "clean_quit": "PASS",
+    "finder_relaunch": "PASS: clean quit, Finder Open Finder item, running-app inventory, main window and automatic Modelica load observed"
+  },
+  "plugin_load_verified": true,
+  "output_log": "results/GUI-INTERACTIVE-OUTPUT-QTFIX.txt",
+  "recipe": "plans/QT-COCOA-FIX-RECIPE.txt",
+  "reviewed_fix": "Full merged patch, not the earlier proposed ownership guards",
+  "build_wrapper_sha256": "22e0df5aa94029e5b23737b1fd415379ddb3c74f41d1c75818eba2f69fccafd1"
+}

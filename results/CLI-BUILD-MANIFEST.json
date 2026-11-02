@@ -1,0 +1,281 @@
+{
+  "status": "PASS",
+  "date": "2026-10-31",
+  "profile": "cli-v1.27.2-apple-03",
+  "host_os": "27.2",
+  "host_build": "26B123",
+  "architecture": "arm64",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "compiler_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "source": {
+    "inspected_on": "2026-10-31",
+    "method": "Read-only GitHub git-tree and .gitmodules API inspection; no checkout. Gitlinks declared by each .gitmodules recursively.",
+    "repository": "OpenModelica/OpenModelica",
+    "tag": "v1.27.2",
+    "annotated_tag_object": "679fdd2811abb4935e61619e781c41e8de03dd8d",
+    "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "complete": true,
+    "submodules": [
+      {
+        "path": "OMCompiler/3rdParty",
+        "repository": "OpenModelica/OMCompiler-3rdParty",
+        "url": "https://github.com/OpenModelica/OMCompiler-3rdParty.git",
+        "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMCompiler-3rdParty"
+      },
+      {
+        "path": "OMCompiler/Compiler/boot/bomc",
+        "repository": "OpenModelica/OMBootstrapping",
+        "url": "https://github.com/OpenModelica/OMBootstrapping.git",
+        "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMBootstrapping.git"
+      },
+      {
+        "path": "OMOptim",
+        "repository": "OpenModelica/OMOptim",
+        "url": "https://github.com/OpenModelica/OMOptim.git",
+        "commit": "87f72d594906dac0597591c938f2008fc82160de",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMOptim.git"
+      },
+      {
+        "path": "OMOptim/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+        "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+        "parent_path": "OMOptim",
+        "parent_commit": "87f72d594906dac0597591c938f2008fc82160de",
+        "declared_url": "../OpenModelica-common.git"
+      },
+      {
+        "path": "OMSens_Qt",
+        "repository": "OpenModelica/OMSens_Qt",
+        "url": "https://github.com/OpenModelica/OMSens_Qt.git",
+        "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMSens_Qt.git"
+      },
+      {
+        "path": "OMSens_Qt/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "url": "https://github.com/OpenModelica/OpenModelica-common.git",
+        "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+        "parent_path": "OMSens_Qt",
+        "parent_commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+        "declared_url": "https://github.com/OpenModelica/OpenModelica-common"
+      },
+      {
+        "path": "OMSimulator",
+        "repository": "OpenModelica/OMSimulator",
+        "url": "https://github.com/OpenModelica/OMSimulator.git",
+        "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+        "parent_path": ".",
+        "parent_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "declared_url": "../OMSimulator.git"
+      },
+      {
+        "path": "OMSimulator/3rdParty",
+        "repository": "OpenModelica/OMSimulator-3rdParty",
+        "url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git",
+        "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+        "parent_path": "OMSimulator",
+        "parent_commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+        "declared_url": "https://github.com/OpenModelica/OMSimulator-3rdParty.git"
+      }
+    ],
+    "module_metadata": [
+      {
+        "path": ".",
+        "repository": "OpenModelica/OpenModelica",
+        "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+        "gitmodules_blob": "dbf7b97176c00fe5bc9c84de3518da6a77101844"
+      },
+      {
+        "path": "OMOptim",
+        "repository": "OpenModelica/OMOptim",
+        "commit": "87f72d594906dac0597591c938f2008fc82160de",
+        "gitmodules_blob": "9dd137c2e28389f4b688b46f5158f3a03b26d961"
+      },
+      {
+        "path": "OMOptim/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+        "gitmodules_blob": null
+      },
+      {
+        "path": "OMSimulator",
+        "repository": "OpenModelica/OMSimulator",
+        "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+        "gitmodules_blob": "645d8e95df6eb9fa240e3d3760b119ce32d5fad0"
+      },
+      {
+        "path": "OMSimulator/3rdParty",
+        "repository": "OpenModelica/OMSimulator-3rdParty",
+        "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+        "gitmodules_blob": null
+      },
+      {
+        "path": "OMCompiler/3rdParty",
+        "repository": "OpenModelica/OMCompiler-3rdParty",
+        "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+        "gitmodules_blob": null
+      },
+      {
+        "path": "OMSens_Qt",
+        "repository": "OpenModelica/OMSens_Qt",
+        "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+        "gitmodules_blob": "fd52ea494d6a314aca546436d6d4674c3b06eb78"
+      },
+      {
+        "path": "OMSens_Qt/common",
+        "repository": "OpenModelica/OpenModelica-common",
+        "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+        "gitmodules_blob": null
+      },
+      {
+        "path": "OMCompiler/Compiler/boot/bomc",
+        "repository": "OpenModelica/OMBootstrapping",
+        "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+        "gitmodules_blob": null
+      }
+    ],
+    "errors": []
+  },
+  "patches": {
+    "patches/v1.27.2-arm64-target-detection.patch": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a",
+    "patches/v1.27.2-guard-omsicpp.patch": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7",
+    "patches/v1.27.2-macos-ffi-rpath.patch": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5"
+  },
+  "source_diff_sha256": "961de032dead4f177dc098ab5d5ae9edb24df0c2cf8f5e0702fc0027efc9b08f",
+  "source_status": [
+    "M OMCompiler/SimulationRuntime/CMakeLists.txt",
+    " M OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt",
+    " M cmake/omc_target_info.cmake"
+  ],
+  "recipe": "plans/CLI-BUILD-RECIPE.txt",
+  "runner_sha256": "67ab6a1ed7453700ef3159d90519ca980e26e49d597f4a31983fac5f5f3f98a5",
+  "cmake": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_C_COMPILER": "/usr/bin/clang",
+    "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+    "CMAKE_OSX_ARCHITECTURES": "arm64",
+    "CMAKE_OSX_SYSROOT": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+    "CMAKE_OSX_DEPLOYMENT_TARGET": "27.2",
+    "CMAKE_INSTALL_PREFIX": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-03",
+    "CMAKE_DISABLE_FIND_PACKAGE_OpenMP": "TRUE",
+    "CMAKE_DISABLE_FIND_PACKAGE_OpenCL": "TRUE",
+    "Boost_DIR": "/opt/homebrew/opt/boost/lib/cmake/Boost-1.92.0",
+    "Intl_INCLUDE_DIR": "/opt/homebrew/opt/gettext/include",
+    "Intl_LIBRARY": "/opt/homebrew/opt/gettext/lib/libintl.dylib",
+    "Iconv_INCLUDE_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include",
+    "Iconv_LIBRARY": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libiconv.tbd",
+    "CURL_INCLUDE_DIR": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include",
+    "CURL_LIBRARY": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libcurl.tbd",
+    "BLA_VENDOR": "Apple",
+    "BLA_SIZEOF_INTEGER": "4",
+    "Java_JAVA_EXECUTABLE": "/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java",
+    "OM_USE_CCACHE": "ON",
+    "OM_ENABLE_GUI_CLIENTS": "OFF",
+    "OM_ENABLE_ENCRYPTION": "OFF",
+    "OM_OMC_ENABLE_FORTRAN": "OFF",
+    "OM_OMC_ENABLE_MOO": "OFF",
+    "OM_OMC_ENABLE_OPTIMIZATION": "OFF",
+    "OM_OMC_ENABLE_PRIMME": "OFF",
+    "OM_OMC_ENABLE_COLPACK": "OFF",
+    "OM_OMC_ENABLE_CPP_RUNTIME": "OFF",
+    "OM_OMC_USE_LAPACK": "ON"
+  },
+  "formula_inventory_unchanged": true,
+  "formula_count": 62,
+  "selected_formula_versions": [
+    "boost 1.92.0_1",
+    "ccache 4.14.2",
+    "cmake 4.4.5",
+    "gettext 1.0",
+    "make 4.4.1",
+    "ninja 1.13.2",
+    "pkgconf 3.0.10"
+  ],
+  "java_version": "openjdk version \"11.0.22\" 2024-01-16 LTS\nOpenJDK Runtime Environment Corretto-11.0.22.7.1 (build 11.0.22+7-LTS)\nOpenJDK 64-Bit Server VM Corretto-11.0.22.7.1 (build 11.0.22+7-LTS, mixed mode)",
+  "install_prefix": "/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-03",
+  "omc_version": "v1.27.2-cmake",
+  "omc_sha256": "9d247ab01fcd860daa676319e3820fc993c244ee443573820d43d5c293426e5f",
+  "stage_exit_codes": {
+    "configure": 0,
+    "build": 0,
+    "install": 0,
+    "smoke": 0,
+    "msl": 0,
+    "finish": 0
+  },
+  "build_parallel_jobs": 4,
+  "build_wall_seconds": 258.43,
+  "decay": {
+    "model": "decay",
+    "rows": 102,
+    "final_time": 1.0,
+    "final_value": 0.3678794523833791,
+    "expected_value": 0.36787944117144233,
+    "absolute_error": 1.1211936767896447e-08,
+    "maximum_trajectory_error": 2.7320617101977973e-08,
+    "acceptance_absolute_tolerance": 0.0001,
+    "status": "PASS"
+  },
+  "msl": {
+    "model": "msl",
+    "rows": 1002,
+    "final_time": 100.0,
+    "scope": "MSL functionality/finite-trajectory check, not a reference solution for chaotic dynamics",
+    "status": "PASS"
+  },
+  "msl_commit": "6626538a236a34a390655b55d5e8c906bfe31772",
+  "macho_audit": {
+    "status": "PASS",
+    "installed_and_simulator_roots": 12,
+    "unique_non_system_images": 13,
+    "dependency_edges": 80,
+    "report": "results/CLI-MACHO-AUDIT.json"
+  },
+  "ffi_probe": {
+    "status": "PASS",
+    "scope": "Independent dlopen of each FFI library, with compiler runtime preloaded and no DYLD overrides",
+    "results": [
+      {
+        "library": "libModelicaExternalC.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaMatIO.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaIO.dylib",
+        "status": "PASS",
+        "stderr": ""
+      },
+      {
+        "library": "libModelicaStandardTables.dylib",
+        "status": "PASS",
+        "stderr": ""
+      }
+    ]
+  },
+  "full_logs": "/Users/USER/Developer/om-macos-build/logs/cli-v1.27.2-apple-03",
+  "limitations": [
+    "CLI and C simulation runtime only; no OMEdit/GUI or optional feature validation",
+    "No full upstream regression suite was run",
+    "MSL test covers a short ChuaCircuit run to t=100, not chaotic reference-solution accuracy",
+    "Vanilla upstream ModelicaServices emits an OpenModelica compatibility warning; visualization/platform services not validated",
+    "Installed Mach-O audit excludes static archives, system shared-cache internals and arbitrary dlopen-only dependencies; four installed FFI dylibs have separate loading tests"
+  ],
+  "executed_finish_runner_sha256": "9ee5987444be1b13ea0828dab85151e11282396fb482ae51bf90a8905743adfb",
+  "runner_note": "After acceptance, the fresh-checkout patch stage was updated to apply all three accepted patches. Historical preparation/recovery stages are retained; no compiled source changed."
+}

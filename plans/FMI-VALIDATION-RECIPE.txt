@@ -1,0 +1,85 @@
+FMI VALIDATION RECIPE — tested 2026-11-01
+
+Accepted path: OpenModelica exports FMI 2.0 Model Exchange; independent
+FMPy/CVODE executes it and compares with native DASSL. See
+results/FMI-ACCEPTANCE.txt for the numerical results and importer limits.
+
+Use the existing isolated environment
+
+  project="$(pwd -P)"
+  build_root="$HOME/Developer/om-macos-build"
+  fmi_python="$build_root/fmi-acceptance-20261101-01/fmpy-venv/bin/python"
+  "$fmi_python" "$project/scripts/run-fmi-validation.py" \
+    --root "$build_root/fmi-repeat-01" \
+    --install "$build_root/install-gui-v1.27.2-apple-04"
+
+--root must be new and outside Dropbox. Choose a different name if it
+already exists. Do not delete earlier results to make room for this run.
+No compiler rebuild or dependency installation is performed by the runner.
+It creates a model export, a native result, a FMPy result, per-stage logs,
+binary architecture/dependency/deployment audits, and summary.json.
+Expected final status: PASS, with both simulations completing 0..10s and
+the three output signals meeting the recorded error limits.
+
+The runner requires native ARM64 Python, FMPy 0.3.32, and the recorded
+OpenIPSL/MSL library revisions. It sets OPENMODELICAHOME and PATH only
+for its subprocesses; it does not change shell startup or app defaults.
+The four-processor export uses --fmuCMakeBuild=true and
+--fmuRuntimeDepends=modelica with platforms={"static"}. The FMU runtime
+is linked into its ARM64 dylib; only Apple's system library remains an
+external dynamic dependency. The deployment minimum is macOS 27.2.
+
+Recreate the Python environment if necessary
+
+Use the recorded ARM64 Python 3.15.2. Exact wheel hashes in this lock
+file are specific to this tested Python/platform combination. Do not
+silently substitute a different Python, architecture or package version.
+
+  fmi_env="$build_root/fmi-python-repeat-01"
+  /opt/homebrew/bin/python3 -m venv "$fmi_env"
+  env -u PIP_INDEX_URL -u PIP_EXTRA_INDEX_URL -u PIP_FIND_LINKS \
+    -u PIP_TRUSTED_HOST -u PYTHONPATH PIP_CONFIG_FILE=/dev/null \
+    "$fmi_env/bin/python" -m pip --disable-pip-version-check --no-input \
+    install --index-url https://pypi.org/simple --only-binary=:all: \
+    --require-hashes --report "$fmi_env/install-report.json" \
+    -r "$project/scripts/fmi-requirements.txt"
+
+Then use "$fmi_env/bin/python" as fmi_python in the first command.
+The original installation used FMPy==0.3.32 from official PyPI. The lock
+was generated from that successful installation's downloaded wheel
+versions/hashes; the exact hash-locked reinstall command has not itself
+been rerun. Full original pip report is outside Dropbox; compact package
+and wheel records are in results/FMI-DEPENDENCIES.json.
+
+Other importer diagnostics, not accepted workflows
+
+  Add --check-omc-import to the main command to export, run FMPy, and
+  attempt OpenModelica re-import in a fresh directory. It supplies a
+  per-process -lz linker addition, allows the generated wrapper's
+  reinitInAlgorithms extension, and runs with -mei=100. This can still
+  fail at event iteration despite writing a full-length CSV. It returns
+  nonzero on failure. A higher event limit is not a verified solution.
+
+  scripts/run-fmi-host.py --install <install> --fmu <fmu> \
+    --output-directory <fresh-directory>
+  retains the bundled OMSimulator diagnostic. The installed host picks
+  linux32 and aborts on this Mac; it is not the recommended runner.
+
+Artifact and provenance notes
+
+  The accepted FMU is under fmi-acceptance-20261101-01/final/export.
+  A new export may change the GUID, generation time and ZIP metadata,
+  so the archive hash need not match. Compare source/library pins,
+  interface, binary audit and numerical output instead of claiming a
+  bit-for-bit reproducible FMU.
+  The model is a standalone system with output aliases and no external
+  inputs. Interconnection of multiple FMUs has not been tested.
+  The original OpenIPSL library and installed OpenModelica are unchanged.
+
+Primary references checked during the work
+  https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/fmitlm.html
+  https://build.openmodelica.org/Documentation/OpenModelica.Scripting.buildModelFMU.html
+  https://pypi.org/project/FMPy/0.3.32/
+  https://fmpy.readthedocs.io/en/latest/tutorial/
+  Installed v1.27.2 ModelicaBuiltin.mo and FMI import runtime source were
+  checked for actual local interfaces; latest/master APIs can differ.

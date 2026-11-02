@@ -1,0 +1,26 @@
+<p>/private/tmp/REDACTED -port=52644 -logFormat=xmltcp -startTime=0 -stopTime=1 -stepSize=0.01 -tolerance=1e-08 -s=dassl -outputFormat=csv -variableFilter=.* -r=/private/tmp/REDACTED -w -lv=LOG_STDOUT,LOG_ASSERT,LOG_STATS -inputPath=/private/tmp/REDACTED -outputPath=/private/tmp/REDACTED</p>
+LOG_SUCCESS		| info	 | <p>The initialization finished successfully without homotopy method.</p>
+LOG_STATS		| info	 | <p>### STATISTICS ###</p>
+|		| |	 | | <p>timer</p>
+|		| |	 | | | <p> 0.000273552s          reading init.xml</p>
+|		| |	 | | | <p>  6.5272e-05s          reading info.xml</p>
+|		| |	 | | | <p> 0.000178022s [ 10.9%] pre-initialization</p>
+|		| |	 | | | <p>  3.2718e-05s [  2.0%] initialization</p>
+|		| |	 | | | <p>   4.305e-06s [  0.3%] steps</p>
+|		| |	 | | | <p>  7.7736e-05s [  4.8%] solver (excl. callbacks)</p>
+|		| |	 | | | <p> 0.000170232s [ 10.5%] creating output-file</p>
+|		| |	 | | | <p>   2.009e-06s [  0.1%] event-handling</p>
+|		| |	 | | | <p>   1.517e-05s [  0.9%] overhead</p>
+|		| |	 | | | <p>  0.00114808s [ 70.5%] simulation</p>
+|		| |	 | | | <p>  0.00162827s [100.0%] total</p>
+|		| |	 | | <p>events</p>
+|		| |	 | | | <p>    0 state events</p>
+|		| |	 | | | <p>    0 time events</p>
+|		| |	 | | <p>solver: dassl</p>
+|		| |	 | | | <p>   56 steps taken</p>
+|		| |	 | | | <p>   72 calls of functionODE</p>
+|		| |	 | | | <p>   23 evaluations of jacobian</p>
+|		| |	 | | | <p>    2 error test failures</p>
+|		| |	 | | | <p>    0 convergence test failures</p>
+|		| |	 | | | <p>7.585e-06s time of jacobian evaluation</p>
+LOG_SUCCESS		| info	 | <p>The simulation finished successfully.</p>

@@ -1,0 +1,116 @@
+COMPLETED CLI TRIAL — 2026-10-31 — PASS
+
+Native ARM64 OpenModelica v1.27.2-cmake is installed and validated on this Mac.
+Source is pinned stable plus three recorded local CMake fixes. All final
+configure/build/install/smoke/MSL/finish stage exits are 0.
+
+Executable:
+/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-03/bin/omc
+
+Final acceptance:
+- Decay: PASS; x(1)=0.3678794523833791; maximum error against exp(-t)
+  is 2.7320617101977973e-8 across 102 rows (acceptance limit 1e-4).
+- MSL 4.0.0 ChuaCircuit: PASS; successful generated-code compilation and
+  simulation; 1,002 finite rows through t=100; all three package versions and
+  source paths verified against the pinned checkout.
+- Installed compiler and both simulators: native arm64.
+- Recursive non-system Mach-O audit: PASS; 12 installed/simulator roots,
+  13 distinct non-system images and 80 dependency edges; no unresolved links
+  or minimum-OS incompatibilities. Built images target 27.2; gettext targets
+  27.0. System curl/iconv and Accelerate are the expected runtime providers.
+- Independent loading of all four installed FFI libraries: PASS, with no
+  DYLD search-path overrides. This resolves profile 02's reproduced failure.
+- Final build: 4,861 steps, four jobs, 258.43 seconds wall time. The cache from
+  the first build was available, so this is not a cold-build benchmark.
+- No dependency packages were installed/upgraded. All 62 Homebrew formula
+  version entries match the pre-build inventory. All eight submodule pins
+  still match and their working trees remain clean. Root changes are exactly
+  the three reviewed CMake patches (21 insertions, one deletion).
+
+Evidence: CLI-BUILD-MANIFEST.json (pins, patch hashes, settings, versions,
+stage exits, binary hash and numerical results); CLI-MACHO-AUDIT.json;
+CLI-FFI-PROBE.json; CLI-DECAY.log/.json; CLI-MSL.log/.json in this results folder.
+Full logs and artifacts remain outside Dropbox at the paths below.
+
+Scope: CLI compiler and C simulation runtime. OMEdit/GUI, optional optimization,
+Fortran, C++ runtime, OpenMP/OpenCL and the full upstream regression suite were
+not validated. The short ChuaCircuit run is a functionality test, not a chaotic
+reference-solution accuracy test. Upstream ModelicaServices emits its recorded
+OpenModelica compatibility warning; visualization/platform services remain
+untested. The Mach-O report states its exclusions; FFI loading is tested
+separately. Existing upstream compiler/CMake warnings remain in the full logs.
+
+AUTHORIZATION AND ATTEMPT HISTORY
+
+The user authorized proceeding with the prepared CLI build and validation,
+including installation or updates of packages needed for the task.
+This supersedes the earlier build pause. No Windows relay is required.
+
+Local root: /Users/USER/Developer/om-macos-build
+Current profile: cli-v1.27.2-apple-03; macOS/SDK/deployment target 27.2, arm64.
+Source commit: 4f2b2b1d9475214ff7fdcf234133226e426c3fb9.
+Recipe: plans/CLI-BUILD-RECIPE.txt; eight submodule pins in
+research/SOURCE-PINS-v1.27.2.json; all three patches recorded in patches/.
+
+Progress:
+- Isolated root created; inventory passed. No dependency changes were needed.
+- Pinned root and all eight recursive submodules fetched and verified clean.
+  No AGENTS.md files found in the source checkout/submodules.
+- Prepared OMSICpp guard applied and diff reviewed.
+- Attempt cli-v1.27.2-apple-01 failed during configuration because upstream
+  cmake/omc_target_info.cmake rejects explicit arm64. AppleClang probes passed.
+- Prepared/applied patches/v1.27.2-arm64-target-detection.patch: recognize
+  arm64 in the macOS architecture list and ARM64 compiler macros in fallback
+  detection. Fresh build/install/log profile cli-v1.27.2-apple-02 configured
+  successfully (exit 0), with OMC_TARGET_ARCH=arm64 and intended features OFF.
+- Reviewed generated settings: Apple SDK iconv/curl, gettext, Accelerate LAPACK,
+  Boost 1.92 and JDK 11; arm64 and deployment target 27.2 in compile flags.
+  No OMSICpp/OMEdit targets, USE_PARJAC, OpenMP flags, Homebrew iconv paths or
+  CommandLineTools SDK paths in build.ninja. No unused command-line options.
+  Warnings: libffi CMP0219 policy, oneTBB CMP0148 deprecation and upstream's
+  static oneTBB choice. Optional Python2/AsciiDoc absent. No probe was faked.
+- Profile 02 full build passed: 4,861 steps, 361.02 seconds wall time, four jobs.
+  Isolated installation and version banner v1.27.2-cmake passed.
+- Profile 02 Decay passed after correcting the test API to setCompiler. Final
+  x=0.3678794523833791; final error=1.1211936767896447e-8; maximum trajectory
+  error=2.7320617101977973e-8 (limit 1e-4); 102 rows, final time 1.
+- Profile 02 pinned MSL ChuaCircuit passed to t=100 with 1,002 finite rows.
+  All three top-level packages (Modelica, ModelicaServices, Complex) report
+  version 4.0.0 and source paths in the pinned checkout. Explicit loadFile of
+  those three files avoids version-name lookup against unversioned source
+  folders. Vanilla upstream ModelicaServices emits an OpenModelica compatibility
+  warning; this trial does not validate its visualization/platform functions.
+- Profile 02 broad Mach-O audit found unresolved sibling-library dependencies
+  for ModelicaIO/ModelicaStandardTables in lib/omc/ffi. An independent dlopen
+  probe reproduced the failure. Core compiler and both simulators loaded.
+  results/CLI-MACHO-AUDIT-02.json preserves the failed metadata audit.
+- Added patches/v1.27.2-macos-ffi-rpath.patch: on macOS, only the four FFI
+  shared-library targets use @loader_path and @loader_path/.. as INSTALL_RPATH.
+  This resolves siblings and the parent runtime directory. No binary re-signing.
+- Fresh profile 03 configuration passed. Settings match 02 apart from profile
+  paths and incidental CTest site metadata. Generated install rules contain
+  both intended FFI paths. Full build/install/Decay/MSL sequence and both final
+  library checks passed; this is the accepted installation.
+
+Full logs: ~/Developer/om-macos-build/logs/cli-v1.27.2-apple-01, -02 and -03.
+Staged runner: scripts/run-cli-trial.sh. Do not edit a runner while it is active:
+the initial checkout invocation reached its successful pin check but encountered
+a shell parse error after the file was revised during execution. The stopped
+runner passed bash -n, and the dedicated verify stage then passed with exit 0.
+No source data was lost or reset. The current runner is frozen during each stage.
+
+Upstream refresh: #15906 still open; optional OpenMP/ColPack remain disabled.
+#17154 remains an open CMake 4.5 report with no body/comments; existing CMake
+4.4.5 retained. MSL v4.0.0 tag was reverified at commit
+6626538a236a34a390655b55d5e8c906bfe31772 and used for library acceptance.
+Acceptance uses a CSV Decay result with an independent finite-value/time/
+analytic-trajectory check (scripts/check-numerical-result.py), plus the pinned
+MSL ChuaCircuit functionality/finite-trajectory check. Original MAT smoke preserved.
+Scripting/runner issues were corrected without changing compiler source: initial
+setCCompiler name, unavailable rg on the controlled PATH, quoted Error detection,
+and MSL package loading/provenance timing. Those early stage exit codes alone
+do not prove acceptance. The clean rerun logs and checks supersede them.
+An incorrect patch hunk count caused profile 03 preparation to stop before
+application; git apply --check passed after correction and prepare-ffi-retry
+completed. No failed source application or build directory was reused.
+All source/build/install/test/cache trees remain outside Dropbox.

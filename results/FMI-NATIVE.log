@@ -1,0 +1,48 @@
+LOG_EVENTS        | info    | status of relations at time=0
+|                 | |       | | [1] (pre: false) false = time >= line_1.t1
+|                 | |       | | [2] (pre:  true)  true = time < line_1.t2
+|                 | |       | | [3] (pre: false) false = time >= line_2.t1
+|                 | |       | | [4] (pre:  true)  true = time < line_2.t2
+|                 | |       | | [5] (pre:  true)  true = time < fault.t1
+|                 | |       | | [6] (pre:  true)  true = time < fault.t2
+LOG_EVENTS        | info    | status of zero crossings at time=0
+|                 | |       | | [1] (pre:  0) -1 = time >= line_1.t1 and time < line_1.t2
+|                 | |       | | [2] (pre:  0) -1 = time >= line_2.t1 and time < line_2.t2
+|                 | |       | | [3] (pre:  0) -1 = time >= line_2.t1
+|                 | |       | | [4] (pre:  0)  1 = time < line_2.t2
+|                 | |       | | [5] (pre:  0)  1 = time < fault.t1
+|                 | |       | | [6] (pre:  0) -1 = time < fault.t2 and fault.ground
+|                 | |       | | [7] (pre:  0)  1 = time < fault.t2
+|                 | |       | | [8] (pre:  0) -1 = time >= line_1.t1
+|                 | |       | | [9] (pre:  0)  1 = time < line_1.t2
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_EVENTS        | info    | state event at time=0.500000000002
+|                 | |       | | [5] time < fault.t1
+LOG_EVENTS        | info    | state event at time=0.570000000002
+|                 | |       | | [7] time < fault.t2
+|                 | |       | | [3] time >= line_2.t1
+|                 | |       | | [2] time >= line_2.t1 and time < line_2.t2
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |   0.00534025s          reading init.xml
+|                 | |       | | |  0.000612745s          reading info.xml
+|                 | |       | | |  0.000264081s [  0.4%] pre-initialization
+|                 | |       | | |  0.000408155s [  0.6%] initialization
+|                 | |       | | |    2.501e-06s [  0.0%] steps
+|                 | |       | | |   0.00632318s [  9.1%] solver (excl. callbacks)
+|                 | |       | | |    0.0153639s [ 22.0%] creating output-file
+|                 | |       | | |   0.00085772s [  1.2%] event-handling
+|                 | |       | | |   0.00695397s [ 10.0%] overhead
+|                 | |       | | |    0.0395558s [ 56.7%] simulation
+|                 | |       | | |    0.0697293s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     2 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: dassl
+|                 | |       | | |  1836 steps taken
+|                 | |       | | |  2434 calls of functionODE
+|                 | |       | | |   222 evaluations of jacobian
+|                 | |       | | |    82 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.00522201s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.mo text eol=lf
+*.mos text eol=lf
+# Preserve diagnostic and numerical evidence bytes, including CSV line endings.
+results/** -text
+logs/** -text
+*.csv -text

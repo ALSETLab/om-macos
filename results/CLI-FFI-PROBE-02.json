@@ -1,0 +1,26 @@
+{
+  "status": "FAIL",
+  "scope": "Independent dlopen of each FFI library, with compiler runtime preloaded and no DYLD overrides",
+  "results": [
+    {
+      "library": "libModelicaExternalC.dylib",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "library": "libModelicaMatIO.dylib",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "library": "libModelicaIO.dylib",
+      "status": "FAIL",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n    handles.append(ctypes.CDLL(str(root / 'ffi' / sys.argv[2])))\n                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ctypes/__init__.py\", line 422, in __init__\n    self._handle = self._load_library(name, mode, handle, winmode)\n                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ctypes/__init__.py\", line 464, in _load_library\n    return _dlopen(name, mode)\nOSError: dlopen(/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib, 0x0006): Library not loaded: @rpath/libModelicaMatIO.dylib\n  Referenced from: <4156A12A-5382-3356-9FE1-6A48C306ED2D> /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaIO.dylib\n  Reason: tried: '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../lib/omc/libModelicaMatIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../../../../lib/omc/libModelicaMatIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../lib/omc/libModelicaMatIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../../../../lib/omc/libModelicaMatIO.dylib' (no such file), '/opt/homebrew/lib/libModelicaMatIO.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/lib/libModelicaMatIO.dylib' (no such file), '/opt/homebrew/lib/libModelicaMatIO.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/lib/libModelicaMatIO.dylib' (no such file)"
+    },
+    {
+      "library": "libModelicaStandardTables.dylib",
+      "status": "FAIL",
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n    handles.append(ctypes.CDLL(str(root / 'ffi' / sys.argv[2])))\n                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ctypes/__init__.py\", line 422, in __init__\n    self._handle = self._load_library(name, mode, handle, winmode)\n                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/ctypes/__init__.py\", line 464, in _load_library\n    return _dlopen(name, mode)\nOSError: dlopen(/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib, 0x0006): Library not loaded: @rpath/libModelicaIO.dylib\n  Referenced from: <05BEEF8F-EDE9-3B18-9CE7-0F9878F559C7> /Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/libModelicaStandardTables.dylib\n  Reason: tried: '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../lib/omc/libModelicaIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../../../../lib/omc/libModelicaIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../lib/omc/libModelicaIO.dylib' (no such file), '/Users/USER/Developer/om-macos-build/install-cli-v1.27.2-apple-02/lib/omc/ffi/../../../../lib/omc/libModelicaIO.dylib' (no such file), '/opt/homebrew/lib/libModelicaIO.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/lib/libModelicaIO.dylib' (no such file), '/opt/homebrew/lib/libModelicaIO.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/lib/libModelicaIO.dylib' (no such file)"
+    }
+  ]
+}

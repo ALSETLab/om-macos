@@ -1,0 +1,138 @@
+{
+  "status": "PASS_MODEL_SPECIFIC_WORKAROUND",
+  "library": {
+    "convertFromVersion": [
+      "0.8.0",
+      "0.8.1",
+      "1.0.0",
+      "1.5.0",
+      "2.0.0"
+    ],
+    "path": "OpenIPSL",
+    "provides": [
+      "3.0.0",
+      "3.0.1"
+    ],
+    "sha": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
+    "support": "noSupport",
+    "uses": {
+      "Complex": "4.0.0",
+      "Modelica": "4.0.0"
+    },
+    "version": "3.2.0-dev",
+    "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/9a595ebfe42696650108dbaa47b112cf7afb24e1.zip"
+  },
+  "model": "/Users/USER/.openmodelica/libraries/OpenIPSL 3.2.0-dev/Examples/N44/Original/Nordic44_Original_Case.mo",
+  "model_sha256": "b765b4e14cc67eccbd0ccfc054f99f0df1c5a2508438d65ca36f142fe6ab0958",
+  "transformer": "/Users/USER/.openmodelica/libraries/OpenIPSL 3.2.0-dev/Electrical/Branches/PSSE/TwoWindingTransformer.mo",
+  "transformer_sha256": "71b3569e7061accc8d57723fd4106b1bb88e7d52488e39a9f5a919bdac0e205b",
+  "OMEdit_pid": 92312,
+  "OMEdit_state": "Normal idle main-thread event loop in sample; Modeling perspective switch succeeded via computer use. Original simulation terminated, no active simulation process.",
+  "original_runtime_log_sha256": "e2072eb7a98dc46d20bb413cb689d5c4dd94401d9880b57585dcba6a4053ce1c",
+  "original_failure": "nonlinear system 20993 failed at time=0 with transformer divisions by zero; homotopy initialization failed",
+  "runtime_trials": [
+    {
+      "name": "baseline",
+      "command": [
+        "/private/tmp/REDACTED",
+        "-inputPath=/private/tmp/REDACTED",
+        "-outputPath=/private/tmp/om-nordic44-diagnosis-20261101/baseline",
+        "-r=/private/tmp/om-nordic44-diagnosis-20261101/baseline/result.mat",
+        "-stopTime=0",
+        "-lv=LOG_STATS,LOG_INIT,LOG_NLS"
+      ],
+      "exit_code": 255,
+      "seconds": 0.406
+    },
+    {
+      "name": "hybrid",
+      "command": [
+        "/private/tmp/REDACTED",
+        "-inputPath=/private/tmp/REDACTED",
+        "-outputPath=/private/tmp/om-nordic44-diagnosis-20261101/hybrid",
+        "-r=/private/tmp/om-nordic44-diagnosis-20261101/hybrid/result.mat",
+        "-stopTime=0",
+        "-lv=LOG_STATS,LOG_INIT,LOG_NLS",
+        "-nls=hybrid",
+        "-nlssMaxDensity=0",
+        "-nlssMinSize=1000000"
+      ],
+      "exit_code": 255,
+      "seconds": 1.345
+    },
+    {
+      "name": "original-ida",
+      "command": [
+        "/private/tmp/REDACTED",
+        "-inputPath=/private/tmp/REDACTED",
+        "-outputPath=/private/tmp/om-nordic44-diagnosis-20261101/original-ida",
+        "-r=/private/tmp/om-nordic44-diagnosis-20261101/original-ida/result.csv",
+        "-outputFormat=csv",
+        "-lv=LOG_STATS",
+        "-s=ida",
+        "-stopTime=0"
+      ],
+      "exit_code": 255,
+      "seconds": 0.41
+    },
+    {
+      "name": "minimal-dassl",
+      "command": [
+        "/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing",
+        "-inputPath=/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing",
+        "-outputPath=/private/tmp/om-nordic44-diagnosis-20261101/minimal-dassl",
+        "-r=/private/tmp/om-nordic44-diagnosis-20261101/minimal-dassl/result.csv",
+        "-outputFormat=csv",
+        "-lv=LOG_STATS",
+        "-s=dassl",
+        "-stopTime=10"
+      ],
+      "exit_code": 0,
+      "seconds": 0.685
+    }
+  ],
+  "build": {
+    "command": [
+      "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc",
+      "/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/build.mos"
+    ],
+    "exit_code": 0,
+    "seconds": 147.066,
+    "executable_exists": true
+  },
+  "runtime": {
+    "command": [
+      "/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing",
+      "-inputPath=/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing",
+      "-outputPath=/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing",
+      "-r=/Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing_res.csv",
+      "-lv=LOG_STATS,LOG_INIT"
+    ],
+    "exit_code": 0,
+    "seconds": 1.241,
+    "rows": 504,
+    "columns": [
+      "time",
+      "G1_bus6500.gENSAL.w",
+      "bus_7020.v",
+      "G1_bus6500.gENSAL.SPEED"
+    ],
+    "first": {
+      "time": "0",
+      "G1_bus6500.gENSAL.w": "0",
+      "bus_7020.v": "1.000038193482073",
+      "G1_bus6500.gENSAL.SPEED": "0"
+    },
+    "last": {
+      "time": "10",
+      "G1_bus6500.gENSAL.w": "-1.44964464223672e-05",
+      "bus_7020.v": "1.000011212793181",
+      "G1_bus6500.gENSAL.SPEED": "-1.44964464223672e-05"
+    },
+    "all_values_finite": true
+  },
+  "source_files_unchanged": true,
+  "result_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9",
+  "gui_verification": "Successful CSV imported through File > Open Result File(s); separate Plot 2 created and bus_7020.v visibly plotted from t=0 to t=10. Original TCSC Plot 1 preserved. No restart, global settings change or library source edit.",
+  "limits": "Scoped initialization/simulation completion and finite output checks only; no independent reference waveform comparison. Historical transient GUI blocking cannot be reconstructed from the later idle sample."
+}

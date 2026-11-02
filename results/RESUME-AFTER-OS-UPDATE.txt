@@ -1,0 +1,57 @@
+RESTART CHECKPOINT — 2026-10-31
+
+CURRENT STATUS — POST-UPDATE VERIFICATION COMPLETE
+After the user resumed this chat, sw_vers confirmed macOS 27.2 (26B123), arm64.
+Xcode/SDK 27.2 and the checked dependency versions remain unchanged.
+See results/MAC-POST-UPDATE.txt for the read-only refresh and remaining limits.
+The active CLI recipe now targets macOS 27.2 and retains SDK iconv/system curl/
+Accelerate. The former Homebrew libiconv minimum-OS mismatch is resolved.
+No dependency installation or OpenModelica build/test stage has been started.
+Next required decision is separate user authorization for the prepared CLI trial.
+
+USER INTENT AND AUTHORIZATION
+The user asked to update macOS first and return to this OpenModelica project
+afterward. The macOS update is authorized. The OpenModelica build remains
+unauthorized: do not install/upgrade build dependencies, clone build sources,
+configure, compile or run simulations without later build authorization.
+Continue directly on this Mac and in this chat; no Windows-chat relay.
+
+PRE-UPDATE MACHINE STATE — HISTORICAL
+Apple M2 Pro Mac mini, 32 GB RAM.
+macOS 27.0.1, build 26A434; Xcode 27.2, SDK 27.2; native arm64.
+Apple lists released macOS 27.2, build 26B123 (2026-10-26):
+https://developer.apple.com/news/releases/?id=10262026d
+Homebrew libiconv declares minimum macOS 27.2. Updating should resolve that
+specific minimum-version mismatch; it does not prove OpenModelica works.
+
+DOWNLOAD SNAPSHOT — HISTORICAL
+User-supplied screenshot dated 2026-10-31 at 19:17:57 America/New_York shows
+"Downloading macOS 27.2...": 7.29 GB of 13.57 GB (about 54%), with about
+23 minutes remaining. Installed OS still reads 27.0.1; Beta Updates are Off.
+This supersedes the earlier waiting-for-authentication checkpoint. No credential
+was requested in chat or entered by the assistant. Download is confirmed by the
+screenshot; it did not establish installation completion. The later sw_vers
+check recorded above now verifies the updated OS. The displayed download
+estimate was a snapshot, not a completion promise or a live monitor.
+
+PROJECT STATE
+Read AGENTS.md, README.md, results/MAC-PREFLIGHT.txt,
+results/MAC-RECIPE-PREPARATION.txt and plans/CLI-BUILD-RECIPE.txt.
+The current recipe is .txt; preserve the additional .md draft without mixing
+its commands into the current profile.
+Pinned v1.27.2 commit: 4f2b2b1d9475214ff7fdcf234133226e426c3fb9.
+Eight recursive submodule pins: research/SOURCE-PINS-v1.27.2.json.
+Prepared but unapplied patch: patches/v1.27.2-guard-omsicpp.patch.
+No source checkout, configure, compilation or simulation has occurred here.
+The proposed unsynced build root ~/Developer/om-macos-build was absent.
+Static JSON, shell/Python syntax, links and patch-format checks passed.
+
+POST-RESTART REVIEW — ITEMS 1–3 COMPLETED; BUILD AUTHORIZATION STILL PENDING
+1. Verify actual macOS version/build with sw_vers; do not infer completion.
+2. Refresh read-only inventory, selected Xcode/SDK/compiler and dependency
+   versions/minimum OS requirements. Record results without overwriting history.
+3. Review the recipe's deployment target and iconv choice for the updated OS.
+   The recipe has been revised from host 27.0.1 / target 27.0 to host/target 27.2.
+   Library providers were retained. Do not infer a passing build from the update.
+4. Report the refreshed state here. Wait for separate OpenModelica build
+   authorization before executing any recipe checkout/configure/build/test stage.

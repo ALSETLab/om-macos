@@ -1,0 +1,63 @@
+OMEDIT INTERACTIVE VALIDATION — 2026-11-01 — PASS (SCOPED)
+
+Final app:
+/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app
+Profile04 executable plus isolated, ABI-matched Qt Cocoa accessibility fix.
+The original apps and accepted CLI profile03 remain available.
+
+ACTUAL GUI ACCEPTANCE
+- Computer-use retry succeeded; no authorization gap remains.
+- Opened the dedicated GuiDecay.mo fixture through native file dialogs.
+- Edited and saved its description using profile04 OMEdit. Read-back SHA256:
+  fee9cab14a0c93a2e5f08f81ca46b1fc53586ae91b7057dd5953e211911efc4d.
+  Source snapshot: GUI-INTERACTIVE-EDIT-04.mo. Reloaded it in the QtFix app.
+- Modelica 4.0.0, Complex and ModelicaServices load automatically at startup.
+- Expanded/collapsed Modelica and browsed Blocks > Continuous > Integrator.
+  Selected-row accessibility reads and opening the block now succeed.
+- Visually verified Documentation for GuiDecay and the MSL Integrator block,
+  including descriptive text, equation and library version/source metadata.
+- Simulated in the final QtFix app using GUI controls: Dassl, t=0..1,
+  interval .01, tolerance 1e-8, four compilation jobs, CSV output.
+- Independent CSV check PASS: 102 finite rows; x(1)=0.3678794523833791;
+  final error 1.1211936767896447e-8; maximum trajectory error
+  2.7320617101977973e-8, acceptance tolerance 1e-4. Matches CLI baseline.
+- Selected x and visually verified the decay curve in the final QtFix app.
+  GUI-INTERACTIVE-PLOT-04.png is the earlier export from the same profile04
+  executable before the isolated Cocoa plugin was packaged; the QtFix plot
+  was observed directly in the tool screenshot. Exact QtFix CSV is retained.
+- Quit through OMEdit's normal confirmation dialog. Opened OMEdit-QtFix from
+  Finder, confirmed it was running before binding it through computer use,
+  then observed the main window and automatically loaded library tree.
+- Read-only process sampling confirmed the app-local PlugIns/platforms/
+  libqcocoa.dylib was loaded; Homebrew's Cocoa plugin hash is unchanged.
+
+FIXES VALIDATED
+1. Profile03 Documentation was black with QQuickWidget QRhi/OpenGL mismatch
+   warnings. MainWindow creates QOpenGLWidget children, while the platform
+   default Qt Quick backend differed. Profile04 sets Qt Quick to OpenGL on
+   macOS/Qt6 before QApplication. HTML now renders visibly. No renderer
+   isolation or global environment settings were changed.
+2. Profile04 exposed a Qt Cocoa accessibility crash during selected-row
+   library-tree inspection. The sampled main thread entered OMEdit's signal
+   handler from QMacAccessibilityElement::accessibilitySelectedChildren.
+   This matches QTBUG-149612. Applied the full merged Qt 6.12 branch fix,
+   b74d6cb3c5e8418602494ae549b60839d88ef858, to official Qt 6.12.0 sources;
+   built only Cocoa against the installed Qt 6.12.0_2 private headers.
+   A separate app variant loads the plugin via documented qt.conf paths.
+   Repeated library expansion and full simulation/plot flow then passed.
+   See GUI-QT-COCOA-FIX.json and plans/QT-COCOA-FIX-RECIPE.txt.
+
+DIAGNOSTIC HISTORY / LIMITS
+The first profile03 simulation used an absolute result filename that OMEdit
+prepended with its working directory. Switching to a basename fixed that
+operator configuration mistake. A double recent-file activation also attempted
+a duplicate model load; the native file-dialog path works.
+The GUI package-install combo did not respond through the UI controller, so the
+official installPackage scripting API installed the library instead. Versions
+and source SHA are in GUI-INSTALLED-LIBRARIES.json. These maintained packages
+are distinct from pinned vanilla MSL used for compiler-driven acceptance.
+Terminal UI is unsupported by the computer-use tool; no Terminal-window test
+is claimed. Finder and LaunchServices launch are directly validated.
+English translation-file and font-alias warnings are nonfatal. No full upstream
+regression suite, 3D animation, FMI, optimization or C++ runtime acceptance.
+The local plugin uses Qt private ABI: rebuild/remove it before changing Qt.

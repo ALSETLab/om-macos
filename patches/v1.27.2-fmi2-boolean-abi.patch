@@ -1,0 +1,49 @@
+--- a/OMCompiler/SimulationRuntime/c/fmi/FMI2Common.c
++++ b/OMCompiler/SimulationRuntime/c/fmi/FMI2Common.c
+@@ -202,14 +202,12 @@
+  * @param flowStatesInput          Dummy parameter used to enforce equation ordering.
+  * @param booleanValues            Output array for the retrieved boolean values.
+  */
+-void fmi2GetBoolean_OMC(void* in_fmi2, int numberOfValueReferences, double* booleanValuesReferences, double flowStatesInput, signed char* booleanValues)
++void fmi2GetBoolean_OMC(void* in_fmi2, int numberOfValueReferences, double* booleanValuesReferences, double flowStatesInput, int* booleanValues)
+ {
+   FMI2ModelExchange* FMI2ME = (FMI2ModelExchange*)in_fmi2;
+   fmi2_value_reference_t* valuesReferences_int = real_to_fmi2_value_reference(numberOfValueReferences, booleanValuesReferences);
+-  int* fmiBoolean = malloc(sizeof(int)*numberOfValueReferences);
+-  fmi2_status_t status = fmi2_import_get_boolean(FMI2ME->FMIImportInstance, valuesReferences_int, numberOfValueReferences, fmiBoolean);
+-  int_to_signedchar(fmiBoolean, booleanValues, numberOfValueReferences);
+-  free(fmiBoolean);
++  /* The generated Modelica external-C ABI uses int arrays for Boolean. */
++  fmi2_status_t status = fmi2_import_get_boolean(FMI2ME->FMIImportInstance, valuesReferences_int, numberOfValueReferences, booleanValues);
+   free(valuesReferences_int);
+ 
+ 
+@@ -221,7 +219,7 @@
+ /**
+  * @brief Wrapper for fmi2SetBoolean.
+  *
+- * Converts Modelica signed char booleans to FMI int before setting.
++ * Uses the int-sized Boolean array required by the Modelica external-C ABI.
+  * Only sets values in instantiated, initialization, or event mode.
+  *
+  * @param in_fmi2                  FMI2 model exchange instance.
+@@ -229,16 +227,13 @@
+  * @param booleanValuesReferences  Value references encoded as doubles.
+  * @param booleanValues            Boolean values to set.
+  */
+-void fmi2SetBoolean_OMC(void* in_fmi2, int numberOfValueReferences, double* booleanValuesReferences, signed char* booleanValues)
++void fmi2SetBoolean_OMC(void* in_fmi2, int numberOfValueReferences, double* booleanValuesReferences, int* booleanValues)
+ {
+   FMI2ModelExchange* FMI2ME = (FMI2ModelExchange*)in_fmi2;
+   if (FMI2ME->FMISolvingMode == fmi2_instantiated_mode || FMI2ME->FMISolvingMode == fmi2_initialization_mode || FMI2ME->FMISolvingMode == fmi2_event_mode) {
+     fmi2_value_reference_t* valuesReferences_int = real_to_fmi2_value_reference(numberOfValueReferences, booleanValuesReferences);
+-    int* fmiBoolean = malloc(sizeof(int)*numberOfValueReferences);
+-    fmi2_status_t status;
+-    signedchar_to_int(booleanValues, fmiBoolean, numberOfValueReferences);
+-    status = fmi2_import_set_boolean(FMI2ME->FMIImportInstance, valuesReferences_int, numberOfValueReferences, fmiBoolean);
+-    free(fmiBoolean);
++    /* Match the int-sized Boolean arrays passed by generated Modelica C. */
++    fmi2_status_t status = fmi2_import_set_boolean(FMI2ME->FMIImportInstance, valuesReferences_int, numberOfValueReferences, booleanValues);
+     free(valuesReferences_int);
+     if (status != fmi2_status_ok && status != fmi2_status_warning) {
+       ModelicaFormatError("fmi2SetBoolean failed with status : %s\n", fmi2_status_to_string(status));

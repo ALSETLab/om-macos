@@ -1,0 +1,30 @@
+<p>/private/tmp/REDACTED -port=55460 -logFormat=xmltcp -startTime=0 -stopTime=10 -stepSize=0.02 -tolerance=1e-06 -s=ida -outputFormat=csv -variableFilter=bus_7020.v|G1_bus6500.gENSAL.SPEED -r=/private/tmp/REDACTED -w -lv=LOG_STDOUT,LOG_ASSERT,LOG_STATS -inputPath=/private/tmp/REDACTED -outputPath=/private/tmp/REDACTED</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 0 (8781), because density of 0.00 remains under threshold of 0.10 and size of 2813 exceeds threshold of 1000.</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 1 (20993), because density of 0.00 remains under threshold of 0.10 and size of 2813 exceeds threshold of 1000.</p>
+LOG_STDOUT		| info	 | <p>The maximum density and the minimal system size for using sparse solvers can be specified using the runtime flags '&lt;-nlssMaxDensity=value&gt;' and '&lt;-nlssMinSize=value&gt;'.</p>
+LOG_STDOUT		| warning	 | <p>Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.</p>
+LOG_SUCCESS		| info	 | <p>The initialization finished successfully with 3 homotopy steps.</p>
+LOG_STATS		| info	 | <p>### STATISTICS ###</p>
+|		| |	 | | <p>timer</p>
+|		| |	 | | | <p>    0.287573s          reading init.xml</p>
+|		| |	 | | | <p>    0.130052s          reading info.xml</p>
+|		| |	 | | | <p>  0.00279735s [  0.8%] pre-initialization</p>
+|		| |	 | | | <p>   0.0537006s [ 15.4%] initialization</p>
+|		| |	 | | | <p> 0.000140507s [  0.0%] steps</p>
+|		| |	 | | | <p>   0.0775438s [ 22.2%] solver (excl. callbacks)</p>
+|		| |	 | | | <p>  0.00834895s [  2.4%] creating output-file</p>
+|		| |	 | | | <p>   0.0220094s [  6.3%] event-handling</p>
+|		| |	 | | | <p>  0.00121672s [  0.3%] overhead</p>
+|		| |	 | | | <p>    0.183734s [ 52.6%] simulation</p>
+|		| |	 | | | <p>    0.349491s [100.0%] total</p>
+|		| |	 | | <p>events</p>
+|		| |	 | | | <p>    1 state events</p>
+|		| |	 | | | <p>    0 time events</p>
+|		| |	 | | <p>solver: ida</p>
+|		| |	 | | | <p>  276 steps taken</p>
+|		| |	 | | | <p>  333 calls of functionODE</p>
+|		| |	 | | | <p>   28 evaluations of jacobian</p>
+|		| |	 | | | <p>    1 error test failures</p>
+|		| |	 | | | <p>    0 convergence test failures</p>
+|		| |	 | | | <p>0.102966s time of jacobian evaluation</p>
+LOG_SUCCESS		| info	 | <p>The simulation finished successfully.</p>

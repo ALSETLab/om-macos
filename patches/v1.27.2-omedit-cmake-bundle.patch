@@ -1,0 +1,63 @@
+diff --git a/OMEdit/OMEditGUI/CMakeLists.txt b/OMEdit/OMEditGUI/CMakeLists.txt
+index 7278c272ff..3637c02bbe 100644
+--- a/OMEdit/OMEditGUI/CMakeLists.txt
++++ b/OMEdit/OMEditGUI/CMakeLists.txt
+@@ -15,7 +15,15 @@ add_executable(OMEdit WIN32 main.cpp rc_omedit.rc ${app_icon_macos})
+ target_link_libraries(OMEdit PRIVATE OMEditLib)
+ 
+ if(APPLE)
+-  set_target_properties(OMEdit PROPERTIES MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/Info.plist)
++  # The QMake template uses @EXECUTABLE@ and @ICON@, which CMake leaves empty.
++  string(REGEX MATCH "[0-9]+[.][0-9]+[.][0-9]+" omedit_bundle_version "${SOURCE_REVISION}")
++  set_target_properties(OMEdit PROPERTIES
++    MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Info.cmake.plist.in"
++    MACOSX_BUNDLE_BUNDLE_NAME "OMEdit"
++    MACOSX_BUNDLE_GUI_IDENTIFIER "org.openmodelica.OMEdit"
++    MACOSX_BUNDLE_ICON_FILE "omedit.icns"
++    MACOSX_BUNDLE_BUNDLE_VERSION "${omedit_bundle_version}"
++    MACOSX_BUNDLE_SHORT_VERSION_STRING "${omedit_bundle_version}")
+ endif()
+ 
+ if(OM_OMEDIT_INSTALL_RUNTIME_DLLS AND MINGW)
+--- /dev/null
++++ b/OMEdit/OMEditGUI/Info.cmake.plist.in
+@@ -0,0 +1,39 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
++<plist version="1.0">
++<dict>
++  <key>CFBundleExecutable</key>
++  <string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>
++  <key>CFBundleIdentifier</key>
++  <string>${MACOSX_BUNDLE_GUI_IDENTIFIER}</string>
++  <key>CFBundleName</key>
++  <string>${MACOSX_BUNDLE_BUNDLE_NAME}</string>
++  <key>CFBundleIconFile</key>
++  <string>${MACOSX_BUNDLE_ICON_FILE}</string>
++  <key>CFBundlePackageType</key>
++  <string>APPL</string>
++  <key>CFBundleInfoDictionaryVersion</key>
++  <string>6.0</string>
++  <key>CFBundleVersion</key>
++  <string>${MACOSX_BUNDLE_BUNDLE_VERSION}</string>
++  <key>CFBundleShortVersionString</key>
++  <string>${MACOSX_BUNDLE_SHORT_VERSION_STRING}</string>
++  <key>NSPrincipalClass</key>
++  <string>NSApplication</string>
++  <key>CFBundleDocumentTypes</key>
++  <array>
++    <dict>
++      <key>CFBundleTypeExtensions</key>
++      <array><string>mo</string></array>
++      <key>CFBundleTypeIconFile</key>
++      <string>${MACOSX_BUNDLE_ICON_FILE}</string>
++      <key>CFBundleTypeName</key>
++      <string>Modelica Model</string>
++      <key>CFBundleTypeRole</key>
++      <string>Editor</string>
++      <key>LSIsAppleDefaultForType</key>
++      <true/>
++    </dict>
++  </array>
++</dict>
++</plist>

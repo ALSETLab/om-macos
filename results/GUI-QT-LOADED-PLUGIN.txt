@@ -1,0 +1,2 @@
+    +         806 QCocoaEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>)  (in libqcocoa.dylib) + 2004  [0x10bfe9548]
+       0x10bfd4000 -        0x10c085767 +libqcocoa.dylib (0) <262C6F80-E259-3104-BCF6-4B2232271B73> /Users/*/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib

@@ -1,0 +1,18 @@
+// Modelica 4.0.0 must resolve to the separately pinned MSL checkout.
+setCommandLineOptions("--simCodeTarget=C");
+setCompiler("/usr/bin/clang");
+setCXXCompiler("/usr/bin/clang++");
+// The source checkout has unversioned folder names. Load all three pinned
+// top-level packages explicitly, then verify their versions and source paths.
+loadFile(getEnvironmentVar("OM_TRIAL_MSL") + "/Complex.mo", uses=false);
+loadFile(getEnvironmentVar("OM_TRIAL_MSL") + "/ModelicaServices/package.mo", uses=false);
+loadFile(getEnvironmentVar("OM_TRIAL_MSL") + "/Modelica/package.mo", uses=false);
+getVersion(Modelica);
+getSourceFile(Modelica);
+getVersion(ModelicaServices);
+getSourceFile(ModelicaServices);
+getVersion(Complex);
+getSourceFile(Complex);
+getErrorString();
+simulate(Modelica.Electrical.Analog.Examples.ChuaCircuit, stopTime=100.0, numberOfIntervals=1000, tolerance=1e-6, outputFormat="csv", fileNamePrefix="Chua");
+getErrorString();

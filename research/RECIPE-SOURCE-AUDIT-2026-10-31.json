@@ -1,0 +1,131 @@
+{
+  "inspected_on": "2026-10-31",
+  "method": "Read-only GitHub connected-tool source inspection; no checkout or configuration.",
+  "sources": [
+    {
+      "path": "CMakeLists.txt",
+      "blob": "2703c32b7ed56f08320cf849d21ff67130d65b6f",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/CMakeLists.txt",
+      "blob": "380e3f0926f4c5a957b1476168b59c95340bc306",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/CMakeLists.txt"
+    },
+    {
+      "path": ".gitmodules",
+      "blob": "dbf7b97176c00fe5bc9c84de3518da6a77101844",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/.gitmodules"
+    },
+    {
+      "path": "README.cmake.md",
+      "blob": "d64db0eff88feb022d251582fe1de0bc482c8234",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/README.cmake.md"
+    },
+    {
+      "path": "OMCompiler/Parser/CMakeLists.txt",
+      "blob": "c2321916490446976eb64eae20b1837d9105f682",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/Parser/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/Compiler/CMakeLists.txt",
+      "blob": "2f848fed1ebf70d5fd5b8f4e0edb349a4692e3e5",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/Compiler/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/Compiler/runtime/CMakeLists.txt",
+      "blob": "a4e736b4e04eae5baa956f25cea3b048439dfbea",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/Compiler/runtime/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/c/CMakeLists.txt",
+      "blob": "0d834b4863db804b21ada551d053bb6e2fa39295",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/c/CMakeLists.txt"
+    },
+    {
+      "path": "libraries/CMakeLists.txt",
+      "blob": "608616f04b12b97ee05592dde52ae09f8e328085",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/libraries/CMakeLists.txt"
+    },
+    {
+      "path": "testsuite/CMakeLists.txt",
+      "blob": "385b16991dc26c567da59a1fa76ca830a8301fb8",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/testsuite/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/Parser/.cmake/omc_antlr_target_macros.cmake",
+      "blob": "467e03f125c1b9293cb12e60a3dad9498afb6145",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/Parser/.cmake/omc_antlr_target_macros.cmake"
+    },
+    {
+      "path": "OMEdit/CMakeLists.txt",
+      "blob": "149570b02dbf91947d916edf05966b8adfe56b3e",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMEdit/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/3rdParty/CMakeLists.txt",
+      "blob": "4d53d8bf59ef7f85fa25f840137d58647c2b6e20",
+      "url": "https://github.com/OpenModelica/OMCompiler-3rdParty/blob/dfc66f9ee9ab081c79a33bcb208e3b307f48f16f/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/3rdParty/libffi/CMakeLists.txt",
+      "blob": "69d21478f429bf44ea938f0ba47cb5b4f6ab3ff3",
+      "url": "https://github.com/OpenModelica/OMCompiler-3rdParty/blob/dfc66f9ee9ab081c79a33bcb208e3b307f48f16f/libffi/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/3rdParty/antlr/CMakeLists.txt",
+      "blob": "040194d3a4f5a3900eb6d8b42dc0864a63aad47e",
+      "url": "https://github.com/OpenModelica/OMCompiler-3rdParty/blob/dfc66f9ee9ab081c79a33bcb208e3b307f48f16f/antlr/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/3rdParty/sundials-5.4.0/CMakeLists.txt",
+      "blob": "bbaf2e1ed1cec50ac55956544023984d81bd9030",
+      "url": "https://github.com/OpenModelica/OMCompiler-3rdParty/blob/dfc66f9ee9ab081c79a33bcb208e3b307f48f16f/sundials-5.4.0/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/CMakeLists.txt",
+      "blob": "fa2c0f051d0628b207f5063417fb23f165e26208",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/ParModelica/CMakeLists.txt",
+      "blob": "b1f85c377370e1cd3cd7011ae8b6e99386f554fb",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/ParModelica/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/OMSICpp/CMakeLists.txt",
+      "blob": "650bf46e3112e1e0f6d61d4d234c86d471a2f820",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/OMSICpp/CMakeLists.txt"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/OMSICpp/cmake_integrated.cmake",
+      "blob": "c2ad1d2601ada7726997101dfec1a91fa04a6b61",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/OMSICpp/cmake_integrated.cmake"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/c/simulation/solver/dassl.c",
+      "blob": "4e01bcbd0d28c07b699ec386b8b789590486da5e",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/c/simulation/solver/dassl.c"
+    },
+    {
+      "path": "OMCompiler/SimulationRuntime/c/simulation/solver/ida_solver.c",
+      "blob": "f7fce3d1c4bea8bdbeb0531a854665f711ce13a0",
+      "url": "https://github.com/OpenModelica/OpenModelica/blob/4f2b2b1d9475214ff7fdcf234133226e426c3fb9/OMCompiler/SimulationRuntime/c/simulation/solver/ida_solver.c"
+    }
+  ],
+  "cmake_references": [
+    "https://cmake.org/cmake/help/v4.4/module/FindBLAS.html",
+    "https://cmake.org/cmake/help/latest/module/FindOpenMP.html",
+    "https://cmake.org/cmake/help/latest/variable/CMAKE_OSX_DEPLOYMENT_TARGET.html"
+  ],
+  "local_modules_read": "/opt/homebrew/opt/cmake/share/cmake/Modules: FindIconv.cmake, FindIntl.cmake, FindCURL.cmake, FindBLAS.cmake, FindOpenMP.cmake. Installed CMake 4.4.5.",
+  "limits": "Configuration, parser generation, compiler bootstrap, numerical simulation and GUI have not been run. Other historical issue statuses in SOURCES.json were not refreshed by this session; recheck relevant issues before the authorized build. The OMSICpp guard is prepared, not applied or build-tested.",
+  "issues_refreshed": [
+    {
+      "number": 15906,
+      "url": "https://github.com/OpenModelica/OpenModelica/issues/15906",
+      "state": "open",
+      "scope": "Issue body/state and exact stable DASSL/IDA sources checked; not compiled."
+    }
+  ]
+}

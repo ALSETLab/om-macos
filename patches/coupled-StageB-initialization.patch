@@ -1,0 +1,21 @@
+--- ImportedStageB.mo.original
++++ ImportedStageB.mo
+@@ -44,14 +44,17 @@
+ 
+   FMI2EnterInitializationMode(instance);
+ 
++  FMI2SetReal(instance, valueReferences={ 3 }, nValues=1, values={ u_start });
++
+   FMI2ExitInitializationMode(instance);
+ 
+ algorithm
+ 
+   when sample(startTime, communicationStepSize) then
+-    FMI2SetReal(instance, valueReferences={ 3 }, nValues=1, values={ pre(u) });
++
+ 
+     if time >= startTime + communicationStepSize then
++      FMI2SetReal(instance, valueReferences={ 3 }, nValues=1, values={ pre(u) });
+       FMI2DoStep(instance,
+         currentCommunicationPoint=time - communicationStepSize,
+         communicationStepSize=communicationStepSize,

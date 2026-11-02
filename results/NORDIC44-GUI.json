@@ -1,0 +1,24 @@
+{
+  "status": "PASS_DIRECT_OMEDIT_SIMULATION",
+  "model_file": "/Users/USER/Developer/om-macos-build/user-models/Nordic44_Mac.mo",
+  "sha256": "0cb3b6e39f743d8436b2edae34597f178d4fc8770690f817c4ee125d972972b4",
+  "persisted_flags": "--daeMode --tearingMethod=minimalTearing --numProcs=4",
+  "gui_additional_translation_flags_field": "empty: model annotation applied by compiler automatically; no manual translation flags injected in this GUI test",
+  "gui_compilation_processors": 4,
+  "solver": "ida",
+  "tolerance": 1e-06,
+  "stop_time": 10,
+  "output_interval": 0.02,
+  "rows": 504,
+  "all_values_finite": true,
+  "last": {
+    "time": "10",
+    "G1_bus6500.gENSAL.w": "-1.44964464223672e-05",
+    "bus_7020.v": "1.000011212793181",
+    "G1_bus6500.gENSAL.SPEED": "-1.44964464223672e-05"
+  },
+  "difference_from_prior_isolated_504_row_csv": 0.0,
+  "ui_confirmation": "Simulation of Nordic44_Mac finished. Initialization and simulation success lines observed. bus_7020.v visibly plotted 0..10s.",
+  "launcher": "/Users/USER/Applications/OpenModelica Mac/OMEdit.app",
+  "launcher_test": "Finder opened shortcut with validated OMEdit already running; existing successful model/plot session remained available. No cold restart was performed in this follow-up."
+}

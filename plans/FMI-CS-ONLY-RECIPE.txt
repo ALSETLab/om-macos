@@ -1,0 +1,68 @@
+SMIB FMI 2 CS-ONLY RECIPE — VERIFIED 2026-11-01
+
+Prerequisites already present on this Mac
+  BASE="$HOME/Developer/om-macos-build"
+  PROJECT="$(pwd -P)"
+  PY=$BASE/fmi-acceptance-20261101-01/fmpy-venv/bin/python
+
+  Accepted compiler: BASE/install-gui-v1.27.2-apple-04/bin/omc
+  Patched FMI library: BASE/cs-repair-20261101-01/install-modelica-fmi/FMI
+  MSL4.0.0+maint.om SHA bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8
+  OpenIPSL3.2.0-dev SHA 9a595ebfe42696650108dbaa47b112cf7afb24e1
+  Modelica-FMI0.0.11 commit b6965107aabe4e9218c2c9bb661478e151746296,
+  with the lifetime patch from plans/FMI-CS-REPAIR-RECIPE.txt.
+
+Run the reproducible CLI acceptance in a NEW root
+  "$PY" "$PROJECT/scripts/run-cs-only-acceptance.py" \
+    --base "$BASE" --root "$BASE/cs-only-acceptance-NEW"
+
+  The runner refuses an existing root. It uses four compilation jobs,
+  bounded subprocesses and the existing toolchain; it installs nothing.
+  It copies models/OpenIPSL_SMIB_CS_FMU.mo, loads the pinned installed
+  libraries and exports FMI2 with fmuType="cs", CVODE and static platform.
+  It verifies XML has only a CoSimulation interface and no dynamic state
+  set, then uses prepare-arm64-fmu.py to add the required aarch64-darwin
+  directory to an ARM64 copy while preserving darwin64 for the other host.
+  The release importer plus repaired library build TestSMIBCSOnly.
+  Five FMPy and five Modelica-FMI runs are checked against the original
+  native SMIB reference. A separate process checks output derivatives.
+  Inspect summary.json and the per-stage logs; successful omc exit alone
+  does not prove the artifact or numerical check passed.
+
+  Accepted execution:
+  BASE/cs-only-repair-20261101-01/final
+  Its first harness run exposed a checker KeyError for a non-exported
+  parameter, fixed without changing the FMU. The corrected derivative-only
+  run passed; the initial harness report/log is preserved. See the results.
+
+Model change, explicitly scoped
+  The export source extends SMIB_AVR_PSS with:
+    G1(machine(delta(stateSelect=StateSelect.always),
+               e2d(stateSelect=StateSelect.always),
+               e2q(stateSelect=StateSelect.always)))
+  This keeps the physical equations/parameters and retains three physical
+  states. Do not omit these modifiers when selecting CS-only export.
+  The original unmodified export source still needs the dual-interface
+  workaround; no universal compiler repair is claimed.
+
+Saved GUI example
+  Load BASE/cs-repair-20261101-01/install-modelica-fmi/FMI/package.mo first,
+  then BASE/user-models/SMIB_FMI_CS_Only.mo. Finder's FMI Library and Models
+  shortcuts provide these locations. See USAGE.txt for the GUI steps.
+  Settings: 0..10 seconds, interval .001, tolerance1e-8, filter
+  voltage|rotorAngle|speed. Select CSV and four processors in Simulation Setup.
+  The imported block has FMU tolerance1e-8 and communicationStepSize=.001.
+  Keep both investigation roots: the model uses the new extracted FMU and
+  the earlier repaired shared library by absolute local paths.
+
+  The saved model is generated ImportedSMIBCSOnly.mo with the class renamed
+  to SMIB_FMI_CS_Only, resource URIs changed to the absolute final/import/
+  Resources directory, and the above simulation defaults. The exported
+  wrapper is also saved in user-models/OpenIPSL_SMIB_CS_FMU.mo.
+  The older SMIB_FMI_CS.mo dual-interface example is preserved separately.
+
+Evidence and limits
+  results/FMI-CS-ONLY.txt/.json; full GUI CSV under final/gui.
+  First output derivatives pass only the seven documented smooth-time
+  checks. Input interpolation, coupled FMUs, FMI3 and portability are not
+  established by this recipe. No upstream publication was performed.

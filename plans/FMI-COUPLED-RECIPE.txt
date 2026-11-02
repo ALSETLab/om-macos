@@ -1,0 +1,73 @@
+COUPLED FMI 2 CS RECIPE — verified 2026-11-01
+
+Use the existing accepted local toolchain; install nothing new.
+  BASE="$HOME/Developer/om-macos-build"
+  PROJECT="$(pwd -P)"
+  PY=$BASE/fmi-acceptance-20261101-01/fmpy-venv/bin/python
+
+Run in a NEW root (the script refuses an existing directory):
+  "$PY" "$PROJECT/scripts/run-coupled-cs.py" \
+    --base "$BASE" --root "$BASE/coupled-cs-NEW" --restart-input-solver
+
+The --restart-input-solver option is REQUIRED for the accepted recipe.
+Without it, the runner intentionally tests the unmodified exported runtime,
+which failed the tight exact-recurrence check in preserved trials.
+
+Stages
+  Copy models/CoupledCSReference.mo and export StageA/StageB as FMI2 CS-only
+  with CVODE, four jobs and static platform. Both Modelica experiment
+  annotations explicitly select1e-12 for the embedded solver. The native
+  monolithic reference uses DASSL1e-10 and is checked against a closed-form
+  matrix exponential.
+
+  Extract each FMU into its own runtime-StageA/B directory. Apply the checked
+  small changed-real-input restart insertion in fmi2SetReal. Configure
+  the included CMake project with Apple clang, arm64, target27.2, Ninja and
+  CMAKE_POLICY_VERSION_MINIMUM=3.5; build create_fmu with four workers.
+  Keep the original export and rebuilt FMUs separately. The installed compiler
+  source/runtime is never patched by this runner.
+
+  Add aarch64-darwin alongside darwin64 using prepare-arm64-fmu.py. Import
+  with the existing repaired Modelica-FMI0.0.11 package. Preserve originals
+  as ImportedStageA/B.mo.original, then correct only the generated wrappers:
+  set u_start in Initialization Mode; set pre(u) only in the branch doing
+  doStep; get outputs afterward. No global package changes.
+
+  Build CoupledFMU and run both hosts for d=0/.25 and h=.1/.05/.025/.0125.
+  Require complete finite grids, exact sampled recurrence and cross-host
+  max errors<=2e-7, first-order error ratios1.7..2.3 and finest continuous
+  error<=.005. Native continuous error limit1e-7. Repeated finest runs are
+  required to be byte-identical; reverse FMPy slave execution order once.
+
+  Modelica command-line runs use -stepSize=<h> and -stopTime=5.00625 as
+  separate runtime flags. Do not put stepSize inside -override: this version
+  does not recognize it as a model variable. FMU stopTime is also5.00625.
+  The comparison window remains0..5; the small tail includes the final
+  Modelica sample despite accumulated clock rounding. See results for details.
+
+Artifacts
+  summary.json: stage commands, checks, errors and hashes.
+  StageA_ARM64.fmu, StageB_ARM64.fmu: accepted local ARM64 compatibility FMUs.
+  import/CoupledFMU: generated simulator (run with cwd=import, so init.xml is found).
+  Coupled_FMI_CS.mo: standalone GUI example with embedded wrapper definitions
+  and absolute resource paths for the new root. The packaging helper was
+  added after numerical acceptance and its output checked byte-for-byte
+  against the actual saved GUI model; no numerical code changed afterward.
+
+Accepted execution and GUI example
+  BASE/coupled-cs-20261101-05
+  BASE/user-models/Coupled_FMI_CS.mo
+  Load BASE/cs-repair-20261101-01/install-modelica-fmi/FMI/package.mo first.
+  Open the model, use stop5.00625, interval.0125, tolerance1e-10, four
+  compilation processors, CSV, filter x|z|y. Simulate and plot top-level x.
+  OMEdit may display a rounded/recalculated output interval; enter.0125.
+  The separate communicationStep parameter remains.0125 regardless of the
+  GUI output interval. GUI CSV matches the accepted CLI CSV exactly.
+  Keep both roots and use the unchanged validated OMEdit-QtFix.app.
+
+Scope
+  Existing OpenModelica v1.27.2/profile04, MSL4.0.0+maint.om,
+  FMPy0.3.32 and the repaired Modelica-FMI0.0.11 library are reused.
+  These two small linear FMUs establish sampled real-input coupling and
+  step refinement on this Mac. They do not accept generic FMI importing,
+  interpolation, event-rich nonlinear coupling, FMI3 or other platforms.

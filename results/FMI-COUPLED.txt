@@ -1,0 +1,125 @@
+COUPLED FMI 2 CS ACCEPTANCE — 2026-11-01
+
+PASS within the small linear, fixed-step, real-input scope below.
+Two genuine CS-only FMUs run together in FMPy, Modelica-FMI and OMEdit.
+The saved GUI example compiled with four workers, simulated successfully,
+and visibly plotted x in Plot 2. Its CSV is byte-identical to the matching
+Modelica-FMI CLI run. The accepted compiler, app, Modelica-FMI shared library
+and earlier SMIB examples were not changed. No packages were installed.
+
+Accepted root
+  ~/Developer/om-macos-build/coupled-cs-20261101-05
+  Working FMUs: StageA_ARM64.fmu and StageB_ARM64.fmu in that root.
+  User model: ~/Developer/om-macos-build/user-models/Coupled_FMI_CS.mo
+  Load cs-repair-20261101-01/install-modelica-fmi/FMI/package.mo first.
+  Keep both roots; the saved model has absolute resource paths.
+
+Problem and independent reference
+  A: x'=-x+uA, y=x+d*uA, x(0)=1.
+  B: z'=-2*z+uB, z(0)=0.5.
+  Connect uA=z, uB=y. Test d=0 and d=0.25.
+  The continuous solution is exp(M*t)*[1;0.5], M=[-1,1;1,-2+d].
+  The checker evaluates a closed-form 2x2 matrix exponential without using
+  either simulator. Native monolithic Modelica agrees within 5.74e-10.
+  StageA's XML declares y dependent on its real input; StageB has no direct
+  input contribution to its output. This is not an algebraic-loop solver test.
+
+Coupling semantics
+  At each communication point, freeze both previous outputs before advancing
+  either FMU (explicit Jacobi, zero-order-held inputs). For a step h:
+    x_next = exp(-h)*x + (1-exp(-h))*z
+    z_next = exp(-2h)*z + (1-exp(-2h))*y/2
+    y_next = x_next + d*z
+  Here z and y on the right are the previous communication-point values.
+  In particular, y_next uses the held input, not the newly calculated z_next.
+  The direct contribution therefore has a sampled delay, as expected for
+  this master algorithm. No get-after-set call without doStep is used in
+  Step Mode. No input derivatives/interpolation are requested.
+
+Acceptance checks actually run
+  0..5 s; h=0.1,0.05,0.025,0.0125 s; both d values; both hosts (16 runs).
+  Two additional runs per host/case at h=.0125 (8 runs), making three each.
+  All repeats are byte-identical within each host/case. One FMPy repeat
+  reverses the order of slave stepping and produces identical results.
+  Both FMUs pass FMPy schema validation; no ModelExchange interface exists.
+  Every expected regular sample is finite and present, including t=0 and5.
+  Keep the last event iteration at each grid time in Modelica CSV output.
+  Maximum host-to-host absolute difference across the sweep: 2.56e-14.
+  Maximum difference from exact sampled recurrence: 3.79e-10 (limit2e-7).
+  The continuous-reference error is dominated by coupling step size:
+
+     h [s]         max error d=0        max error d=.25
+     0.1           0.0141229633         0.0218464126
+     0.05          0.0070359865         0.0109537808
+     0.025         0.0035111028         0.0054835510
+     0.0125        0.0017537638         0.0027433685
+
+  Errors are maxima over x,z,y and the full comparison interval, with no
+  excluded windows. Consecutive ratios are1.994..2.007 (required1.7..2.3);
+  finest-step maximum is below the predeclared0.005 screening limit.
+  This is evidence of first-order convergence, not negligible coupling error.
+  GUI d=.25/h=.0125: recurrence error3.79e-10; continuous error0.00274337.
+
+Three local recipe corrections and one endpoint accommodation
+  1. Modelica-FMI0.0.11's generated wrapper sets pre(u) and gets outputs
+     at t=0 without doStep between them. FMI2 Section4.2.3 forbids that
+     sequence in Step Mode. The local generated wrappers now set u_start
+     during Initialization Mode, skip the t=0 Step Mode setter, and keep
+     the pre(u)/doStep/get sequence on subsequent samples. Initial inputs
+     are specified consistently: uA=.5, uB=1+.5*d. The importer and shared
+     library themselves remain unchanged. This finding is source/protocol
+     evidence, not a claim that the original sequence crashed these FMUs.
+
+  2. This runtime constructs CVODE in fmi2Instantiate using the exported
+     experiment tolerance. fmi2SetupExperiment's requested tolerance is
+     stored separately and does not reset CVODE's tolerances. Export both
+     stages with experiment(Tolerance=1e-12); runtime logs confirm1e-12.
+     Merely requesting a tight host tolerance is insufficient here.
+
+  3. Reusing CVODE history across changes to held real inputs failed the
+     sampled-recurrence threshold, even after tightening tolerance. Each
+     new FMU's extracted fmu2_model_interface.c now sets didEventStep when
+     a real input actually changes in CS Step Mode. The existing runtime
+     restart path calls CVodeReInit before integrating the changed RHS.
+     Only the two FMUs were rebuilt with four workers and ARM64/macOS27.2
+     settings. Their source patch is retained in patches/. The unmodified
+     compiler continues to export the original runtime; use this recipe
+     explicitly. This is scoped evidence for real held inputs in these
+     linear models, not a general event/input-interpolation runtime repair.
+
+  4. At h=.0125, accumulated Modelica sample times put the final event a
+     few floating-point units beyond5.0. A run stopping exactly at5 returned
+     the previous held value there. The accepted Modelica/GUI runs stop at
+     5.00625 (half the finest communication step beyond5). Compare only the
+     0..5 grid; include the actual final event. FMPy stops at5.0. Do not
+     remove the final comparison point or claim the clock rounding is fixed.
+
+Preserved investigations
+  coupled-cs-20261101-01: default exported1e-6, recurrence error9.67e-5.
+  -02: explicit1e-10, first failing check5.52e-7 at h=.025,d=0.
+  -03: explicit1e-12, first failing check4.33e-7 at h=.05,d=0.
+  -04: input restart repair passes numerical steps; final Modelica endpoint
+       at h=.0125 fails6.74e-4 because its final sample was omitted.
+  -05: corrected endpoint recipe, full sweep/repeats/GUI pass.
+  Thresholds were not loosened. Initial output-state StateSelect.always
+  attributes were unnecessary and caused alias-state warnings; removed
+  before -02. Original trial sources, commands and logs remain in each root.
+  A supplementary short trace attempt first used the wrong working directory
+  and could not find the generated init.xml. Correct working directory passed,
+  but the requested FMI trace files were empty; no dynamic call-trace claim
+  is made. Wrapper ordering was checked in source and numerical initialization.
+  The imported coupled model retains a compiler warning about unspecified
+  initial conditions; tested post-initialization values and all trajectories
+  pass. Initial zero/pre-update plot rows are not post-sample values.
+
+Reproduction and limits
+  plans/FMI-COUPLED-RECIPE.txt; scripts/run-coupled-cs.py; results/FMI-COUPLED.json.
+  JSON includes hashes, commands, per-signal errors, repeats, GUI evidence,
+  protected baseline hashes and historical failures. Original and rebuilt
+  FMUs are distinct; compatibility copies retain both darwin64 and
+  aarch64-darwin directories with identical ARM64 binaries.
+  No global library/settings change, package update or upstream publication.
+  FMI3, multirate/asynchronous coupling, rollback/algebraic loops, interpolation,
+  nonlinear/event-rich coupling and partitioned power systems remain untested.
+  Next: isolate single-FMU discontinuous-input cases and initialization cases
+  before extending these local repairs to more complex coupled models.

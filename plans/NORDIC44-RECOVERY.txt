@@ -1,0 +1,57 @@
+Nordic44 recovery recipe — tested locally 2026-11-01
+
+CURRENT UPDATE: the saved model Nordic44_Mac.mo now compiles and simulates
+directly in OMEdit with these settings; its output matches the isolated
+504-row result exactly. Open it from ~/Applications/OpenModelica Mac/Models.
+See USAGE.txt and results/OPENIPSL-ACCEPTANCE.txt for the completed workflow.
+The original OpenIPSL library remains unchanged. The historical instructions
+below describe the earlier isolated run. Numerical consistency passes at
+1e-6 vs 1e-7; a run at 1e-8 timed out after the t=2 event.
+
+Model: OpenIPSL.Examples.N44.Original.Nordic44_Original_Case
+OpenIPSL: 3.2.0-dev, package-manager SHA 9a595ebfe42696650108dbaa47b112cf7afb24e1.
+Compiler: native OpenModelica v1.27.2-cmake, GUI profile04.
+
+The original GUI run failed at time=0. Generated initialization equations divide
+by transformer coefficients that are zero in this case. Changing nonlinear
+solvers alone did not fix it. The tested workaround uses minimal tearing.
+It does not change model equations, parameters, or power-flow data.
+
+For a future OMEdit run of this model:
+  Simulation Setup -> Translation Flags -> Additional Translation Flags:
+    --daeMode --tearingMethod=minimalTearing
+  General: start 0, stop 10, tolerance 1e-6, 500 intervals, solver ida.
+  Four compilation processes were used in the isolated test.
+  Apply these to this model, rather than changing global translation defaults.
+  These GUI settings are instructions for a future run, not settings already
+  saved to the user's library. The current successful result was compiled/run
+  separately and then imported through File -> Open Result File(s).
+
+Exact tested compiler script:
+  models/Nordic44-MinimalTearing.mos
+
+Completed build and complete logs (outside Dropbox):
+  /Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing
+
+To reproduce the translation, make a fresh directory outside Dropbox, change
+into it, and invoke the GUI profile04 compiler on the saved .mos script:
+  /Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/bin/omc /path/to/om-macos/models/Nordic44-MinimalTearing.mos
+Use PATH=/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin
+and OPENMODELICAHOME=/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04
+for that command. Do not reuse the completed output directory for reproduction.
+From the fresh output directory run:
+  ./Nordic44_MinimalTearing -lv=LOG_STATS,LOG_INIT
+
+The saved script builds only the requested model with the installed library;
+it does not rebuild or install OpenModelica. Confirm the recorded library
+version/SHA before claiming identical reproduction after a library update.
+
+Success criterion observed here: initialization succeeded with 3 homotopy steps,
+simulation finished successfully at t=10, all 504 rows in the filtered CSV were
+finite. The output selects bus_7020.v and G1_bus6500.gENSAL.SPEED (plus its w alias).
+Numerical completion is not an independent power-system reference validation.
+
+Final result:
+  /Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing_res.csv
+The voltage trace is displayed in OMEdit Plot 2; Plot 1 preserves the earlier
+TCSC result. The original failed-run output remains available in Messages.

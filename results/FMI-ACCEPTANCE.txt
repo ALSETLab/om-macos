@@ -1,0 +1,82 @@
+FMI ACCEPTANCE — 2026-11-01
+
+PASS: native ARM64 FMI 2.0 Model Exchange export and execution in FMPy.
+OpenModelica re-import and the bundled OMSimulator are not accepted.
+
+Model and environment
+  OpenIPSL.Examples.KundurSMIB.SMIB_AVR_PSS, with explicit output aliases:
+  voltage = B1.v [per unit], rotorAngle = G1.machine.delta [radians],
+  speed = G1.machine.w [per unit; nominal speed is 1, not 0].
+  The wrapper changes no physical equations or parameter values.
+  Fault application at 0.5s and clearing at 0.57s are included.
+  OpenIPSL 3.2.0-dev SHA 9a595ebfe42696650108dbaa47b112cf7afb24e1.
+  MSL 4.0.0+maint.om SHA bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.
+  Compiler: v1.27.2-cmake, accepted GUI profile04, unchanged by this test.
+  Host: M2 Pro, macOS 27.2, ARM64 Python 3.15.2 and FMPy 0.3.32.
+
+Exported artifact
+  /Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu
+  SHA256: f1b1adb6f5f0e6f91d796c9dce582e45e14c1f90c9c2620f4bdb999808966931
+  Contains FMI 2.0 Model Exchange, sources/resources, and an ARM64 Mach-O
+  library under the legacy FMI 2 directory binaries/darwin64.
+  This directory name does not mean an Intel binary is included.
+  The library declares minimum macOS 27.2 and SDK 27.2. Its only external
+  dynamic dependency is /usr/lib/libSystem.B.dylib; the @rpath entry is
+  its own install name. No Homebrew or OpenModelica runtime install is
+  needed by this binary. A compatible FMI host and solver are required.
+  FMPy model-description/archive validation reports zero issues.
+
+Independent-runtime numerical comparison
+  Native DASSL and FMPy/CVODE both completed 0..10s at tolerance 1e-8.
+  FMPy returned 10005 finite rows. Compared 9995 of 10001 regular samples
+  at 0.001s spacing, excluding a one-interval margin around event samples.
+  No interpolation was performed over fault discontinuities.
+  Screening criterion per signal:
+    maximum absolute error <= 1e-6 + 1e-4 * peak absolute native value.
+
+  Signal                 Maximum absolute error       Result
+  Voltage                2.3122885895e-7 pu             PASS
+  Rotor angle            8.2747685237e-7 rad            PASS
+  Rotor speed            1.3647416752e-8 pu             PASS
+
+  This checks interoperability and numerical consistency of the exported
+  equations. It is not an independent validation of power-system physics.
+
+Additional importer findings
+  Bundled OMSimulator v2.1.3.post17-g81bd489-mac-notlm searched for
+  binaries/linux32/OpenIPSL_SMIB_FMU.so, then aborted (exit -6). It did
+  not execute the Mac FMU. Use FMPy for the accepted workflow.
+
+  OpenModelica importFMU generates a Modelica wrapper. Compilation needs
+  a local -lz addition to resolve crc32/inflate from libfmilib.a.
+  After linking, the default event limit of 20 produced exit 1. A run
+  with -mei=100 completed, but a clean rebuild at the same limit again
+  failed after writing data through t=10. A complete CSV is insufficient
+  to accept that run: successful process completion is also required.
+  Increasing the event limit is not a reliable workaround. The exact
+  cause remains unresolved; no compiler/FMI runtime source was changed.
+  The folder named 'accepted' inside the full test root contains this
+  failed combined trial. Only 'final' is the accepted FMPy workflow.
+
+Dependency changes
+  Created fmpy-venv under the full test root. Installed FMPy 0.3.32 and
+  its dependencies: 18 packages total, including the venv-local CMake
+  dependency. No system/Homebrew packages, shell files, Qt, or app files
+  were changed. Exact versions, wheel URLs and hashes are recorded in
+  FMI-DEPENDENCIES.json and scripts/fmi-requirements.txt.
+
+Reproduction and scope
+  plans/FMI-VALIDATION-RECIPE.txt gives the tested command.
+  scripts/run-fmi-validation.py exports, audits the binary, runs native
+  and FMPy simulations, and checks outputs and process exit codes.
+  --check-omc-import adds the separate known-unreliable re-import check;
+  its failure causes a nonzero exit and preserves its logs.
+  scripts/run-fmi-host.py preserves the failed OMSimulator diagnostic.
+  Full logs, FMUs, generated sources and CSVs remain outside Dropbox:
+  /Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01
+  Compact metrics, commands, hashes and earlier failures are in
+  FMI-ACCEPTANCE.json. FMI-*.log files retain selected evidence.
+
+  Not tested: Co-Simulation, FMI 3, coupled FMUs or external input
+  exchange, state save/restore, other architectures or other hosts.
+  This FMU does not supply Intel, Windows or Linux binaries.

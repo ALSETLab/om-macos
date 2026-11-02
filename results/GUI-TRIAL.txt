@@ -1,0 +1,135 @@
+CURRENT ACCEPTED CHECKPOINT — 2026-11-01
+Profile gui-v1.27.2-apple-04 plus app-local Qt Cocoa fix PASSES scoped acceptance.
+Final app: ~/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app
+Profile04 built 5,837 steps in 385.09 seconds with four jobs. Bundle metadata,
+Decay, pinned MSL ChuaCircuit, and four FFI loads pass. Final audit: 26 roots,
+77 non-system images, 7,356 dependency-context edges, zero problems.
+Actual Finder launch/relaunch, open/edit/save, library browsing, Documentation,
+GUI simulation and plotting pass. See GUI-INTERACTIVE.txt for methods/evidence.
+Added OpenModelica Mac RHI patch; then isolated upstream Qt accessibility fix.
+Qt plugin built 47 steps against Qt 6.12.0_2, loaded path verified by sampling.
+Additional build dependencies: molten-vk 1.4.2, vulkan-headers 1.4.363.0.
+Homebrew Qt binaries and accepted CLI unchanged. Local Qt plugin private ABI
+requires rebuild/removal before a Qt version change. No security bypass used.
+Terminal-window automation and optional capabilities remain untested.
+
+HISTORICAL TRIAL RECORD BELOW — OLD BLOCKED STATUS IS SUPERSEDED
+
+OMEDIT GUI TRIAL — BUILD PASSED; INTERACTIVE VALIDATION BLOCKED — 2026-11-01
+
+User explicitly authorized proceeding with the separate GUI build and workflow
+validation. Necessary package installation/updates are already authorized.
+All work stays on this Mac and in this chat/project.
+
+Root: /Users/USER/Developer/om-macos-build
+Checkout: source-gui-v1.27.2; active profile: gui-v1.27.2-apple-03
+Recipe: plans/GUI-BUILD-RECIPE.txt; runner: scripts/run-gui-trial.sh
+Full logs: root/logs/gui-v1.27.2-apple-01, -02 and -03
+The accepted CLI installation and its source checkout are separate.
+Installed application:
+  root/install-gui-v1.27.2-apple-03/Applications/OMEdit.app
+Reproducibility record: results/GUI-BUILD-MANIFEST.json
+
+Completed:
+- Refreshed host: macOS 27.2 (26B123), arm64; 559 GiB free before GUI work.
+- Reviewed pinned GUI/OMSimulator CMake requirements and current upstream
+  animation issue status and official Qt/Homebrew references.
+- Installed six requested Homebrew formulas plus thirteen required dependencies;
+  no existing formula versions replaced. Native QtCore, QtWebEngineCore and
+  OSG sampled: arm64; minOS 14.4, 14.0 and 27.0 respectively (host 27.2).
+- Independent source root clone finished; recursive submodule initialization,
+  exact-pin verification and three baseline patches completed (source stage exit 0).
+- Profile 01 configuration failed at Qt6Svg discovery: Qt uses NO_DEFAULT_PATH
+  for its modules, so the ordinary CMAKE_PREFIX_PATH did not suffice. The
+  installed Svg package is present. Profile 02 adds the supported
+  QT_ADDITIONAL_PACKAGES_PREFIX_PATH=/opt/homebrew and configured successfully.
+  Installed WebEngine CMake dependencies target Qt 6.12.0, matching Qt base.
+- Profile 02 configure exit 0: required Qt modules and OSG 3.6.5 found, intended
+  baseline feature flags consumed, Apple SDK curl/iconv selected, arm64 and
+  target 27.2. No OpenMP/USE_PARJAC, OMSICpp, Homebrew iconv or CLT SDK leakage
+  in build.ninja. Optional Qt HttpServer and Vulkan headers are absent.
+  Existing libffi/oneTBB policy/static-library warnings remain; no probe faked.
+- Profile 02 built all 5,837 steps with four jobs in 539.95 seconds and installed
+  successfully. Decay and MSL ChuaCircuit passed independent numerical checks.
+  Native-library audit passed: 22 roots, 73 unique images, 5,006 context-specific
+  dependency edges, zero problems. Four independent FFI dlopen checks passed.
+- Final bundle inspection found empty CFBundleExecutable and icon fields and
+  placeholder identifier com.yourcompany.: upstream CMake used a QMake plist.
+  Added a fourth, GUI-only source patch with a separate CMake plist template.
+  Fresh profile 03 configured successfully; generated plist now has executable
+  OMEdit, identifier org.openmodelica.OMEdit, version 1.27.2 and omedit.icns.
+  Profile 03 built all 5,837 steps in 389.60 seconds with four jobs, installed
+  successfully, and passed the installed bundle metadata/file checks.
+- Final profile 03 Decay passed: x(1)=0.3678794523833791, final absolute error
+  1.1211936767896447e-8, maximum trajectory error 2.7320617101977973e-8,
+  tolerance 1e-4; 102 finite rows. Pinned MSL 4.0.0 ChuaCircuit passed to t=100
+  with 1,002 finite rows. These are compiler-driven tests, not GUI simulations.
+- Final native-library audit passed: 25 roots, 76 unique non-system images,
+  5,282 context-specific dependency edges, zero problems. Includes the fresh
+  simulators, WebEngine helper, Cocoa platform plugin and both SVG plugins.
+  All inspected images support arm64 and compatible minimum OS versions.
+  Four independent FFI dlopen checks passed again. WebEngine resources and
+  locale files are present; runtime discovery/rendering is still untested.
+- CLI compiler SHA256 still matches its accepted manifest. All eight recursive
+  source pins remain correct and submodules clean. Four GUI patches reverse-
+  check successfully. The runner stayed unchanged during stage execution.
+
+Graphical acceptance is pending. The computer-use tool returned:
+  Terminal: "Computer Use is not allowed to use the app 'com.apple.Terminal' for safety reasons."
+  OMEdit: "Computer Use was not approved to use OMEdit"
+The corrected profile 03 app was retried through the same computer-use API on
+2026-11-01 and received the same OMEdit refusal. No actual GUI workflow has been
+observed. The packaging defect is fixed; the tool-access restriction remains.
+Do not circumvent the app-access denial through shell GUI launch or another UI
+automation mechanism. Build/package authorization is already granted. Actual
+window launch, editing/saving, library browsing, Documentation/WebEngine,
+simulation controls and plotting still need permitted computer-use access.
+Prepared fixture: root/gui-validation-v1.27.2-02/models/GuiDecay.mo; untouched.
+
+Evidence: GUI-DECAY.json/.log, GUI-MSL.json/.log, GUI-BUNDLE-METADATA.json,
+GUI-MACHO-AUDIT.json, GUI-FFI-PROBE.json, GUI-WEBENGINE-RESOURCES.json and the
+GUI-BUILD-MANIFEST.json in results/. Full stage logs and generated data remain
+outside Dropbox under root. The bundle validator reproduces the old profile02
+failure and passes the installed profile03 app.
+
+Limitations: this is a local installation that depends on Homebrew libraries
+and its recorded prefix, not a portable app. No full regression suite, GUI unit
+suite, FMI/OMSimulator workflow, optimization, C++ runtime or 3D acceptance was
+run. The upstream ModelicaServices compatibility warning remains. The Mach-O
+audit excludes static archives, system shared-cache internals and arbitrary
+dlopen-only dependencies; the FFI runtime probes cover the four named libraries.
+
+Added formulas:
+dbus 1.16.2_1; double-conversion 3.4.0; gumbo-parser 0.14.1; libb2 0.98.1;
+litehtml 0.10_1; md4c 0.6.0; open-scene-graph 3.6.5_2; qt5compat 6.12.0_2;
+qtbase 6.12.0_2; qtdeclarative 6.12.0_1; qtpositioning 6.12.0_1;
+qtserialport 6.12.0_1; qtshadertools 6.12.0_1; qtsvg 6.12.0_1;
+qttools 6.12.0_1; qtwebchannel 6.12.0_1; qtwebengine 6.11.2_1;
+sdl2-compat 2.32.74; sdl3 3.4.18.
+
+No shell-startup or global OpenModelica settings changed by this work so far.
+
+COMPUTER-USE APPROVAL FOLLOW-UP — 2026-11-01
+The user explicitly wrote: "I approve computer use, please proceed".
+Retried the installed profile03 app through cua.getApp with its full path.
+The tool still returned: "Computer Use was not approved to use OMEdit".
+User authorization is not missing. The separate tool/app-access gate remains.
+No additional build or computer-use authorization should be requested in chat.
+Official setup guidance places app approvals in Settings > Computer use and
+supports Allow / Always allow on the app-access prompt:
+https://learn.chatgpt.com/docs/computer-use
+No policy settings, macOS privacy settings, or approval stores were modified.
+
+COMPUTER-USE SETTINGS EVIDENCE — 2026-11-01
+User screenshot shows Any App enabled, Locked use enabled, and Always-allowed
+apps = None yet. No manual add-app control appears. Previous advice to approve
+OMEdit directly from this settings page was incomplete.
+The active chat has approval_policy=never. Official documentation distinguishes
+interactive approval policies and direct user Computer Use app prompts. Prompt
+suppression is a troubleshooting hypothesis, not a confirmed root cause: the
+scoped local log inspection did not reveal a lower-level refusal reason.
+Next supported diagnostic: temporarily select Ask for approval from the chat's
+permissions control below the composer, then retry the same OMEdit request.
+https://learn.chatgpt.com/docs/permission-modes
+https://learn.chatgpt.com/docs/sandboxing/auto-review
+No security settings, approval stores, or tool implementation were modified.

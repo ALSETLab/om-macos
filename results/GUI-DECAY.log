@@ -1,0 +1,21 @@
+"v1.27.2-cmake"
+true
+true
+true
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-build/test-gui-v1.27.2-apple-04/Decay_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.0, numberOfIntervals = 100, tolerance = 1e-8, method = 'dassl', fileNamePrefix = 'Decay', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0016858790000000002,
+    timeBackend = 0.006757374,
+    timeSimCode = 0.0024039530000000003,
+    timeTemplates = 0.002493538,
+    timeCompile = 0.272334833,
+    timeSimulation = 0.325740982,
+    timeTotal = 0.6115913420000001
+end SimulationResult;
+""

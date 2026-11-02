@@ -1,0 +1,22 @@
+FMI patch status — 2026-11-01
+
+ACCEPTED for scoped local SMIB FMI 2 Model Exchange tests:
+  oms-fmi4c-apple-arm64.patch
+  oms-python-gettime-signature.patch
+  v1.27.2-fmi2-boolean-abi.patch
+
+EXPERIMENTS ONLY; did not solve the observed event-iteration failure:
+  v1.27.2-fmi2-defined-event-time.patch
+  v1.27.2-fmi2-event-lifecycle.patch
+
+The accepted runtime retains the original FMI2ModelExchange.c object.
+The Boolean external-C ABI mismatch was the confirmed local cause.
+The two event patches are preserved for diagnosis and must not be included
+in the accepted repair recipe. No broad FMI conformance claim is made.
+
+ACCEPTED separately for scoped Modelica-FMI 0.0.11 CS tests:
+  modelica-fmi-0.0.11-owner-lifetime.patch
+  Includes three Rust regression tests and the external Arc-owner/cleanup
+  correction. Apply only to pinned Modelica-FMI source, not OpenModelica.
+  Pair with scripts/prepare-arm64-fmu.py and SMIB me_cs export. See
+  results/FMI-CS-REPAIR.txt. This is not an FMI3 or general conformance claim.

@@ -1,0 +1,19 @@
+# Snapshot provenance
+
+`IMPORTED-FILES.json` identifies each imported file by a project-relative or build-root-relative origin, the original SHA256, and its SHA256 immediately after privacy normalization. `SHA256SUMS` records the final repository bytes (excluding itself and `.git`). Neither file claims that an edited script is byte-identical to the originally executed script.
+
+Normalization replaces the original local home directory with `/Users/USER`, the project directory with `/path/to/om-macos`, and per-user macOS temporary directories with `/private/tmp/REDACTED`. Numeric CSV values and upstream commits are preserved. The original unredacted project and build evidence remain on the originating Mac.
+
+Repository-specific changes after import:
+
+1. Added this repository README, rebuild/developer guides, agent instructions, notices and static verifier. Replaced stale folder README placeholders.
+2. CLI/GUI runners discover the project relative to their own path and accept `OM_BUILD_ROOT`. GUI `source` now creates a fresh checkout/log directory; the historical `prepare-rhi` verification names exactly the five GUI patches.
+3. Qt preparation/packaging accept `OM_BUILD_ROOT`. The historical crash reproducer uses `Path.home()` instead of a personal username; it still requires the old diagnostic artifact layout.
+4. Coupled acceptance protects prior SMIB GUI files when present, without requiring those unrelated snapshots on a new machine. Numerical code and criteria are unchanged.
+5. Added DecayCS/TestDecay sources, ME wrapper snapshot, selected CSV evidence, Cargo lock, pinned installed-library metadata and original upstream notices from the build workspace.
+6. Evidence/CSV Git attributes preserve exact line endings; extra trailing blank lines in the historical checkpoint and preflight script were removed.
+7. Added the official Modelica-FMI release asset URL and a fresh decay reconstruction route. Shell project assignments in plans now assume commands start at the repository root.
+
+Excluded from import: screenshots, Python bytecode, the Windows launcher, scratch directories and the original session-specific AGENTS.md. Historical reports may refer to those omitted files or to full logs retained outside this repository. References to such local artifacts are not claims that they are archived here.
+
+Validation records in results describe the original trial. `results/REPOSITORY-VALIDATION.json` describes packaging checks only. A fresh end-to-end rebuild remains a separate future verification.

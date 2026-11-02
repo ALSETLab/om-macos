@@ -1,0 +1,70 @@
+OPENIPSL DAILY-USE ACCEPTANCE — 2026-11-01
+
+Outcome: completed at the documented model-specific settings, with one
+remaining tighter-tolerance limitation. No full-library or independent
+reference-solution validation is claimed.
+
+Direct OMEdit workflow
+  Opened the saved local Nordic44_Mac.mo. Its annotations supplied the
+  working settings automatically; no manual translation flags were entered.
+  Selected four compilation processors in Simulation Setup. IDA, 1e-6,
+  0..10s, 0.02s output interval. Compilation and simulation completed.
+  504 finite CSV rows; maximum difference from the previously verified
+  isolated 504-row output is exactly 0.0. bus_7020.v was visibly plotted.
+  Simulation finished successfully in the GUI; this is not an imported-only
+  result. OpenIPSL library model and transformer file hashes remain unchanged.
+
+Numerical consistency
+  Each pair used the same generated executable, changing runtime tolerance.
+  Compared 1001 regular output-grid points, excluding a one-interval margin
+  around duplicate-time event samples; no interpolation across discontinuities.
+  Metric: max absolute error / max(1, peak absolute tighter result) <= 1e-3.
+  This threshold is a screening criterion; raw per-signal errors are in JSON.
+
+  SMIB: 0..10s; tolerances 1e-8 / 1e-10; PASS
+    max voltage difference 1.19634986e-05; max normalized signal difference 1.19634986e-05
+    compared 995/1001 output-grid points.
+  IEEE9: 0..20s; tolerances 1e-6 / 1e-8; PASS
+    max voltage difference 1.88253289e-05; max normalized signal difference 1.76592807e-05
+    compared 992/1001 output-grid points.
+  IEEE14: 0..10s; tolerances 1e-6 / 1e-8; PASS
+    max voltage difference 2.15817848e-06; max normalized signal difference 1.87829742e-06
+    compared 995/1001 output-grid points.
+  Nordic44: 0..10s; tolerances 1e-6 / 1e-7; PASS
+    max voltage difference 2.45538079e-07; max normalized signal difference 2.45360115e-07
+    compared 998/1001 output-grid points.
+
+Initial findings retained
+  SMIB at 1e-6 versus 1e-8 exceeded the chosen voltage screening limit:
+  max difference 0.00121153848. Its documentation states it is unstable.
+  At 1e-8 versus 1e-10 the voltage difference fell to 0.0000119634986.
+  Use 1e-8 for the checked SMIB workflow; no model equations were changed.
+  Nordic44 at 1e-8 timed out after 90s. Capping maximum step size at 0.01
+  also timed out after 30s. A short event log reaches the line event at t=2.
+  This does not establish the exact cause. The 1e-6 and 1e-7 runs both
+  complete and agree closely; the saved GUI example stays at 1e-6.
+
+Launcher and guide
+  /Users/USER/Applications/OpenModelica Mac/OMEdit.app
+    symlink to the validated profile04 OMEdit-QtFix.app.
+  /Users/USER/Applications/OpenModelica Mac/Models
+    symlink to ~/Developer/om-macos-build/user-models.
+  Finder opened the app shortcut while OMEdit was running; the same
+  successful model/plot session remained available. This follow-up does
+  not claim another cold-launch test. Earlier cold-launch acceptance stands.
+  USAGE.txt and the launcher-folder Quick Start.txt give the saved workflow.
+
+Reproduction and evidence
+  Full outputs: /Users/USER/Developer/om-macos-build/openipsl-acceptance-20261101-01
+  Exact initial runner: /Users/USER/Developer/om-macos-build/openipsl-acceptance-20261101-01/check-openipsl-initial-screen.py
+  Current runner: scripts/check-openipsl.py
+    --root <fresh-directory-outside-Dropbox>
+    --install /Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04
+    --nordic-exe /Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing
+  Default pairs are the accepted settings above. --initial-screen reproduces
+  the original 1e-6/1e-8 screen including the known findings. Only builds
+  example models; no OpenModelica rebuild or package installation.
+  OPENIPSL-ACCEPTANCE.json retains original findings, follow-up commands,
+  actual outputs/timings, accepted metrics, hashes and GUI verification.
+  NORDIC44-GUI.json/.csv/.log are compact direct-GUI evidence.
+  models/Nordic44_Mac.mo is the project copy of the local reusable model.

@@ -1,0 +1,41 @@
+FMI CS-ONLY FOLLOW-UP — 2026-11-01
+
+User authorized continuing the next steps after the dual-interface CS
+acceptance. Focus this phase on the remaining CS-only SMIB export failure.
+Keep the accepted app/compiler, Model Exchange repair, and dual-interface
+CS example intact. Do not publish issues or PRs upstream.
+
+Sequence
+  1. Refresh relevant upstream source/issues and inspect generated equations.
+  2. Test targeted state-selection changes in a fresh unsynced directory.
+  3. If a candidate works, compare it with the same native reference, verify
+     a genuine CS-only interface, repeat FMPy and Modelica-FMI runs, and
+     check the advertised output-derivative call on smooth intervals.
+  4. Save a distinct user example and verify its actual OMEdit run and plot.
+  5. Record the recipe, evidence and remaining compiler limitations locally.
+
+Completed checkpoint — steps 1–5 pass within scope
+  Root: ~/Developer/om-macos-build/cs-only-repair-20261101-01
+  Marking outputs stateSelect.never still crashes. Retaining G1.machine's
+  delta/e2d/e2q with StateSelect.always removes the dynamic state set and
+  passes the first FMPy run and numerical comparison. Both original and
+  candidate have 12 states; the change replaces three dynamically selected
+  states with the original physical states. It does not add/remove physical
+  model equations. Five runs in each host, output derivatives at seven smooth
+  times, and actual OMEdit simulation/voltage plotting now pass. GUI output
+  is byte-identical to the Modelica-FMI CLI result. See results/FMI-CS-ONLY.txt
+  and plans/FMI-CS-ONLY-RECIPE.txt for the completed evidence/recipe.
+
+Evidence boundary
+  OpenModelica issue #9782 discusses the same output-derivative pass changing
+  state selection, but is not a reproduction of this SMIB failure. Current
+  master still contains the CS-only pass. Do not claim a universal compiler
+  fix from successful state-selection attributes on this model. FMI3 and
+  coupled FMUs remain separate future scope.
+
+Next interoperability phase — now complete within scope
+  Two small coupled FMI2 CS units passed analytical/monolithic reference,
+  four step sizes, real input updates and a direct input contribution.
+  See results/FMI-COUPLED.txt, plans/FMI-COUPLED-NEXT.txt and the recipe.
+  This needed local solver-history/initialization repairs; isolate their
+  edge cases before larger power-system coupling. FMI3 remains separate.

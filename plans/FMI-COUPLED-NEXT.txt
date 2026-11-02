@@ -1,0 +1,43 @@
+COUPLED FMI 2 CS VALIDATION — completed within scope 2026-11-01
+
+Authorized continuation after CS-only SMIB acceptance. Reuse the accepted
+compiler, FMPy environment and repaired Modelica-FMI library. Keep all earlier
+accepted artifacts. Trials -01..-04 are preserved; accepted root is
+coupled-cs-20261101-05. See results/FMI-COUPLED.txt/.json and the recipe.
+
+Model
+  A: x'=-x+uA; y=x+d*uA, x(0)=1.
+  B: z'=-2*z+uB, z(0)=0.5.
+  Connect uA=z, uB=y. Test d=0 and d=0.25 (direct input contribution).
+  The continuous system is [x;z]'=[-1,1;1,-2+d]*[x;z]. Use its closed-form
+  matrix exponential independently of OpenModelica and FMPy as the reference.
+
+Checks
+  1. Export two genuine FMI2 CS-only FMUs; validate XML and ARM64 binaries.
+  2. Build native monolithic reference and imported coupled Modelica model.
+  3. Simulate 0..5 s with communication steps 0.1,0.05,0.025,0.0125 in
+     FMPy and Modelica-FMI, exchanging previous-point outputs (Jacobi).
+     Compare against both the continuous solution and exact zero-order-hold
+     recurrence. Require convergence, complete finite grids and matching hosts.
+  4. Check input initialization and call sequencing explicitly. FMI2 Step Mode
+     forbids set/get without doStep between them; the pinned importer template
+     currently does this at t=0. Diagnose/localize any needed wrapper correction.
+  5. Save a distinct GUI example, run/plot in OMEdit if CLI checks pass, and
+     document evidence, repeatability, practical accuracy and remaining scope.
+
+No global library/GUI/compiler change, FMI3 acceptance, input interpolation,
+algebraic-loop solver, asynchronous/multirate coupling, or power-system
+partitioning is implied by this small linear validation.
+
+Completed
+  All five stages pass with the explicit exported tolerance, local real-input
+  solver restart, generated-wrapper initialization fix and short simulation
+  tail documented in the recipe. No acceptance thresholds were loosened.
+
+Next focused phase (not executed)
+  Isolate one FMU with piecewise-constant real input and a known solution,
+  including long steady intervals, abrupt jumps and repeated same-value sets.
+  Check initialization with input values different from exported defaults.
+  Compare original/repaired runtime copies and inspect termination/status
+  handling before broadening the patch. Then assess a small nonlinear/event
+  coupling case; keep larger power-system partitions and FMI3 separate.

@@ -1,0 +1,58 @@
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 0 (8781),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 1 (20993),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | The maximum density and the minimal system size for using sparse solvers can be
+|                 | |       | specified using the runtime flags '<-nlssMaxDensity=value>' and '<-nlssMinSize=value>'.
+LOG_STDOUT        | warning | Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.
+LOG_INIT          | info    | ### START INITIALIZATION ###
+LOG_INIT          | info    | updating min-values
+LOG_INIT          | info    | updating max-values
+LOG_INIT          | info    | updating nominal-values
+LOG_INIT          | info    | updating primary start-values
+LOG_INIT          | info    | initialization method: symbolic        [solves the initialization problem symbolically - default]
+LOG_INIT_HOMOTOPY | info    | Model contains homotopy operator: Use adaptive homotopy method to solve initialization problem. To disable initialization with homotopy operator use "-noHomotopyOnFirstTry".
+LOG_INIT_HOMOTOPY | info    | Global homotopy with equidistant step size started.
+LOG_INIT_HOMOTOPY | info    | The homotopy path will be exported to /Users/USER/Developer/om-macos-build/nordic44-diagnosis-20261101/minimal-tearing/Nordic44_MinimalTearing_equidistant_global_homotopy.csv.
+LOG_INIT_HOMOTOPY | info    | homotopy process
+|                 | |       | ---------------------------
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0 done
+|                 | |       | ---------------------------
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0.333333
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0.333333 done
+|                 | |       | ---------------------------
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0.666667
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 0.666667 done
+|                 | |       | ---------------------------
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 1
+LOG_INIT_HOMOTOPY | info    | homotopy parameter lambda = 1 done
+|                 | |       | ---------------------------
+LOG_INIT          | info    | ### END INITIALIZATION ###
+LOG_SUCCESS       | info    | The initialization finished successfully with 3 homotopy steps.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |     0.285147s          reading init.xml
+|                 | |       | | |    0.0848675s          reading info.xml
+|                 | |       | | |   0.00439147s [  1.2%] pre-initialization
+|                 | |       | | |    0.0606643s [ 17.3%] initialization
+|                 | |       | | |   0.00016687s [  0.0%] steps
+|                 | |       | | |    0.0866423s [ 24.7%] solver (excl. callbacks)
+|                 | |       | | |   0.00842079s [  2.4%] creating output-file
+|                 | |       | | |    0.0216998s [  6.2%] event-handling
+|                 | |       | | |   0.00116834s [  0.3%] overhead
+|                 | |       | | |     0.168172s [ 47.9%] simulation
+|                 | |       | | |     0.351325s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     1 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: ida
+|                 | |       | | |   276 steps taken
+|                 | |       | | |   333 calls of functionODE
+|                 | |       | | |    28 evaluations of jacobian
+|                 | |       | | |     1 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.100834s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

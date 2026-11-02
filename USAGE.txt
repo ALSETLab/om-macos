@@ -1,0 +1,142 @@
+HISTORICAL LOCAL USAGE GUIDE — paths normalized for sharing.
+For a new installation start with REBUILD.md and regenerate imported wrappers.
+
+OpenModelica on this Mac — quick start
+Verified 2026-11-01
+
+Open the app
+  In Finder, open your home folder -> Applications -> OpenModelica Mac.
+  Double-click OMEdit. This shortcut selects the validated native Mac build.
+  The Models shortcut in the same folder opens your local model folder.
+
+Run Nordic44 with the saved working settings
+  1. In OMEdit choose File -> Open Model/Library File(s).
+  2. Open Models/Nordic44_Mac.mo from the launcher folder.
+     Its full path is:
+     /Users/USER/Developer/om-macos-build/user-models/Nordic44_Mac.mo
+  3. Double-click Nordic44_Mac in Libraries, then click Simulate.
+  4. Wait for “Simulation of Nordic44_Mac finished.” First compilation took
+     a few minutes here; the numerical simulation itself took under a second.
+  5. In Plotting, filter Variables for bus_7020.v and check v.
+     G1_bus6500.gENSAL.SPEED is the other saved output signal.
+
+Nordic44_Mac extends the original library example without changing its
+equations or parameters. The file saves DAE mode, minimal tearing, IDA,
+tolerance 1e-6, a 0..10-second interval and CSV output. These settings apply
+to this model. You do not need to edit the OpenIPSL library or global defaults.
+Use Simulation Setup -> General to select four compilation processors.
+To record more variables, change the variable filter under Output; .* selects
+all variables. Save simulation flags inside this local model if you want that
+change to persist, then save the model file.
+
+Other checked examples
+  OpenIPSL.Examples.KundurSMIB.SMIB
+    Simulate 0..10 seconds with DASSL and tolerance 1e-8.
+    Plot B1.v and G1.machine.delta. This example is intentionally unstable.
+  OpenIPSL.Examples.IEEE9.IEEE_9_Buses
+    Simulate 0..20 seconds with DASSL and tolerance 1e-6.
+    Plot B7.v, B8.v or B9.v. Use these actual variable names.
+  OpenIPSL.Examples.IEEE14.IEEE_14_Buses
+    Simulate 0..10 seconds with DASSL and tolerance 1e-6.
+    Plot B1.v, B2.v, B3.v, B6.v or B8.v.
+
+Numerical checks and one remaining limitation
+  IEEE9 and IEEE14 agreed closely between tolerances 1e-6 and 1e-8.
+  SMIB agreed between 1e-8 and 1e-10; 1e-6 gave a larger voltage difference.
+  Nordic44 agreed between 1e-6 and 1e-7. At 1e-8, the run did not finish
+  within 90 seconds after reaching the line event at t=2. Keep the saved
+  1e-6 setting for the checked Nordic44 workflow. That tighter-tolerance
+  behavior remains unresolved.
+  These are same-compiler consistency checks, not comparisons against an
+  independent power-system reference solution.
+
+Use the validated FMU
+  An OpenIPSL SMIB model with AVR/PSS was exported and executed in FMPy.
+  Artifact:
+  /Users/USER/Developer/om-macos-build/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu
+  Type: FMI 2.0 Model Exchange. Platform: ARM64, macOS 27.2 minimum.
+  Outputs: voltage [pu], rotorAngle [rad], speed [pu, nominal value 1].
+  To reproduce export, execution and comparison, follow the project file
+  plans/FMI-VALIDATION-RECIPE.txt. Use its isolated FMPy environment.
+  Isolated repairs now pass OMSimulator and OpenModelica re-import too.
+  For repeatable checks, use plans/FMI-REPAIR-RECIPE.txt. The original
+  bundled importer remains unchanged; select the repaired prefix explicitly.
+
+Run the imported FMU in OMEdit
+  1. Open Models/SMIB_FMI_ME.mo from the Finder launcher folder.
+  2. Double-click SMIB_FMI_ME in Libraries. Use Simulation Setup:
+     0..10 seconds, DASSL, tolerance 1e-8, 10000 intervals.
+  3. In Output choose CSV and filter voltage|rotorAngle|speed, then Simulate.
+  4. Wait for “Simulation of SMIB_FMI_ME finished.” In Plotting, filter for
+     voltage and check its box (or select the row and press Space).
+  The saved model retains the 1 ms interval, import flag and signal filter.
+  Check CSV on a new session; the output-format choice is session state.
+  It links the repaired archives and loads the FMU from
+  ~/Developer/om-macos-build/fmi-repair-20261101-01. Keep that directory.
+  This route has passed the same numerical checks as the CLI re-import.
+
+Run the Co-Simulation FMU with Modelica-FMI
+  1. In OMEdit choose File -> Open Model/Library File(s). Open
+     FMI Library/package.mo from ~/Applications/OpenModelica Mac.
+     This selects the tested local library; load it before the CS model.
+  2. Open Models/SMIB_FMI_CS.mo from the same Finder launcher folder.
+  3. Double-click SMIB_FMI_CS in Libraries. In Simulation Setup check
+     0..10 seconds, interval 0.001, tolerance 1e-8; use four processors.
+     In Output choose CSV; the saved filter is voltage|rotorAngle|speed.
+  4. Simulate. After “Simulation of SMIB_FMI_CS finished,” filter Variables
+     for voltage and click the voltage row once to display the curve.
+  The model saves a 1 ms communication step and FMU tolerance 1e-8.
+  The embedded FMU uses CVODE. CSV output is a session choice; check it
+  after reopening OMEdit. The initial vertical plot segment at t=0 reflects
+  the imported block updating from its initial zero to its first output.
+  Keep ~/Developer/om-macos-build/cs-repair-20261101-01: it contains the
+  patched library and extracted FMU used by the saved model.
+  The tested FMU offers ME and CS interfaces; this model uses CS. The
+  original unmodified SMIB export still needs the dual-interface recipe.
+  A separate CS-only example is now available below.
+  Results and reproduction: results/FMI-CS-REPAIR.txt and
+  plans/FMI-CS-REPAIR-RECIPE.txt. A small coupled example is now tested below;
+  FMI3 remains untested.
+
+Run the CS-only FMU example
+  1. Load FMI Library/package.mo as described above.
+  2. Open Models/SMIB_FMI_CS_Only.mo, then double-click its class in Libraries.
+  3. In Simulation Setup use 0..10 seconds, interval 0.001, tolerance1e-8,
+     four processors; choose CSV in Output and keep the saved signal filter.
+  4. Simulate, then filter Variables for voltage and click its row once.
+  This example contains a genuine FMI2 Co-Simulation-only FMU. The export
+  source, Models/OpenIPSL_SMIB_CS_FMU.mo, retains three generator states to
+  avoid the failing default state selection. Its physical equations and
+  parameter values are unchanged. It is a tested model-specific workaround.
+  Keep both cs-only-repair-20261101-01 and cs-repair-20261101-01 under the
+  build folder: the new model uses the extracted FMU in the former and the
+  repaired library in the latter. The older SMIB_FMI_CS.mo remains available.
+  Results: results/FMI-CS-ONLY.txt; reproduction: plans/FMI-CS-ONLY-RECIPE.txt.
+
+Run the two coupled Co-Simulation FMUs
+  1. Load FMI Library/package.mo from the Finder launcher folder first.
+  2. Open Models/Coupled_FMI_CS.mo and double-click its top-level class.
+  3. Simulation Setup: stop 5.00625, output interval .0125, tolerance 1e-10,
+     four processors; select CSV and the saved x|z|y filter.
+  4. Simulate. In Plotting create a new plot window, filter for x and click
+     the top-level x checkbox under Coupled_FMI_CS. y and z are also saved.
+  This is a small linear feedback example with a known analytical solution.
+  Its communicationStep parameter is .0125 and directGain is .25. The GUI
+  output interval is a separate setting; it does not change FMU communication.
+  The short tail beyond 5 seconds ensures the final sample event is included.
+  Results are checked over 0..5; do not shorten the stop time to exactly 5.
+  The initial vertical segment reflects pre-update zero output at t=0.
+  Keep coupled-cs-20261101-05 and cs-repair-20261101-01 under the build folder.
+  This example uses local fixes in its FMUs and embedded import wrappers;
+  the installed compiler/library are unchanged. Coupling error decreases
+  with communication step size; this is not a general power-system coupling
+  or FMI3 acceptance. Details: results/FMI-COUPLED.txt and
+  plans/FMI-COUPLED-RECIPE.txt.
+
+Files and maintenance
+  Models: /Users/USER/Developer/om-macos-build/user-models
+  Project and evidence: /path/to/om-macos
+  Full checks: /Users/USER/Developer/om-macos-build/openipsl-acceptance-20261101-01
+  The app shortcut depends on the existing local build and Homebrew paths.
+  Its repaired Cocoa plugin is tied to Qt 6.12.0_2: rebuild or remove the
+  plugin before changing Qt versions. This setup is local to this Mac.

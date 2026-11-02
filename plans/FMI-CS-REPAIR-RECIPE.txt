@@ -1,0 +1,146 @@
+FMI 2 CO-SIMULATION — REPRODUCTION RECIPE, 2026-11-01
+
+Later same-day checkpoint: a separate state-constrained SMIB wrapper now
+passes CS-only export. See results/FMI-CS-ONLY.txt and
+plans/FMI-CS-ONLY-RECIPE.txt. The dual-interface artifacts and recipe below
+remain valid; the unmodified original wrapper still fails CS-only export.
+
+Current artifacts
+  BASE="$HOME/Developer/om-macos-build"
+  ROOT=$BASE/cs-repair-20261101-01
+  PROJECT="$(pwd -P)"
+  OMC=$BASE/install-gui-v1.27.2-apple-04/bin/omc
+  PY=$BASE/fmi-acceptance-20261101-01/fmpy-venv/bin/python
+  REF=$BASE/fmi-acceptance-20261101-01/final/native/result.csv
+
+Repeat acceptance without rebuilding
+  Use a NEW output path; the checker refuses to overwrite an existing one:
+    "$PY" "$PROJECT/scripts/check-cs-repairs.py" \
+      --root "$ROOT" --reference "$REF" \
+      --output "$BASE/cs-check-NEW"
+  Five bounded processes per model, finite complete trajectories, post-
+  sample comparisons and CSV hashes are recorded in summary.json.
+
+  For an OMEdit CSV:
+    "$PY" "$PROJECT/scripts/check-cs-results.py" /absolute/result.csv \
+      --reference "$REF" --report /absolute/comparison.json
+  Without --reference the checker tests a 0..1 s x=exp(-t) decay output.
+
+Rebuild in a FRESH root (never overlay the accepted root)
+  1. Download official Modelica-FMI v0.0.11 sources at the exact commit:
+     https://codeload.github.com/modelica/Modelica-FMI/tar.gz/b6965107aabe4e9218c2c9bb661478e151746296
+     SHA256 df46a3e726a82ee5750f272c7960b39a8843634584554d84146e09893a8523b1
+     Extract into ROOT/source-modelica-fmi. Preserve its Cargo.lock.
+     Apply from that directory:
+       patch -p1 < "$PROJECT/patches/modelica-fmi-0.0.11-owner-lifetime.patch"
+     The patch includes three focused Rust regression tests.
+
+  2. Download https://github.com/modelica/Modelica-FMI/releases/download/v0.0.11/Modelica-FMI.zip
+     Save as Modelica-FMI-v0.0.11.zip. The original verified copy was at
+     BASE/fmi-repair-20261101-01/Modelica-FMI-v0.0.11.zip
+     SHA256 1fbdcf38908245addb8ed5ea34c86c5baa084af19004e6be1d779f3669775476
+     Extract its FMI package into ROOT/install-modelica-fmi/FMI.
+     The CLI there is the official ARM64 release importer.
+
+  3. Isolated Rust installation (already complete in the accepted root):
+     Official installer:
+       https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init
+     Installer SHA256 used here:
+       f7c7e11eb2e07f006e532a8aaac77b32f4527d305ac386c0c633ca6133d35ca9
+     A future installer can change; verify its official .sha256 before use.
+     export CARGO_HOME="$ROOT/cargo"
+     export RUSTUP_HOME="$ROOT/rustup"
+     "$ROOT/downloads/rustup-init" -y --profile minimal \
+       --default-toolchain 1.99.1 --no-modify-path
+     export PATH="$CARGO_HOME/bin:$PATH"
+     export CARGO_TARGET_DIR="$ROOT/build-modelica-fmi"
+     export CARGO_BUILD_JOBS=4
+     export MACOSX_DEPLOYMENT_TARGET=27.2
+     In ROOT/source-modelica-fmi:
+       cargo build --locked --release -p ModelicaFMI
+     This compiles only the library package, retaining the release importer.
+
+  4. Replace only the copied FMI package's darwin64/libModelicaFMI.dylib
+     with ROOT/build-modelica-fmi/release/libModelicaFMI.dylib.
+     LIB="$ROOT/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib"
+     install_name_tool -id "$LIB" "$LIB"
+     codesign --force --sign - "$LIB"
+     Verify file, otool -L, xcrun vtool -show-build and codesign --verify.
+     Keep this absolute library path: it is a local installation recipe.
+
+  5. Export SMIB from an empty work directory with the accepted compiler.
+     Copy PROJECT/models/OpenIPSL_SMIB_FMU.mo there. Use:
+       loadModel(Modelica,{"4.0.0"}); getErrorString();
+       loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
+       loadFile("OpenIPSL_SMIB_FMU.mo"); getErrorString();
+       setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode");
+       buildModelFMU(OpenIPSL_SMIB_FMU,version="2.0",fmuType="me_cs",fileNamePrefix="SMIB_DUAL",platforms={"static"});
+       getErrorString();
+     Environment: OPENMODELICAHOME=$BASE/install-gui-v1.27.2-apple-04;
+     put /opt/homebrew/opt/make/libexec/gnubin and /opt/homebrew/bin first
+     in PATH. Run "$OMC" export.mos with a timeout; inspect its errors
+     and the actual FMU, not only omc's process exit code.
+     Do not change me_cs to cs: CS-only SMIB is still failing.
+     The library source pins remain those in FMI-IMPORT-REPAIR.json.
+
+  6. Make an ARM64 compatibility copy (source remains untouched):
+       "$PY" "$PROJECT/scripts/prepare-arm64-fmu.py" \
+         /absolute/SMIB_DUAL.fmu /absolute/SMIB_DUAL_ARM64.fmu \
+         --report /absolute/packaging.json
+     It verifies ARM64 dylibs and adds binaries/aarch64-darwin while
+     retaining binaries/darwin64. GUID and file contents are unchanged.
+     Both directories contain ARM64 code. This is not universal packaging.
+     The saved script's archive differs from the initial manual trial only
+     by an explicit directory entry; all file paths/contents match. FMPy
+     CoSimulation runs and numerical checks passed for the recipe archive.
+
+  7. Import into a fresh model directory:
+       "$ROOT/install-modelica-fmi/FMI/Resources/Library/darwin64/modelica-fmi" \
+         /absolute/SMIB_DUAL_ARM64.fmu /absolute/ImportedSMIBCS.mo
+     The generated Resources/FMUs/<hash> directory must stay with it.
+     Create TestSMIBCS.mo:
+       within ;
+       model TestSMIBCS
+         extends ImportedSMIBCS(communicationStepSize=0.001,tolerance=1e-8);
+         annotation(experiment(StartTime=0,StopTime=10,Interval=0.001,Tolerance=1e-8));
+       end TestSMIBCS;
+     build.mos must load MSL, the ABSOLUTE patched FMI/package.mo, and
+     both model files, set --numProcs=4, then:
+       buildModel(TestSMIBCS,startTime=0,stopTime=10,numberOfIntervals=10000,tolerance=1e-8,method="dassl",outputFormat="csv",variableFilter="voltage|rotorAngle|speed");
+       getErrorString();
+     Run the produced executable with -r=/absolute/result.csv and timeout60.
+     Check its otool -L points to the new patched library, then use the
+     numerical checker above. Save these under ROOT/accepted-smibcs to
+     use the repeated acceptance runner.
+
+  8. For a FRESH rebuild, use docs/DECAY-CS-REBUILD.md and the included
+     models/DecayCS.mo; it regenerates all inputs without the old workspace.
+     Historical positive control: used the preserved analytic DecayCS export
+     under BASE/fmi-repair-20261101-01; its extracted input is
+     modelica-fmi-import/Resources/FMUs/26efb93. Copy that directory into
+     the fresh root and duplicate binaries/darwin64 into aarch64-darwin.
+     Reuse the preserved ImportedDecay.mo/TestDecay.mo, changing only the
+     resource and patched FMI package paths. Build as in accepted-decay/
+     build.mos with 0..1 s, 1000 intervals, tolerance1e-8, filter x.
+     To exercise the Rust regression tests, set:
+       MODELICA_FMI_TEST_DECAY_DIR=/absolute/extracted/DecayCS
+       MODELICA_FMI_TEST_DECAY_GUID=<guid from its modelDescription.xml>
+     Export those variables, then from the source directory:
+       cargo test --locked --release -p ModelicaFMI owner_lifetime_tests -- --test-threads=1
+     All three tests must pass, including 25 fail/recover/step/free cycles.
+
+OMEdit example and acceptance
+  The saved SMIB_FMI_CS.mo is the generated block with its class renamed,
+  an absolute extracted-FMU path, communicationStepSize=.001, tolerance1e-8,
+  experiment0..10 and the three-signal filter. It requires the local patched
+  FMI/package.mo to be loaded first. See USAGE.txt for the Finder shortcuts.
+  CSV is selected in Simulation Setup -> Output. Use four processors.
+  Actual GUI CSV and linkage audit are under ROOT/gui; the numerical
+  comparison passed and the voltage curve was visibly plotted.
+
+Evidence and remaining work
+  results/FMI-CS-REPAIR.txt/.json records outcomes, exact pins/hashes and
+  the three distinct defects/workarounds. Preserve failed CS-only cases,
+  original releases, and accepted ME artifacts. FMI3, coupled FMUs,
+  portability and a proper compiler fix for CS-only export remain separate
+  future scope. No upstream publication has been performed.

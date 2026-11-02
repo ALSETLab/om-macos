@@ -1,0 +1,103 @@
+MAC RECIPE PREPARATION — 2026-10-31
+Scope: user-authorized local inspection and recipe preparation. No build authorization.
+This supplements MAC-PREFLIGHT.txt; its original observations are preserved.
+
+OBSERVED ON THIS MAC
+- Confirmed native arm64 process; macOS 27.0.1 (26A434), selected Xcode.app,
+  SDK MacOSX27.2.sdk, CMake 4.4.5, Ninja 1.13.2 and GNU Make 4.4.1.
+- Existing registered JDK 11: Amazon Corretto 11.0.22; java and javac version
+  queries succeeded. Homebrew JDK 27 also reports its version. No parser
+  generation or Java compilation was run.
+- ~/Developer and ~/Developer/om-macos-build were absent. Neither was created.
+- Data volume still reports approximately 576 GiB available.
+- Homebrew libomp, libintl (gettext) and OpenBLAS declare minos 27.0.
+- Homebrew libiconv 1.19.1 declares LC_BUILD_VERSION minos 27.2, sdk 27.2.
+  The host is 27.0.1. This is a concrete metadata mismatch, not an observed
+  loader failure: the library was inspected using otool/file, not tested.
+- Sampled libintl and libiconv binaries are arm64. libintl links Apple's
+  /usr/lib/libiconv.2.dylib, not the Homebrew libiconv.
+- SDK iconv.h/libiconv.tbd and curl headers/libcurl.tbd exist. SDK libblas.tbd
+  and liblapack.tbd resolve into Accelerate/vecLib.
+- Homebrew OpenBLAS links libgfortran, libquadmath and libomp. Disabling
+  OpenModelica Fortran does not remove those dependencies if OpenBLAS is used.
+- Boost graph/chrono libraries are arm64 and declare minos 27.0. The seven
+  additional Boost libraries named by graph also declare minos 27.0. The
+  Boost-1.92.0 config package exists; complete recursive runtime linkage still
+  needs inspection after the future build chooses actual libraries.
+- One optional guessed helper, openblas_get_config, was absent (exit 127).
+  No result from that helper is used; dependency evidence comes from otool.
+No package-manager install/update, source checkout or shell-startup edits occurred.
+
+UPSTREAM SOURCE INSPECTION — NOT LOCAL BUILD EVIDENCE
+The connected GitHub read API successfully retrieved the previously unavailable
+stable README and CMake files. The v1.27.2 annotated tag object is
+679fdd2811abb4935e61619e781c41e8de03dd8d and resolves to commit
+4f2b2b1d9475214ff7fdcf234133226e426c3fb9.
+All eight declared recursive gitlinks and repository URLs were resolved via
+Git trees and .gitmodules. See research/SOURCE-PINS-v1.27.2.json. No clone was made.
+
+The top-level GUI option gates OMEdit and OMSimulator, among other clients.
+The compiler's Fortran/MOO/optimization/ColPack/C++ runtime switches are valid
+at this exact commit. A deeper source check found that CPP_RUNTIME=OFF gates
+SimulationRuntime/cpp but leaves OMSICpp unconditional. The prepared local patch
+makes OMSICpp obey that option too. The planned trial is pinned stable plus
+this untested build-system guard, not pristine stable. No source checkout was
+created or patched. ParModelica still requires Boost graph and chrono.
+PRIMME has its own switch and is deferred in the recipe.
+LAPACK stays enabled. Compiler runtime requires CURL, Intl, Iconv and LAPACK;
+OpenMP discovery is optional there. The parser requires a Java runtime and Intl.
+Bundled ANTLR is 3.2; actual JDK compatibility awaits parser generation.
+Stable OMEdit still requires OpenSceneGraph and Qt6/WebEngine/Core5Compat.
+No GUI dependencies are being installed.
+
+RECIPE DECISIONS — PROPOSED, UNTESTED
+Use /usr/bin/clang and clang++, native arm64, Release, Ninja, ccache and four
+initial build jobs, with GNU Make 4.4.1 on the build/simulation PATH.
+Use the existing JDK 11 explicitly, without changing the registered default.
+Use SDK 27.2 with an explicit 27.0 deployment target for this host. Setting an
+SDK does not itself guarantee the resulting program can run on an older OS.
+The sampled selected Homebrew runtime libraries declare minos 27.0.
+
+Select the SDK's iconv header and link stub together, plus SDK curl. Preserve
+Homebrew gettext and required Boost graph/chrono. Do not select the Homebrew
+libiconv whose declared minimum OS exceeds this host.
+Choose Apple Accelerate (BLA_VENDOR=Apple, 32-bit BLAS integers) and preserve
+the default legacy BLAS/LAPACK ABI. The stable generated-simulation flags use
+-llapack -lblas; the SDK stubs point to Apple's Accelerate implementation.
+This avoids selecting Homebrew OpenBLAS and its additional runtime dependencies
+in the initial profile. Do not infer numerical correctness from that choice.
+
+Read the installed CMake FindIconv/FindIntl/FindCURL/FindBLAS/FindOpenMP modules.
+CMake's official docs confirm deployment-target semantics, Apple BLAS selection
+and OpenMP discovery inputs. The final profile disables optional OpenMP and
+OpenCL discovery. A fresh read of upstream issue #15906 confirmed it remains
+open, and pinned stable DASSL/IDA sources retain the reported missing shared
+variable pattern. This is source evidence; it was not reproduced with Clang 21.
+Source URLs/blob IDs and documentation links are in
+research/RECIPE-SOURCE-AUDIT-2026-10-31.json.
+
+A second draft, plans/CLI-BUILD-RECIPE.md, appeared while this session was
+working. It was read and preserved. Its OMSICpp/Boost/OpenMP findings were
+independently checked against upstream and incorporated into the active .txt
+recipe. Its Homebrew iconv choice does not incorporate the minos finding above.
+Use plans/CLI-BUILD-RECIPE.txt as the current recipe; do not mix the two profiles.
+
+STATUS AND NEXT AUTHORIZED ACTION
+Prepared plans/CLI-BUILD-RECIPE.txt, source pins, and this checkpoint. Updated
+README/AGENTS/plan status so later sessions continue directly on this Mac.
+Final static checks passed: all research JSON parses; six future shell blocks
+pass bash -n; embedded Python parses; README links resolve; eight unique
+submodule pins are recorded; the reconciled dependency choices are present.
+No command block was executed by these checks. Patch context matches the fetched
+pinned source, and git apply --numstat parses it as three added/one removed
+line in the intended parent CMake file. No patch was applied to a checkout.
+The planned external build directory remains absent.
+
+Pending: user's build authorization, then refresh relevant upstream issues and
+machine/dependency inventory; create unsynced directories, obtain the pinned
+source, verify checkout pins, and configure. Configuration itself compiles probe
+programs and must wait for authorization. Inspect discovery/cache/diagnostics
+before the full build. Do not install missing packages automatically.
+
+No configure, compiler probe, OpenModelica compilation, simulation, MSL package
+installation or GUI test has run. Native M2 macOS operation remains unverified.

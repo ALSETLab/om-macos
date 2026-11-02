@@ -1,0 +1,20 @@
+true
+""
+true
+""
+true
+""
+true
+""
+""
+"Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+[/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAETransform.mo:347:7-347:48:writable] Error: Internal error BackendDAETransform.analyseStrongComponentBlock failed
+variables:
+  
+equations:
+  line_2.is.im + fault.p.ii + line_1.is.im + transformer.ir.im = 0.0
+[/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAETransform.mo:351:7-351:90:writable] Error: Internal error function analyseStrongComponentBlock failed
+[/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAETransform.mo:202:5-202:89:writable] Error: Internal error function analyseStrongComponentScalar failed
+[/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAETransform.mo:113:7-113:113:writable] Error: Internal error function strongComponentsScalar failed (sorting strong components)
+[/Users/USER/Developer/om-macos-build/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo:7979:5-7979:89:writable] Error: Internal error Transformation module sort components failed
+"

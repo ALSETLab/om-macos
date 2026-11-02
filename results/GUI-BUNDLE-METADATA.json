@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Installed metadata and referenced files only; no launch or GUI validation",
+  "bundle": "/Users/USER/Developer/om-macos-build/install-gui-v1.27.2-apple-04/Applications/OMEdit.app",
+  "metadata": {
+    "CFBundleExecutable": "OMEdit",
+    "CFBundleIdentifier": "org.openmodelica.OMEdit",
+    "CFBundleName": "OMEdit",
+    "CFBundleIconFile": "omedit.icns",
+    "CFBundlePackageType": "APPL",
+    "CFBundleInfoDictionaryVersion": "6.0",
+    "CFBundleVersion": "1.27.2",
+    "CFBundleShortVersionString": "1.27.2",
+    "NSPrincipalClass": "NSApplication",
+    "CFBundleDocumentTypes": [
+      {
+        "CFBundleTypeExtensions": [
+          "mo"
+        ],
+        "CFBundleTypeIconFile": "omedit.icns",
+        "CFBundleTypeName": "Modelica Model",
+        "CFBundleTypeRole": "Editor",
+        "LSIsAppleDefaultForType": true
+      }
+    ]
+  },
+  "problems": []
+}
