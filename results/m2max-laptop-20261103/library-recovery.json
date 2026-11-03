@@ -1,0 +1,11 @@
+{
+  "name": "library-recovery",
+  "command": [
+    "python3",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-libraries.py"
+  ],
+  "started_epoch": 1793741792.14667,
+  "seconds": 309.8722267150879,
+  "exit": 0,
+  "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/library-recovery.log"
+}

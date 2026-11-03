@@ -49,3 +49,23 @@ has been needed; observed blockers are environment prerequisites.
 
 GUI source stage PASS: release commit and all eight recursive gitlinks
 verified clean; exactly five accepted GUI patches applied. Build pending.
+
+Pinned library recovery PASS: Modelica/ModelicaServices/Complex at
+bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8 and OpenIPSL at
+9a595ebfe42696650108dbaa47b112cf7afb24e1 restored to isolated libraries.
+OMC load-path/version confirmation remains pending after compilation.
+
+Resume after the requested local Terminal Homebrew install
+- Inspect evidence/brew-install-terminal.log and brew list --versions.
+- Use evidence/run-stage.py to record each stage separately. It sets the
+  fresh OM_BUILD_ROOT and OM_JAVA_HOME and prevents sleep only while active.
+- CLI stages: inventory, checkout, patch, configure, build, install, smoke,
+  msl; inspect each log/exit before continuing, then FFI/Mach-O audits.
+- GUI source is complete; continue configure, build, install, smoke, msl.
+- Retry Qt preparation with /opt/homebrew/bin/python3 (3.15.2), not system
+  Python. qt-prepare.log/json preserve the initial prerequisite failure;
+  choose a new stage label such as qt-prepare-python315.
+- Follow REBUILD.md for Qt packaging, FMPy and all FMI/OpenIPSL routes.
+Full source/build/cache/log trees remain in the fresh local build root.
+No build/test process remains active at this checkpoint. No acceptance
+claim beyond inventory, provenance and pinned input recovery is made.

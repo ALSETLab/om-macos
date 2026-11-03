@@ -32,7 +32,7 @@
   ],
   "background_stages": {
     "gui-source": "PASS: root and all eight recursive pins verified clean, then exactly five accepted GUI patches applied",
-    "library-recovery": "STARTED; pinned-library Git source download ongoing"
+    "library-recovery": "PASS: exact pinned Modelica/ModelicaServices/Complex and OpenIPSL sources restored into isolated libraries; OMC load verification still pending"
   },
   "remaining": [
     "Homebrew dependency restoration and version comparison",
