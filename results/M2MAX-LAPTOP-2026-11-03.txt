@@ -46,3 +46,6 @@ and rerun the unchanged helper with documented Homebrew Python3.15.2.
 Existing gh/JDK8/JDK21 executable hashes are recorded for preservation.
 User has switched effort to High. No substantial new defect investigation
 has been needed; observed blockers are environment prerequisites.
+
+GUI source stage PASS: release commit and all eight recursive gitlinks
+verified clean; exactly five accepted GUI patches applied. Build pending.

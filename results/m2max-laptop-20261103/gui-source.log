@@ -1,0 +1,30 @@
+2026-11-03 16:35:02.023 xcodebuild[65368:1242785]  DVTFilePathFSEvents: Failed to start fs event stream.
+2026-11-03 16:35:02.607 xcodebuild[65369:1242802]  DVTFilePathFSEvents: Failed to start fs event stream.
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2'...
+warning: refs/tags/v1.27.2 679fdd2811abb4935e61619e781c41e8de03dd8d is not a commit!
+HEAD is now at 4f2b2b1d94 Keep autoconf 2.73 from building 1.27 as C23 (#17586) (#17587)
+Submodule 'OMCompiler/3rdParty' (https://github.com/OpenModelica/OMCompiler-3rdParty) registered for path 'OMCompiler/3rdParty'
+Submodule 'OMCompiler/Compiler/boot/bomc' (https://github.com/OpenModelica/OMBootstrapping.git) registered for path 'OMCompiler/Compiler/boot/bomc'
+Submodule 'OMOptim' (https://github.com/OpenModelica/OMOptim.git) registered for path 'OMOptim'
+Submodule 'OMSens_Qt' (https://github.com/OpenModelica/OMSens_Qt.git) registered for path 'OMSens_Qt'
+Submodule 'OMSimulator' (https://github.com/OpenModelica/OMSimulator.git) registered for path 'OMSimulator'
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMCompiler/3rdParty'...
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMOptim'...
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSens_Qt'...
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMCompiler/Compiler/boot/bomc'...
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSimulator'...
+Submodule path 'OMCompiler/3rdParty': checked out 'dfc66f9ee9ab081c79a33bcb208e3b307f48f16f'
+Submodule path 'OMCompiler/Compiler/boot/bomc': checked out '65b9723845221cff46bc3e1b8a7313bdd0598cb3'
+Submodule path 'OMOptim': checked out '87f72d594906dac0597591c938f2008fc82160de'
+Submodule 'common' (https://github.com/OpenModelica/OpenModelica-common.git) registered for path 'OMOptim/common'
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMOptim/common'...
+Submodule path 'OMOptim/common': checked out '08a01802db5ba5edb540383c46718b89ff229ef2'
+Submodule path 'OMSens_Qt': checked out 'bd321e3e09a91748cf197bdaa571f571734a30e8'
+Submodule 'common' (https://github.com/OpenModelica/OpenModelica-common) registered for path 'OMSens_Qt/common'
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSens_Qt/common'...
+Submodule path 'OMSens_Qt/common': checked out '6e6d4fd78c74da79ef079ee412d5325eb3b60166'
+Submodule path 'OMSimulator': checked out '81bd489c4cd190397182b8c4892cc3f02f9353d4'
+Submodule '3rdParty' (https://github.com/OpenModelica/OMSimulator-3rdParty.git) registered for path 'OMSimulator/3rdParty'
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSimulator/3rdParty'...
+Submodule path 'OMSimulator/3rdParty': checked out 'd688271c317d4093620076e9d5a1a4030d036446'
+Verified root and all eight recursive submodule pins; checkout clean.

@@ -31,7 +31,7 @@
     }
   ],
   "background_stages": {
-    "gui-source": "STARTED; full upstream clone completed and recursive submodule downloads ongoing at this checkpoint",
+    "gui-source": "PASS: root and all eight recursive pins verified clean, then exactly five accepted GUI patches applied",
     "library-recovery": "STARTED; pinned-library Git source download ongoing"
   },
   "remaining": [
