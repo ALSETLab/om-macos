@@ -37,3 +37,12 @@ No formula was installed by either attempt. User was given the same install
 command for local Terminal; logs will be inspected before build stages.
 Full raw logs stay outside Git. Compact sanitized evidence follows here.
 GUI pinned-source recovery started. Remaining stages are pending.
+
+Additional preparation evidence
+Qt archive and upstream patch exactly match recorded SHA256 values. The
+first Qt prepare attempt used the system Python, whose tarfile API lacks
+the safe extraction filter. It failed before extraction; keep this log
+and rerun the unchanged helper with documented Homebrew Python3.15.2.
+Existing gh/JDK8/JDK21 executable hashes are recorded for preservation.
+User has switched effort to High. No substantial new defect investigation
+has been needed; observed blockers are environment prerequisites.

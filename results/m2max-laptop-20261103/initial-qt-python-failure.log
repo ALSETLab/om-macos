@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/prepare-qt-cocoa-fix.py", line 11, in <module>
+    with tarfile.open(archive) as t: t.extractall(root, filter='data')
+TypeError: extractall() got an unexpected keyword argument 'filter'

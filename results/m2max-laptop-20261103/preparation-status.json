@@ -1,0 +1,47 @@
+{
+  "status": "WAITING_FOR_USER_DEPENDENCY_INSTALL",
+  "accepted_checkpoint_checksums": 254,
+  "checkpoint_verifier": "PASS",
+  "published_inventory_verifier": "PASS after correcting one command-path normalization",
+  "qt_inputs": {
+    "archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+    "patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+    "status": "MATCH"
+  },
+  "corretto": {
+    "url": "https://corretto.aws/downloads/resources/11.0.22.7.1/amazon-corretto-11.0.22.7.1-macosx-aarch64.tar.gz",
+    "sha256": "f0f2794187d6af76ce65d70a7f483ee61b991280f055af8ce0196c2f06f8b73e",
+    "observed_version": "11.0.22.7.1",
+    "signature": "Developer ID Application: AMZN Mobile LLC (94KV3E626L); codesign --verify --deep --strict exit0",
+    "vendor_checksum_sidecars": "SHA256 and MD5 URLs returned HTTP403; local SHA recorded, vendor code signature verified"
+  },
+  "attempts": [
+    {
+      "stage": "brew install default cache",
+      "result": "Blocked by agent filesystem sandbox; default Homebrew cache not writable"
+    },
+    {
+      "stage": "brew install isolated cache",
+      "result": "Homebrew sandbox-exec sandbox_apply: Operation not permitted (nested sandbox); no packages installed"
+    },
+    {
+      "stage": "Qt prepare with system Python",
+      "exit": 1,
+      "result": "System Python lacks tarfile extraction filter; no source extracted. Rerun unchanged helper with documented Homebrew Python3.15.2 after installation."
+    }
+  ],
+  "background_stages": {
+    "gui-source": "STARTED; full upstream clone completed and recursive submodule downloads ongoing at this checkpoint",
+    "library-recovery": "STARTED; pinned-library Git source download ongoing"
+  },
+  "remaining": [
+    "Homebrew dependency restoration and version comparison",
+    "CLI inventory/checkout/patch/configure/build/install/smoke/MSL/audits",
+    "GUI configure/build/install/smoke/MSL and Qt plugin rebuild",
+    "Pinned library load verification and OpenIPSL acceptance",
+    "FMPy hash-locked environment and FMI ME/CS/CS-only/coupled acceptance",
+    "Actual OMEdit Documentation/accessibility/edit/save/simulate/plot/relaunch checks",
+    "Final sanitized evidence and preservation audit"
+  ],
+  "new_stress_research": "PAUSED"
+}
