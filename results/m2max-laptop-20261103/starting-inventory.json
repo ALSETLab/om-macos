@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-03",
+  "phase": "before dependency installation",
+  "hardware": {
+    "model": "MacBook Pro Mac14,5",
+    "chip": "Apple M2 Max",
+    "cores": 12,
+    "ram_GB": 96,
+    "architecture": "arm64",
+    "source": "system_profiler SPHardwareDataType; identifiers omitted"
+  },
+  "computer_use": "Finder successfully opened the same local repository path used by the shell. System Settings opening timed out.",
+  "initial_state": {
+    "Developer_directory": "absent before this session",
+    "Homebrew_formulae": [
+      "gh 2.103.3"
+    ],
+    "Homebrew_casks": [],
+    "registered_JDKs": [
+      "Amazon Corretto 8 1.8.0_382 arm64",
+      "Oracle JDK 21.0.1 arm64"
+    ],
+    "OpenModelica": "No omc on PATH; no known common prefix, OMEdit app, ~/.openmodelica, or OpenModelica preferences found",
+    "other_tools": "Anaconda ninja on initial PATH; excluded from build PATH",
+    "Xcode": "27.2 27B52 installed, CLT selected; license initially unaccepted, accepted by user during inventory",
+    "clean_machine_claim": false,
+    "boundary": "Existing OS, Xcode/CLT, Homebrew, gh, Java, Anaconda and scientific applications. Fresh dependency restoration for this project; not a pristine machine."
+  },
+  "provenance": {
+    "commit": "3df1bdba00bb2160834b3bbf4624ce740a7393b9",
+    "tag": "rebuild-same-host-2026-11-02",
+    "tag_object": "d5bbe7d6839d3be976da535f30027a4882a5b29f",
+    "checksum_count": 253,
+    "checksum_status": "PASS",
+    "static_verifier": "PASS"
+  },
+  "probes": [
+    {
+      "command": [
+        "sw_vers"
+      ],
+      "exit": 0,
+      "output": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123\n"
+    },
+    {
+      "command": [
+        "uname",
+        "-m"
+      ],
+      "exit": 0,
+      "output": "arm64\n"
+    },
+    {
+      "command": [
+        "xcode-select",
+        "-p"
+      ],
+      "exit": 0,
+      "output": "/Library/Developer/CommandLineTools\n"
+    },
+    {
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+        "-version"
+      ],
+      "exit": 0,
+      "output": "Xcode 27.2\nBuild version 27B52\n"
+    },
+    {
+      "command": [
+        "xcrun",
+        "--show-sdk-version"
+      ],
+      "exit": 0,
+      "output": "27.2\n"
+    },
+    {
+      "command": [
+        "xcrun",
+        "--show-sdk-path"
+      ],
+      "exit": 0,
+      "output": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk\n"
+    },
+    {
+      "command": [
+        "clang",
+        "--version"
+      ],
+      "exit": 0,
+      "output": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n"
+    },
+    {
+      "command": [
+        "df",
+        "-k",
+        "/System/Volumes/Data"
+      ],
+      "exit": 0,
+      "output": "Filesystem   1024-blocks      Used Available Capacity iused      ifree %iused  Mounted on\n/dev/disk3s5   971350180 644000000 302000000    69% 5102947 3022593120    0%   /System/Volumes/Data\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/brew",
+        "--version"
+      ],
+      "exit": 0,
+      "output": "Homebrew 7.0.12\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/brew",
+        "list",
+        "--versions"
+      ],
+      "exit": 0,
+      "output": "gh 2.103.3\n"
+    },
+    {
+      "command": [
+        "/usr/libexec/java_home",
+        "-V"
+      ],
+      "exit": 0,
+      "output": "Matching Java Virtual Machines (2):\n    21.0.1 (arm64) \"Oracle Corporation\" - \"Java SE 21.0.1\" /Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home\n    1.8.0_382 (arm64) \"Amazon\" - \"Amazon Corretto 8\" /Library/Java/JavaVirtualMachines/amazon-corretto-8.jdk/Contents/Home\n/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home\n"
+    },
+    {
+      "command": [
+        "pkgutil",
+        "--pkg-info=com.apple.pkg.CLTools_Executables"
+      ],
+      "exit": 0,
+      "output": "package-id: com.apple.pkg.CLTools_Executables\nversion: 27.2.0.0.1792721180\nvolume: /\nlocation: /\ninstall-time: 1793737837\n"
+    },
+    {
+      "command": [
+        "bash",
+        "/Users/USER/Developer/om-macos-m2max-20261103/scripts/macos-preflight.sh"
+      ],
+      "exit": 0,
+      "output": "\nmacOS and architecture\nProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123\narm64\nPhysical memory (bytes): sysctl: sysctl fmt -1 1024 1: Operation not permitted\nLogical CPUs: sysctl: sysctl fmt -1 1024 1: Operation not permitted\nRosetta translation flag (1=translated, 0=native): 0 or unavailable\n\nFree disk at current folder\nFilesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   926Gi   614Gi   288Gi    69%    5.1M  3.0G    0%   /System/Volumes/Data\n\nSelected developer tools\n/Library/Developer/CommandLineTools\n27.2\n/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk\nApple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\n\nExisting tools on PATH\ncmake: not on PATH\n/usr/bin/make\nGNU Make 3.81\nCopyright (C) 2006  Free Software Foundation, Inc.\n/Users/USER/anaconda3/bin/ninja\n1.10.2\nccache: not on PATH\n/usr/bin/java\njava version \"21.0.1\" 2023-10-17 LTS\nJava(TM) SE Runtime Environment (build 21.0.1+12-LTS-29)\nJava HotSpot(TM) 64-Bit Server VM (build 21.0.1+12-LTS-29, mixed mode, sharing)\ngfortran: not on PATH\ncargo: not on PATH\nrustc: not on PATH\n\nHomebrew (read-only; auto-update disabled)\n/opt/homebrew\nHomebrew 7.0.12\n\nReview items\nCheck for mixed Intel/arm64 or conda paths before choosing dependencies.\nNo packages were installed or updated; no configure/build/simulation was run.\n"
+    }
+  ]
+}

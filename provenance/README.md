@@ -17,3 +17,7 @@ Repository-specific changes after import:
 Excluded from import: screenshots, Python bytecode, the Windows launcher, scratch directories and the original session-specific AGENTS.md. Historical reports may refer to those omitted files or to full logs retained outside this repository. References to such local artifacts are not claims that they are archived here.
 
 Historical validation records describe the original trial; `results/REPOSITORY-VALIDATION.json` remains the original packaging check. The dated `results/FRESH-REBUILD-2026-11-02.*` and `results/fresh-rebuild-20261102/` describe the actual fresh same-host rebuild and recipe repairs. Its `IMPORTED-FILES.json` separately records original and normalized hashes for newly imported evidence. Full local logs remain outside the repository. Existing Xcode/Homebrew were reused, so a clean dependency-installation test on the separate M2 laptop remains pending.
+
+## M2 Max laptop continuation, 2026-11-03
+
+The new `validation/m2max-laptop-2026-11-03` branch preserves both M2 Pro evidence sets. `results/M2MAX-LAPTOP-2026-11-03.txt` records current status; its dated directory contains separately sanitized laptop evidence. Build helpers now accept `OM_JAVA_HOME` to use a separately recovered Corretto11 without changing existing system JDKs. The default path and build configuration are unchanged. The starting checkpoint's 254 checksums were verified before edits; the branch checksum manifest is refreshed for its tracked bytes.

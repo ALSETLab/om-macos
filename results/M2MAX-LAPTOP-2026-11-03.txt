@@ -1,0 +1,39 @@
+M2 MAX LAPTOP SECOND-MACHINE REBUILD — 2026-11-03
+
+IN PROGRESS. No CLI, GUI or numerical acceptance result is claimed yet.
+Starting checkpoint: rebuild-same-host-2026-11-02, commit
+3df1bdba00bb2160834b3bbf4624ce740a7393b9. Fresh GitHub clone verified
+all 254 checkpoint checksums; static repository verifier PASS.
+Branch: validation/m2max-laptop-2026-11-03.
+
+Starting machine
+Apple M2 Max MacBook Pro (Mac14,5), 12 cores, 96 GB RAM, native arm64.
+macOS 27.2 (26B123), Xcode 27.2 (27B52), CLT/SDK27.2, AppleClang21.
+About288 GiB available by df; Finder reports additional purgeable space.
+CLT initially selected. Xcode license was initially unaccepted; user reviewed
+and accepted it during this session. Builds use DEVELOPER_DIR per recipe,
+without changing the global developer directory.
+Homebrew7.0.12 at /opt/homebrew; only gh2.103.3 installed, no casks.
+Existing JDK8/21, Anaconda ninja and scientific applications are preserved.
+No omc on PATH, common-prefix omc/OMEdit, ~/.openmodelica or OpenModelica
+preference files found in the targeted probes. This is not a pristine
+machine or a general clean-machine test. See starting-inventory.json for
+probe commands, exits and the exact dependency-restoration boundary.
+
+Isolation
+Fresh unsynced ~/Developer repository and om-macos-build-m2max-20261103
+root; Developer was absent before this session and is not a symlink.
+No M2 Pro compiled artifacts, caches, environments or FMUs copied.
+Original M2 Pro evidence remains unchanged. New stress research is paused.
+Corretto11.0.22.7.1 recovered from official AWS archive into the new root;
+Amazon code signature verified. Existing Java installations untouched.
+Build helpers accept OM_JAVA_HOME with their historical default preserved.
+
+Preparation diagnostics
+Initial brew install could not write the default cache inside the agent
+sandbox. Retry with fresh project-local cache/logs was blocked when
+Homebrew sandbox-exec could not create its nested sandbox (exit71).
+No formula was installed by either attempt. User was given the same install
+command for local Terminal; logs will be inspected before build stages.
+Full raw logs stay outside Git. Compact sanitized evidence follows here.
+GUI pinned-source recovery started. Remaining stages are pending.

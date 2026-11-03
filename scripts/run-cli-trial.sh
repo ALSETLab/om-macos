@@ -13,7 +13,7 @@ om_logs="$om_root/logs/$om_attempt"
 om_test="$om_root/test-$om_attempt"
 om_commit="4f2b2b1d9475214ff7fdcf234133226e426c3fb9"
 export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"
-export JAVA_HOME="/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home"
+export JAVA_HOME="${OM_JAVA_HOME:-/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home}"
 export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"
 export MACOSX_DEPLOYMENT_TARGET=27.2
 export CC=/usr/bin/clang
@@ -56,7 +56,7 @@ done
 test "$(uname -m)" = arm64
 
 export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"
-export JAVA_HOME="/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home"
+export JAVA_HOME="${OM_JAVA_HOME:-/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home}"
 export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"
 export MACOSX_DEPLOYMENT_TARGET=27.2
 export CC=/usr/bin/clang
