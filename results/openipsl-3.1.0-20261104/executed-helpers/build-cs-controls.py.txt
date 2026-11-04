@@ -1,0 +1,53 @@
+from pathlib import Path
+import json, os, shutil, subprocess, sys, xml.etree.ElementTree as ET
+base=Path(__file__).resolve().parent/"fmi-base"
+project=Path(__file__).resolve().parent/"test-project"
+root=base/'cs-repair-20261101-01'
+prefix=base/'install-gui-v1.27.2-apple-04'
+package=(root/'install-modelica-fmi/FMI').resolve()
+py=base/'fmi-acceptance-20261101-01/fmpy-venv/bin/python'
+env=dict(os.environ,OPENMODELICAHOME=str(prefix),OPENMODELICALIBRARY=str(base.parent/'libraries'))
+env['PATH']='/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:'+env['PATH']
+commands=[]
+def run(command,cwd,label,timeout=180):
+    command=list(map(str,command))
+    with (cwd/(label+'.log')).open('w') as log:
+        p=subprocess.run(command,cwd=cwd,env=env,stdout=log,stderr=subprocess.STDOUT,timeout=timeout)
+    commands.append(dict(command=command,cwd=str(cwd),exit=p.returncode,log=str(cwd/(label+'.log'))))
+    (root/'controls-commands.json').write_text(json.dumps(commands,indent=2)+'\n')
+    if p.returncode: raise RuntimeError(f'{label} failed; see {cwd}')
+for case,model,fmu_type,fmu_name,imported,test,stop,intervals,filter_ in [
+    ('decay','DecayCS','cs','DecayCS','ImportedDecay','TestDecay',1,1000,'x'),
+    ('smibcs','OpenIPSL_SMIB_FMU','me_cs','SMIB_DUAL','ImportedSMIBCS','TestSMIBCS',10,10000,'voltage|rotorAngle|speed')]:
+    export=root/(case+'-export'); export.mkdir()
+    shutil.copy2(project/'models'/f'{model}.mo',export)
+    load_ipsl='loadModel(OpenIPSL,{"3.1.0"}); getErrorString();\n' if case=='smibcs' else ''
+    (export/'export.mos').write_text('loadModel(Modelica,{"4.0.0"}); getErrorString();\n'+load_ipsl+f'''loadFile("{model}.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode"); getErrorString();
+buildModelFMU({model},version="2.0",fmuType="{fmu_type}",fileNamePrefix="{fmu_name}",platforms={{"static"}}); getErrorString();
+''')
+    run([prefix/'bin/omc','export.mos'],export,'export')
+    fmu=export/(fmu_name+'.fmu'); assert fmu.is_file()
+    compatible=root/(fmu_name+'_ARM64.fmu')
+    run([py,project/'scripts/prepare-arm64-fmu.py',fmu,compatible,'--report',root/(case+'-packaging.json')],export,'packaging')
+    work=root/('accepted-'+case); work.mkdir()
+    run([package/'Resources/Library/darwin64/modelica-fmi',compatible,work/(imported+'.mo')],work,'import')
+    if case=='decay': shutil.copy2(project/'models/TestDecay.mo',work)
+    else: (work/(test+'.mo')).write_text(f'''within ;
+model {test}
+  extends {imported}(communicationStepSize=0.001,tolerance=1e-8);
+  annotation(experiment(StartTime=0,StopTime=10,Interval=0.001,Tolerance=1e-8));
+end {test};
+''')
+    (work/'build.mos').write_text(f'''loadModel(Modelica,{{"4.0.0"}}); getErrorString();
+loadFile("{package}/package.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4");
+loadFile("{imported}.mo"); loadFile("{test}.mo"); getErrorString();
+buildModel({test},startTime=0,stopTime={stop},numberOfIntervals={intervals},tolerance=1e-8,method="dassl",outputFormat="csv",variableFilter="{filter_}"); getErrorString();
+''')
+    run([prefix/'bin/omc','build.mos'],work,'build')
+    assert (work/test).is_file()
+    links=subprocess.check_output(['/usr/bin/otool','-L',str(work/test)],text=True)
+    (work/'linkage.txt').write_text(links)
+    assert str(package/'Resources/Library/darwin64/libModelicaFMI.dylib') in links
+    print(case+' export/import/build/linkage PASS',flush=True)

@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/cs-repair-20261101-01/decay-export/DecayCS.fmu",
+  "destination": "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/cs-repair-20261101-01/DecayCS_ARM64.fmu",
+  "source_sha256": "d4aecaa7b87dc71e099a0f33a619c8995bca6065681d0ce92ed46f21f399faf7",
+  "destination_sha256": "23dd6bb386ad612260da6948a6c28ed286c82ab36f1b22bafaa37e1caaf25d02",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

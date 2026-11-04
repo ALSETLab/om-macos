@@ -20,6 +20,8 @@ The coupled case covers two real-input dependency cases, four communication step
 
 The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL, all documented numerical FMI routes, and actual interactive OMEdit acceptance completed2026-11-04. The starting inventory supports fresh dependency restoration on an existing laptop, not a pristine-machine claim. See [laptop results](results/M2MAX-LAPTOP-2026-11-03.txt) and [structured evidence](results/M2MAX-LAPTOP-2026-11-03.json). The original M2 Pro evidence is preserved.
 
+The user's package-manager OpenIPSL 3.1.0 also passes the four Mac mini cases and the ME/Modelica-FMI CS/CS-only numerical routes, with separate [2026-11-04 evidence](results/openipsl-3.1.0-20261104/README.md). The earlier pinned 3.2.0-dev result is preserved.
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.

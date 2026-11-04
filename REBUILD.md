@@ -72,6 +72,8 @@ Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. 
 
 Installing a package and loading it into OMEdit are separate actions. If Install Library reports success but the package is absent from the Libraries tree, use File > Open Model/Library File(s) and select its installed `package.mo`, for example `$HOME/.openmodelica/libraries/OpenIPSL 3.1.0/package.mo`. Loading this release is separate from the pinned OpenIPSL3.2.0-dev numerical validation below.
 
+The additional [OpenIPSL 3.1.0 laptop acceptance](results/openipsl-3.1.0-20261104/README.md) reruns the same four cases and documented numerical FMU routes at revision `0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5`. Its source-adaptation patch records only version/revision substitutions; the validated recipe and numerical criteria remain unchanged.
+
 The official package-manager command in `models/install-gui-msl.mos` originally installed MSL4.0.0+maint.om. OpenIPSL3.2.0-dev was installed at a recorded revision. A later package index may resolve the same version name to a different commit. Use [the pinned library recovery guide](docs/LIBRARY-RECOVERY.md) and compare metadata before validation. For an isolated recovery, restore to `$BASE/libraries`, export `OPENMODELICALIBRARY="$BASE/libraries"`, and pass `--libraries "$BASE/libraries"` to the FMI/OpenIPSL runners. This avoids replacing existing packages.
 
 Create the Python environment at the layout expected by the downstream runners:

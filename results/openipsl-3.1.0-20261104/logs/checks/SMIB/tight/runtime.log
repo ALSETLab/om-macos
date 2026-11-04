@@ -1,0 +1,25 @@
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |   0.00222183s          reading init.xml
+|                 | |       | | |  0.000312215s          reading info.xml
+|                 | |       | | |  0.000150921s [  0.2%] pre-initialization
+|                 | |       | | |  0.000171298s [  0.2%] initialization
+|                 | |       | | |  0.000139441s [  0.2%] steps
+|                 | |       | | |    0.0163322s [ 19.4%] solver (excl. callbacks)
+|                 | |       | | |   0.00109741s [  1.3%] creating output-file
+|                 | |       | | |   0.00162225s [  1.9%] event-handling
+|                 | |       | | |   0.00070028s [  0.8%] overhead
+|                 | |       | | |    0.0639908s [ 76.0%] simulation
+|                 | |       | | |    0.0842045s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     2 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: dassl
+|                 | |       | | | 35653 steps taken
+|                 | |       | | | 38466 calls of functionODE
+|                 | |       | | |    72 evaluations of jacobian
+|                 | |       | | |    19 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.000473304s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

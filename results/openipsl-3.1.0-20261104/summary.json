@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "date": "2026-11-04",
+  "scope": "OpenIPSL 3.1.0 follow-up on the existing M2 Max laptop rebuild",
+  "openipsl": {
+    "convertFromVersion": [
+      "0.8.0",
+      "0.8.1",
+      "1.0.0",
+      "1.5.0",
+      "2.0.0"
+    ],
+    "path": "OpenIPSL",
+    "provides": [
+      "3.0.0",
+      "3.0.1"
+    ],
+    "sha": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+    "support": "support",
+    "uses": {
+      "Complex": "4.0.0",
+      "Modelica": "4.0.0"
+    },
+    "version": "3.1.0",
+    "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5.zip"
+  },
+  "cases": [
+    {
+      "name": "SMIB",
+      "status": "PASS",
+      "stop_time": 10,
+      "max_normalized_difference": 1.1963656752156382e-05
+    },
+    {
+      "name": "IEEE9",
+      "status": "PASS",
+      "stop_time": 20,
+      "max_normalized_difference": 2.129591292349407e-05
+    },
+    {
+      "name": "IEEE14",
+      "status": "PASS",
+      "stop_time": 10,
+      "max_normalized_difference": 1.0567668254532431e-06
+    },
+    {
+      "name": "Nordic44",
+      "status": "PASS",
+      "stop_time": 10,
+      "max_normalized_difference": 2.453601148902351e-07
+    }
+  ],
+  "fmi": {
+    "me_export_fmpy": "PASS",
+    "me_reimport_five_runs": "PASS",
+    "omsimulator": "PASS",
+    "modelica_fmi_decay_five_runs": "PASS",
+    "modelica_fmi_dual_smib_five_runs": "PASS",
+    "cs_only_fmpy_five_runs": "PASS",
+    "cs_only_modelica_fmi_five_runs": "PASS",
+    "cs_only_output_derivatives_seven_smooth_times": "PASS"
+  },
+  "modelica_fmi": {
+    "upstream": "https://github.com/modelica/Modelica-FMI",
+    "version": "0.0.11",
+    "source_commit": "b6965107aabe4e9218c2c9bb661478e151746296",
+    "accepted_owner_repair_reused": true,
+    "dylib_sha256": "46e5295a43b00a9915c2a8229e367960d9ad8ca59361a3111f323a49118409e4",
+    "unchanged_from_laptop_rebuild": true,
+    "lifetime_tests": "Previously passed on this laptop; not rerun in this OpenIPSL follow-up"
+  },
+  "gui": {
+    "nordic_simulation": "PASS",
+    "nordic_visible_bus_7020_v_plot": "PASS",
+    "nordic_cli_csv_byte_identical": true,
+    "cs_only_simulation": "PASS",
+    "cs_only_native_comparison": "PASS",
+    "cs_only_visible_voltage_plot": "PENDING: Mac locked after successful simulation and CSV check"
+  },
+  "adapted_sources": [
+    "models/Nordic44-MinimalTearing.mos",
+    "models/Nordic44_Mac.mo",
+    "models/OpenIPSL_SMIB_CS_FMU.mo",
+    "models/OpenIPSL_SMIB_FMU.mo",
+    "models/fmi-export.mos",
+    "scripts/check-openipsl.py",
+    "scripts/run-cs-only-acceptance.py",
+    "scripts/run-fmi-validation.py"
+  ],
+  "preservation": {
+    "original_m2pro_evidence_edited": false,
+    "prior_laptop_3_2_evidence_edited": false,
+    "new_stress_research": "paused",
+    "clean_machine_claim": false,
+    "original_m2pro_result_log_files_verified_unchanged": 144
+  },
+  "recovery": {
+    "initial_cs_setup": "Missing project-local FMPy venv symlink; FileNotFoundError preserved",
+    "resolution": "Read-only reuse of existing validated venv; canonicalize existing repaired library path for install-ID check",
+    "compiler_or_runtime_changes": false
+  },
+  "reuse_boundary": "Verified installed source libraries, accepted laptop compiler/runtime and Python environment reused; all model translations, native references, FMUs and imported wrappers generated in new output directories. No M2 Pro compiled artifacts copied.",
+  "numerical_boundary": "Four-case checks compare tolerances with the same compiler; FMI checks compare with freshly generated native references and exclude event windows. No independent physical-model validation."
+}

@@ -1,0 +1,3 @@
+/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final/audit/OpenIPSL_SMIB_FMU.dylib:
+	@rpath/OpenIPSL_SMIB_FMU.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)

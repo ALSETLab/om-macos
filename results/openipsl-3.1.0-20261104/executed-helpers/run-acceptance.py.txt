@@ -1,0 +1,10 @@
+from pathlib import Path
+import subprocess,os,json
+root=Path(__file__).resolve().parent;b=root.parent;prefix=b/'install-gui-v1.27.2-apple-04'
+env=dict(os.environ,OPENMODELICALIBRARY=str(root/'libraries'),OPENMODELICAHOME=str(prefix),DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer')
+env['PATH']='/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin'
+with (root/'nordic-build/build.log').open('w') as log:
+ subprocess.run([str(prefix/'bin/omc'),'build.mos'],cwd=root/'nordic-build',env=env,stdout=log,stderr=subprocess.STDOUT,timeout=300,check=True)
+assert (root/'nordic-build/Nordic44_MinimalTearing').is_file()
+subprocess.run(['/opt/homebrew/bin/python3',str(root/'check-openipsl-3.1.0.py'),'--root',str(root/'checks'),'--install',str(prefix),'--libraries',str(root/'libraries'),'--nordic-exe',str(root/'nordic-build/Nordic44_MinimalTearing')],env=env,check=True)
+assert json.loads((root/'checks/summary.json').read_text())['status']=='PASS'

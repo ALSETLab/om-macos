@@ -1,0 +1,28 @@
+info:    maximum step size for 'smib.root': 0.001000
+info:    No result file will be created
+info:    Final Statistics for 'smib.root':
+         NumSteps = 31753 NumRhsEvals  = 35831 NumLinSolvSetups = 13392
+         NumNonlinSolvIters = 35830 NumNonlinSolvConvFails = 0 NumErrTestFails = 33
+{
+  "status": "PASS",
+  "host": "OMSimulator v2.1.3.post17-g81bd489-arm64fix1-mac-notlm",
+  "host_library": "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib/omc/libOMSimulator.dylib",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "architecture": "arm64",
+  "fmu": "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+  "fmu_sha256": "4a1428a20873137aae7f6dc8d3d61b3a2dd3941a7b4ef37338170f17b87145ab",
+  "solver": "CVODE",
+  "relative_tolerance": 1e-08,
+  "absolute_tolerance": 1e-10,
+  "output_step": 0.001,
+  "stop_time": 10,
+  "rows": 10001,
+  "all_values_finite": true,
+  "final_values": {
+    "time": 10.0,
+    "voltage": 0.99966148693019,
+    "rotorAngle": 1.41345969557163,
+    "speed": 0.9999984294432401
+  },
+  "seconds": 0.556
+}

@@ -1,0 +1,31 @@
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 2 (653),
+|                 | |       | because density of 0.09 remains under threshold of 0.10.
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 9 (1503),
+|                 | |       | because density of 0.06 remains under threshold of 0.10.
+LOG_STDOUT        | info    | The maximum density for using sparse solvers can be specified
+|                 | |       | using the runtime flag '<-nlssMaxDensity=value>'.
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |    0.0159731s          reading init.xml
+|                 | |       | | |   0.00206361s          reading info.xml
+|                 | |       | | |  0.000307828s [  0.0%] pre-initialization
+|                 | |       | | |  0.000742469s [  0.0%] initialization
+|                 | |       | | |  0.000130626s [  0.0%] steps
+|                 | |       | | |    0.0297555s [  1.4%] solver (excl. callbacks)
+|                 | |       | | |   0.00468556s [  0.2%] creating output-file
+|                 | |       | | |      0.43686s [ 20.1%] event-handling
+|                 | |       | | |   0.00264495s [  0.1%] overhead
+|                 | |       | | |      1.69559s [ 78.1%] simulation
+|                 | |       | | |      2.17072s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |    71 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: dassl
+|                 | |       | | |  4189 steps taken
+|                 | |       | | |  4901 calls of functionODE
+|                 | |       | | |  1136 evaluations of jacobian
+|                 | |       | | |    61 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 1.28808s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

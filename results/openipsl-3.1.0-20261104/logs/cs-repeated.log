@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/cs-repair-20261101-01",
+  "identical_within_each_case": {
+    "decay": true,
+    "smibcs": true
+  }
+}

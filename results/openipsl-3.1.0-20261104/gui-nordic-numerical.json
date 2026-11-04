@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "gui_rows": 504,
+  "reference_rows": 504,
+  "complete_finite": true,
+  "max_abs_differences": {
+    "bus_7020.v": 0.0,
+    "G1_bus6500.gENSAL.SPEED": 0.0
+  },
+  "gui_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9",
+  "reference_sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9",
+  "reference_command": [
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/nordic-build/Nordic44_MinimalTearing",
+    "-inputPath=/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/nordic-build",
+    "-outputPath=/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/gui-reference",
+    "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/gui-reference/reference.csv",
+    "-outputFormat=csv",
+    "-startTime=0",
+    "-stopTime=10",
+    "-stepSize=0.02",
+    "-tolerance=1e-6",
+    "-lv=LOG_STATS"
+  ],
+  "gui_source": "Nordic44_310_Mac extends installed 3.1.0 model without equation changes",
+  "settings": {
+    "stop": 10,
+    "interval": 0.02,
+    "tolerance": 1e-06,
+    "solver": "ida",
+    "jobs": 4,
+    "translation": "--daeMode --tearingMethod=minimalTearing"
+  }
+}

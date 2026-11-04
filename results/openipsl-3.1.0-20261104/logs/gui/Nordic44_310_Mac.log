@@ -1,0 +1,30 @@
+<p>/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Nordic44_310_Mac/Nordic44_310_Mac -port=65450 -logFormat=xmltcp -startTime=0 -stopTime=10 -stepSize=0.02 -tolerance=1e-06 -s=ida -outputFormat=csv -variableFilter=bus_7020.v|G1_bus6500.gENSAL.SPEED -r=/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Nordic44_310_Mac/Nordic44_310_gui.csv -w -lv=LOG_STDOUT,LOG_ASSERT,LOG_STATS -inputPath=/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Nordic44_310_Mac -outputPath=/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Nordic44_310_Mac</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 0 (8781), because density of 0.00 remains under threshold of 0.10 and size of 2813 exceeds threshold of 1000.</p>
+LOG_STDOUT		| info	 | <p>Using sparse solver kinsol for nonlinear system 1 (20993), because density of 0.00 remains under threshold of 0.10 and size of 2813 exceeds threshold of 1000.</p>
+LOG_STDOUT		| info	 | <p>The maximum density and the minimal system size for using sparse solvers can be specified using the runtime flags '&lt;-nlssMaxDensity=value&gt;' and '&lt;-nlssMinSize=value&gt;'.</p>
+LOG_STDOUT		| warning	 | <p>Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.</p>
+LOG_SUCCESS		| info	 | <p>The initialization finished successfully with 3 homotopy steps.</p>
+LOG_STATS		| info	 | <p>### STATISTICS ###</p>
+|		| |	 | | <p>timer</p>
+|		| |	 | | | <p>    0.315208s          reading init.xml</p>
+|		| |	 | | | <p>   0.0621251s          reading info.xml</p>
+|		| |	 | | | <p>  0.00286951s [  0.7%] pre-initialization</p>
+|		| |	 | | | <p>   0.0578407s [ 14.6%] initialization</p>
+|		| |	 | | | <p> 0.000170724s [  0.0%] steps</p>
+|		| |	 | | | <p>   0.0861167s [ 21.7%] solver (excl. callbacks)</p>
+|		| |	 | | | <p>  0.00987116s [  2.5%] creating output-file</p>
+|		| |	 | | | <p>   0.0239612s [  6.0%] event-handling</p>
+|		| |	 | | | <p>  0.00155636s [  0.4%] overhead</p>
+|		| |	 | | | <p>    0.214801s [ 54.1%] simulation</p>
+|		| |	 | | | <p>    0.397188s [100.0%] total</p>
+|		| |	 | | <p>events</p>
+|		| |	 | | | <p>    1 state events</p>
+|		| |	 | | | <p>    0 time events</p>
+|		| |	 | | <p>solver: ida</p>
+|		| |	 | | | <p>  276 steps taken</p>
+|		| |	 | | | <p>  333 calls of functionODE</p>
+|		| |	 | | | <p>   28 evaluations of jacobian</p>
+|		| |	 | | | <p>    1 error test failures</p>
+|		| |	 | | | <p>    0 convergence test failures</p>
+|		| |	 | | | <p>0.114912s time of jacobian evaluation</p>
+LOG_SUCCESS		| info	 | <p>The simulation finished successfully.</p>

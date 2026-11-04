@@ -1,0 +1,43 @@
+[
+  {
+    "name": "me-export",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/test-project/scripts/run-fmi-validation.py",
+      "--root",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final",
+      "--install",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+      "--libraries",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/libraries"
+    ],
+    "exit": 0,
+    "seconds": 12.136544374981895
+  },
+  {
+    "name": "me-import",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/test-project/scripts/check-fmi-repairs.py",
+      "--install",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test",
+      "--fmu",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+      "--native",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final/native/result.csv",
+      "--output-directory",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks"
+    ],
+    "exit": 0,
+    "seconds": 7.051463250012603
+  },
+  {
+    "name": "cs-controls",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/build-cs-controls.py"
+    ],
+    "exit": 1,
+    "seconds": 4.6150207910104655
+  }
+]

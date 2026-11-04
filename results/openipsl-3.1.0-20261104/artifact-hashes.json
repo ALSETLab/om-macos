@@ -1,0 +1,232 @@
+[
+  {
+    "path": "checks/IEEE14/base/result.csv",
+    "size": 110073,
+    "sha256": "0174fcfe12db2a3d3b4e1f6d38c18e0e7e9903a81c36c50fd0ac8f51b805798d"
+  },
+  {
+    "path": "checks/IEEE14/tight/result.csv",
+    "size": 111378,
+    "sha256": "f7e1e9f30000f6b5669e965a772e4d120d38700603ffe0e7b48aa4e8a4027137"
+  },
+  {
+    "path": "checks/IEEE9/base/result.csv",
+    "size": 60863,
+    "sha256": "db92802e08a661142e5a5a830d189ea0d6725669e2937d4c525466f99dcef552"
+  },
+  {
+    "path": "checks/IEEE9/tight/result.csv",
+    "size": 60896,
+    "sha256": "694196e73cbc92bddf7bb13950ea6f6391a09d0a685b3d3aa78bcd56093fcbb6"
+  },
+  {
+    "path": "checks/Nordic44/base/result.csv",
+    "size": 69288,
+    "sha256": "1726ae7b88678fc35337ccea3a022e2517d8ee51310eb85c0be2c6684a3e2d72"
+  },
+  {
+    "path": "checks/Nordic44/tight/result.csv",
+    "size": 69272,
+    "sha256": "cc7177821cc17fff0b153956963efe5339228f4bd364bbe1397909a1979b6534"
+  },
+  {
+    "path": "checks/SMIB/base/result.csv",
+    "size": 43127,
+    "sha256": "70079fabd70f16277fe04f8eb9e7d99528f2198feabfa29d8709f12c58a92173"
+  },
+  {
+    "path": "checks/SMIB/tight/result.csv",
+    "size": 43097,
+    "sha256": "6722e71e2aad3cd711b29c126b0bab9d206af6dfad28fa8b6ed28bce38f45592"
+  },
+  {
+    "path": "fmi-base/cs-repair-20261101-01/DecayCS_ARM64.fmu",
+    "size": 1373524,
+    "sha256": "23dd6bb386ad612260da6948a6c28ed286c82ab36f1b22bafaa37e1caaf25d02"
+  },
+  {
+    "path": "fmi-base/cs-repair-20261101-01/SMIB_DUAL_ARM64.fmu",
+    "size": 1653689,
+    "sha256": "2935368b0a7ee7cb77efbe113021249928e1476298db8b791f3908f172c04dc9"
+  },
+  {
+    "path": "fmi-base/cs-repair-20261101-01/decay-export/DecayCS.fmu",
+    "size": 1117191,
+    "sha256": "d4aecaa7b87dc71e099a0f33a619c8995bca6065681d0ce92ed46f21f399faf7"
+  },
+  {
+    "path": "fmi-base/cs-repair-20261101-01/initial-missing-venv/decay-export/DecayCS.fmu",
+    "size": 1117198,
+    "sha256": "81af885956956dd1f903417efb02665147170ef1470886176284fafbb94b491c"
+  },
+  {
+    "path": "fmi-base/cs-repair-20261101-01/smibcs-export/SMIB_DUAL.fmu",
+    "size": 1311341,
+    "sha256": "21a7c50841335ef9d8ec506bdee459368a629ced87fd69d2d115ab1e2f608a29"
+  },
+  {
+    "path": "fmi-base/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+    "size": 1191703,
+    "sha256": "4a1428a20873137aae7f6dc8d3d61b3a2dd3941a7b4ef37338170f17b87145ab"
+  },
+  {
+    "path": "fmi-base/fmi-acceptance-20261101-01/final/fmpy/result.csv",
+    "size": 643446,
+    "sha256": "6904673e67e281fb2586544e843a429f21154f07440653c08265e821d0340d90"
+  },
+  {
+    "path": "fmi-base/fmi-acceptance-20261101-01/final/native/result.csv",
+    "size": 619415,
+    "sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb"
+  },
+  {
+    "path": "me-import-checks/model-exchange/result0.csv",
+    "size": 619558,
+    "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579"
+  },
+  {
+    "path": "me-import-checks/model-exchange/result1.csv",
+    "size": 619558,
+    "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579"
+  },
+  {
+    "path": "me-import-checks/model-exchange/result2.csv",
+    "size": 619558,
+    "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579"
+  },
+  {
+    "path": "me-import-checks/model-exchange/result3.csv",
+    "size": 619558,
+    "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579"
+  },
+  {
+    "path": "me-import-checks/model-exchange/result4.csv",
+    "size": 619558,
+    "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579"
+  },
+  {
+    "path": "me-import-checks/oms/result.csv",
+    "size": 648267,
+    "sha256": "501ba00a1da7b535bbc18498397a8882f8676c06edfcea3de55006f87d2d9124"
+  },
+  {
+    "path": "cs-repeated/decay-1.csv",
+    "size": 75675,
+    "sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6"
+  },
+  {
+    "path": "cs-repeated/decay-2.csv",
+    "size": 75675,
+    "sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6"
+  },
+  {
+    "path": "cs-repeated/decay-3.csv",
+    "size": 75675,
+    "sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6"
+  },
+  {
+    "path": "cs-repeated/decay-4.csv",
+    "size": 75675,
+    "sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6"
+  },
+  {
+    "path": "cs-repeated/decay-5.csv",
+    "size": 75675,
+    "sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6"
+  },
+  {
+    "path": "cs-repeated/smibcs-1.csv",
+    "size": 2011270,
+    "sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4"
+  },
+  {
+    "path": "cs-repeated/smibcs-2.csv",
+    "size": 2011270,
+    "sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4"
+  },
+  {
+    "path": "cs-repeated/smibcs-3.csv",
+    "size": 2011270,
+    "sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4"
+  },
+  {
+    "path": "cs-repeated/smibcs-4.csv",
+    "size": 2011270,
+    "sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4"
+  },
+  {
+    "path": "cs-repeated/smibcs-5.csv",
+    "size": 2011270,
+    "sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4"
+  },
+  {
+    "path": "cs-only/SMIB_CS_ONLY_ARM64.fmu",
+    "size": 1699803,
+    "sha256": "61988a9ece7352db7caeb1b6a2f7d0f2904a0415b41ce2a3336dfeaf10a23ce1"
+  },
+  {
+    "path": "cs-only/export/SMIB_CS_ONLY.fmu",
+    "size": 1345048,
+    "sha256": "528f36257179425671b76deaa1f055a6cf01e8553a3626b56dc6b71d08a73949"
+  },
+  {
+    "path": "cs-only/fmpy-1.csv",
+    "size": 650566,
+    "sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+  },
+  {
+    "path": "cs-only/fmpy-2.csv",
+    "size": 650566,
+    "sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+  },
+  {
+    "path": "cs-only/fmpy-3.csv",
+    "size": 650566,
+    "sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+  },
+  {
+    "path": "cs-only/fmpy-4.csv",
+    "size": 650566,
+    "sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+  },
+  {
+    "path": "cs-only/fmpy-5.csv",
+    "size": 650566,
+    "sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+  },
+  {
+    "path": "cs-only/modelica-fmi-1.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  },
+  {
+    "path": "cs-only/modelica-fmi-2.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  },
+  {
+    "path": "cs-only/modelica-fmi-3.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  },
+  {
+    "path": "cs-only/modelica-fmi-4.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  },
+  {
+    "path": "cs-only/modelica-fmi-5.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  },
+  {
+    "path": "$BASE/gui-acceptance/Nordic44_310_Mac/Nordic44_310_gui.csv",
+    "size": 34731,
+    "sha256": "6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9"
+  },
+  {
+    "path": "$BASE/gui-acceptance/TestSMIBCSOnly/SMIB_CS_310_gui.csv",
+    "size": 2010853,
+    "sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+  }
+]
