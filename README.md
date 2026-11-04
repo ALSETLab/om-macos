@@ -18,7 +18,7 @@ The coupled case covers two real-input dependency cases, four communication step
 
 ## M2 Max laptop continuation, 2026-11-03
 
-The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL and all documented numerical FMI routes. Actual interactive OMEdit acceptance is pending computer-use approval; the overall laptop validation remains incomplete. The starting inventory supports fresh dependency restoration on an existing laptop, not a pristine-machine claim. See [laptop results](results/M2MAX-LAPTOP-2026-11-03.txt) and [structured evidence](results/M2MAX-LAPTOP-2026-11-03.json). The original M2 Pro evidence is preserved.
+The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL, all documented numerical FMI routes, and actual interactive OMEdit acceptance completed2026-11-04. The starting inventory supports fresh dependency restoration on an existing laptop, not a pristine-machine claim. See [laptop results](results/M2MAX-LAPTOP-2026-11-03.txt) and [structured evidence](results/M2MAX-LAPTOP-2026-11-03.json). The original M2 Pro evidence is preserved.
 
 ## Repository contents
 
@@ -33,9 +33,9 @@ The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **refer
 
 ## Reproducibility boundary
 
-A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The user's separate M2 laptop is the next environment; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
+A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The subsequent M2 Max laptop result is recorded above; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
 
-The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks remain pending. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks passed on2026-11-04. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 

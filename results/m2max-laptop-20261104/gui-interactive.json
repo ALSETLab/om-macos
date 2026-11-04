@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "executed_date": "2026-11-04",
+  "app": "install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "open_edit_save": true,
+  "saved_edit": "GuiDecay class description identifies M2 Max laptop and date; equations/parameters unchanged",
+  "documentation_visibly_rendered": true,
+  "selected_nested_library_expand_collapse_reexpand": true,
+  "decay_simulation_finished_successfully": true,
+  "decay_x_trace_visibly_plotted": true,
+  "decay_numerical_status": "PASS",
+  "coupled_simulation_finished_successfully": true,
+  "coupled_x_trace_visibly_plotted": true,
+  "coupled_gui_csv_byte_identical_to_cli": true,
+  "coupled_csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+  "coupled_simulator_links_to_fresh_repaired_library": true,
+  "normal_quit_and_finder_relaunch": true,
+  "relaunch_with_automatic_pinned_msl": true,
+  "gui_preferences_changed": {
+    "working_directory": "$BASE/gui-acceptance",
+    "MODELICAPATH": "$BASE/libraries",
+    "load_latest_modelica_on_startup": "existing enabled choice; only pinned MSL present"
+  },
+  "simulation_settings": {
+    "jobs": 4,
+    "decay": {
+      "stop": 1,
+      "interval": 0.01,
+      "tolerance": 1e-08,
+      "format": "csv"
+    },
+    "coupled": {
+      "stop": 5.00625,
+      "interval": 0.0125,
+      "tolerance": 1e-10,
+      "format": "csv",
+      "filter": "x|z|y"
+    }
+  },
+  "process_audit": "lsof confirms fresh app and app-local Cocoa plugin before quit and after relaunch",
+  "preservation": {
+    "homebrew_cocoa_unchanged": true,
+    "existing_gh_jdk8_jdk21_unchanged": true,
+    "original_m2pro_result_log_files_unchanged": 144
+  },
+  "permission_recovery": "App access failed while approval prompts were disabled. After user changed chat approval setting and approved OMEdit, access succeeded. No permission files edited or alternate UI-control route used.",
+  "scope": "Documented GUI acceptance only; new stress research remains paused. No private screenshots or complete preference files archived.",
+  "packaged_app_and_gui_simulator_macho_audit": "PASS: 23 roots,75 images,6569 edges; prior-prefix exclusion enabled"
+}

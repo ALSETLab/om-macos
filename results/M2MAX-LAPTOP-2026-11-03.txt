@@ -1,8 +1,8 @@
 M2 MAX LAPTOP SECOND-MACHINE REBUILD — 2026-11-03
 
-CLI AND DOCUMENTED NUMERICAL ROUTES PASS.
-Overall validation remains INCOMPLETE: actual interactive OMEdit acceptance
-requires computer-use approval. No GUI rendering/interaction result is claimed.
+PASS WITHIN THE DOCUMENTED SCOPE; completed2026-11-04.
+Fresh laptop CLI, actual OMEdit GUI, OpenIPSL and documented numerical FMI
+routes all pass. Build/numerical work ran2026-11-03; GUI acceptance2026-11-04.
 
 Provenance and starting state
 Fresh GitHub clone under unsynced ~/Developer, branch
@@ -41,7 +41,7 @@ Executed acceptance
   trajectory/functionality check, not independent chaotic-solution validation.
 - Independent FFI loading and installed Mach-O audits PASS. Prior-prefix
   exclusion enabled; deliberate forbidden-Homebrew negative control fails
-  as expected. App-local Qt Cocoa plugin compiled and packaged; GUI pending.
+  as expected. App-local Qt Cocoa plugin compiled, packaged and interactively validated.
 - Hash-locked native FMPy0.3.32 environment restored from fresh downloads.
 - Fresh SMIB FMI2 ME export/FMPy, five repaired ME imports and OMSimulator PASS.
 - Fresh decay and dual-interface SMIB CS exports/imports/repeated tests PASS.
@@ -69,13 +69,30 @@ REBUILD.md now names these dependencies. No compiler patch changed.
 Official unversioned rustup-init bytes changed. Initial hash rejection kept;
 new bytes verified against official SHA256 sidecar, toolchain still1.99.1.
 
-Outstanding interactive acceptance
-Computer Use returned: "Computer Use was not approved to use OMEdit".
-Approval requested in chat. No alternative UI-control route was attempted.
-Pending: actual open/edit/save, visible Documentation, selected nested
-library navigation, decay simulation/CSV/plot, clean quit/Finder relaunch,
-and fresh coupled FMI GUI simulation/plot/CSV comparison. Resume instructions
-and exact fresh fixture paths are in m2max-laptop-20261103/gui-resume.txt.
+Interactive acceptance completed2026-11-04
+- Open/edit/save GuiDecay in OMEdit PASS; saved file independently inspected.
+- Visible HTML Documentation PASS. Selected Modelica > Blocks > Continuous
+  row expansion/collapse/re-expansion and accessibility reads remained stable.
+- GUI decay simulation and visible x plot PASS;102-row CSV analytical check
+  PASS, maximum trajectory error2.7320617101977973e-8.
+- Fresh coupled FMI GUI compilation/simulation and visible x plot PASS.
+  Exact settings: stop5.00625, interval.0125, tolerance1e-10, four jobs,
+  CSV, x|z|y. GUI CSV is byte-identical to the fresh CLI result above.
+  GUI-generated simulator links to the fresh repaired Modelica-FMI library.
+- Normal quit and cold Finder relaunch PASS. Set OMEdit MODELICAPATH to
+  the isolated libraries directory; a second cold Finder launch automatically
+  loads pinned Modelica/Complex/ModelicaServices. GUI working directory is
+  the fresh gui-acceptance directory; Result File uses a filename only.
+- lsof independently confirms fresh OMEdit-QtFix app and app-local Cocoa
+  plugin both before quit and after relaunch. Final packaged-app/simulator
+  Mach-O audit PASS; prior-root exclusion retained.
+- Initial computer-use rejection is preserved as setup history. App access
+  succeeded after the user enabled interactive chat approvals and approved
+  OMEdit. No permission files, global security controls or alternate UI-control
+  mechanism were used. All UI actions used the supported Computer Use tool.
+
+GUI evidence is separately dated under m2max-laptop-20261104/. No private
+screenshots, complete preferences, compiled binaries or caches are published.
 
 Evidence: M2MAX-LAPTOP-2026-11-03.json and m2max-laptop-20261103/.
 Full upstream regression, broad FMI compliance, FMI3, 3D animation, portable

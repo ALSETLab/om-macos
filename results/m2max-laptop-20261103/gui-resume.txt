@@ -1,3 +1,5 @@
+HISTORICAL CHECKPOINT; superseded by ../m2max-laptop-20261104/gui-interactive.json (PASS).
+
 Computer Use denied OMEdit access: "Computer Use was not approved to use OMEdit".
 No interactive GUI result is claimed. Approval was requested in chat.
 After OMEdit access is enabled, use the fresh local build root:

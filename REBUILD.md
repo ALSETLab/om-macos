@@ -66,7 +66,7 @@ cmake --build "$BASE/qt-cocoa-6.12.0-fix01/build03" --parallel 4
 python3 scripts/package-qt-cocoa-fix.py
 ```
 
-Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting. In Simulation Setup, use a filename in Result File; this version prepends its working directory even when an absolute path is entered. Preserve the generated CSV afterward for checking.
+Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. For isolated libraries, set OMEdit Options > Libraries > MODELICAPATH to `$BASE/libraries`; verify the pinned MSL loads on a cold launch. Set its working directory under the fresh build root. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting. In Simulation Setup, use a filename in Result File; this version prepends its working directory even when an absolute path is entered. Preserve the generated CSV afterward for checking.
 
 ## 3. Installed Modelica libraries and FMPy
 

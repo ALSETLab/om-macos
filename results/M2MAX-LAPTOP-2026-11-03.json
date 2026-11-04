@@ -1,9 +1,9 @@
 {
-  "status": "CLI_NUMERICAL_PASS_GUI_PERMISSION_PENDING",
+  "status": "PASS_WITHIN_DOCUMENTED_SCOPE",
   "date": "2026-11-03",
   "hardware": "Apple M2 Max MacBook Pro, 96 GB",
   "clean_machine_claim": false,
-  "scope": "Fresh dependency restoration and source/build/install/cache rebuild on an existing laptop. Actual interactive OMEdit acceptance is pending.",
+  "scope": "Fresh dependency restoration and source/build/install/cache rebuild on an existing M2 Max laptop; CLI, OMEdit GUI, OpenIPSL and documented FMI routes passed.",
   "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
   "recursive_submodules_verified": 8,
   "build_seconds": {
@@ -17,14 +17,15 @@
     "ffi_and_macho_audits": "PASS",
     "forbidden_dependency_negative_control": "PASS (deliberately rejected Homebrew prefix)",
     "isolated_library_load_paths": "PASS",
-    "qt_cocoa_build_package": "PASS; interactive pending",
+    "qt_cocoa_build_package": "PASS including actual GUI acceptance",
     "fmpy_me_export": "PASS",
     "repaired_me_omsimulator": "PASS",
     "cs_decay_smib_repeated": "PASS",
     "rust_lifetime_tests": "3 PASS, including 25 fail/recover/step/free cycles",
     "cs_only_smib": "PASS",
     "coupled_linear": "PASS",
-    "openipsl": "SMIB/IEEE9/IEEE14/Nordic44 PASS"
+    "openipsl": "SMIB/IEEE9/IEEE14/Nordic44 PASS",
+    "interactive_omedit": "PASS: Documentation, edit/save, nested accessibility navigation, decay/coupled simulate/plot, quit/relaunch, auto-loaded pinned MSL"
   },
   "coupled": {
     "max_cross_host_error": 2.5590640717609858e-14,
@@ -38,17 +39,9 @@
     "existing_gh_jdk8_jdk21_hashes_unchanged": true
   },
   "interactive_gui": {
-    "status": "PENDING",
-    "reason": "Computer Use was not approved to use OMEdit",
-    "completed": [],
-    "required": [
-      "Open/edit/save GuiDecay",
-      "Visible Documentation rendering",
-      "Nested selected library-row accessibility navigation",
-      "GUI decay simulation, numerical CSV check and plotting",
-      "Clean quit and Finder relaunch",
-      "Fresh coupled FMI GUI simulation/plotting and CSV comparison"
-    ]
+    "status": "PASS",
+    "evidence": "m2max-laptop-20261104/gui-interactive.json"
   },
-  "new_stress_research": "PAUSED"
+  "new_stress_research": "PAUSED",
+  "completed_date": "2026-11-04"
 }

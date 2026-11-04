@@ -21,3 +21,5 @@ Historical validation records describe the original trial; `results/REPOSITORY-V
 ## M2 Max laptop continuation, 2026-11-03
 
 The new `validation/m2max-laptop-2026-11-03` branch preserves both M2 Pro evidence sets. `results/M2MAX-LAPTOP-2026-11-03.txt` records current status; its dated directory contains separately sanitized laptop evidence. Build helpers now accept `OM_JAVA_HOME` to use a separately recovered Corretto11 without changing existing system JDKs. The default path and build configuration are unchanged. The starting checkpoint's 254 checksums were verified before edits; the branch checksum manifest is refreshed for its tracked bytes.
+
+The laptop's actual GUI acceptance completed2026-11-04. `results/m2max-laptop-20261104/` separately archives sanitized GUI observations, numerical CSVs, linkage/process evidence and original/normalized import hashes. Both the historical permission blocker and its resolution remain documented. No screenshots or complete preference files were imported.
