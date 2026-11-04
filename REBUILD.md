@@ -16,11 +16,13 @@ export BASE="$OM_BUILD_ROOT"
 export OMC="$BASE/install-gui-v1.27.2-apple-04/bin/omc"
 ```
 
+Set `OM_JAVA_HOME` to an isolated Corretto11 `Contents/Home` directory when preserving system Java installations. Its default remains the recorded system JDK path.
+
 `OM_BUILD_ROOT` is supported by the CLI/GUI/Qt build helpers. FMI runners accept `--base`, `--root` or explicit paths as shown below. Some historical diagnostic/report scripts still assume the original `~/Developer/om-macos-build` layout; they are not required to rebuild. Run code blocks here from the repository root unless an explicit `cd` is shown.
 
 ## 1. Toolchain and CLI
 
-Install Xcode and Corretto11 using their official distributions, select Xcode, and verify SDK/clang/JDK versions. Required Homebrew formula names for the CLI are `cmake ninja make ccache gettext boost pkgconf`; GUI additions are `qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph` and their dependencies. The Cocoa repair additionally needs `molten-vk vulkan-headers`. The FMI Python environment uses native Python3.15.2. These are dependency names, not a guarantee that the current formula versions match the recorded ones.
+Install Xcode and Corretto11 using their official distributions, select Xcode, and verify SDK/clang/JDK versions. Required Homebrew formula names for the CLI are `cmake ninja make ccache gettext boost pkgconf autoconf automake libtool`; GUI additions are `qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph` and their dependencies. The Cocoa repair additionally needs `molten-vk vulkan-headers`. The FMI Python environment uses native Python3.15.2. These are dependency names, not a guarantee that the current formula versions match the recorded ones.
 
 Review [the CLI recipe](plans/CLI-BUILD-RECIPE.txt), then execute each stage separately and inspect its log/exit status before the next:
 

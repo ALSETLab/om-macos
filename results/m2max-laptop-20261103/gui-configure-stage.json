@@ -1,0 +1,12 @@
+{
+  "name": "gui-configure-restored",
+  "command": [
+    "bash",
+    "scripts/run-gui-trial.sh",
+    "configure"
+  ],
+  "started_epoch": 1793755764.710197,
+  "seconds": 35.72812604904175,
+  "exit": 0,
+  "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-configure-restored.log"
+}

@@ -69,3 +69,17 @@ Resume after the requested local Terminal Homebrew install
 Full source/build/cache/log trees remain in the fresh local build root.
 No build/test process remains active at this checkpoint. No acceptance
 claim beyond inventory, provenance and pinned input recovery is made.
+
+Continuation: dependency restoration completed in local Terminal. Main
+recorded Homebrew versions match, including Qt6.12.0_2 and Python3.15.2.
+Initial GUI configure exposed absent autoconf. Installed autoconf2.73,
+automake1.19 and libtool2.6.2 with fresh cache; preserved the failed build
+directory/log and configured successfully in a new build directory.
+REBUILD.md now lists these build prerequisites. No compiler patch changed.
+Qt safe preparation and plugin build PASS using Homebrew Python.
+Hash-locked FMPy0.3.32 environment restoration PASS.
+Unversioned rustup-init bytes changed; initial hash rejection preserved.
+New official SHA256 sidecar matches63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f.
+Verified installer recovered pinned Rust1.99.1 and locked crates.
+CLI and GUI compilation running, four jobs per compiler build; CS library
+build also started. All numerical and actual GUI acceptance remains pending.

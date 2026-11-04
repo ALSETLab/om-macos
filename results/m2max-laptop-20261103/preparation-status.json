@@ -1,5 +1,5 @@
 {
-  "status": "WAITING_FOR_USER_DEPENDENCY_INSTALL",
+  "status": "BUILDING",
   "accepted_checkpoint_checksums": 254,
   "checkpoint_verifier": "PASS",
   "published_inventory_verifier": "PASS after correcting one command-path normalization",
@@ -43,5 +43,6 @@
     "Actual OMEdit Documentation/accessibility/edit/save/simulate/plot/relaunch checks",
     "Final sanitized evidence and preservation audit"
   ],
-  "new_stress_research": "PAUSED"
+  "new_stress_research": "PAUSED",
+  "dependency_install": "Completed; autoconf gap recovered; GUI configuration PASS"
 }
