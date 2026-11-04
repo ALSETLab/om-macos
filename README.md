@@ -1,6 +1,6 @@
 # OpenModelica on Apple Silicon macOS
 
-Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Latest rebuild: **2026-11-02** (original checkpoint: 2026-11-01), OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
+Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Original-host rebuild: **2026-11-02** (original checkpoint: 2026-11-01), OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
 
 Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
 
