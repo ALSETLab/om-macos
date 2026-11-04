@@ -1,0 +1,32 @@
+from pathlib import Path
+import subprocess,json,time
+b=Path(__file__).resolve().parents[1];ev=b/'evidence';python='/opt/homebrew/bin/python3'
+def wait(label):
+ end=time.monotonic()+2400
+ while not (ev/(label+'.json')).exists():
+  if time.monotonic()>end:raise TimeoutError(label)
+  time.sleep(5)
+ assert json.loads((ev/(label+'.json')).read_text())['exit']==0,label
+
+def run(label,*cmd):
+ subprocess.run([python,str(ev/'run-stage.py'),label,*map(str,cmd)],check=True)
+ assert json.loads((ev/(label+'.json')).read_text())['exit']==0
+ print('Validated stage status: '+label,flush=True)
+for kind,profile in [('cli','03'),('gui','04')]:
+ wait(kind+'-msl')
+ prefix=b/f'install-{kind}-v1.27.2-apple-{profile}'
+ run(kind+'-ffi',python,'scripts/probe-ffi.py',prefix)
+ run(kind+'-audit',python,'scripts/audit-macho.py',prefix,b/f'test-{kind}-v1.27.2-apple-{profile}/Decay',b/f'test-msl-{kind}-v1.27.2-apple-{profile}/Chua','--forbid-prefix',b.parent/'om-macos-build')
+ if kind=='cli':run('library-load-check',python,ev/'recover-check-libraries.py')
+run('qt-package',python,'scripts/package-qt-cocoa-fix.py')
+prefix=b/'install-gui-v1.27.2-apple-04';py=b/'fmi-acceptance-20261101-01/fmpy-venv/bin/python';native=b/'fmi-acceptance-20261101-01/final/native/result.csv';cs=b/'cs-repair-20261101-01'
+run('fmi-export-validation',py,'scripts/run-fmi-validation.py','--root',b/'fmi-acceptance-20261101-01/final','--install',prefix,'--libraries',b/'libraries')
+run('fmi-me-prepare',python,'scripts/prepare-fmi-repairs.py','--base',b,'--output-directory',b/'fmi-repair-rebuild-01')
+run('fmi-me-acceptance',py,'scripts/check-fmi-repairs.py','--install',b/'fmi-repair-rebuild-01/install-test','--fmu',b/'fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu','--native',native,'--output-directory',b/'fmi-repair-rebuild-01/acceptance')
+wait('cs-build')
+run('cs-controls',python,ev/'recover-cs-controls.py')
+run('cs-repeated',py,'scripts/check-cs-repairs.py','--root',cs,'--reference',native,'--output',cs/'repeated-acceptance')
+run('cs-only',py,'scripts/run-cs-only-acceptance.py','--base',b,'--root',b/'cs-only-repair-20261101-01/final')
+run('coupled-cs',py,'scripts/run-coupled-cs.py','--base',b,'--root',b/'coupled-cs-rebuild-01','--restart-input-solver')
+run('openipsl',python,ev/'recover-openipsl.py')
+print('Documented CLI/numerical stages passed. Actual GUI acceptance is still required.',flush=True)

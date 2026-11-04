@@ -1,0 +1,18 @@
+Computer Use denied OMEdit access: "Computer Use was not approved to use OMEdit".
+No interactive GUI result is claimed. Approval was requested in chat.
+After OMEdit access is enabled, use the fresh local build root:
+  ~/Developer/om-macos-build-m2max-20261103
+App:
+  install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app
+Load Modelica from isolated libraries/Modelica 4.0.0+maint.om/package.mo.
+Fixture: gui-acceptance/GuiDecay.mo. Edit/save in the app. Check visible
+Documentation and selected nested library-row expansion/collapse.
+Set working directory to gui-acceptance; Result File GuiDecay_gui.csv
+(filename only), CSV output, four processors. Simulate/plot x; check CSV
+with scripts/check-numerical-result.py decay. Quit and Finder relaunch.
+Then load cs-repair-20261101-01/install-modelica-fmi/FMI/package.mo and
+coupled-cs-rebuild-01/Coupled_FMI_CS.mo. Follow FMI-COUPLED-RECIPE.txt:
+stop5.00625, interval.0125, tolerance1e-10, CSV, x|z|y, four processors.
+Compare GUI CSV to coupled-cs-rebuild-01/modelica-fmi-d0.25-h0.0125.csv.
+Use ps/lsof to confirm this app and its app-local Cocoa plugin loaded.
+Existing completed CLI/numerical stages must not be rerun into used roots.

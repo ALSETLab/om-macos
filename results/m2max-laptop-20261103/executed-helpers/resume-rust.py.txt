@@ -1,0 +1,13 @@
+from pathlib import Path
+import hashlib,subprocess,json,os,urllib.request
+root=Path(__file__).resolve().parents[1]/'cs-repair-20261101-01'
+p=root/'downloads/rustup-init'
+u='https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init.sha256'
+sidecar=urllib.request.urlopen(u).read();(root/'downloads/rustup-init.sha256').write_bytes(sidecar)
+expected=sidecar.decode().split()[0];actual=hashlib.sha256(p.read_bytes()).hexdigest();assert actual==expected
+(root/'downloads/rustup-installer-update.json').write_text(json.dumps({'official_checksum_url':u,'sha256':actual,'reason':'Unversioned official installer changed; Rust toolchain remains pinned to 1.99.1'},indent=2)+'\n')
+p.chmod(0o755)
+env=dict(os.environ,CARGO_HOME=str(root/'cargo'),RUSTUP_HOME=str(root/'rustup'),CARGO_TARGET_DIR=str(root/'build-modelica-fmi'),CARGO_BUILD_JOBS='4',MACOSX_DEPLOYMENT_TARGET='27.2')
+for k in ['RUSTUP_DIST_SERVER','RUSTUP_UPDATE_ROOT','CARGO_REGISTRIES_CRATES_IO_INDEX']:env.pop(k,None)
+subprocess.run([str(p),'-y','--profile','minimal','--default-toolchain','1.99.1','--no-modify-path'],env=env,check=True)
+subprocess.run([str(root/'cargo/bin/cargo'),'fetch','--locked'],cwd=root/'source-modelica-fmi',env=env,check=True)

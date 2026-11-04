@@ -1,0 +1,54 @@
+{
+  "status": "CLI_NUMERICAL_PASS_GUI_PERMISSION_PENDING",
+  "date": "2026-11-03",
+  "hardware": "Apple M2 Max MacBook Pro, 96 GB",
+  "clean_machine_claim": false,
+  "scope": "Fresh dependency restoration and source/build/install/cache rebuild on an existing laptop. Actual interactive OMEdit acceptance is pending.",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "recursive_submodules_verified": 8,
+  "build_seconds": {
+    "cli": 355.88621616363525,
+    "gui": 552.9093589782715
+  },
+  "acceptance": {
+    "cli_decay": "PASS",
+    "cli_msl_chua": "PASS",
+    "gui_compiler_decay_msl": "PASS",
+    "ffi_and_macho_audits": "PASS",
+    "forbidden_dependency_negative_control": "PASS (deliberately rejected Homebrew prefix)",
+    "isolated_library_load_paths": "PASS",
+    "qt_cocoa_build_package": "PASS; interactive pending",
+    "fmpy_me_export": "PASS",
+    "repaired_me_omsimulator": "PASS",
+    "cs_decay_smib_repeated": "PASS",
+    "rust_lifetime_tests": "3 PASS, including 25 fail/recover/step/free cycles",
+    "cs_only_smib": "PASS",
+    "coupled_linear": "PASS",
+    "openipsl": "SMIB/IEEE9/IEEE14/Nordic44 PASS"
+  },
+  "coupled": {
+    "max_cross_host_error": 2.5590640717609858e-14,
+    "max_sampled_recurrence_error": 3.7810310438146644e-10,
+    "finest_continuous_error": 0.00274336846075085,
+    "fresh_cli_csv_identical_to_archived_m2pro": true,
+    "cli_csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+  },
+  "preservation": {
+    "historical_results_and_logs_byte_identical": 144,
+    "existing_gh_jdk8_jdk21_hashes_unchanged": true
+  },
+  "interactive_gui": {
+    "status": "PENDING",
+    "reason": "Computer Use was not approved to use OMEdit",
+    "completed": [],
+    "required": [
+      "Open/edit/save GuiDecay",
+      "Visible Documentation rendering",
+      "Nested selected library-row accessibility navigation",
+      "GUI decay simulation, numerical CSV check and plotting",
+      "Clean quit and Finder relaunch",
+      "Fresh coupled FMI GUI simulation/plotting and CSV comparison"
+    ]
+  },
+  "new_stress_research": "PAUSED"
+}

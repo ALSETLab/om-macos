@@ -1,0 +1,16 @@
+from pathlib import Path
+import hashlib,json,os,shutil,subprocess
+root=Path.home()/'Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01'
+env=dict(os.environ,CARGO_HOME=str(root/'cargo'),RUSTUP_HOME=str(root/'rustup'),CARGO_TARGET_DIR=str(root/'build-modelica-fmi'),CARGO_BUILD_JOBS='4',MACOSX_DEPLOYMENT_TARGET='27.2')
+env['PATH']=str(root/'cargo/bin')+':/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin'
+subprocess.run([str(root/'cargo/bin/cargo'),'build','--locked','--offline','--release','-p','ModelicaFMI'],cwd=root/'source-modelica-fmi',env=env,check=True)
+lib=root/'install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib'
+original=lib.with_name('libModelicaFMI.release-original.dylib')
+if original.exists():raise RuntimeError('Existing original backup preserved')
+shutil.copy2(lib,original)
+shutil.copy2(root/'build-modelica-fmi/release/libModelicaFMI.dylib',lib)
+subprocess.run(['/usr/bin/install_name_tool','-id',str(lib),str(lib)],check=True)
+subprocess.run(['/usr/bin/codesign','--force','--sign','-',str(lib)],check=True)
+for command in [['/usr/bin/file',str(lib)],['/usr/bin/otool','-L',str(lib)],['/usr/bin/xcrun','vtool','-show-build',str(lib)],['/usr/bin/codesign','--verify',str(lib)]]:subprocess.run(command,check=True)
+(root/'library-sha256.json').write_text(json.dumps({'patched':hashlib.sha256(lib.read_bytes()).hexdigest(),'original_release':hashlib.sha256(original.read_bytes()).hexdigest()},indent=2)+'\n')
+print('Built and packaged isolated Modelica-FMI library; validation pending.')

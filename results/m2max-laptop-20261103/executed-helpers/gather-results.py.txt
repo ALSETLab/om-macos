@@ -1,0 +1,27 @@
+from pathlib import Path
+import json,hashlib,re
+b=Path(__file__).resolve().parents[1];r=b.parent/'om-macos-m2max-20261103';o=r/'results/m2max-laptop-20261103'
+def norm(s):
+ s=s.replace(str(r),'/path/to/om-macos').replace(str(Path.home()),'/Users/USER')
+ return re.sub(r'/private/tmp/REDACTED\s"\\]+','/private/tmp/REDACTED',s)
+records=[]
+def cp(src,name):
+ p=b/src
+ if not p.exists():return
+ raw=p.read_bytes();text=norm(raw.decode());(o/name).write_text(text)
+ records.append({'source':str(p.relative_to(b)),'destination':name,'original_sha256':hashlib.sha256(raw).hexdigest(),'normalized_sha256':hashlib.sha256(text.encode()).hexdigest()})
+stages=[]
+for p in sorted((b/'evidence').glob('*.json')):
+ try:d=json.loads(p.read_text())
+ except ValueError:continue
+ if isinstance(d,dict) and 'command' in d and 'exit' in d:stages.append(d)
+(o/'stages.json').write_text(norm(json.dumps(stages,indent=2)+'\n'))
+for k,prof in [('cli','03'),('gui','04')]:
+ for n in ['decay-numerical.json','msl-numerical.json']:cp(f'logs/{k}-v1.27.2-apple-{prof}/{n}',k+'-'+n)
+ cp('evidence/'+k+'-ffi.log',k+'-ffi.log')
+ p=b/'evidence'/f'{k}-audit.log'
+ if p.exists():
+  d=json.loads(p.read_text());d={key:value for key,value in d.items() if key not in ['images','edges']};(o/(k+'-audit-summary.json')).write_text(norm(json.dumps(d,indent=2)+'\n'))
+for src,name in [('evidence/post-dependency-preservation.json','preservation.json'),('evidence/library-load-check.log','library-load-check.log'),('qt-cocoa-6.12.0-fix01/manifest.json','qt-package.json'),('cs-repair-20261101-01/library-sha256.json','modelica-fmi-library.json'),('fmi-acceptance-20261101-01/final/summary.json','fmi-export.json'),('fmi-repair-rebuild-01/acceptance/summary.json','fmi-me.json'),('cs-repair-20261101-01/repeated-acceptance/summary.json','fmi-cs.json'),('cs-only-repair-20261101-01/final/summary.json','fmi-cs-only.json'),('coupled-cs-rebuild-01/summary.json','fmi-coupled.json'),('openipsl-acceptance/summary.json','openipsl.json'),('cs-repair-20261101-01/source-modelica-fmi/owner-lifetime-tests.log','rust-owner-lifetime-tests.log')]:cp(src,name)
+(o/'IMPORTED-FILES.json').write_text(json.dumps(records,indent=2)+'\n')
+print('Gathered',len(stages),'stage records and',len(records),'evidence files.')

@@ -1,5 +1,7 @@
 # Later validation on the M2 laptop
 
+**2026-11-03 update:** the laptop is an M2 Max MacBook Pro with96GB. Fresh dependency restoration and CLI/OpenIPSL/FMI numerical routes passed; interactive OMEdit checks await computer-use approval. See [the dated result](../results/M2MAX-LAPTOP-2026-11-03.txt) and [GUI resume point](../results/m2max-laptop-20261103/gui-resume.txt). The following checklist and availability statement describe the original 2026-11-02 handoff.
+
 The user has a second M2 Mac laptop available for a later run. No action on that machine has been performed. The current 2026-11-02 rebuild uses the original M2 Pro host and its existing Xcode/Homebrew dependencies; it must be reported separately.
 
 1. Inventory the laptop's macOS, SDK/Xcode, native architecture, RAM, free disk, Homebrew prefix and existing packages. Record what was already present before installing anything. A second-machine build is not automatically a clean dependency-installation test.

@@ -16,6 +16,10 @@ Start with [REBUILD.md](REBUILD.md) to recover the installation and [the develop
 
 The coupled case covers two real-input dependency cases, four communication steps, repeated runs and an analytical reference. Maximum cross-host difference is 2.56e-14; continuous-time error converges at first order. These results do not establish general FMI compliance, nonlinear/event-rich coupling, FMI3, input interpolation, or algebraic-loop support. Nordic44 at tolerance 1e-8 still times out after its t=2 event. The full upstream regression suite and 3D animation were not validated.
 
+## M2 Max laptop continuation, 2026-11-03
+
+The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL and all documented numerical FMI routes. Actual interactive OMEdit acceptance is pending computer-use approval; the overall laptop validation remains incomplete. The starting inventory supports fresh dependency restoration on an existing laptop, not a pristine-machine claim. See [laptop results](results/M2MAX-LAPTOP-2026-11-03.txt) and [structured evidence](results/M2MAX-LAPTOP-2026-11-03.json). The original M2 Pro evidence is preserved.
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.
@@ -31,7 +35,7 @@ The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **refer
 
 A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The user's separate M2 laptop is the next environment; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
 
-The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **Clean-machine dependency installation and the M2 laptop run remain untested.** This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks remain pending. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 

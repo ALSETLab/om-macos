@@ -1,0 +1,8 @@
+from pathlib import Path
+import subprocess,sys,json
+b=Path(__file__).resolve().parents[1]; kind=sys.argv[1]
+for stage in (['build','install','smoke','msl'] if kind=='gui' else ['patch','configure','build','install','smoke','msl']):
+ label=kind+'-'+stage
+ subprocess.run(['/opt/homebrew/bin/python3',str(b/'evidence/run-stage.py'),label,'bash','scripts/run-'+kind+'-trial.sh',stage],check=True)
+ rec=json.loads((b/'evidence'/f'{label}.json').read_text());assert rec['exit']==0
+ print(label+' passed; stage status inspected',flush=True)

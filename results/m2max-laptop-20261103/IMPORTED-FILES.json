@@ -1,0 +1,104 @@
+[
+  {
+    "source": "logs/cli-v1.27.2-apple-03/decay-numerical.json",
+    "destination": "cli-decay-numerical.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "source": "logs/cli-v1.27.2-apple-03/msl-numerical.json",
+    "destination": "cli-msl-numerical.json",
+    "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+    "normalized_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+  },
+  {
+    "source": "evidence/cli-ffi.log",
+    "destination": "cli-ffi.log",
+    "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+    "normalized_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+  },
+  {
+    "source": "logs/gui-v1.27.2-apple-04/decay-numerical.json",
+    "destination": "gui-decay-numerical.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "source": "logs/gui-v1.27.2-apple-04/msl-numerical.json",
+    "destination": "gui-msl-numerical.json",
+    "original_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+    "normalized_sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab"
+  },
+  {
+    "source": "evidence/gui-ffi.log",
+    "destination": "gui-ffi.log",
+    "original_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497",
+    "normalized_sha256": "f3392d7d63e3dec6bbb1f8eec9ef2874dda0a9aabc2c75db61d10a6d35155497"
+  },
+  {
+    "source": "evidence/post-dependency-preservation.json",
+    "destination": "preservation.json",
+    "original_sha256": "4f5db63ee4d5874ce2df378b8fe472cbe1eb28486da389f79ebeb87022013b6f",
+    "normalized_sha256": "4f5db63ee4d5874ce2df378b8fe472cbe1eb28486da389f79ebeb87022013b6f"
+  },
+  {
+    "source": "evidence/library-load-check.log",
+    "destination": "library-load-check.log",
+    "original_sha256": "ed4d633747d25f3a062f81f1c1080eff4873714634bafb06e74f16eede7622b2",
+    "normalized_sha256": "d8711040d78c7142172779f3498dab990bc0c31be8e6e1c0334f9be04d3f0be4"
+  },
+  {
+    "source": "qt-cocoa-6.12.0-fix01/manifest.json",
+    "destination": "qt-package.json",
+    "original_sha256": "d1ae725f9aa627517b7b65eb80b12ce2639a72905a4a622507aa15cd62f399cd",
+    "normalized_sha256": "cb7402b35839503c290e5651af655dd3bc5a9e273c38bbfbdb87a06e1656f44b"
+  },
+  {
+    "source": "cs-repair-20261101-01/library-sha256.json",
+    "destination": "modelica-fmi-library.json",
+    "original_sha256": "8010b7562052c96856badf671691f64b4aeaa5c83a8e7ea4ec7393e991f43d55",
+    "normalized_sha256": "8010b7562052c96856badf671691f64b4aeaa5c83a8e7ea4ec7393e991f43d55"
+  },
+  {
+    "source": "fmi-acceptance-20261101-01/final/summary.json",
+    "destination": "fmi-export.json",
+    "original_sha256": "c0277379d62df364647f0ad3ebda804657ecfa0365e7fc30ad627b223f4cf66d",
+    "normalized_sha256": "484af13c504e88ecc55fc184b83c7d690a52a39eb64c8c2647bfaaf9f40225c5"
+  },
+  {
+    "source": "fmi-repair-rebuild-01/acceptance/summary.json",
+    "destination": "fmi-me.json",
+    "original_sha256": "1b329561853363cda9b3e55f7d7607f77ebb38305570df4c809e8c5cbad817ff",
+    "normalized_sha256": "3ab9a223ee5e93749704ac1a9a1e8265e7b8f93cd4619786354c3680c5e62d0d"
+  },
+  {
+    "source": "cs-repair-20261101-01/repeated-acceptance/summary.json",
+    "destination": "fmi-cs.json",
+    "original_sha256": "eec1b9e43553bd65722d190ba6d9a85017241258c4cc23c0d2457f58f028554e",
+    "normalized_sha256": "cf69560586e83f0385580acb6abc58242b307f378f84145e971a084194838b99"
+  },
+  {
+    "source": "cs-only-repair-20261101-01/final/summary.json",
+    "destination": "fmi-cs-only.json",
+    "original_sha256": "b1b8834685126fcc5e33e340cb79dbdcc9dfd7ce8b6b0a58752eb46a5de0a28a",
+    "normalized_sha256": "df4e7cb7d59171f009eff445f0cf1fde97b3581b4922b96885f4fd2979ddceac"
+  },
+  {
+    "source": "coupled-cs-rebuild-01/summary.json",
+    "destination": "fmi-coupled.json",
+    "original_sha256": "d1eea9c575371ff14ad18b0225f2e86084ba0f02285578ccafb2ccfc72e1d651",
+    "normalized_sha256": "112d39cdd716f010ad6cd2e55b63315e8c960e9d5c40cd9fb947801a3fb1d1cb"
+  },
+  {
+    "source": "openipsl-acceptance/summary.json",
+    "destination": "openipsl.json",
+    "original_sha256": "9f099ca6cd2a831a352428ee7c2b9fd3dc5ee8fa02f6d1ca6e30c19884e3322a",
+    "normalized_sha256": "a631f952d4e48c2792b8f6d557796f3e80f1a6a3eaa95469adeb51db7425d73d"
+  },
+  {
+    "source": "cs-repair-20261101-01/source-modelica-fmi/owner-lifetime-tests.log",
+    "destination": "rust-owner-lifetime-tests.log",
+    "original_sha256": "e3684ad2d2ec223c0b5a5acbccb3f2c3bf1f250c8cc7522d682cf7e7accce472",
+    "normalized_sha256": "1b3eb3321e80034d07cf714dcb7b14079aee3b84b3de1c9a7f2417f19c853ea3"
+  }
+]

@@ -1,85 +1,83 @@
 M2 MAX LAPTOP SECOND-MACHINE REBUILD — 2026-11-03
 
-IN PROGRESS. No CLI, GUI or numerical acceptance result is claimed yet.
-Starting checkpoint: rebuild-same-host-2026-11-02, commit
-3df1bdba00bb2160834b3bbf4624ce740a7393b9. Fresh GitHub clone verified
-all 254 checkpoint checksums; static repository verifier PASS.
-Branch: validation/m2max-laptop-2026-11-03.
+CLI AND DOCUMENTED NUMERICAL ROUTES PASS.
+Overall validation remains INCOMPLETE: actual interactive OMEdit acceptance
+requires computer-use approval. No GUI rendering/interaction result is claimed.
 
-Starting machine
-Apple M2 Max MacBook Pro (Mac14,5), 12 cores, 96 GB RAM, native arm64.
-macOS 27.2 (26B123), Xcode 27.2 (27B52), CLT/SDK27.2, AppleClang21.
-About288 GiB available by df; Finder reports additional purgeable space.
-CLT initially selected. Xcode license was initially unaccepted; user reviewed
-and accepted it during this session. Builds use DEVELOPER_DIR per recipe,
-without changing the global developer directory.
-Homebrew7.0.12 at /opt/homebrew; only gh2.103.3 installed, no casks.
-Existing JDK8/21, Anaconda ninja and scientific applications are preserved.
-No omc on PATH, common-prefix omc/OMEdit, ~/.openmodelica or OpenModelica
-preference files found in the targeted probes. This is not a pristine
-machine or a general clean-machine test. See starting-inventory.json for
-probe commands, exits and the exact dependency-restoration boundary.
+Provenance and starting state
+Fresh GitHub clone under unsynced ~/Developer, branch
+validation/m2max-laptop-2026-11-03, starting from annotated tag
+rebuild-same-host-2026-11-02 and commit3df1bdba00bb2160834b3bbf4624ce740a7393b9.
+All254 starting checkpoint checksums and static checks passed before edits.
+Apple M2 Max MacBook Pro Mac14,5; 12cores; 96GB; native arm64;
+macOS27.2(26B123), Xcode27.2(27B52), SDK27.2, AppleClang21.
+About288GiB initially free. AC power verified; caffeinate scoped to stages.
+CLT initially selected; builds select Xcode through DEVELOPER_DIR without
+changing the global developer directory. User accepted the Xcode license.
+Homebrew7.0.12 initially contained only gh2.103.3, no casks. Existing
+JDK8/21, Anaconda and scientific applications were present and preserved.
+No omc/common-prefix OMEdit, ~/.openmodelica or OpenModelica preferences
+were found in targeted initial probes. Developer did not initially exist.
+This is a fresh dependency-restoration test on an existing laptop, NOT a
+pristine/clean-machine claim. Starting inventory is separately archived.
 
-Isolation
-Fresh unsynced ~/Developer repository and om-macos-build-m2max-20261103
-root; Developer was absent before this session and is not a symlink.
-No M2 Pro compiled artifacts, caches, environments or FMUs copied.
-Original M2 Pro evidence remains unchanged. New stress research is paused.
-Corretto11.0.22.7.1 recovered from official AWS archive into the new root;
-Amazon code signature verified. Existing Java installations untouched.
-Build helpers accept OM_JAVA_HOME with their historical default preserved.
+Recovery
+Fresh source/build/install/cache/library/Python/Rust/output directories.
+No compiled M2 Pro artifacts or environments transferred. OpenModelica
+v1.27.2 root4f2b2b1d9475214ff7fdcf234133226e426c3fb9 and all eight
+recursive gitlinks verified. Applied only explicit accepted patch lists;
+both event-runtime experiments remain excluded. New stress research paused.
+Main Homebrew versions match the recorded profile, including Qt6.12.0_2,
+CMake4.4.5, Boost1.92.0_1 and Python3.15.2. Dependency inventory archived.
+Exact Corretto11.0.22.7.1 recovered from official AWS source into the new
+root; Amazon signature verified. OM_JAVA_HOME override preserves system JDKs.
+Pinned isolated Modelica/ModelicaServices/Complex and OpenIPSL sources
+restored; compiler confirms exact versions and fresh loaded package paths.
 
-Preparation diagnostics
-Initial brew install could not write the default cache inside the agent
-sandbox. Retry with fresh project-local cache/logs was blocked when
-Homebrew sandbox-exec could not create its nested sandbox (exit71).
-No formula was installed by either attempt. User was given the same install
-command for local Terminal; logs will be inspected before build stages.
-Full raw logs stay outside Git. Compact sanitized evidence follows here.
-GUI pinned-source recovery started. Remaining stages are pending.
+Executed acceptance
+- CLI build355.89s; GUI build552.91s; four jobs per compiler build.
+- Both compiler prefixes pass Decay and pinned MSL ChuaCircuit checks.
+  Decay maximum trajectory error2.7320617101977973e-8. Chua is a finite-
+  trajectory/functionality check, not independent chaotic-solution validation.
+- Independent FFI loading and installed Mach-O audits PASS. Prior-prefix
+  exclusion enabled; deliberate forbidden-Homebrew negative control fails
+  as expected. App-local Qt Cocoa plugin compiled and packaged; GUI pending.
+- Hash-locked native FMPy0.3.32 environment restored from fresh downloads.
+- Fresh SMIB FMI2 ME export/FMPy, five repaired ME imports and OMSimulator PASS.
+- Fresh decay and dual-interface SMIB CS exports/imports/repeated tests PASS.
+  All three Rust ownership tests PASS, including25 failure/recovery cycles.
+- Genuine CS-only SMIB: five runs per host and output-derivative checks PASS.
+- Coupled linear case: both dependency cases/four steps/repetitions PASS.
+  Max cross-host error2.5590640717609858e-14; sampled recurrence error
+  3.7810310438146644e-10; finest continuous error0.00274336846075085.
+  Fresh finest coupled CLI CSV byte-identical to archived M2 Pro CLI CSV,
+  SHA25671dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0.
+- OpenIPSL SMIB/IEEE9/IEEE14/Nordic44 documented tolerance pairs PASS.
+  Nordic44 rebuilt with its scoped minimal-tearing/DAE workaround. No new
+  investigation or tighter-tolerance claim; historical limitations remain.
+- All144 original M2 Pro result/log files unchanged; existing gh/JDK8/JDK21
+  executable hashes unchanged. Full logs/binaries remain outside Git.
 
-Additional preparation evidence
-Qt archive and upstream patch exactly match recorded SHA256 values. The
-first Qt prepare attempt used the system Python, whose tarfile API lacks
-the safe extraction filter. It failed before extraction; keep this log
-and rerun the unchanged helper with documented Homebrew Python3.15.2.
-Existing gh/JDK8/JDK21 executable hashes are recorded for preservation.
-User has switched effort to High. No substantial new defect investigation
-has been needed; observed blockers are environment prerequisites.
+Preserved setup failures and recipe corrections
+Agent sandbox blocked default Homebrew cache, then nested sandbox-exec.
+User installed dependencies in Terminal; agent sandbox was later removed.
+System Python lacked safe tar extraction filter; unchanged Qt helper passed
+with documented Homebrew Python3.15.2. No unsafe extraction fallback used.
+GUI configure exposed absent autoconf. Installed autoconf2.73/automake1.19/
+libtool2.6.2; failed build directory/log preserved; fresh configure passed.
+REBUILD.md now names these dependencies. No compiler patch changed.
+Official unversioned rustup-init bytes changed. Initial hash rejection kept;
+new bytes verified against official SHA256 sidecar, toolchain still1.99.1.
 
-GUI source stage PASS: release commit and all eight recursive gitlinks
-verified clean; exactly five accepted GUI patches applied. Build pending.
+Outstanding interactive acceptance
+Computer Use returned: "Computer Use was not approved to use OMEdit".
+Approval requested in chat. No alternative UI-control route was attempted.
+Pending: actual open/edit/save, visible Documentation, selected nested
+library navigation, decay simulation/CSV/plot, clean quit/Finder relaunch,
+and fresh coupled FMI GUI simulation/plot/CSV comparison. Resume instructions
+and exact fresh fixture paths are in m2max-laptop-20261103/gui-resume.txt.
 
-Pinned library recovery PASS: Modelica/ModelicaServices/Complex at
-bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8 and OpenIPSL at
-9a595ebfe42696650108dbaa47b112cf7afb24e1 restored to isolated libraries.
-OMC load-path/version confirmation remains pending after compilation.
-
-Resume after the requested local Terminal Homebrew install
-- Inspect evidence/brew-install-terminal.log and brew list --versions.
-- Use evidence/run-stage.py to record each stage separately. It sets the
-  fresh OM_BUILD_ROOT and OM_JAVA_HOME and prevents sleep only while active.
-- CLI stages: inventory, checkout, patch, configure, build, install, smoke,
-  msl; inspect each log/exit before continuing, then FFI/Mach-O audits.
-- GUI source is complete; continue configure, build, install, smoke, msl.
-- Retry Qt preparation with /opt/homebrew/bin/python3 (3.15.2), not system
-  Python. qt-prepare.log/json preserve the initial prerequisite failure;
-  choose a new stage label such as qt-prepare-python315.
-- Follow REBUILD.md for Qt packaging, FMPy and all FMI/OpenIPSL routes.
-Full source/build/cache/log trees remain in the fresh local build root.
-No build/test process remains active at this checkpoint. No acceptance
-claim beyond inventory, provenance and pinned input recovery is made.
-
-Continuation: dependency restoration completed in local Terminal. Main
-recorded Homebrew versions match, including Qt6.12.0_2 and Python3.15.2.
-Initial GUI configure exposed absent autoconf. Installed autoconf2.73,
-automake1.19 and libtool2.6.2 with fresh cache; preserved the failed build
-directory/log and configured successfully in a new build directory.
-REBUILD.md now lists these build prerequisites. No compiler patch changed.
-Qt safe preparation and plugin build PASS using Homebrew Python.
-Hash-locked FMPy0.3.32 environment restoration PASS.
-Unversioned rustup-init bytes changed; initial hash rejection preserved.
-New official SHA256 sidecar matches63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f.
-Verified installer recovered pinned Rust1.99.1 and locked crates.
-CLI and GUI compilation running, four jobs per compiler build; CS library
-build also started. All numerical and actual GUI acceptance remains pending.
+Evidence: M2MAX-LAPTOP-2026-11-03.json and m2max-laptop-20261103/.
+Full upstream regression, broad FMI compliance, FMI3, 3D animation, portable
+packaging and paused new stress-test research are outside this result.
+No upstream issue, PR or message was sent.

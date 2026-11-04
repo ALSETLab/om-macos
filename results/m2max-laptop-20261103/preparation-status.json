@@ -1,48 +1,54 @@
 {
-  "status": "BUILDING",
-  "accepted_checkpoint_checksums": 254,
-  "checkpoint_verifier": "PASS",
-  "published_inventory_verifier": "PASS after correcting one command-path normalization",
-  "qt_inputs": {
-    "archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
-    "patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
-    "status": "MATCH"
+  "status": "CLI_NUMERICAL_PASS_GUI_PERMISSION_PENDING",
+  "date": "2026-11-03",
+  "hardware": "Apple M2 Max MacBook Pro, 96 GB",
+  "clean_machine_claim": false,
+  "scope": "Fresh dependency restoration and source/build/install/cache rebuild on an existing laptop. Actual interactive OMEdit acceptance is pending.",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "recursive_submodules_verified": 8,
+  "build_seconds": {
+    "cli": 355.88621616363525,
+    "gui": 552.9093589782715
   },
-  "corretto": {
-    "url": "https://corretto.aws/downloads/resources/11.0.22.7.1/amazon-corretto-11.0.22.7.1-macosx-aarch64.tar.gz",
-    "sha256": "f0f2794187d6af76ce65d70a7f483ee61b991280f055af8ce0196c2f06f8b73e",
-    "observed_version": "11.0.22.7.1",
-    "signature": "Developer ID Application: AMZN Mobile LLC (94KV3E626L); codesign --verify --deep --strict exit0",
-    "vendor_checksum_sidecars": "SHA256 and MD5 URLs returned HTTP403; local SHA recorded, vendor code signature verified"
+  "acceptance": {
+    "cli_decay": "PASS",
+    "cli_msl_chua": "PASS",
+    "gui_compiler_decay_msl": "PASS",
+    "ffi_and_macho_audits": "PASS",
+    "forbidden_dependency_negative_control": "PASS (deliberately rejected Homebrew prefix)",
+    "isolated_library_load_paths": "PASS",
+    "qt_cocoa_build_package": "PASS; interactive pending",
+    "fmpy_me_export": "PASS",
+    "repaired_me_omsimulator": "PASS",
+    "cs_decay_smib_repeated": "PASS",
+    "rust_lifetime_tests": "3 PASS, including 25 fail/recover/step/free cycles",
+    "cs_only_smib": "PASS",
+    "coupled_linear": "PASS",
+    "openipsl": "SMIB/IEEE9/IEEE14/Nordic44 PASS"
   },
-  "attempts": [
-    {
-      "stage": "brew install default cache",
-      "result": "Blocked by agent filesystem sandbox; default Homebrew cache not writable"
-    },
-    {
-      "stage": "brew install isolated cache",
-      "result": "Homebrew sandbox-exec sandbox_apply: Operation not permitted (nested sandbox); no packages installed"
-    },
-    {
-      "stage": "Qt prepare with system Python",
-      "exit": 1,
-      "result": "System Python lacks tarfile extraction filter; no source extracted. Rerun unchanged helper with documented Homebrew Python3.15.2 after installation."
-    }
-  ],
-  "background_stages": {
-    "gui-source": "PASS: root and all eight recursive pins verified clean, then exactly five accepted GUI patches applied",
-    "library-recovery": "PASS: exact pinned Modelica/ModelicaServices/Complex and OpenIPSL sources restored into isolated libraries; OMC load verification still pending"
+  "coupled": {
+    "max_cross_host_error": 2.5590640717609858e-14,
+    "max_sampled_recurrence_error": 3.7810310438146644e-10,
+    "finest_continuous_error": 0.00274336846075085,
+    "fresh_cli_csv_identical_to_archived_m2pro": true,
+    "cli_csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
   },
-  "remaining": [
-    "Homebrew dependency restoration and version comparison",
-    "CLI inventory/checkout/patch/configure/build/install/smoke/MSL/audits",
-    "GUI configure/build/install/smoke/MSL and Qt plugin rebuild",
-    "Pinned library load verification and OpenIPSL acceptance",
-    "FMPy hash-locked environment and FMI ME/CS/CS-only/coupled acceptance",
-    "Actual OMEdit Documentation/accessibility/edit/save/simulate/plot/relaunch checks",
-    "Final sanitized evidence and preservation audit"
-  ],
-  "new_stress_research": "PAUSED",
-  "dependency_install": "Completed; autoconf gap recovered; GUI configuration PASS"
+  "preservation": {
+    "historical_results_and_logs_byte_identical": 144,
+    "existing_gh_jdk8_jdk21_hashes_unchanged": true
+  },
+  "interactive_gui": {
+    "status": "PENDING",
+    "reason": "Computer Use was not approved to use OMEdit",
+    "completed": [],
+    "required": [
+      "Open/edit/save GuiDecay",
+      "Visible Documentation rendering",
+      "Nested selected library-row accessibility navigation",
+      "GUI decay simulation, numerical CSV check and plotting",
+      "Clean quit and Finder relaunch",
+      "Fresh coupled FMI GUI simulation/plotting and CSV comparison"
+    ]
+  },
+  "new_stress_research": "PAUSED"
 }
