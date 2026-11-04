@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "date": "2026-11-04",
+  "app": "install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "model": "TestSMIBCSOnly",
+  "result": "SMIB_CS_310_gui.csv",
+  "variable": "voltage",
+  "observed": "Blue voltage trace visibly plotted from 0 to 10 s, with fault dip, recovery and damped oscillations. Legend shows voltage. The earlier Nordic bus_7020.v trace remains in the same plot.",
+  "simulation_finished_message_visible": true,
+  "csv_numerical_evidence": "gui-cs-only-numerical.json",
+  "tool_blocker": "Earlier tool response: The Mac is locked and automatic unlock could not unlock it.",
+  "resolution": "Later computer-use retry accessed the existing OMEdit window; no permission changes were made by the agent.",
+  "privacy": "No screenshot or account settings archived."
+}

@@ -75,7 +75,8 @@
     "nordic_cli_csv_byte_identical": true,
     "cs_only_simulation": "PASS",
     "cs_only_native_comparison": "PASS",
-    "cs_only_visible_voltage_plot": "PENDING: Mac locked after successful simulation and CSV check"
+    "cs_only_visible_voltage_plot": "PASS",
+    "plot_observation": "gui-plot-observation.json"
   },
   "adapted_sources": [
     "models/Nordic44-MinimalTearing.mos",

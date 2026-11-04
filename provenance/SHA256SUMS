@@ -297,7 +297,7 @@ e28510364f4d25f9393610125fdcb0ad18371ba9b9383a18e592fcb36f900aff  results/m2max-
 d506ea24d37a751c992775284039ed0873b43d477596436fb03b00b20490dee6  results/openipsl-3.1.0-20261104/IMPORTED-FILES.json
 07cbb596cfab3c7e73a1c6bc3a349c15f93bc0e8ea776b4445697d2f90d6ff99  results/openipsl-3.1.0-20261104/Nordic44_310_Mac.mo
 6d0369356bfabc68d3676eb3b5547f5b6504bd902e20c1fbd9333ad802c85bf9  results/openipsl-3.1.0-20261104/Nordic44_310_gui.csv
-f17b506c7f4ab64e8ebf3317860249e5e108d11680207861b8ee38d1f7193396  results/openipsl-3.1.0-20261104/README.md
+4a6d6a9a2599680f2efa896866939a67d05be13efbdc2b87c30f1b2f4d0d8ca9  results/openipsl-3.1.0-20261104/README.md
 1d509b9b43709fd7ffaec5cb0765397444f6089d7aeec8b0fac54d653f11ceba  results/openipsl-3.1.0-20261104/artifact-hashes.json
 ee9d720b929518ffa2e604561f96c9a4d19cb97775e6d8902f68a6e8ae65a334  results/openipsl-3.1.0-20261104/cases.json
 141ca766fb1a690efd46e56a7e33c9b8547e841fcd9358faa4deb604bc426de2  results/openipsl-3.1.0-20261104/executed-helpers/build-cs-controls-initial.py.txt
@@ -315,6 +315,7 @@ f81bd79f5c67a06b48abeb5e10731a56ba2cf5d5ee299ed132ab01fa1296fb7b  results/openip
 7a1b7c25115fba444c3947f033a6b02abba29cbf33c379689705533c8c8569e5  results/openipsl-3.1.0-20261104/gui-cs-only-linkage.txt
 31192eb8ab0752f73c4606ef86cee8caefd161da23f78fdfeca94ddd84726d73  results/openipsl-3.1.0-20261104/gui-cs-only-numerical.json
 77f0b29f4ff027fdba20f4550beec0901bf8098ef2645f940cc29b46db8b94bf  results/openipsl-3.1.0-20261104/gui-nordic-numerical.json
+31192bac2dce632b208d75fb7f062192ba23792e8dd68ce4a9275c1144242fb7  results/openipsl-3.1.0-20261104/gui-plot-observation.json
 010fcadfe67ca6a1c1cc1e3b5a98057a100a8299c65899daf85726dfe7c79137  results/openipsl-3.1.0-20261104/logs/acceptance.log
 ab9ae33d2c700d8dbb5b337d48be85821502004ba365d20553bc46188d543d94  results/openipsl-3.1.0-20261104/logs/checks/IEEE14/IEEE14.log
 64fe625fb793bab6ae294d8da810a4895260652278010b484806503359e14706  results/openipsl-3.1.0-20261104/logs/checks/IEEE14/base/runtime.log
@@ -405,9 +406,9 @@ f1dec4641d36173cd9dd7da239ae4ca11186ec6ddc24443675cefcc8b4caa584  results/openip
 4a832ad0912f39fe17f88d4a853f4b383b651b61493777ca7df46c4989133d9d  results/openipsl-3.1.0-20261104/logs/me-import.log
 8e58be58e4a70efd78f115efe4acc93aa462e078caf4e6b3f3dcc54f362edaa2  results/openipsl-3.1.0-20261104/logs/nordic-build/Nordic44_MinimalTearing.log
 6ab450267dfb57ea158d17f3b0177efedd63bc6a2e68bc735b3956748b685e08  results/openipsl-3.1.0-20261104/logs/nordic-build/build.log
-d1a5ebc7e55642ea228324f29b598cf9201f69cdee1591021fbb3d3917bbd441  results/openipsl-3.1.0-20261104/repository-verification.json
+fb6054d5b29d6346b9561b5a82f7fe0d9189ff8fa8e6c69c84400b9df5518081  results/openipsl-3.1.0-20261104/repository-verification.json
 1602f460a2474b48fa375ad4c6bf885b84f10f32285d630ddbe3beb2b5fc14ae  results/openipsl-3.1.0-20261104/source-adaptation.patch
-d61e5914f828b18f2d7ee6e8a4fe2711fa33f060ecf5ecad37982a3e6f02309d  results/openipsl-3.1.0-20261104/summary.json
+42244311d46e2b9883c724993192e426c0e575826eb9504a27bb917d4e854154  results/openipsl-3.1.0-20261104/summary.json
 71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0  results/reference/Coupled_FMI_CS-CLI.csv
 ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433  results/reference/Coupled_FMI_CS-FMPy.csv
 71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0  results/reference/Coupled_FMI_CS-GUI.csv
