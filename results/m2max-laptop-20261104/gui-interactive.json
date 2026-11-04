@@ -45,5 +45,18 @@
   },
   "permission_recovery": "App access failed while approval prompts were disabled. After user changed chat approval setting and approved OMEdit, access succeeded. No permission files edited or alternate UI-control route used.",
   "scope": "Documented GUI acceptance only; new stress research remains paused. No private screenshots or complete preference files archived.",
-  "packaged_app_and_gui_simulator_macho_audit": "PASS: 23 roots,75 images,6569 edges; prior-prefix exclusion enabled"
+  "packaged_app_and_gui_simulator_macho_audit": "PASS: 23 roots,75 images,6569 edges; prior-prefix exclusion enabled",
+  "package_manager_follow_up": {
+    "status": "PASS",
+    "cause": "Initial isolated-only GUI MODELICAPATH disabled the package catalog",
+    "corrected_MODELICAPATH": "$BASE/libraries:$HOME/.openmodelica/libraries",
+    "evidence": "package-manager/summary.json",
+    "verified": [
+      "Catalog and Modelica version selection",
+      "Persistence after cold restart",
+      "Old-path failure / combined-path success regression",
+      "Pinned MSL 4.0.0 still resolves from isolated directory"
+    ],
+    "packages_installed_or_upgraded": []
+  }
 }

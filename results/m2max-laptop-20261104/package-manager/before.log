@@ -1,0 +1,4 @@
+true
+{}
+"Error: The MODELICAPATH (/Users/USER/Developer/om-macos-build-m2max-20261103/libraries) does not contain /Users/USER/.openmodelica/libraries/, so the package index cannot be used.
+"

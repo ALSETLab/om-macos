@@ -98,3 +98,15 @@ Evidence: M2MAX-LAPTOP-2026-11-03.json and m2max-laptop-20261103/.
 Full upstream regression, broad FMI compliance, FMI3, 3D animation, portable
 packaging and paused new stress-test research are outside this result.
 No upstream issue, PR or message was sent.
+
+2026-11-04 package-manager follow-up
+User found Install Library empty. The isolated-only GUI MODELICAPATH set
+during acceptance omitted ~/.openmodelica/libraries, which getPackageIndex
+requires. Corrected GUI path retains pinned libraries first and appends the
+default user-library directory. Catalog/version selection works, including
+after cold restart. CLI before/after catalog probe reproduces error604 and
+verifies its removal; pinned MSL4.0.0 still resolves from the isolated root.
+No compiler change or package installation/upgrade. REBUILD.md corrected.
+Previous GUI acceptance did not cover package discovery; this follow-up
+closes that specific configuration gap, not a general package-install test.
+Evidence: m2max-laptop-20261104/package-manager/.

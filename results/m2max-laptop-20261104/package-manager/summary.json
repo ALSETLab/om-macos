@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "date": "2026-11-04",
+  "cause": "MODELICAPATH omitted user library directory required by getPackageIndex",
+  "fix": "Append ~/.openmodelica/libraries after the pinned library directory",
+  "commands": [
+    {
+      "case": "before",
+      "exit": 0,
+      "modelica_path": "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries",
+      "log": "before.log"
+    },
+    {
+      "case": "after",
+      "exit": 0,
+      "modelica_path": "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries:/Users/USER/.openmodelica/libraries",
+      "log": "after.log"
+    }
+  ],
+  "gui_catalog_and_version_selection": "PASS before and after cold restart",
+  "pinned_msl_resolution": "PASS",
+  "packages_installed_or_upgraded": [],
+  "installation_tested": false,
+  "initial_probe": "Installed-library query did not exercise package catalog; corrected probe uses getAvailablePackageVersions(Modelica, \"\")"
+}
