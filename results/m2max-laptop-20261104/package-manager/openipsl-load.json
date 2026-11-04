@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-04",
+  "status": "PASS_FOR_GUI_LOADING",
+  "installed_package": "OpenIPSL 3.1.0",
+  "installed_source_sha": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+  "loaded_file": "/Users/USER/.openmodelica/libraries/OpenIPSL 3.1.0/package.mo",
+  "action": "File > Open Model/Library File(s), select installed package.mo",
+  "observed_in_gui": [
+    "OpenIPSL visible in Libraries",
+    "Expanded children including UsersGuide, Examples, Electrical, NonElectrical, Data, Interfaces, Icons, Types"
+  ],
+  "cause": "Package installed successfully but had not been loaded into the current GUI session",
+  "scope": "Loading and browsing only; no numerical acceptance for 3.1.0 claimed. Prior validation uses separately pinned 3.2.0-dev.",
+  "startup_preferences_changed": false
+}
