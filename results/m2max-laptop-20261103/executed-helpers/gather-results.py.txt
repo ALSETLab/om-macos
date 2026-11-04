@@ -3,7 +3,7 @@ import json,hashlib,re
 b=Path(__file__).resolve().parents[1];r=b.parent/'om-macos-m2max-20261103';o=r/'results/m2max-laptop-20261103'
 def norm(s):
  s=s.replace(str(r),'/path/to/om-macos').replace(str(Path.home()),'/Users/USER')
- return re.sub(r'/private/tmp/REDACTED\s"\\]+','/private/tmp/REDACTED',s)
+ return re.sub(r'/private/var/folders/[^\s"\\]+','/private/tmp/REDACTED',s)
 records=[]
 def cp(src,name):
  p=b/src
@@ -21,7 +21,7 @@ for k,prof in [('cli','03'),('gui','04')]:
  cp('evidence/'+k+'-ffi.log',k+'-ffi.log')
  p=b/'evidence'/f'{k}-audit.log'
  if p.exists():
-  d=json.loads(p.read_text());d={key:value for key,value in d.items() if key not in ['images','edges']};(o/(k+'-audit-summary.json')).write_text(norm(json.dumps(d,indent=2)+'\n'))
+  d=json.loads(p.read_text());d={**{key:value for key,value in d.items() if key not in ['images','edges','dependency_edges']}, 'image_count':len(d.get('images',{})), 'dependency_edge_count':len(d.get('dependency_edges',[]))};(o/(k+'-audit-summary.json')).write_text(norm(json.dumps(d,indent=2)+'\n'))
 for src,name in [('evidence/post-dependency-preservation.json','preservation.json'),('evidence/library-load-check.log','library-load-check.log'),('qt-cocoa-6.12.0-fix01/manifest.json','qt-package.json'),('cs-repair-20261101-01/library-sha256.json','modelica-fmi-library.json'),('fmi-acceptance-20261101-01/final/summary.json','fmi-export.json'),('fmi-repair-rebuild-01/acceptance/summary.json','fmi-me.json'),('cs-repair-20261101-01/repeated-acceptance/summary.json','fmi-cs.json'),('cs-only-repair-20261101-01/final/summary.json','fmi-cs-only.json'),('coupled-cs-rebuild-01/summary.json','fmi-coupled.json'),('openipsl-acceptance/summary.json','openipsl.json'),('cs-repair-20261101-01/source-modelica-fmi/owner-lifetime-tests.log','rust-owner-lifetime-tests.log')]:cp(src,name)
 (o/'IMPORTED-FILES.json').write_text(json.dumps(records,indent=2)+'\n')
 print('Gathered',len(stages),'stage records and',len(records),'evidence files.')
