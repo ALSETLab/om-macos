@@ -44,3 +44,5 @@ Each stage requires both process success and a `PASS` summary. The four-case che
 ## Developer-preview package
 
 The [packaging guide](NATIVE-PACKAGE.md) describes the separate staging, relocation and package acceptance work. A local launcher and a successful numerical regression do not by themselves establish a relocatable or notarized application.
+
+The final M2 Max launcher passed cold-launch/catalog acceptance. Its process guard recognizes both `OMEdit` and the preview executable `OMEdit.bin`; a running different installation was rejected before the exact accepted target opened after normal shutdown. See the [GUI observations](../results/daily-use-20261104/gui-acceptance.json).

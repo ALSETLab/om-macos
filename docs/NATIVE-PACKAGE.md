@@ -65,3 +65,5 @@ python3 scripts/create-preview-dmg.py --app "$APP" --root "$BASE/preview-dmg-NEW
 ```
 
 The creator verifies the source signature, copies the app with `ditto`, writes the preview scope notice, creates/verifies a compressed image and records its SHA256. It records the source commit and whether the source tree was dirty. It does not upload the artifact, notarize it or turn pending GUI/release requirements into a pass. Mount read-only without browsing, repeat signature/CLI/decay checks from the mounted app, and detach it normally before treating the image as a tested local artifact.
+
+The moved candidate `package-preview-08` now passes same-host GUI acceptance: bundled executable/Qt/Cocoa loading, Documentation, populated package catalog, fresh decay simulation, visible x plot and normal cold relaunch. Its post-GUI signature and fresh GUI executable dependency audit pass. See [dated results](../results/daily-use-20261104/README.md). The DMG was tested through mounted CLI/decay only; fresh-user/second-host acceptance, Developer ID/notarization and complete transitive notice/source review remain release requirements.

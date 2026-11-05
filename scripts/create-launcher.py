@@ -58,8 +58,8 @@ exec >> "$logdir/launcher.log" 2>&1
 while IFS= read -r pid; do
   running=$(/bin/ps -p "$pid" -o comm= || true)
   [[ -z "$running" || "$running" == {quote(str(target/'Contents/MacOS/OMEdit'))} ]] || {{ echo "Another OMEdit installation is running. Quit it normally before using this launcher."; exit 1; }}
-done < <(/usr/bin/pgrep -x OMEdit || true)
-'''+"\ncd "+quote(str(working))+"\nexec "+shlex.join(command)+' --args "$@"\n'
+done < <(/usr/bin/pgrep -x 'OMEdit(\\.bin)?' || true)
+'''+"\ncd "+quote(str(working))+"\necho 'Opening validated OMEdit target'\nexec "+shlex.join(command)+' --args "$@"\n'
     executable = contents/"MacOS/launch"
     executable.write_text(shell)
     executable.chmod(0o755)

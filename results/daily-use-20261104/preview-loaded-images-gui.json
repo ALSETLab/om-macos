@@ -1,0 +1,9 @@
+{
+  "pid": 66049,
+  "paths": [
+    "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+    "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+    "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtGui.framework/Versions/A/QtGui",
+    "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib"
+  ]
+}
