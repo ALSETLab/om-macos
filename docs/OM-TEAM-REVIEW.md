@@ -58,7 +58,7 @@ These are proposed engineering steps for discussion, not completed results or co
 
 The repository remains a private ALSETLab review checkpoint. No team invitation, upstream issue, PR or message has been sent. A [draft cover note](OM-TEAM-COVER-NOTE.md) is prepared for the user to review before contacting maintainers.
 
-Original ALSETLab material has no selected distribution license at this checkpoint; the user's choice is pending. That must be resolved before offering it under reuse terms. Existing [third-party notices](../THIRD_PARTY_NOTICES.md) and upstream ownership must be retained. The Qt commit retains its upstream authorship. Do not infer a blanket license from the patch files or notices.
+Original ALSETLab material is offered under [BSD-3-Clause](../LICENSE), selected by the repository owner on 2026-11-04. See [license scope](../LICENSE-SCOPE.md). Existing [third-party notices](../THIRD_PARTY_NOTICES.md) and upstream ownership must be retained. The Qt commit retains its upstream authorship. The BSD grant does not replace third-party licenses or relicense upstream patch context/generated material.
 
 For an initial handoff, prefer a commit-pinned tracked-tree archive, plus its SHA256, over copying the local workspace or sharing unreviewed Git history. This repository's tracked content is checked for credentials and personal paths; full logs, binaries, source caches, screenshots and account settings stay outside it. The static scan is a targeted check, not a guarantee that every historical commit is sanitized. Review the chosen snapshot and recipients before granting access or changing visibility.
 

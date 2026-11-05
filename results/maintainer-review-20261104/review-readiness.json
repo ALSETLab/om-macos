@@ -5,16 +5,26 @@
     "python": 21,
     "shell": 3,
     "json": 115,
-    "markdown_links": 181,
-    "files": 451
+    "markdown_links": 190,
+    "files": 453
   },
   "errors": [],
   "preserved_baseline": "060d919c23b9b07a29e17f6bdddfc231fa7de508",
   "unchanged_prior_result_log_files": 332,
   "source_patch_checks": "10 PASS",
-  "preparation_status": "Prepared for private technical review; original-material license undecided",
+  "preparation_status": "Prepared for private technical review; original ALSETLab material licensed BSD-3-Clause",
   "upstream_contact": false,
   "repository_access_changed": false,
   "new_build_or_numerical_run": false,
-  "laptop_baseline_tag": "validated-m2max-2026-11-04"
+  "laptop_baseline_tag": "validated-m2max-2026-11-04",
+  "original_material_license": {
+    "spdx": "BSD-3-Clause",
+    "selected_by": "repository owner",
+    "date": "2026-11-04",
+    "copyright_notice": "Copyright (c) 2026 ALSETLab",
+    "text": "LICENSE",
+    "scope": "LICENSE-SCOPE.md",
+    "third_party_terms_unchanged": true
+  },
+  "third_party_license_files_unchanged": 7
 }

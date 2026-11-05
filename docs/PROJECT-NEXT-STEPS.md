@@ -4,7 +4,7 @@ Updated 2026-11-04. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up
 
 | Task | Current state | Completion evidence |
 | --- | --- | --- |
-| Prepare repository for OpenModelica team reuse | Review guide, patch index, draft cover note and source applicability report prepared; original-material license decision pending | [Review entry point](OM-TEAM-REVIEW.md); no team contact or access change made |
+| Prepare repository for OpenModelica team reuse | Complete for technical review: guide, patch index, draft cover note and source checks prepared; original ALSETLab material licensed BSD-3-Clause | [Review entry point](OM-TEAM-REVIEW.md) and [license scope](../LICENSE-SCOPE.md); no team contact or access change made |
 | Freeze a named laptop baseline | Complete: `validated-m2max-2026-11-04` points to `060d919` | Annotated acceptance tag; original M2 Pro tag unchanged; no binary release claimed |
 | Reliable everyday launcher | Pending | Clearly named launch entry uses the tested prefix and library paths, preserves existing apps and passes cold-launch/library-catalog checks |
 | Version-selectable regression commands | Pending | Select pinned OpenIPSL 3.1.0 or 3.2.0-dev with explicit revision checks and fresh outputs; preserve current criteria and historical reports |

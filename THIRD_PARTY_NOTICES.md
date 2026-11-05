@@ -1,6 +1,6 @@
 # Third-party material
 
-This repository contains patches against upstream projects, generated wrapper snapshots, test models and diagnostic evidence. It does not replace their original copyright notices or licenses, and does not apply a single new license to all material.
+Original ALSETLab material is licensed under [BSD-3-Clause](LICENSE), as selected by the repository owner on 2026-11-04. See [license scope](LICENSE-SCOPE.md) for the boundary of that grant. This repository also contains patches against upstream projects, generated wrapper snapshots, test models and diagnostic evidence. Their original copyright notices and licenses remain in effect; BSD-3-Clause is not applied as a blanket replacement for upstream terms.
 
 | Material | Upstream and included notice |
 | --- | --- |
@@ -9,4 +9,4 @@ This repository contains patches against upstream projects, generated wrapper sn
 | Modelica-FMI patch, generated CS wrappers, Cargo lock | [Modelica-FMI](https://github.com/modelica/Modelica-FMI), [BSD 2-Clause notice](LICENSES/Modelica-FMI-BSD-2-Clause.txt) |
 | Qt Cocoa backport and source-list adapter | [Qt fix](https://github.com/qt/qtbase/commit/b74d6cb3c5e8418602494ae549b60839d88ef858); upstream source declares commercial or LGPL3/GPL2/GPL3 alternatives. Included [LGPL3](LICENSES/Qt-LGPL-3.0-only.txt), [GPL2](LICENSES/Qt-GPL-2.0-only.txt), [GPL3](LICENSES/Qt-GPL-3.0-only.txt) notices. |
 
-Modelica Standard Library and OpenIPSL source archives are referenced by exact commit rather than vendored. Retain the notices in those downloaded distributions. Source patch context retains its upstream ownership. Binary hashes in the evidence do not mean binaries are included. Distribution licensing for new project-authored material has not been selected at this private checkpoint.
+Modelica Standard Library and OpenIPSL source archives are referenced by exact commit rather than vendored. Retain the notices in those downloaded distributions. Source patch context retains its upstream ownership. Binary hashes in the evidence do not mean binaries are included.

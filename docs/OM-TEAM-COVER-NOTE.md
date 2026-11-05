@@ -1,6 +1,6 @@
 # Draft cover note for the OpenModelica team
 
-Draft only. No message has been sent. Resolve the repository access/reuse terms and use the final commit/archive identifier before sharing.
+Draft only. No message has been sent. Arrange repository access and use the final commit/archive identifier before sharing. The owner selected BSD-3-Clause for original ALSETLab material on 2026-11-04.
 
 ---
 
@@ -14,4 +14,4 @@ It would be useful to agree on a target upstream branch, the preferred order for
 
 Repository: https://github.com/ALSETLab/om-macos (private; access must be arranged before sending).
 
-Reuse terms for original ALSETLab material: pending the repository owner's selection; upstream third-party notices are preserved.
+Original ALSETLab material is available under BSD-3-Clause. Upstream third-party licenses and notices are preserved; see `LICENSE-SCOPE.md` and `THIRD_PARTY_NOTICES.md` for the boundary of the grant.

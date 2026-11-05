@@ -31,7 +31,7 @@ The user's package-manager OpenIPSL 3.1.0 also passes the four Mac mini cases an
 - `results/`, `logs/`: compact successful and failed evidence, plus selected numerical CSVs. They are intentionally tracked.
 - `locks/`: the Modelica-FMI Cargo lock and recorded Modelica package metadata. Python wheel hashes are in `scripts/fmi-requirements.txt`; toolchain inventories are in the build manifests.
 - `provenance/`: source-file hashes, privacy transformations and checksums for this snapshot.
-- `LICENSES/`, [third-party notices](THIRD_PARTY_NOTICES.md): original upstream notices; no blanket relicensing of upstream code.
+- [BSD-3-Clause license](LICENSE) and [scope](LICENSE-SCOPE.md): original ALSETLab material; `LICENSES/` and [third-party notices](THIRD_PARTY_NOTICES.md) preserve upstream terms.
 
 The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **reference snapshots**. Their resource paths have been normalized and their FMU GUIDs belong to the original exports. Regenerate them using the recipes before running on another installation. The source fixtures and validation runners are the reproducible inputs.
 
