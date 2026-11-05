@@ -10,9 +10,6 @@ import platform
 import sys
 import time
 
-import fmpy
-from fmpy.validation import validate_fmu
-
 SIGNALS = ["voltage", "rotorAngle", "speed"]
 
 
@@ -66,6 +63,11 @@ def compare(reference, actual):
 
 
 def main():
+    # CSV comparison helpers also serve native/OMSimulator/CS checks. They do
+    # not require the independent FMPy runtime or its Python dependencies.
+    import fmpy
+    from fmpy.validation import validate_fmu
+
     p = argparse.ArgumentParser()
     p.add_argument("--fmu", type=Path, required=True)
     p.add_argument("--native", type=Path, required=True)

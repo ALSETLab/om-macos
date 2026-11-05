@@ -1,0 +1,65 @@
+[
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2",
+    "snapshot": "OpenModelica/root",
+    "commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "local_changes": true,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMCompiler/3rdParty",
+    "snapshot": "OpenModelica/submodules/OMCompiler/3rdParty",
+    "commit": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMCompiler/Compiler/boot/bomc",
+    "snapshot": "OpenModelica/submodules/OMCompiler/Compiler/boot/bomc",
+    "commit": "65b9723845221cff46bc3e1b8a7313bdd0598cb3",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMOptim",
+    "snapshot": "OpenModelica/submodules/OMOptim",
+    "commit": "87f72d594906dac0597591c938f2008fc82160de",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMOptim/common",
+    "snapshot": "OpenModelica/submodules/OMOptim/common",
+    "commit": "08a01802db5ba5edb540383c46718b89ff229ef2",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSens_Qt",
+    "snapshot": "OpenModelica/submodules/OMSens_Qt",
+    "commit": "bd321e3e09a91748cf197bdaa571f571734a30e8",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSens_Qt/common",
+    "snapshot": "OpenModelica/submodules/OMSens_Qt/common",
+    "commit": "6e6d4fd78c74da79ef079ee412d5325eb3b60166",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSimulator",
+    "snapshot": "OpenModelica/submodules/OMSimulator",
+    "commit": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  },
+  {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/source-gui-v1.27.2/OMSimulator/3rdParty",
+    "snapshot": "OpenModelica/submodules/OMSimulator/3rdParty",
+    "commit": "d688271c317d4093620076e9d5a1a4030d036446",
+    "local_changes": false,
+    "scope": "Tracked Git source and diff; no build output"
+  }
+]

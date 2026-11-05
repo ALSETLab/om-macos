@@ -1,0 +1,100 @@
+[
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/homebrew-sources/summary.json",
+    "destination": "source-recovery.json",
+    "original_sha256": "75451174c65109f770a644ae0ba3f225e541978b4c66cac94ee352c9b5797305",
+    "normalized_sha256": "fa6b88603f0de9ea089b7b0e682593191397b77d7ab2aac51c82e5f397e63db7",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/isolation-01/summary.json",
+    "destination": "isolation-summary.json",
+    "original_sha256": "69f68d43c037ce0f84a18123089a8377ae3e58d10cb195dfcba6dd8f7c6fe410",
+    "normalized_sha256": "c7ac3ae9382107e6bb6f3278e08ad233b8dad55a59beebdb6f0cbd9da16a6c6c",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/isolation-01/models/summary.json",
+    "destination": "isolated-models.json",
+    "original_sha256": "5ca655eb0b7bd7e61bb145303e0717c57b46f9b19c3351f1d0b73e86cff86145",
+    "normalized_sha256": "5876480eb0181efc0f784e6355220dc4d75d11271c22dace417e31c11dda1de4",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/isolation-01/me-import/summary.json",
+    "destination": "isolated-me-oms.json",
+    "original_sha256": "c1e8682af843e99a9596124702aebe31ccfe14e998a05214d9cd0445648a9d99",
+    "normalized_sha256": "fb0539d084da3b3277747efb67edd97bafe1aa4e469bc88b7f506b956c479228",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/isolation-01/cs-controls/summary.json",
+    "destination": "isolated-cs-build.json",
+    "original_sha256": "6c0510787bb21a455eadefd9c7c9a49d8a148b19b7b8a662c213e9aa0804d0ee",
+    "normalized_sha256": "fc15476c8923cde96586ff8f790941c62abf971b9c135869354dd061c4c309f4",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/isolation-01/cs-repeat/summary.json",
+    "destination": "isolated-cs-repeat.json",
+    "original_sha256": "1553f5b3b269714a4025453cb74c5add602edb9b74452e3dd6208a07d0184a9d",
+    "normalized_sha256": "8cc21c501c843edc7e4ddc7cb1ebe70f8b6e32b2cb0a4d4becce3f62ce7bbde6",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/fmpy-external-01/summary.json",
+    "destination": "external-fmpy.json",
+    "original_sha256": "05f2003cd2ef57acccf62f2e789da88c1c8e02c9d0db9882ba309bf139a0570a",
+    "normalized_sha256": "05f2003cd2ef57acccf62f2e789da88c1c8e02c9d0db9882ba309bf139a0570a",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/notice-preview-01/summary.json",
+    "destination": "notice-stage.json",
+    "original_sha256": "d50bfbd21c8d2489718f865fa1b7f72f89d9d2f598febaf416c042f11be39dc7",
+    "normalized_sha256": "849738b5a2ae916b23c14e7b4dc3dc6a58b5f0ea7a365e85c51fc63baa5e46c6",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/notice-smoke-01/summary.json",
+    "destination": "notice-smoke.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/signing-preflight-02/summary.json",
+    "destination": "signing-preflight.json",
+    "original_sha256": "9a5e3c5f3768ee9026f4ebd3b01bea30ec0a639c03636f2b24732e0870098862",
+    "normalized_sha256": "9a5e3c5f3768ee9026f4ebd3b01bea30ec0a639c03636f2b24732e0870098862",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/evidence/fresh-user-kit-final.json",
+    "destination": "fresh-user-kit.json",
+    "original_sha256": "8a285c8d2d527aecbb289f1f79ade2117bd89756a3436929cdb406cebdc70003",
+    "normalized_sha256": "8a285c8d2d527aecbb289f1f79ade2117bd89756a3436929cdb406cebdc70003",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/evidence/fresh-user-guard.json",
+    "destination": "fresh-user-guard.json",
+    "original_sha256": "c7df5320ae935ece746454f4370ca88a425f7ffe37fc33a12259f461c2c2013d",
+    "normalized_sha256": "c7df5320ae935ece746454f4370ca88a425f7ffe37fc33a12259f461c2c2013d",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/evidence/review-checks.json",
+    "destination": "review-checks.json",
+    "original_sha256": "99fdfbc87bad49a2eba828eda0a522d0edaf019c6bf30777573cd905e53b0242",
+    "normalized_sha256": "99fdfbc87bad49a2eba828eda0a522d0edaf019c6bf30777573cd905e53b0242",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-release-20261105/source-kit-06/source-snapshots.json",
+    "destination": "source-snapshots.json",
+    "original_sha256": "f097c0331bd3c8be9ed120fd252769aa257184c45f6f15bab3255c092218af58",
+    "normalized_sha256": "58eb8d0af8d6db23c41a19546ff6293634b166b529e9699c3da49fe1a49a5e98",
+    "transformation": "personal home path normalized; numerical values unchanged"
+  }
+]

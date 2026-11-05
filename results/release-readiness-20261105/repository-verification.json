@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "Static repository checks only; no build or numerical rerun",
+  "counts": {
+    "python": 34,
+    "shell": 3,
+    "json": 191,
+    "markdown_links": 273,
+    "files": 572
+  },
+  "errors": []
+}

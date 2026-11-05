@@ -1,0 +1,26 @@
+[
+  {
+    "destination": "notice-index.json",
+    "source": "notice-review-03/summary.json",
+    "raw_source_sha256": "9c2fca2cdba850766e4ca073bea7448efe185fbdcb794c0678944168db6234c7",
+    "transformation": "notice path/hash/byte-count fields only; no provenance home paths"
+  },
+  {
+    "destination": "rust-crates.json",
+    "source": "notice-review-03/summary.json",
+    "raw_source_sha256": "9c2fca2cdba850766e4ca073bea7448efe185fbdcb794c0678944168db6234c7",
+    "transformation": "crate scope and metadata only"
+  },
+  {
+    "destination": "source-kit-summary.json",
+    "source": "source-kit-06/summary.json",
+    "raw_source_sha256": "cfd7d77bd8c79b13e3f16ace86ef0febc9caf3f098d88ade44bc23e53db145c5",
+    "transformation": "file records replaced by counts/total bytes; file hashes emitted separately"
+  },
+  {
+    "destination": "source-kit-files.sha256",
+    "source": "source-kit-06/summary.json",
+    "raw_source_sha256": "cfd7d77bd8c79b13e3f16ace86ef0febc9caf3f098d88ade44bc23e53db145c5",
+    "transformation": "relative payload file names and recorded SHA256 values"
+  }
+]

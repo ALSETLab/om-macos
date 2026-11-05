@@ -1,0 +1,63 @@
+{
+  "status": "PREPARATION_PASS; RELEASE_GATES_OPEN",
+  "date": "2026-11-05",
+  "baseline_main": "2936995a5dd85f9c01c4a53e0456d12ec2e123e9",
+  "inventory": {
+    "chip": "Apple M2 Max",
+    "ram_bytes": 103079215104,
+    "macOS": "27.2 (26B123)",
+    "starting_available_disk": "267 GiB",
+    "homebrew_changed": false,
+    "working_installations_removed": false
+  },
+  "sources": {
+    "homebrew_archives": 29,
+    "homebrew_patches": 4,
+    "sha256_verified": 33,
+    "locked_registry_crates_verified": 195,
+    "git_snapshots": 9,
+    "notice_attribution_files": 3583,
+    "source_archive": {
+      "file": "source-kit-06.tar.gz",
+      "bytes": 1383912759,
+      "sha256": "0e6a124051cd96b0e8402fdf915cca30209341b172e52176c02743935cff0101",
+      "scope": "Local source archive retained; not uploaded. Assembled source inventory, not complete distribution clearance."
+    }
+  },
+  "notice_candidate": {
+    "status": "STAGED; ad-hoc signature and denied-dependency decay PASS",
+    "changed_old_payload": "Enclosing app entry signature and CodeResources only; entry machine code unchanged; all other existing payload unchanged",
+    "previous_dmg": "Preserved; not regenerated or relabeled"
+  },
+  "process_isolation": "PASS: four OpenIPSL cases, fresh native/ME export, five ME runs plus OMSimulator, fresh CS controls and five runs each, signature",
+  "external_fmpy": "PASS on fresh ME FMU; external validation Python outside denial sandbox",
+  "not_rerun_in_isolation": [
+    "GUI",
+    "genuine CS-only",
+    "coupled",
+    "new macOS account/login",
+    "second host"
+  ],
+  "fresh_user": "Prepared kit; actual new-account run pending owner creation/login",
+  "signing": {
+    "developer_id_application_identities": 0,
+    "membership": "Unknown; owner asked to check existing individual/institutional access",
+    "mach_o_images": 100,
+    "ad_hoc": true,
+    "notarized": false,
+    "apple_uploads": false,
+    "keychain_changes": false
+  },
+  "remaining": [
+    "Compiled-component/static-link/Chromium notice and source coverage review",
+    "Applicable distribution terms and matching source delivery",
+    "Replacement/rebuild route under final signing configuration",
+    "Actual new-account numerical/GUI run",
+    "Developer ID identity, hardened-runtime tests, notarization/Gatekeeper",
+    "Later second-host/clean-OS package test if starting inventory supports that claim"
+  ],
+  "clean_machine_claim": false,
+  "team_contact": "On hold until preparation complete, per user",
+  "stress_research": "paused",
+  "preserved_prior_result_log_files": 413
+}

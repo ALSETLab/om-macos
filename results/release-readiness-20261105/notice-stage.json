@@ -1,0 +1,21 @@
+{
+  "status": "STAGED; RELEASE_REVIEW_PENDING",
+  "app": "/Users/USER/Developer/om-macos-release-20261105/notice-preview-01/OpenModelica 1.27.2 Preview.app",
+  "scope": "Copy a preview, integrate verified notices and re-sign the copy ad-hoc.\n\nNo runtime/model repair, Developer ID signing, upload or legal-clearance claim.\n",
+  "notice_count": 3583,
+  "changed_existing_files": [
+    "Contents/MacOS/OMEdit",
+    "Contents/_CodeSignature/CodeResources"
+  ],
+  "entry_text_unchanged": true,
+  "other_existing_payload_unchanged": true,
+  "signature": "ad-hoc; deep strict verification passes",
+  "source_app": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app",
+  "source_notices": "/Users/USER/Developer/om-macos-release-20261105/notice-review-03",
+  "remaining": [
+    "Map static/runtime and Chromium compiled components to notices",
+    "Retain exact patched source/build/formula inputs with distribution",
+    "Verify dynamic replacement/relinking and signing instructions",
+    "Review license choices and distribution terms; no blanket BSD grant"
+  ]
+}

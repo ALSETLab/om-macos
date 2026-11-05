@@ -1,6 +1,6 @@
 # Project next steps
 
-Updated 2026-11-04. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`.
+Updated 2026-11-05. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
 
 | Task | Current state | Completion evidence |
 | --- | --- | --- |
@@ -9,6 +9,11 @@ Updated 2026-11-04. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up
 | Reliable everyday launcher | Complete: final guarded cold launch, exact app target, catalog and different-installation rejection pass | [Daily use](DAILY-USE.md) and [dated evidence](../results/daily-use-20261104/README.md); original apps preserved |
 | Version-selectable regression commands | Complete numerical scope: both pinned versions pass the documented model/FMI routes | Explicit revision checks, fresh Nordic44/FMUs/wrappers, unchanged criteria and negative controls; [results](../results/daily-use-20261104/README.md) |
 | Distributable app/package | Ad-hoc preview passes moved-package numerical/dependency/signature and same-host GUI checks; release gates remain | [Packaging](NATIVE-PACKAGE.md): Developer ID/notarization, transitive notice/source review and fresh-user/second-host acceptance remain |
+| Recover sources/notices for binary review | 33 Homebrew archive/patch inputs and 195 locked crate archives verified; 3,583 notice/attribution files integrated into a separate copy; complete coverage/terms review remains | [License review](PACKAGE-LICENSE-REVIEW.md) and [dated evidence](../results/release-readiness-20261105/README.md) |
+| Test without removing working tools | Native OpenIPSL/ME/OMSimulator/CS process-isolation checks pass; a different-account kit is prepared and waits for the owner's local account/login step | [Fresh-user procedure](FRESH-USER-TEST.md); no pristine-machine claim; possible M1 host deferred |
+| Set up Developer ID/notarization | Xcode/notarytool available, zero valid Developer ID Application identities; owner membership/team setup pending | [Signing guide](SIGNING-AND-NOTARIZATION.md); no certificate creation, keychain changes or Apple upload performed |
 | New scientific FMU stress research | Paused at the user's instruction | Resume only when requested; existing validation does not establish the proposed new cases |
 
 For the team handoff, technical review can start with the recorded v1.27.2 patch groups. Porting to current upstream, submitting PRs, contacting maintainers, granting access or making the repository public are separate actions. This preparation does not claim that any team has accepted the patches or committed to macOS maintenance.
+
+The user explicitly requested waiting until preparation is complete before reaching out to the OpenModelica team. Preserve the working laptop/Mac mini installations; fresh-account and denied-dependency tests are the immediate route, with a separate OS/host test later if needed.
