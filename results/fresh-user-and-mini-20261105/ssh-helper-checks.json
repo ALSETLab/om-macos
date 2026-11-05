@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "Syntax/help/argument/output guards and native SSH configuration parsing only; no remote login or permission change",
+  "checks": [
+    {
+      "name": "invalid-target",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "option-like-user",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "existing-session",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "native-ssh-configuration-parse",
+      "status": "PASS",
+      "network_or_authentication_attempted": false
+    }
+  ]
+}

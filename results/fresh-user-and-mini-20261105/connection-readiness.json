@@ -1,0 +1,8 @@
+{
+  "recorded_at_utc": "2026-11-05T23:34:49.008608+00:00",
+  "network": "Owner confirms Mac mini and laptop share local network",
+  "method_prepared": "macOS built-in SSH; avoids installing remote-agent runtime",
+  "remote_login": "Owner asked to enable for own account only and provide connection line",
+  "authenticated_connection": "PENDING",
+  "target_installations_or_settings_changed_by_agent": false
+}
