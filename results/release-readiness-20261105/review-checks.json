@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "negative_controls": [
+    {
+      "name": "source-app-guard",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "notice-input-guard",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "source-kit-input-guard",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "isolation-app-guard",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "existing-user-kit-guard",
+      "exit": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "wrong-notice-hash",
+      "exit": 1,
+      "output_created": false,
+      "status": "PASS"
+    }
+  ],
+  "numerical_helpers_unchanged": {
+    "read_csv": true,
+    "compare": true
+  },
+  "preserved_previous_result_log_files": 413,
+  "changed_prior_evidence": [],
+  "review": "Output guards reviewed; all new binaries/source archives remain outside Git. Original apps/prefixes unchanged. No independent reviewer claimed."
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "exit": 2,
+  "message": "Run this kit from a newly created macOS account, not the preparation account.",
+  "result_directory_empty": true
+}

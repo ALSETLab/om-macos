@@ -1,0 +1,10 @@
+{
+  "status": "PREPARED; NEW_ACCOUNT_RUN_PENDING",
+  "kit": "/Users/Shared/om-macos-fresh-user-20261105",
+  "preparation_uid": 501,
+  "app": "/Users/Shared/om-macos-fresh-user-20261105/OpenModelica 1.27.2 Preview.app",
+  "original_app_unchanged": true,
+  "scope": "Stage a local test kit for a different macOS account without uninstalling tools.",
+  "requirements": "New standard local account/login; existing licensed Xcode/SDK; no Homebrew install",
+  "compiler_sha256": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8"
+}

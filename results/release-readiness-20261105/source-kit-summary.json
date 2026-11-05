@@ -1,0 +1,11 @@
+{
+  "status": "ASSEMBLED; COVERAGE_REVIEW_REQUIRED",
+  "scope": "Assemble local, verified source inputs for review before binary distribution.\n\nPreserves pinned upstream Git archives plus local diffs, repaired source copies,\nHomebrew archive/patch inputs and conservative Cargo lockfile source coverage.\nThis inventory does not by itself certify complete corresponding source.\n",
+  "git_snapshots": 9,
+  "homebrew_inputs": 33,
+  "locked_registry_crates": 195,
+  "modelica_sources": "Packaged pinned source/assets/metadata included; prebuilt binary libraries omitted, matching FMI source retained separately",
+  "external_distribution": "Not performed; source coverage/license review remains required",
+  "file_count": 14193,
+  "total_file_bytes": 1619056326
+}

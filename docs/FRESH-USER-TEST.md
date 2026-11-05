@@ -1,0 +1,41 @@
+# Test isolation without uninstalling the working installation
+
+Updated 2026-11-05. Removing Homebrew/OpenModelica from the working account is unnecessary for the next package test and would still leave OS-wide state. Preserve the accepted prefixes, original Mac mini/laptop evidence and local source kits. No packages, user libraries, accounts or existing applications were removed by this work.
+
+| Test | What it isolates | What it does not establish |
+| --- | --- | --- |
+| Fresh HOME plus enforced denied dependency paths | Old Homebrew/build/user-library paths cannot be read or written by the tested process tree; fresh outputs/settings | Different macOS user, pristine OS, second host or Gatekeeper download acceptance |
+| New standard macOS account plus the same dependency denial | Different UID/login/profile, no copied user libraries/preferences, fresh package copy and outputs | Pristine OS; existing Xcode/SDK and system configuration are shared |
+| Later M1 Mac mini with recorded starting inventory | Additional physical hardware/host; repeat final package and download/signing checks | A clean machine unless its starting state actually supports that claim |
+| Optional separate fresh OS volume/VM | Separately installed OS and toolchain prerequisites | Physical-host equivalence for a VM; requires separate setup/storage/reboot planning |
+
+Do not erase a disk or remove the working toolchain to approximate a clean OS. A separate OS installation is the stronger route if the later M1 is unavailable and clean-OS evidence becomes necessary; it is not required to complete the immediate fresh-account test. Record the M1's supported OS/SDK before assuming the current macOS27.2 deployment target will run there.
+
+## Process-isolation result
+
+`scripts/check-package-isolation.py` uses a new HOME/TMPDIR and packaged/system tools. A local sandbox profile denies Homebrew, the prior build root and existing OpenModelica library/profile paths to all tested descendants. A readable Homebrew canary first has to fail with Operation not permitted. No directory is renamed or uninstalled. `sandbox-exec` availability/behavior is tested locally; this harness is a diagnostic for this macOS profile, not a supported cross-platform sandbox API.
+
+The existing four OpenIPSL cases and acceptance criteria are reused. The harness freshly exports SMIB ME and its native reference, performs five ME imports/runs and OMSimulator, regenerates decay/dual-SMIB CS controls and executes five runs each, then verifies the app signature. Apple's system Python is an external test driver. FMPy, genuine CS-only/coupled cases and GUI are explicitly outside this process-isolation run; their earlier numerical/GUI results remain separate. A separate external FMPy run on the newly exported FMU is also recorded, with its validation Python clearly outside the denial sandbox.
+
+```bash
+python3 scripts/check-package-isolation.py --app "$APP" --old-base "$BASE" \
+  --root "$RELEASE/isolation-NEW"
+```
+
+The CSV comparison helpers no longer import FMPy until its independent host is actually invoked. Their numerical functions are unchanged; this allows the native/OMSimulator/CS routes to use Apple's Python without installing Homebrew Python or FMPy for the app itself.
+
+## New-account run
+
+The local kit is staged at `/Users/Shared/om-macos-fresh-user-20261105`. It contains a signature-verified app copy, source fixtures/scripts and a GUI checklist. Its launcher refuses the preparation account's numeric UID, existing target apps and previous output roots. It installs no dependencies and changes no global settings. Reports go to its separate `results/<numeric-user-id>` directory; generated outputs remain in the test account's Developer directory.
+
+The owner creates a **Standard**, local-only account named `omtest` in System Settings > Users & Groups > Add User and chooses its password directly. Administrator authentication, new login credentials and switching into that account require the owner's participation. Do not reuse someone else's existing account or copy the working user's preferences/libraries. Apple's [user account guide](https://support.apple.com/guide/mac-help/add-a-user-or-group-mchl3e281fc9/mac) describes the account flow.
+
+After work is saved and the owner switches to `omtest`, run in that account's Terminal:
+
+```bash
+bash /Users/Shared/om-macos-fresh-user-20261105/run-fresh-user.sh
+```
+
+Then follow `GUI-CHECKLIST.txt`: launch the copied app under ~/Applications, check pinned MSL and populated Install Library names/versions, render GuiDecay Documentation, simulate and plot x, explicitly load packaged OpenIPSL's package.mo, and quit/reopen normally. Record exact errors. An ad-hoc app test does not establish notarized Gatekeeper behavior; repeat download/quarantine assessment on the final signed artifact later.
+
+After switching back, the agent can inspect the shared numerical logs and recorded user observations, sanitize paths and update the separate dated evidence. Keep the test account and output for review; no automatic account deletion is part of this procedure.
