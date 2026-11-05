@@ -25,3 +25,7 @@ The new `validation/m2max-laptop-2026-11-03` branch preserves both M2 Pro eviden
 The laptop's actual GUI acceptance completed2026-11-04. `results/m2max-laptop-20261104/` separately archives sanitized GUI observations, numerical CSVs, linkage/process evidence and original/normalized import hashes. Both the historical permission blocker and its resolution remain documented. No screenshots or complete preference files were imported.
 
 `results/openipsl-3.1.0-20261104/` adds the user's installed release acceptance separately: four cases, ME and Modelica-FMI CS routes, fresh FMU/wrapper generation and GUI numerical checks. Its own import manifest records normalization hashes, and its artifact manifest identifies local FMUs/CSVs. Original 3.2.0-dev and M2 Pro evidence remains unchanged.
+
+## OpenModelica team review preparation, 2026-11-04
+
+`docs/OM-TEAM-REVIEW.md` and `docs/PATCH-REVIEW-INDEX.md` describe reuse of the validated laptop baseline `060d919`, with no claim of current upstream compatibility. `results/maintainer-review-20261104/` records ten source-patch applicability checks against pristine pinned Git objects or hash-verified source archives, in fresh local fixture directories. Its import manifest records original and sanitized report/helper hashes. These are source checks only; no compiler, numerical or GUI acceptance was rerun for this documentation change. The draft cover note has not been sent, repository access/visibility is unchanged, and the distribution license for original ALSETLab material remains undecided.

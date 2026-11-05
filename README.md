@@ -4,6 +4,8 @@ Rebuild recipes, targeted patches, model fixtures, and validation evidence from 
 
 Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
 
+For the OpenModelica team, use the [maintainer review guide](docs/OM-TEAM-REVIEW.md), [patch review index](docs/PATCH-REVIEW-INDEX.md) and [project next steps](docs/PROJECT-NEXT-STEPS.md). They identify the tested baseline, reusable inputs, external-project changes and remaining requirements for supported macOS releases.
+
 | Accepted local scope | Evidence |
 | --- | --- |
 | Native CLI, Decay analytical check, pinned MSL ChuaCircuit, Mach-O/FFI loading | [CLI results](results/CLI-TRIAL.txt), [manifest](results/CLI-BUILD-MANIFEST.json) |

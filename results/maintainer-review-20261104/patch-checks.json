@@ -1,0 +1,142 @@
+[
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-guard-omsicpp.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-guard-omsicpp.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7"
+  },
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-arm64-target-detection.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-arm64-target-detection.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a"
+  },
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-macos-ffi-rpath.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-macos-ffi-rpath.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5"
+  },
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-omedit-cmake-bundle.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-omedit-cmake-bundle.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347"
+  },
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-omedit-macos-rhi.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-omedit-macos-rhi.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480"
+  },
+  {
+    "group": "openmodelica",
+    "patch": "patches/v1.27.2-fmi2-boolean-abi.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/v1.27.2-fmi2-boolean-abi.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "21786f78be00b378e4eb4a1cf94dc19c3f3a268a53f7685b03f960820bb228bc"
+  },
+  {
+    "group": "fmi4c",
+    "patch": "patches/oms-fmi4c-apple-arm64.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/oms-fmi4c-apple-arm64.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "226005a7cb3e4db69ebb353cad89931948c73137127c95a6f9fa602bea17c0fc"
+  },
+  {
+    "group": "oms-python",
+    "patch": "patches/oms-python-gettime-signature.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/oms-python-gettime-signature.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "2b4491d501c8d328d3dbbea6dc16fd6381b28496506348831b4977bf2f4d04dd"
+  },
+  {
+    "group": "modelica-fmi",
+    "patch": "patches/modelica-fmi-0.0.11-owner-lifetime.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/modelica-fmi-0.0.11-owner-lifetime.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "4f15edf3d241291ffb4e1b8ac89cc91ffdea6d36be3e1dfdd1af5e44a12e89b9"
+  },
+  {
+    "group": "qt-cocoa",
+    "patch": "patches/qt-6.12.0-accessibility-lifetime.patch",
+    "status": "PASS",
+    "command": [
+      "git",
+      "apply",
+      "--check",
+      "/path/to/om-macos/patches/qt-6.12.0-accessibility-lifetime.patch"
+    ],
+    "exit": 0,
+    "output": "",
+    "sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24"
+  }
+]

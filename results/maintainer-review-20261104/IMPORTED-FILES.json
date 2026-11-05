@@ -1,0 +1,14 @@
+[
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/maintainer-review-20261104/patch-checks.json",
+    "destination": "patch-checks.json",
+    "original_sha256": "52a0ef99b80c2485b81f147171d1d1099f1a85c1c2f2a4cad5fed132964dea5f",
+    "normalized_sha256": "8220bd77986c5b194f3f4968007fb7d4381fb420ea2e5303461cc32deae78dd6"
+  },
+  {
+    "source": "$HOME/Documents/Codex/2026-11-03/continue-the-openmodelica-macos-project-on-2/outputs/check-handoff-patches.py",
+    "destination": "executed-checker.py.txt",
+    "original_sha256": "d73ee73a0e316a636a0882d8b1055de36f4cabbc12ea2bfea1057240b2c677ee",
+    "normalized_sha256": "d73ee73a0e316a636a0882d8b1055de36f4cabbc12ea2bfea1057240b2c677ee"
+  }
+]

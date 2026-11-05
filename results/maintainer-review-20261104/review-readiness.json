@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Static repository checks only; no build or numerical rerun",
+  "counts": {
+    "python": 21,
+    "shell": 3,
+    "json": 115,
+    "markdown_links": 181,
+    "files": 451
+  },
+  "errors": [],
+  "preserved_baseline": "060d919c23b9b07a29e17f6bdddfc231fa7de508",
+  "unchanged_prior_result_log_files": 332,
+  "source_patch_checks": "10 PASS",
+  "preparation_status": "Prepared for private technical review; original-material license undecided",
+  "upstream_contact": false,
+  "repository_access_changed": false,
+  "new_build_or_numerical_run": false,
+  "laptop_baseline_tag": "validated-m2max-2026-11-04"
+}
