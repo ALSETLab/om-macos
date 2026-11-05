@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "suite": "all",
+  "library_metadata": {
+    "OpenIPSL 3.2.0-dev": {
+      "convertFromVersion": [
+        "0.8.0",
+        "0.8.1",
+        "1.0.0",
+        "1.5.0",
+        "2.0.0"
+      ],
+      "path": "OpenIPSL",
+      "provides": [
+        "3.0.0",
+        "3.0.1"
+      ],
+      "sha": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
+      "support": "noSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "Modelica": "4.0.0"
+      },
+      "version": "3.2.0-dev",
+      "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/9a595ebfe42696650108dbaa47b112cf7afb24e1.zip"
+    },
+    "Modelica 4.0.0+maint.om": {
+      "convertFromVersion": [
+        "3.0.0",
+        "3.0.1",
+        "3.1.0",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "path": "Modelica",
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "ModelicaServices": "4.0.0"
+      },
+      "version": "4.0.0+maint.om",
+      "wasm": {
+        "2": {
+          "generation": 1,
+          "sha256": "28e4024ddc3add44af20f2f46270cd80c796e0cb50b12c8de395df18738b2f3d",
+          "systemLibraries": [
+            "libc"
+          ],
+          "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Modelica-wasm32-wasip1-81091880883ed119.zip"
+        }
+      },
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "ModelicaServices 4.0.0+maint.om": {
+      "path": "ModelicaServices",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "Complex 4.0.0+maint.om": {
+      "path": "Complex.mo",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    }
+  },
+  "stages": [
+    {
+      "name": "models",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "/path/to/om-macos/scripts/check-openipsl.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/models",
+        "--install",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries",
+        "--openipsl-version",
+        "3.2.0-dev"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/models/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 151.95
+    },
+    {
+      "name": "me-export",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-fmi-validation.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export",
+        "--install",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries",
+        "--openipsl-version",
+        "3.2.0-dev"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 7.705
+    },
+    {
+      "name": "me-import",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/check-fmi-repairs.py",
+        "--install",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test",
+        "--fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+        "--native",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export/native/result.csv",
+        "--output-directory",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-import"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-import/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 5.901
+    },
+    {
+      "name": "cs-build",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/build-cs-controls.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-controls",
+        "--install",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+        "--modelica-fmi",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries",
+        "--openipsl-version",
+        "3.2.0-dev"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-controls/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 12.116
+    },
+    {
+      "name": "cs-repeat",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/check-cs-repairs.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-controls",
+        "--reference",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export/native/result.csv",
+        "--output",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-repeat"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-repeat/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 2.247
+    },
+    {
+      "name": "cs-only",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--base",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only",
+        "--reference",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/me-export/native/result.csv",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries",
+        "--openipsl-version",
+        "3.2.0-dev"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 14.556
+    },
+    {
+      "name": "coupled",
+      "command": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--base",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103",
+        "--root",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/coupled",
+        "--restart-input-solver"
+      ],
+      "summary": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/coupled/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 18.676
+    }
+  ],
+  "scope": "Existing documented numerical acceptance only; no compiler rebuild, GUI check or new stress research"
+}

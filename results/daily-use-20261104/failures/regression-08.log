@@ -1,0 +1,14 @@
+models: PASS
+me-export: PASS
+me-import: PASS
+FAIL: /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-regression-08/summary.json
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/run-regression.py", line 94, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/run-regression.py", line 79, in main
+    run("cs-build", [python, scripts/"build-cs-controls.py", "--root", root/"cs-controls", "--install", prefix, "--modelica-fmi", package, *common], root/"cs-controls/summary.json")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/run-regression.py", line 61, in run
+    raise RuntimeError(f"{name} failed; inspect {root/(name+'.log')}")
+RuntimeError: cs-build failed; inspect /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-regression-08/cs-build.log

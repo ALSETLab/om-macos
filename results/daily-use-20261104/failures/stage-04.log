@@ -1,0 +1,11 @@
+FAIL
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/build-native-package.py", line 192, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/build-native-package.py", line 135, in main
+    run(["/usr/bin/install_name_tool", *edits, image], "relocate")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/build-native-package.py", line 57, in run
+    raise RuntimeError(f"{name} failed; see {root/(name+'.log')}")
+RuntimeError: relocate failed; see /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-04/relocate.log

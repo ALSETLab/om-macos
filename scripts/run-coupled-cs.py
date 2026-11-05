@@ -226,23 +226,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, required=True)
     parser.add_argument('--base', type=Path, default=Path.home()/'Developer/om-macos-build')
+    parser.add_argument('--install', type=Path)
+    parser.add_argument('--modelica-fmi', type=Path)
+    parser.add_argument('--app', type=Path, help='GUI app protected during a packaged-prefix test')
     parser.add_argument('--restart-input-solver', action='store_true',
         help='Rebuild the new FMUs with the local changed-input CVODE restart repair')
     args = parser.parse_args()
     root, base = args.root.resolve(), args.base.resolve()
     root.mkdir(parents=True, exist_ok=False)
-    prefix = base/'install-gui-v1.27.2-apple-04'
-    package = base/'cs-repair-20261101-01/install-modelica-fmi/FMI'
+    prefix = (args.install or base/'install-gui-v1.27.2-apple-04').resolve()
+    package = (args.modelica_fmi or base/'cs-repair-20261101-01/install-modelica-fmi/FMI').resolve()
     env = os.environ.copy()
     env['OPENMODELICAHOME'] = str(prefix)
-    env['PATH'] = '/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:'+env['PATH']
+    env['PATH'] = os.environ.get('OM_VALIDATION_PATH', '/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:'+env['PATH'])
     report = dict(status='RUNNING', root=str(root), commands=[], cases=[], native=[],
         comparison_stop=STOP, modelica_simulation_stop=MODELICA_STOP,
         stop_note='Run half the smallest communication step past t=5 so accumulated sample-clock rounding cannot omit its final event. Compare only 0..5.',
         criteria=dict(host_and_recurrence_max_abs=HOST_LIMIT, native_max_abs=1e-7,
           convergence_ratio_range=[1.7, 2.3], finest_continuous_max_abs=.005),
         initialization_fix='Generated wrappers only: set u_start during Initialization Mode; skip t=0 Step Mode setter.')
-    protected = [prefix/'bin/omc', prefix/'Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit',
+    app = args.app or prefix/'Applications/OMEdit-QtFix.app'
+    protected = [prefix/'bin/omc', app/'Contents/MacOS/OMEdit',
         package/'Resources/Library/darwin64/libModelicaFMI.dylib']
     # Prior GUI examples are protected when present, but are not build inputs.
     prior_examples = [base/'user-models/SMIB_FMI_CS_Only.mo', base/'user-models/SMIB_FMI_CS.mo']

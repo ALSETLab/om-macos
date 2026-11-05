@@ -6,6 +6,8 @@ Start with [REBUILD.md](REBUILD.md) to recover the installation and [the develop
 
 For the OpenModelica team, use the [maintainer review guide](docs/OM-TEAM-REVIEW.md), [patch review index](docs/PATCH-REVIEW-INDEX.md) and [project next steps](docs/PROJECT-NEXT-STEPS.md). They identify the tested baseline, reusable inputs, external-project changes and remaining requirements for supported macOS releases.
 
+For the named launcher and version-selectable acceptance command, see [daily use](docs/DAILY-USE.md). The separate [developer-preview packaging work](docs/NATIVE-PACKAGE.md) keeps relocation/signing requirements distinct from the validated installed-prefix baseline.
+
 | Accepted local scope | Evidence |
 | --- | --- |
 | Native CLI, Decay analytical check, pinned MSL ChuaCircuit, Mach-O/FFI loading | [CLI results](results/CLI-TRIAL.txt), [manifest](results/CLI-BUILD-MANIFEST.json) |
@@ -43,6 +45,6 @@ The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI prefer
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 
-The tested app depends on the local install prefix and Homebrew libraries. It is not a relocatable app bundle. Historical machine paths are normalized to `/Users/USER` and `/path/to/om-macos`; they are evidence labels, not commands to paste unchanged.
+The validated installed-prefix app depends on its local prefix and Homebrew libraries. That baseline app is not relocatable. A separate [developer-preview relocation result](results/daily-use-20261104/README.md) passes numerical/dependency checks, with GUI and release gates still pending. Historical machine paths are normalized to `/Users/USER` and `/path/to/om-macos`; they are evidence labels, not commands to paste unchanged.
 
 Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 -c provenance/SHA256SUMS` to verify the checkpoint. See [provenance notes](provenance/README.md).

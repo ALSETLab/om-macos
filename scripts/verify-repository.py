@@ -14,7 +14,8 @@ from urllib.parse import unquote
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    files = sorted(p for p in root.rglob('*') if p.is_file() and '.git' not in p.relative_to(root).parts)
+    files = sorted(p for p in root.rglob('*') if p.is_file()
+                   and not {'.git', '__pycache__'}.intersection(p.relative_to(root).parts))
     errors = []
     counts = {'python': 0, 'shell': 0, 'json': 0, 'markdown_links': 0, 'files': len(files)}
     patterns = {

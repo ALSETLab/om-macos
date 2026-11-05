@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "candidate": "package-preview-08",
+  "scope": "Unchanged __TEXT,__text sections; not whole-binary equivalence",
+  "images": {
+    "Cocoa": {
+      "original": "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+      "text_sha256": "e9f7630221c4160ec8f18d6e6d46c8cf917af5a103ab29e06497789aaec62700"
+    },
+    "OMEdit": {
+      "original": "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+      "text_sha256": "f1253e88e9514b78b6081c0483ce5cbfb58432c6b408be285353e518b17e66d7"
+    },
+    "compiler": {
+      "original": "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaCompiler.dylib",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib",
+      "text_sha256": "7aca285bce6c9d5c179241e53feed46d5ab7f60f0490ca0094b295d8eafa8594"
+    },
+    "Modelica-FMI": {
+      "original": "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib",
+      "text_sha256": "f52c532498a03483ad1a494a94a53cd9087923634c9c8946dd59dfb2511ec4aa"
+    },
+    "CMake": {
+      "original": "/opt/homebrew/opt/cmake/bin/cmake",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/libexec/cmake/bin/cmake",
+      "text_sha256": "da15f6dc0df40c5ce29399b5b1041358187cab1a8f701536d978f797960d7f1d"
+    },
+    "QtCore": {
+      "original": "/opt/homebrew/opt/qtbase/lib/QtCore.framework/Versions/A/QtCore",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+      "text_sha256": "1e8509b6e012a0f3202037e12e636d9986a55a3736fa64f90b60e52ca37355ce"
+    },
+    "QtGui": {
+      "original": "/opt/homebrew/opt/qtbase/lib/QtGui.framework/Versions/A/QtGui",
+      "packaged": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtGui.framework/Versions/A/QtGui",
+      "text_sha256": "ca506b26086f8ad0e12139fb87365f722a236abdda4b335e2565030998b42bb4"
+    }
+  },
+  "libOpenModelicaFMIRuntimeC.a": "aa77c54dd2818c097c5b4b808a981f00c68b598428e582f3e1a6b85562bdf702",
+  "libfmilib.a": "66b5b2d59b85d34cfb914d39019ee7035ebf0ad0cb5562d0f8b7f96d8bc57578",
+  "cs_runtime_alias_sha256": "2cb437a83afc329873b4a22e9e97118c279ffc84681a5f909fd9f06be48316a6",
+  "executed_builder_matches_current_source": true,
+  "native/om-launch.c": "5a2d7c92de250f56826b21337dbaff01514230f11ffb56e3de7fa7ba6975fd17",
+  "native/configure-profile.cpp": "c07707a830712d0ce6b76319420834892f22ee3d42f1edff2993650b0ca590ef"
+}

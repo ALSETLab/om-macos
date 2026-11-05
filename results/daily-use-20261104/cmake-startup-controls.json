@@ -1,0 +1,21 @@
+[
+  {
+    "name": "relocated",
+    "exit": 0,
+    "stdout": "cmake version 4.4.5\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).\n",
+    "stderr": "",
+    "cwd": "/Users/USER/Developer/OpenModelica-preview-20261104"
+  },
+  {
+    "name": "staged",
+    "exit": 0,
+    "stdout": "cmake version 4.4.5\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).\n",
+    "stderr": "",
+    "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104"
+  },
+  {
+    "name": "homebrew",
+    "exit": "TIMEOUT",
+    "cwd": "/Users/USER/Documents/Codex/2026-11-03/continue-the-openmodelica-macos-project-on-2"
+  }
+]

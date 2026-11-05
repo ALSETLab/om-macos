@@ -1,0 +1,19 @@
+{
+  "status": "FAIL",
+  "error": "relocate failed; see /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-04/relocate.log",
+  "scope": "Developer preview; ad-hoc signing only; Xcode/CLT required; GUI, relocation and numerical acceptance are separate",
+  "last_command": {
+    "argv": [
+      "/usr/bin/install_name_tool",
+      "-add_rpath",
+      "@loader_path/../Resources/omc/lib/omc",
+      "-add_rpath",
+      "@loader_path/../Frameworks",
+      "-change",
+      "@loader_path/../Frameworks/QtCore.framework/Versions/A/QtCore",
+      "@loader_path/../Frameworks/QtCore.framework/Versions/A/QtCore",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-04/OpenModelica 1.27.2 Preview.app/Contents/MacOS/configure-profile"
+    ],
+    "exit": 1
+  }
+}

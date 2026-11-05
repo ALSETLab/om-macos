@@ -1,0 +1,67 @@
+# Native developer-preview package
+
+This work stages a separate Apple Silicon developer-preview app from the accepted v1.27.2 components. It does not modify the validated installation. The candidate is ad-hoc signed; Developer ID signing, notarization, complete transitive notice/source review and fresh-user/second-host package acceptance remain release requirements. No valid Developer ID signing identity was found on this laptop.
+
+## Build a fresh candidate
+
+```bash
+python3 scripts/build-native-package.py --base "$BASE" \
+  --libraries /absolute/path/to/verified-library-directory \
+  --openipsl-version 3.1.0 --root "$BASE/package-NEW"
+```
+
+The builder copies the accepted compiler/app and app-local Cocoa fix. In the copied compiler prefix only, it selects the already validated isolated ME Boolean/FMIL-zlib/OMSimulator repairs. It includes the repaired Modelica-FMI package, selected pinned Modelica source libraries, GNU Make, CMake and Ninja. Xcode/CLT and an SDK are still required to compile generated simulations. Source and dependency pins retain the same tested macOS/SDK profile; this is not an older-macOS or universal-binary claim.
+
+The package wrapper selects Ninja through the process-local [CMAKE_GENERATOR environment variable](https://cmake.org/cmake/help/latest/envvar/CMAKE_GENERATOR.html), unless the user supplied a generator. The package regression selects Ninja explicitly. The Unix Makefiles generator failed a compiler probe when its recursive Make command used an absolute bundled Make path containing spaces; that failed attempt is retained. Native simulation builds still use the bundled GNU Make. No compiler/runtime equation changes are involved in this generator selection.
+
+The repaired Modelica-FMI dylib is present in both its Modelica resource directory and the copied compiler's `lib/omc` runtime directory. Generated simulations already search that runtime directory; OpenModelica did not emit a separate RPATH for the external resource directory in this test. The CS build check requires the runtime copy to match the resource copy before accepting that binding route. This is bundle layout integration, not a new owner-lifetime or FMI algorithm change.
+
+Qt deployment follows the [official deployment tool](https://doc.qt.io/qt-6/macos-deployment.html). The builder then converts non-system dependency references to paths relative to the copied images and removes RPATHs belonging to the old layout. A relative [qt.conf](https://doc.qt.io/qt-6/qt-conf.html) selects the bundle's frameworks, plugins, QML and translations. The Cocoa source fix is retained; Homebrew Qt is not overwritten and renderer isolation is not disabled.
+
+Small native wrappers locate the compiler/libraries relative to the app. The GUI uses a private configuration root under `~/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview/config` and a corresponding `work` directory. The Qt settings helper updates the managed library and working-directory values when the app moves, while preserving other settings in that private profile. It loads pinned Modelica 4.0.0 and retains the default user-library path for package discovery. Original OMEdit preferences are not copied or modified. The CLI entry is `App.app/Contents/MacOS/omc`.
+
+The native wrappers, copied binaries, helper apps/frameworks and outer app are ad-hoc signed in dependency order, then checked with `codesign --verify --deep --strict`. A successful staging summary is deliberately `STAGED; VALIDATION_PENDING`, not a release/acceptance claim.
+
+## Validate after moving the app
+
+Copy the candidate to a new location outside the original build root, including a path with spaces. Verify its signature, CLI version and private Qt configuration path before any GUI use. Audit the complete app against both the old build root and Homebrew:
+
+```bash
+python3 scripts/audit-macho.py "$APP" \
+  --main "$APP/Contents/MacOS/OMEdit.bin" \
+  --forbid-prefix "$BASE" --forbid-prefix /opt/homebrew
+```
+
+The metadata audit covers all bundled Mach-O images; it does not establish dlopen-only behavior or exclude every embedded data/source path. Actual GUI and numerical acceptance are required too.
+
+The numerical runner can select the moved package's components explicitly:
+
+```bash
+PREFIX="$APP/Contents/Resources/omc"
+LIBRARIES="$APP/Contents/Resources/libraries"
+python3 scripts/run-regression.py --base "$BASE" \
+  --install "$PREFIX" --me-install "$PREFIX" \
+  --modelica-fmi "$LIBRARIES/FMI" --app "$APP" \
+  --libraries "$LIBRARIES" --openipsl-version 3.1.0 \
+  --packaged-toolchain --root "$BASE/package-regression-NEW"
+```
+
+`--packaged-toolchain` passes `OM_VALIDATION_PATH` to the child runners, selecting only the packaged tool directory and system tools. FMPy/Python remain external validation tools. Audit the newly generated executables against the old prefix/Homebrew as well. A same-host move with those exclusions is a relocation test; it is not a clean-user or second-machine package test.
+
+The runner disables Python bytecode writes so importing the packaged OMSimulator bindings cannot modify the signed app. External Python clients should likewise use `python -B` or `PYTHONDONTWRITEBYTECODE=1` when importing those bindings.
+
+The GUI check must confirm the moved executable and Cocoa plugin are loaded from the app, Documentation renders, package names/versions are available, and a fresh simulation/plot completes. Existing account preferences and cached generated wrappers are not validation inputs.
+
+## Evidence and distribution boundary
+
+Every candidate uses a fresh root and records commands, selected library metadata, relocation edits and protected input hashes. Failed staging/audits remain preserved. An early shell-wrapper candidate failed outer-bundle signing; the native-wrapper candidate exposed old relative RPATHs during relocation. These are packaging findings, not new compiler or numerical-model repairs.
+
+The bundle contains original [BSD-3-Clause material](../LICENSE-SCOPE.md), existing upstream notices, the installed Homebrew inventory, a formula list inferred from deployment paths and available Homebrew SBOMs. That inventory is a review aid, not a completed transitive-license/source compliance determination. Complete that review before external binary distribution. A source/evidence repository handoff remains separate from shipping a binary package.
+
+After the candidate checks, create a separate read-only developer-preview image:
+
+```bash
+python3 scripts/create-preview-dmg.py --app "$APP" --root "$BASE/preview-dmg-NEW"
+```
+
+The creator verifies the source signature, copies the app with `ditto`, writes the preview scope notice, creates/verifies a compressed image and records its SHA256. It records the source commit and whether the source tree was dirty. It does not upload the artifact, notarize it or turn pending GUI/release requirements into a pass. Mount read-only without browsing, repeat signature/CLI/decay checks from the mounted app, and detach it normally before treating the image as a tested local artifact.

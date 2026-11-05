@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Static repository checks only; no build or numerical rerun",
+  "counts": {
+    "python": 27,
+    "shell": 3,
+    "json": 158,
+    "markdown_links": 225,
+    "files": 522
+  },
+  "errors": [],
+  "numerical_profiles": [
+    "installed 3.1.0 PASS",
+    "installed 3.2.0-dev PASS",
+    "moved preview 3.1.0 PASS"
+  ],
+  "gui_status": "PENDING_COMPUTER_USE_APPROVAL",
+  "prior_result_log_files_preserved": 337
+}

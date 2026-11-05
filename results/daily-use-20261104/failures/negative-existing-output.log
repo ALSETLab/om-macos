@@ -1,0 +1,6 @@
+usage: run-regression.py [-h] --base BASE --root ROOT --libraries LIBRARIES
+                         [--openipsl-version {3.2.0-dev,3.1.0}]
+                         [--suite {models,fmi,all}] [--python PYTHON]
+                         [--install INSTALL] [--me-install ME_INSTALL]
+                         [--modelica-fmi MODELICA_FMI] [--app APP]
+run-regression.py: error: --root must be new and outside Dropbox

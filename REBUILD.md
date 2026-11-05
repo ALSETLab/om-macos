@@ -97,6 +97,8 @@ This produces the ME FMU and native reference used by subsequent steps. The whee
 
 For daily-use OpenIPSL checks, see [the acceptance report](results/OPENIPSL-ACCEPTANCE.txt), `scripts/check-openipsl.py --help`, and [the Nordic44 recipe](plans/NORDIC44-RECOVERY.txt). Do not interpret the model-specific tearing settings as a universal compiler fix.
 
+The [daily-use guide](docs/DAILY-USE.md) adds a one-command numerical regression with explicit `--openipsl-version 3.1.0` or `3.2.0-dev`, revision checks and fresh Nordic44/FMUs/wrappers. Defaults retain the original pinned profile. This does not replace the staged rebuild above or constitute another compiler build. The [developer-preview package](docs/NATIVE-PACKAGE.md) has separate relocation, GUI and release requirements.
+
 ## 4. FMI2 Model Exchange repairs
 
 Keep the profile04 build tree: its static zlib archive is a required input. From [the ME recipe](plans/FMI-REPAIR-RECIPE.txt):
