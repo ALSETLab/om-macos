@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "gui_csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Coupled_FMI_CS/Coupled_FMI_CS_gui.csv",
+  "cli_csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/coupled-cs-rebuild-01/modelica-fmi-d0.25-h0.0125.csv",
+  "sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+  "byte_identical": true,
+  "repaired_library_linkage_verified": true
+}

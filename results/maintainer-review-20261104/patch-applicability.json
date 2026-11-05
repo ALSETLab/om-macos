@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "date": "2026-11-04",
+  "scope": "Source patch applicability only; no new build/numerical run and no current upstream comparison",
+  "method": "Read pristine file bytes from pinned local Git objects or verified upstream source archives, seed fresh fixture directories, then git apply --check and apply each scoped group in order.",
+  "checked_source_patches": 10,
+  "all_exits_zero": true,
+  "pins": {
+    "OpenModelica": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+    "OMSimulator": "81bd489c4cd190397182b8c4892cc3f02f9353d4",
+    "OMSimulator-3rdParty": "d688271c317d4093620076e9d5a1a4030d036446",
+    "Modelica-FMI": "b6965107aabe4e9218c2c9bb661478e151746296",
+    "Qt": "6.12.0"
+  },
+  "archive_sha256": {
+    "Modelica-FMI": "df46a3e726a82ee5750f272c7960b39a8843634584554d84146e09893a8523b1",
+    "Qt": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307"
+  },
+  "checked_patches": [
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-guard-omsicpp.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-guard-omsicpp.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7"
+    },
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-arm64-target-detection.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-arm64-target-detection.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a"
+    },
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-macos-ffi-rpath.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-macos-ffi-rpath.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5"
+    },
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-omedit-cmake-bundle.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-omedit-cmake-bundle.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347"
+    },
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-omedit-macos-rhi.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-omedit-macos-rhi.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480"
+    },
+    {
+      "group": "openmodelica",
+      "patch": "patches/v1.27.2-fmi2-boolean-abi.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/v1.27.2-fmi2-boolean-abi.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "21786f78be00b378e4eb4a1cf94dc19c3f3a268a53f7685b03f960820bb228bc"
+    },
+    {
+      "group": "fmi4c",
+      "patch": "patches/oms-fmi4c-apple-arm64.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/oms-fmi4c-apple-arm64.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "226005a7cb3e4db69ebb353cad89931948c73137127c95a6f9fa602bea17c0fc"
+    },
+    {
+      "group": "oms-python",
+      "patch": "patches/oms-python-gettime-signature.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/oms-python-gettime-signature.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "2b4491d501c8d328d3dbbea6dc16fd6381b28496506348831b4977bf2f4d04dd"
+    },
+    {
+      "group": "modelica-fmi",
+      "patch": "patches/modelica-fmi-0.0.11-owner-lifetime.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/modelica-fmi-0.0.11-owner-lifetime.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "4f15edf3d241291ffb4e1b8ac89cc91ffdea6d36be3e1dfdd1af5e44a12e89b9"
+    },
+    {
+      "group": "qt-cocoa",
+      "patch": "patches/qt-6.12.0-accessibility-lifetime.patch",
+      "status": "PASS",
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/path/to/om-macos/patches/qt-6.12.0-accessibility-lifetime.patch"
+      ],
+      "exit": 0,
+      "output": "",
+      "sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24"
+    }
+  ],
+  "not_applied": [
+    {
+      "patch": "patches/coupled-StageA-initialization.patch",
+      "sha256": "56b1101919814d4289794236b83d21a90070d7d8e56fbb1459825d137bf2c479",
+      "reason": "Historical generated coupled patch; regenerate against each fresh export"
+    },
+    {
+      "patch": "patches/coupled-StageA-input-restart.patch",
+      "sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "reason": "Historical generated coupled patch; regenerate against each fresh export"
+    },
+    {
+      "patch": "patches/coupled-StageB-initialization.patch",
+      "sha256": "0584e31327f2af27e70fbc0c5f90e7fbcc2962e346a69ff1c73254938c09b9ea",
+      "reason": "Historical generated coupled patch; regenerate against each fresh export"
+    },
+    {
+      "patch": "patches/coupled-StageB-input-restart.patch",
+      "sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "reason": "Historical generated coupled patch; regenerate against each fresh export"
+    },
+    {
+      "patch": "patches/v1.27.2-fmi2-defined-event-time.patch",
+      "sha256": "eee7b29c92df6ed7c052c37895ec86e68c1b02e0c681192f2de03551c4e36b52",
+      "reason": "Excluded failed event-runtime experiment"
+    },
+    {
+      "patch": "patches/v1.27.2-fmi2-event-lifecycle.patch",
+      "sha256": "0f8e6c91ff05eeb238f19de7365e2223678811d7498fdd3223d4ab40829917ce",
+      "reason": "Excluded failed event-runtime experiment"
+    }
+  ],
+  "compiler_or_installation_modified": false,
+  "numerical_interactive_baseline": "060d919c23b9b07a29e17f6bdddfc231fa7de508"
+}

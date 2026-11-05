@@ -1,0 +1,36 @@
+{
+  "pass": true,
+  "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+  "compared_points": 9995,
+  "regular_points": 10001,
+  "events_excluded_with_0.001s_margin": [
+    0.5000000000015028,
+    0.570000000001578
+  ],
+  "signals": {
+    "voltage": {
+      "max_abs_error": 1.47016524953969e-07,
+      "rms_error": 2.6536277386322445e-08,
+      "reference_peak": 1.047357159626681,
+      "absolute_limit": 0.00010573571596266812,
+      "pass": true
+    },
+    "rotorAngle": {
+      "max_abs_error": 5.110439038613634e-07,
+      "rms_error": 1.4474676818945186e-07,
+      "reference_peak": 2.010339297377166,
+      "absolute_limit": 0.00020203392973771662,
+      "pass": true
+    },
+    "speed": {
+      "max_abs_error": 1.107778091480327e-08,
+      "rms_error": 2.4735068627249763e-09,
+      "reference_peak": 1.008973563694382,
+      "absolute_limit": 0.0001018973563694382,
+      "pass": true
+    }
+  },
+  "raw_rows": 28932,
+  "post_sample_rows": 10001,
+  "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+}

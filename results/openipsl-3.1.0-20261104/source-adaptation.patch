@@ -1,0 +1,96 @@
+--- validated/models/Nordic44-MinimalTearing.mos
++++ openipsl-3.1.0/models/Nordic44-MinimalTearing.mos
+@@ -1,5 +1,5 @@
+ loadModel(Modelica,{"4.0.0"}); getErrorString();
+-loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
++loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+ getVersion(OpenIPSL);
+ getSourceFile(OpenIPSL);
+ setCommandLineOptions("--numProcs=4 --daeMode --tearingMethod=minimalTearing --matchingAlgorithm=PFPlusExt --indexReductionMethod=dynamicStateSelection -d=initialization,NLSanalyticJacobian"); getErrorString();
+--- validated/models/Nordic44_Mac.mo
++++ openipsl-3.1.0/models/Nordic44_Mac.mo
+@@ -2,7 +2,7 @@
+ model Nordic44_Mac "Nordic44 with tested settings for the native Mac build"
+   extends OpenIPSL.Examples.N44.Original.Nordic44_Original_Case;
+   annotation (
+-    uses(OpenIPSL(version="3.2.0-dev"), Modelica(version="4.0.0")),
++    uses(OpenIPSL(version="3.1.0"), Modelica(version="4.0.0")),
+     experiment(StartTime=0, StopTime=10, Interval=0.02, Tolerance=1e-6),
+     __OpenModelica_commandLineOptions="--daeMode --tearingMethod=minimalTearing --numProcs=4",
+     __OpenModelica_simulationFlags(
+--- validated/models/OpenIPSL_SMIB_CS_FMU.mo
++++ openipsl-3.1.0/models/OpenIPSL_SMIB_CS_FMU.mo
+@@ -9,7 +9,7 @@
+   output Real rotorAngle(unit="rad") = G1.machine.delta "Generator rotor angle";
+   output Real speed(unit="1") = G1.machine.w "Generator rotor speed (per unit)";
+   annotation (
+-    uses(OpenIPSL(version="3.2.0-dev"), Modelica(version="4.0.0")),
++    uses(OpenIPSL(version="3.1.0"), Modelica(version="4.0.0")),
+     experiment(StartTime=0, StopTime=10, Interval=0.001, Tolerance=1e-8),
+     Documentation(info="<html><p>This wrapper retains the original SMIB_AVR_PSS equations and parameters. Three state-selection attributes keep the generator rotor angle and subtransient voltages as states when exporting FMI 2 Co-Simulation. This is a model-specific workaround for the tested OpenModelica 1.27.2 export path.</p></html>"));
+ end OpenIPSL_SMIB_CS_FMU;
+--- validated/models/OpenIPSL_SMIB_FMU.mo
++++ openipsl-3.1.0/models/OpenIPSL_SMIB_FMU.mo
+@@ -5,7 +5,7 @@
+   output Real rotorAngle(unit="rad") = G1.machine.delta "Generator rotor angle";
+   output Real speed(unit="1") = G1.machine.w "Generator rotor speed (per unit)";
+   annotation (
+-    uses(OpenIPSL(version="3.2.0-dev"), Modelica(version="4.0.0")),
++    uses(OpenIPSL(version="3.1.0"), Modelica(version="4.0.0")),
+     experiment(StartTime=0, StopTime=10, Interval=0.001, Tolerance=1e-8),
+     Documentation(info="<html><p>Unmodified OpenIPSL SMIB_AVR_PSS physics with three explicit output aliases for FMI interoperability checks. The example contains fault application and clearing events.</p></html>"));
+ end OpenIPSL_SMIB_FMU;
+--- validated/models/fmi-export.mos
++++ openipsl-3.1.0/models/fmi-export.mos
+@@ -1,5 +1,5 @@
+ loadModel(Modelica,{"4.0.0"}); getErrorString();
+-loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
++loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+ loadFile("OpenIPSL_SMIB_FMU.mo"); getErrorString();
+ getVersion(OpenIPSL);
+ getSourceFile(OpenIPSL);
+--- validated/scripts/check-openipsl.py
++++ openipsl-3.1.0/scripts/check-openipsl.py
+@@ -116,9 +116,9 @@
+     env["OPENMODELICAHOME"] = str(args.install)
+     libraries = args.libraries.expanduser().resolve()
+     env["OPENMODELICALIBRARY"] = str(libraries)
+-    library = libraries/"OpenIPSL 3.2.0-dev"
++    library = libraries/"OpenIPSL 3.1.0"
+     metadata = json.loads((library/"openmodelica.metadata.json").read_text())
+-    if metadata["sha"] != "9a595ebfe42696650108dbaa47b112cf7afb24e1":
++    if metadata["sha"] != "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5":
+         raise ValueError("Installed OpenIPSL revision has changed")
+     report = {"status": "RUNNING", "library": metadata,
+               "compiler": str(args.install/"bin/omc"),
+@@ -143,7 +143,7 @@
+             else:
+                 mos = '\n'.join([
+                     'loadModel(Modelica,{"4.0.0"}); getErrorString();',
+-                    'loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();',
++                    'loadModel(OpenIPSL,{"3.1.0"}); getErrorString();',
+                     'setCommandLineOptions("--numProcs=4 -d=initialization"); getErrorString();',
+                     f'buildModel({model},startTime=0,stopTime={stop},numberOfIntervals=1000,tolerance=1e-6,method="dassl",outputFormat="csv",fileNamePrefix="{name}",variableFilter="{"|".join(signals)}"); getErrorString();',
+                 ]) + '\n'
+--- validated/scripts/run-cs-only-acceptance.py
++++ openipsl-3.1.0/scripts/run-cs-only-acceptance.py
+@@ -125,7 +125,7 @@
+         source = PROJECT/"models/OpenIPSL_SMIB_CS_FMU.mo"
+         shutil.copy2(source, export/source.name)
+         (export/"export.mos").write_text('''loadModel(Modelica,{"4.0.0"}); getErrorString();
+-loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
++loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+ loadFile("OpenIPSL_SMIB_CS_FMU.mo"); getErrorString();
+ setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode"); getErrorString();
+ buildModelFMU(OpenIPSL_SMIB_CS_FMU,version="2.0",fmuType="cs",fileNamePrefix="SMIB_CS_ONLY",platforms={"static"}); getErrorString();
+--- validated/scripts/run-fmi-validation.py
++++ openipsl-3.1.0/scripts/run-fmi-validation.py
+@@ -40,7 +40,7 @@
+         parser.error("--install must contain bin/omc")
+     libraries = args.libraries.expanduser().resolve()
+     expected = {
+-        "OpenIPSL 3.2.0-dev": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
++        "OpenIPSL 3.1.0": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+         "Modelica 4.0.0+maint.om": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+     }
+     pins = {}

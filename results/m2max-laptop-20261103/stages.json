@@ -1,0 +1,492 @@
+[
+  {
+    "name": "cli-audit",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/audit-macho.py",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/test-cli-v1.27.2-apple-03/Decay",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/test-msl-cli-v1.27.2-apple-03/Chua",
+      "--forbid-prefix",
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "started_epoch": 1793756236.5344949,
+    "seconds": 0.960798978805542,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-audit.log"
+  },
+  {
+    "name": "cli-build",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "build"
+    ],
+    "started_epoch": 1793755868.0770218,
+    "seconds": 355.88621616363525,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-build.log"
+  },
+  {
+    "name": "cli-checkout",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "checkout"
+    ],
+    "started_epoch": 1793755707.4763598,
+    "seconds": 107.74846696853638,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-checkout.log"
+  },
+  {
+    "name": "cli-configure",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "configure"
+    ],
+    "started_epoch": 1793755842.964491,
+    "seconds": 25.080397129058838,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-configure.log"
+  },
+  {
+    "name": "cli-ffi",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/probe-ffi.py",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03"
+    ],
+    "started_epoch": 1793756235.9020858,
+    "seconds": 0.6009902954101562,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-ffi.log"
+  },
+  {
+    "name": "cli-install",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "install"
+    ],
+    "started_epoch": 1793756223.99519,
+    "seconds": 3.9879939556121826,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-install.log"
+  },
+  {
+    "name": "cli-inventory",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "inventory"
+    ],
+    "started_epoch": 1793755687.8258991,
+    "seconds": 4.450208902359009,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-inventory.log"
+  },
+  {
+    "name": "cli-msl",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "msl"
+    ],
+    "started_epoch": 1793756228.6905549,
+    "seconds": 5.839956283569336,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-msl.log"
+  },
+  {
+    "name": "cli-patch",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "patch"
+    ],
+    "started_epoch": 1793755842.605984,
+    "seconds": 0.32450103759765625,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-patch.log"
+  },
+  {
+    "name": "cli-smoke",
+    "command": [
+      "bash",
+      "scripts/run-cli-trial.sh",
+      "smoke"
+    ],
+    "started_epoch": 1793756228.014165,
+    "seconds": 0.6445591449737549,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cli-smoke.log"
+  },
+  {
+    "name": "coupled-cs",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-coupled-cs.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103",
+      "--root",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/coupled-cs-rebuild-01",
+      "--restart-input-solver"
+    ],
+    "started_epoch": 1793756497.6351821,
+    "seconds": 18.434329748153687,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/coupled-cs.log"
+  },
+  {
+    "name": "cs-build",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-cs-build.py"
+    ],
+    "started_epoch": 1793755842.5765078,
+    "seconds": 25.63492202758789,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-build.log"
+  },
+  {
+    "name": "cs-controls",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-cs-controls.py"
+    ],
+    "started_epoch": 1793756467.905519,
+    "seconds": 12.893158912658691,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-controls.log"
+  },
+  {
+    "name": "cs-only",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-cs-only-acceptance.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103",
+      "--root",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-only-repair-20261101-01/final"
+    ],
+    "started_epoch": 1793756482.988512,
+    "seconds": 14.617958784103394,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-only.log"
+  },
+  {
+    "name": "cs-prepare",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-cs-prepare.py"
+    ],
+    "started_epoch": 1793755698.06267,
+    "seconds": 6.798141956329346,
+    "exit": 1,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-prepare.log"
+  },
+  {
+    "name": "cs-repeated",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/check-cs-repairs.py",
+      "--root",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01",
+      "--reference",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/final/native/result.csv",
+      "--output",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/repeated-acceptance"
+    ],
+    "started_epoch": 1793756480.836852,
+    "seconds": 2.1229827404022217,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-repeated.log"
+  },
+  {
+    "name": "cs-rust-prepare",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/resume-rust.py"
+    ],
+    "started_epoch": 1793755744.411212,
+    "seconds": 43.0401291847229,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/cs-rust-prepare.log"
+  },
+  {
+    "name": "fmi-export-validation",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/run-fmi-validation.py",
+      "--root",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/final",
+      "--install",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+      "--libraries",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries"
+    ],
+    "started_epoch": 1793756406.531369,
+    "seconds": 8.991025924682617,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/fmi-export-validation.log"
+  },
+  {
+    "name": "fmi-me-acceptance",
+    "command": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "scripts/check-fmi-repairs.py",
+      "--install",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test",
+      "--fmu",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu",
+      "--native",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/final/native/result.csv",
+      "--output-directory",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/acceptance"
+    ],
+    "started_epoch": 1793756461.121805,
+    "seconds": 6.754184007644653,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/fmi-me-acceptance.log"
+  },
+  {
+    "name": "fmi-me-prepare",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/prepare-fmi-repairs.py",
+      "--base",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103",
+      "--output-directory",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01"
+    ],
+    "started_epoch": 1793756415.552216,
+    "seconds": 45.5408980846405,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/fmi-me-prepare.log"
+  },
+  {
+    "name": "fmpy-restore",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-python.py"
+    ],
+    "started_epoch": 1793755690.671438,
+    "seconds": 15.32264518737793,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/fmpy-restore.log"
+  },
+  {
+    "name": "gui-audit",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/audit-macho.py",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/test-gui-v1.27.2-apple-04/Decay",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/test-msl-gui-v1.27.2-apple-04/Chua",
+      "--forbid-prefix",
+      "/Users/USER/Developer/om-macos-build"
+    ],
+    "started_epoch": 1793756404.637374,
+    "seconds": 1.766172170639038,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-audit.log"
+  },
+  {
+    "name": "gui-build",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "build"
+    ],
+    "started_epoch": 1793755842.606477,
+    "seconds": 552.9093589782715,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-build.log"
+  },
+  {
+    "name": "gui-configure-restored",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "configure"
+    ],
+    "started_epoch": 1793755764.710197,
+    "seconds": 35.72812604904175,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-configure-restored.log"
+  },
+  {
+    "name": "gui-configure",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "configure"
+    ],
+    "started_epoch": 1793755688.357165,
+    "seconds": 17.93103790283203,
+    "exit": 1,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-configure.log"
+  },
+  {
+    "name": "gui-ffi",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/probe-ffi.py",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04"
+    ],
+    "started_epoch": 1793756403.892195,
+    "seconds": 0.7005031108856201,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-ffi.log"
+  },
+  {
+    "name": "gui-install",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "install"
+    ],
+    "started_epoch": 1793756395.5459929,
+    "seconds": 2.1886391639709473,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-install.log"
+  },
+  {
+    "name": "gui-msl",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "msl"
+    ],
+    "started_epoch": 1793756398.523167,
+    "seconds": 1.1716370582580566,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-msl.log"
+  },
+  {
+    "name": "gui-smoke",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "smoke"
+    ],
+    "started_epoch": 1793756397.7642272,
+    "seconds": 0.7297189235687256,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-smoke.log"
+  },
+  {
+    "name": "gui-source",
+    "command": [
+      "bash",
+      "scripts/run-gui-trial.sh",
+      "source"
+    ],
+    "started_epoch": 1793741701.8060842,
+    "seconds": 329.822438955307,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-source.log"
+  },
+  {
+    "name": "library-load-check",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-check-libraries.py"
+    ],
+    "started_epoch": 1793756237.526419,
+    "seconds": 1.0720491409301758,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/library-load-check.log"
+  },
+  {
+    "name": "library-recovery",
+    "command": [
+      "python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-libraries.py"
+    ],
+    "started_epoch": 1793741792.14667,
+    "seconds": 309.8722267150879,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/library-recovery.log"
+  },
+  {
+    "name": "openipsl",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-openipsl.py"
+    ],
+    "started_epoch": 1793756516.098598,
+    "seconds": 113.66472601890564,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/openipsl.log"
+  },
+  {
+    "name": "qt-build",
+    "command": [
+      "cmake",
+      "--build",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/qt-cocoa-6.12.0-fix01/build03",
+      "--parallel",
+      "4"
+    ],
+    "started_epoch": 1793755724.1431522,
+    "seconds": 21.132049798965454,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/qt-build.log"
+  },
+  {
+    "name": "qt-configure",
+    "command": [
+      "cmake",
+      "-S",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/qt-cocoa-6.12.0-fix01",
+      "-B",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/qt-cocoa-6.12.0-fix01/build03",
+      "-G",
+      "Ninja",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qtbase",
+      "-DCMAKE_OSX_ARCHITECTURES=arm64",
+      "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+    ],
+    "started_epoch": 1793755708.629233,
+    "seconds": 2.607067108154297,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/qt-configure.log"
+  },
+  {
+    "name": "qt-package",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/package-qt-cocoa-fix.py"
+    ],
+    "started_epoch": 1793756406.432024,
+    "seconds": 0.07097697257995605,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/qt-package.log"
+  },
+  {
+    "name": "qt-prepare-python315",
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "scripts/prepare-qt-cocoa-fix.py"
+    ],
+    "started_epoch": 1793755689.513081,
+    "seconds": 8.19196605682373,
+    "exit": 0,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/qt-prepare-python315.log"
+  },
+  {
+    "name": "qt-prepare",
+    "command": [
+      "python3",
+      "scripts/prepare-qt-cocoa-fix.py"
+    ],
+    "started_epoch": 1793741765.9473221,
+    "seconds": 0.786787748336792,
+    "exit": 1,
+    "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/qt-prepare.log"
+  }
+]

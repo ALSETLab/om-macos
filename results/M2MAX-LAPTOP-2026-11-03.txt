@@ -1,0 +1,112 @@
+M2 MAX LAPTOP SECOND-MACHINE REBUILD — 2026-11-03
+
+PASS WITHIN THE DOCUMENTED SCOPE; completed2026-11-04.
+Fresh laptop CLI, actual OMEdit GUI, OpenIPSL and documented numerical FMI
+routes all pass. Build/numerical work ran2026-11-03; GUI acceptance2026-11-04.
+
+Provenance and starting state
+Fresh GitHub clone under unsynced ~/Developer, branch
+validation/m2max-laptop-2026-11-03, starting from annotated tag
+rebuild-same-host-2026-11-02 and commit3df1bdba00bb2160834b3bbf4624ce740a7393b9.
+All254 starting checkpoint checksums and static checks passed before edits.
+Apple M2 Max MacBook Pro Mac14,5; 12cores; 96GB; native arm64;
+macOS27.2(26B123), Xcode27.2(27B52), SDK27.2, AppleClang21.
+About288GiB initially free. AC power verified; caffeinate scoped to stages.
+CLT initially selected; builds select Xcode through DEVELOPER_DIR without
+changing the global developer directory. User accepted the Xcode license.
+Homebrew7.0.12 initially contained only gh2.103.3, no casks. Existing
+JDK8/21, Anaconda and scientific applications were present and preserved.
+No omc/common-prefix OMEdit, ~/.openmodelica or OpenModelica preferences
+were found in targeted initial probes. Developer did not initially exist.
+This is a fresh dependency-restoration test on an existing laptop, NOT a
+pristine/clean-machine claim. Starting inventory is separately archived.
+
+Recovery
+Fresh source/build/install/cache/library/Python/Rust/output directories.
+No compiled M2 Pro artifacts or environments transferred. OpenModelica
+v1.27.2 root4f2b2b1d9475214ff7fdcf234133226e426c3fb9 and all eight
+recursive gitlinks verified. Applied only explicit accepted patch lists;
+both event-runtime experiments remain excluded. New stress research paused.
+Main Homebrew versions match the recorded profile, including Qt6.12.0_2,
+CMake4.4.5, Boost1.92.0_1 and Python3.15.2. Dependency inventory archived.
+Exact Corretto11.0.22.7.1 recovered from official AWS source into the new
+root; Amazon signature verified. OM_JAVA_HOME override preserves system JDKs.
+Pinned isolated Modelica/ModelicaServices/Complex and OpenIPSL sources
+restored; compiler confirms exact versions and fresh loaded package paths.
+
+Executed acceptance
+- CLI build355.89s; GUI build552.91s; four jobs per compiler build.
+- Both compiler prefixes pass Decay and pinned MSL ChuaCircuit checks.
+  Decay maximum trajectory error2.7320617101977973e-8. Chua is a finite-
+  trajectory/functionality check, not independent chaotic-solution validation.
+- Independent FFI loading and installed Mach-O audits PASS. Prior-prefix
+  exclusion enabled; deliberate forbidden-Homebrew negative control fails
+  as expected. App-local Qt Cocoa plugin compiled, packaged and interactively validated.
+- Hash-locked native FMPy0.3.32 environment restored from fresh downloads.
+- Fresh SMIB FMI2 ME export/FMPy, five repaired ME imports and OMSimulator PASS.
+- Fresh decay and dual-interface SMIB CS exports/imports/repeated tests PASS.
+  All three Rust ownership tests PASS, including25 failure/recovery cycles.
+- Genuine CS-only SMIB: five runs per host and output-derivative checks PASS.
+- Coupled linear case: both dependency cases/four steps/repetitions PASS.
+  Max cross-host error2.5590640717609858e-14; sampled recurrence error
+  3.7810310438146644e-10; finest continuous error0.00274336846075085.
+  Fresh finest coupled CLI CSV byte-identical to archived M2 Pro CLI CSV,
+  SHA25671dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0.
+- OpenIPSL SMIB/IEEE9/IEEE14/Nordic44 documented tolerance pairs PASS.
+  Nordic44 rebuilt with its scoped minimal-tearing/DAE workaround. No new
+  investigation or tighter-tolerance claim; historical limitations remain.
+- All144 original M2 Pro result/log files unchanged; existing gh/JDK8/JDK21
+  executable hashes unchanged. Full logs/binaries remain outside Git.
+
+Preserved setup failures and recipe corrections
+Agent sandbox blocked default Homebrew cache, then nested sandbox-exec.
+User installed dependencies in Terminal; agent sandbox was later removed.
+System Python lacked safe tar extraction filter; unchanged Qt helper passed
+with documented Homebrew Python3.15.2. No unsafe extraction fallback used.
+GUI configure exposed absent autoconf. Installed autoconf2.73/automake1.19/
+libtool2.6.2; failed build directory/log preserved; fresh configure passed.
+REBUILD.md now names these dependencies. No compiler patch changed.
+Official unversioned rustup-init bytes changed. Initial hash rejection kept;
+new bytes verified against official SHA256 sidecar, toolchain still1.99.1.
+
+Interactive acceptance completed2026-11-04
+- Open/edit/save GuiDecay in OMEdit PASS; saved file independently inspected.
+- Visible HTML Documentation PASS. Selected Modelica > Blocks > Continuous
+  row expansion/collapse/re-expansion and accessibility reads remained stable.
+- GUI decay simulation and visible x plot PASS;102-row CSV analytical check
+  PASS, maximum trajectory error2.7320617101977973e-8.
+- Fresh coupled FMI GUI compilation/simulation and visible x plot PASS.
+  Exact settings: stop5.00625, interval.0125, tolerance1e-10, four jobs,
+  CSV, x|z|y. GUI CSV is byte-identical to the fresh CLI result above.
+  GUI-generated simulator links to the fresh repaired Modelica-FMI library.
+- Normal quit and cold Finder relaunch PASS. Set OMEdit MODELICAPATH to
+  the isolated libraries directory; a second cold Finder launch automatically
+  loads pinned Modelica/Complex/ModelicaServices. GUI working directory is
+  the fresh gui-acceptance directory; Result File uses a filename only.
+- lsof independently confirms fresh OMEdit-QtFix app and app-local Cocoa
+  plugin both before quit and after relaunch. Final packaged-app/simulator
+  Mach-O audit PASS; prior-root exclusion retained.
+- Initial computer-use rejection is preserved as setup history. App access
+  succeeded after the user enabled interactive chat approvals and approved
+  OMEdit. No permission files, global security controls or alternate UI-control
+  mechanism were used. All UI actions used the supported Computer Use tool.
+
+GUI evidence is separately dated under m2max-laptop-20261104/. No private
+screenshots, complete preferences, compiled binaries or caches are published.
+
+Evidence: M2MAX-LAPTOP-2026-11-03.json and m2max-laptop-20261103/.
+Full upstream regression, broad FMI compliance, FMI3, 3D animation, portable
+packaging and paused new stress-test research are outside this result.
+No upstream issue, PR or message was sent.
+
+2026-11-04 package-manager follow-up
+User found Install Library empty. The isolated-only GUI MODELICAPATH set
+during acceptance omitted ~/.openmodelica/libraries, which getPackageIndex
+requires. Corrected GUI path retains pinned libraries first and appends the
+default user-library directory. Catalog/version selection works, including
+after cold restart. CLI before/after catalog probe reproduces error604 and
+verifies its removal; pinned MSL4.0.0 still resolves from the isolated root.
+No compiler change or package installation/upgrade. REBUILD.md corrected.
+Previous GUI acceptance did not cover package discovery; this follow-up
+closes that specific configuration gap, not a general package-install test.
+Evidence: m2max-laptop-20261104/package-manager/.

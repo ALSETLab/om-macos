@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "host_os": "27.2",
+  "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+  "forbidden_prefixes": [
+    "/Users/USER/Developer/om-macos-build"
+  ],
+  "roots": [
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/bin/omc",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/bin/omc-diff",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaExternalC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaIO.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaMatIO.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/ffi/libModelicaStandardTables.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/test-cli-v1.27.2-apple-03/Decay",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/test-msl-cli-v1.27.2-apple-03/Chua"
+  ],
+  "problems": [],
+  "dependency_edge_count": 80
+}

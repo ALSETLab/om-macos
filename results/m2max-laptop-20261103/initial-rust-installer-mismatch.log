@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-cs-prepare.py", line 35, in <module>
+    installer=download('rustup-init','https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init','f7c7e11eb2e07f006e532a8aaac77b32f4527d305ac386c0c633ca6133d35ca9');installer.chmod(0o755)
+  File "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/recover-cs-prepare.py", line 12, in download
+    if digest!=expected:raise RuntimeError('SHA256 mismatch: '+name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: SHA256 mismatch: rustup-init

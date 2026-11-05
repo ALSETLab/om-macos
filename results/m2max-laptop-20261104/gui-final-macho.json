@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "host_os": "27.2",
+  "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+  "forbidden_prefixes": [
+    "/Users/USER/Developer/om-macos-build"
+  ],
+  "roots": [
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/Coupled_FMI_CS/Coupled_FMI_CS",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance/GuiDecay/GuiDecay",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit.app/Contents/MacOS/OMEdit",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMNotebook.app/Contents/MacOS/OMNotebook",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMPlot.app/Contents/MacOS/OMPlot",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMShell.app/Contents/MacOS/OMShell",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/OMSimulator",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc-diff",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaExternalC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaIO.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaMatIO.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/ffi/libModelicaStandardTables.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libOMPlotLib.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libOMSimulator.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaCompiler.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libSimulationRuntimeC.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libomcgc.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libomqwt.6.1.5.dylib",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/lib/omc/libomsensplugin.dylib"
+  ],
+  "problems": [],
+  "image_count": 75,
+  "dependency_edge_count": 6569
+}

@@ -1,0 +1,12 @@
+{
+  "name": "gui-source",
+  "command": [
+    "bash",
+    "scripts/run-gui-trial.sh",
+    "source"
+  ],
+  "started_epoch": 1793741701.8060842,
+  "seconds": 329.822438955307,
+  "exit": 0,
+  "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/evidence/gui-source.log"
+}

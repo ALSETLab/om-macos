@@ -1,0 +1,21 @@
+{
+  "status": "BUILT_AND_PACKAGED; GUI_VALIDATION_PENDING",
+  "app": "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "base_profile": "gui-v1.27.2-apple-04",
+  "qt_version": "6.12.0",
+  "qt_formula": "6.12.0_2",
+  "source_archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+  "upstream_fix_commit": "b74d6cb3c5e8418602494ae549b60839d88ef858",
+  "upstream_fix_patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+  "plugin_sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+  "homebrew_cocoa_sha256": "fd548e509173ecea0fd8a21deb7b996b032e77840251ac358d1921ee3b3654e6",
+  "qt_conf": "[Paths]\nPrefix = /opt/homebrew\nDocumentation = share/qt/doc\nHeaders = include\nLibraries = lib\nLibraryExecutables = share/qt/libexec\nBinaries = bin\nPlugins = \"/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns\",\"/opt/homebrew/share/qt/plugins\"\nQmlImports = share/qt/qml\nArchData = share/qt\nData = share/qt\nTranslations = share/qt/translations\nExamples = share/qt/examples\nTests = share/qt/tests\n",
+  "required_additional_dependencies": {
+    "molten-vk": "1.4.2",
+    "vulkan-headers": "1.4.363.0"
+  },
+  "private_abi_requirement": "Rebuild or remove the local plugin before changing Homebrew qtbase version. It uses the installed Qt 6.12.0 private headers.",
+  "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/qt-cocoa-6.12.0-fix01",
+  "build": "build03",
+  "historical_homebrew_backport_review": "At the 2026-11-01 checkpoint, backports modified md4c and forwarding headers, not Cocoa plugin source. Recheck if the formula changes."
+}

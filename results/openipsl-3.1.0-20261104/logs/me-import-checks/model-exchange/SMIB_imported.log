@@ -1,0 +1,108 @@
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported.o SMIB_imported.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_functions.o SMIB_imported_functions.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_records.o SMIB_imported_records.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_01exo.o SMIB_imported_01exo.c
+SMIB_imported_functions.c:16:10: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   16 |   if((_i == ((modelica_integer) 1)))
+      |       ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:16:10: note: remove extraneous parentheses around the comparison to silence this warning
+   16 |   if((_i == ((modelica_integer) 1)))
+      |      ~   ^                        ~
+SMIB_imported_functions.c:16:10: note: use '=' to turn this equality comparison into an assignment
+   16 |   if((_i == ((modelica_integer) 1)))
+      |          ^~
+      |          =
+SMIB_imported_functions.c:22:12: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   22 |     if((_i == ((modelica_integer) 2)))
+      |         ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:22:12: note: remove extraneous parentheses around the comparison to silence this warning
+   22 |     if((_i == ((modelica_integer) 2)))
+      |        ~   ^                        ~
+SMIB_imported_functions.c:22:12: note: use '=' to turn this equality comparison into an assignment
+   22 |     if((_i == ((modelica_integer) 2)))
+      |            ^~
+      |            =
+SMIB_imported_functions.c:28:14: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   28 |       if((_i == ((modelica_integer) 3)))
+      |           ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:28:14: note: remove extraneous parentheses around the comparison to silence this warning
+   28 |       if((_i == ((modelica_integer) 3)))
+      |          ~   ^                        ~
+SMIB_imported_functions.c:28:14: note: use '=' to turn this equality comparison into an assignment
+   28 |       if((_i == ((modelica_integer) 3)))
+      |              ^~
+      |              =
+SMIB_imported_functions.c:34:16: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   34 |         if((_i == ((modelica_integer) 4)))
+      |             ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:34:16: note: remove extraneous parentheses around the comparison to silence this warning
+   34 |         if((_i == ((modelica_integer) 4)))
+      |            ~   ^                        ~
+SMIB_imported_functions.c:34:16: note: use '=' to turn this equality comparison into an assignment
+   34 |         if((_i == ((modelica_integer) 4)))
+      |                ^~
+      |                =
+SMIB_imported_functions.c:98:10: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+   98 |   if((_i == ((modelica_integer) 1)))
+      |       ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:98:10: note: remove extraneous parentheses around the comparison to silence this warning
+   98 |   if((_i == ((modelica_integer) 1)))
+      |      ~   ^                        ~
+SMIB_imported_functions.c:98:10: note: use '=' to turn this equality comparison into an assignment
+   98 |   if((_i == ((modelica_integer) 1)))
+      |          ^~
+      |          =
+SMIB_imported_functions.c:104:12: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  104 |     if((_i == ((modelica_integer) 2)))
+      |         ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:104:12: note: remove extraneous parentheses around the comparison to silence this warning
+  104 |     if((_i == ((modelica_integer) 2)))
+      |        ~   ^                        ~
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_02nls.o SMIB_imported_02nls.c
+SMIB_imported_functions.c:104:12: note: use '=' to turn this equality comparison into an assignment
+  104 |     if((_i == ((modelica_integer) 2)))
+      |            ^~
+      |            =
+SMIB_imported_functions.c:110:14: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  110 |       if((_i == ((modelica_integer) 3)))
+      |           ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:110:14: note: remove extraneous parentheses around the comparison to silence this warning
+  110 |       if((_i == ((modelica_integer) 3)))
+      |          ~   ^                        ~
+SMIB_imported_functions.c:110:14: note: use '=' to turn this equality comparison into an assignment
+  110 |       if((_i == ((modelica_integer) 3)))
+      |              ^~
+      |              =
+SMIB_imported_functions.c:116:16: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+  116 |         if((_i == ((modelica_integer) 4)))
+      |             ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+SMIB_imported_functions.c:116:16: note: remove extraneous parentheses around the comparison to silence this warning
+  116 |         if((_i == ((modelica_integer) 4)))
+      |            ~   ^                        ~
+SMIB_imported_functions.c:116:16: note: use '=' to turn this equality comparison into an assignment
+  116 |         if((_i == ((modelica_integer) 4)))
+      |                ^~
+      |                =
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_03lsy.o SMIB_imported_03lsy.c
+8 warnings generated.
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_04set.o SMIB_imported_04set.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_05evt.o SMIB_imported_05evt.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_06inz.o SMIB_imported_06inz.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_07dly.o SMIB_imported_07dly.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_08bnd.o SMIB_imported_08bnd.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_09alg.o SMIB_imported_09alg.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_10asr.o SMIB_imported_10asr.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_11mix.o SMIB_imported_11mix.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_12jac.o SMIB_imported_12jac.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_13opt.o SMIB_imported_13opt.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_14lnz.o SMIB_imported_14lnz.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_15syn.o SMIB_imported_15syn.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_16dae.o SMIB_imported_16dae.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_17inl.o SMIB_imported_17inl.c
+clang  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0  -c -o SMIB_imported_18spd.o SMIB_imported_18spd.c
+clang -I. -o SMIB_imported SMIB_imported.o SMIB_imported_functions.o SMIB_imported_records.o SMIB_imported_01exo.o SMIB_imported_02nls.o SMIB_imported_03lsy.o SMIB_imported_04set.o SMIB_imported_05evt.o SMIB_imported_06inz.o SMIB_imported_07dly.o SMIB_imported_08bnd.o SMIB_imported_09alg.o SMIB_imported_10asr.o SMIB_imported_11mix.o SMIB_imported_12jac.o SMIB_imported_13opt.o SMIB_imported_14lnz.o SMIB_imported_15syn.o SMIB_imported_16dae.o SMIB_imported_17inl.o SMIB_imported_18spd.o -L"/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange"  "-L/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib//omc" "-L/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib/" "-L/Users/USER/.openmodelica/binaries/ImportedSMIB" "-L/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/" "-L/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/arm64-darwin" "-L/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/darwin64" "-L/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library" -lOpenModelicaFMIRuntimeC -lfmilib  -Os -DOM_HAVE_PTHREADS -fPIC -DOM_HAVE_PTHREADS     -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc/c" -I"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/include/omc" -I. -DOPENMODELICA_XML_FROM_FILE_AT_RUNTIME -DOMC_MODEL_PREFIX=SMIB_imported -DOMC_NUM_MIXED_SYSTEMS=0 -DOMC_NUM_LINEAR_SYSTEMS=0 -DOMC_NUM_NONLINEAR_SYSTEMS=0 -DOMC_NDELAY_EXPRESSIONS=0 -DOMC_NVAR_STRING=0 -L"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib//omc" -L"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib" -Wl,-rpath,"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib//omc"  -Wl,-rpath,"/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-repair-rebuild-01/install-test/lib"   -lSimulationRuntimeC -lOpenModelicaRuntimeC -lomcgc -llapack -lblas -lm
+ld: warning: search path '/Users/USER/.openmodelica/binaries/ImportedSMIB' not found
+ld: warning: search path '/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/' not found
+ld: warning: search path '/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/arm64-darwin' not found
+ld: warning: search path '/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library/darwin64' not found
+ld: warning: search path '/Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/me-import-checks/model-exchange/Resources/Library' not found

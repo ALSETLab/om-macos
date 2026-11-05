@@ -1,0 +1,62 @@
+from pathlib import Path
+import hashlib, json, subprocess, tarfile
+
+home=Path.home()
+project=home/'Developer/om-macos-m2max-20261103'
+base=home/'Developer/om-macos-build-m2max-20261103'
+root=base/'maintainer-review-20261104'
+root.mkdir(exist_ok=False)
+source=base/'source-gui-v1.27.2'
+commit='4f2b2b1d9475214ff7fdcf234133226e426c3fb9'
+results=[]
+
+def gitbytes(repo,pin,path):
+    return subprocess.check_output(['git','-C',str(repo),'show',pin+':'+path])
+
+def files(patch):
+    return [line[4:].split('\t')[0][2:] for line in patch.read_text().splitlines()
+            if line.startswith('--- a/')]
+
+def check(group,patches,read):
+    work=root/group;work.mkdir()
+    for name in patches:
+        patch=project/'patches'/name
+        for name_in_patch in files(patch):
+            f=work/name_in_patch
+            if not f.exists():
+                f.parent.mkdir(parents=True,exist_ok=True)
+                f.write_bytes(read(name_in_patch))
+        command=['git','apply','--check',str(patch)]
+        p=subprocess.run(command,cwd=work,text=True,capture_output=True)
+        results.append({'group':group,'patch':'patches/'+name,'status':'PASS' if p.returncode==0 else 'FAIL',
+                        'command':command,'exit':p.returncode,'output':p.stdout+p.stderr,
+                        'sha256':hashlib.sha256(patch.read_bytes()).hexdigest()})
+        (root/'patch-checks.json').write_text(json.dumps(results,indent=2)+'\n')
+        assert p.returncode==0,name
+        subprocess.run(['git','apply',str(patch)],cwd=work,check=True)
+
+check('openmodelica',[
+ 'v1.27.2-guard-omsicpp.patch','v1.27.2-arm64-target-detection.patch','v1.27.2-macos-ffi-rpath.patch',
+ 'v1.27.2-omedit-cmake-bundle.patch','v1.27.2-omedit-macos-rhi.patch','v1.27.2-fmi2-boolean-abi.patch'],
+ lambda path:gitbytes(source,commit,path))
+check('fmi4c',['oms-fmi4c-apple-arm64.patch'],lambda path:gitbytes(source/'OMSimulator/3rdParty',
+ 'd688271c317d4093620076e9d5a1a4030d036446',path.removeprefix('3rdParty/')))
+check('oms-python',['oms-python-gettime-signature.patch'],lambda path:gitbytes(source/'OMSimulator',
+ '81bd489c4cd190397182b8c4892cc3f02f9353d4','src/OMSimulatorPython/'+path))
+
+def archive_reader(archive,sha):
+    assert hashlib.sha256(archive.read_bytes()).hexdigest()==sha
+    tar=tarfile.open(archive)
+    def read(path):
+        matches=[x for x in tar.getmembers() if x.isfile() and x.name.endswith('/'+path)]
+        assert len(matches)==1,(path,len(matches))
+        return tar.extractfile(matches[0]).read()
+    return tar,read
+
+tar,read=archive_reader(base/'cs-repair-20261101-01/downloads/modelica-fmi-source.tar.gz',
+ 'df46a3e726a82ee5750f272c7960b39a8843634584554d84146e09893a8523b1')
+check('modelica-fmi',['modelica-fmi-0.0.11-owner-lifetime.patch'],read);tar.close()
+tar,read=archive_reader(base/'qt-cocoa-6.12.0-fix01/downloads/qtbase-everywhere-src-6.12.0.tar.xz',
+ 'a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307')
+check('qt-cocoa',['qt-6.12.0-accessibility-lifetime.patch'],read);tar.close()
+print('PASS:',len(results),'accepted source patches against recorded pristine source bytes')

@@ -17,3 +17,17 @@ Repository-specific changes after import:
 Excluded from import: screenshots, Python bytecode, the Windows launcher, scratch directories and the original session-specific AGENTS.md. Historical reports may refer to those omitted files or to full logs retained outside this repository. References to such local artifacts are not claims that they are archived here.
 
 Historical validation records describe the original trial; `results/REPOSITORY-VALIDATION.json` remains the original packaging check. The dated `results/FRESH-REBUILD-2026-11-02.*` and `results/fresh-rebuild-20261102/` describe the actual fresh same-host rebuild and recipe repairs. Its `IMPORTED-FILES.json` separately records original and normalized hashes for newly imported evidence. Full local logs remain outside the repository. Existing Xcode/Homebrew were reused, so a clean dependency-installation test on the separate M2 laptop remains pending.
+
+## M2 Max laptop continuation, 2026-11-03
+
+The new `validation/m2max-laptop-2026-11-03` branch preserves both M2 Pro evidence sets. `results/M2MAX-LAPTOP-2026-11-03.txt` records current status; its dated directory contains separately sanitized laptop evidence. Build helpers now accept `OM_JAVA_HOME` to use a separately recovered Corretto11 without changing existing system JDKs. The default path and build configuration are unchanged. The starting checkpoint's 254 checksums were verified before edits; the branch checksum manifest is refreshed for its tracked bytes.
+
+The laptop's actual GUI acceptance completed2026-11-04. `results/m2max-laptop-20261104/` separately archives sanitized GUI observations, numerical CSVs, linkage/process evidence and original/normalized import hashes. Both the historical permission blocker and its resolution remain documented. No screenshots or complete preference files were imported.
+
+`results/openipsl-3.1.0-20261104/` adds the user's installed release acceptance separately: four cases, ME and Modelica-FMI CS routes, fresh FMU/wrapper generation and GUI numerical checks. Its own import manifest records normalization hashes, and its artifact manifest identifies local FMUs/CSVs. Original 3.2.0-dev and M2 Pro evidence remains unchanged.
+
+## OpenModelica team review preparation, 2026-11-04
+
+`docs/OM-TEAM-REVIEW.md` and `docs/PATCH-REVIEW-INDEX.md` describe reuse of the validated laptop baseline `060d919`, with no claim of current upstream compatibility. `results/maintainer-review-20261104/` records ten source-patch applicability checks against pristine pinned Git objects or hash-verified source archives, in fresh local fixture directories. Its import manifest records original and sanitized report/helper hashes. These are source checks only; no compiler, numerical or GUI acceptance was rerun for this documentation change. The draft cover note has not been sent, repository access/visibility is unchanged, and the distribution license for original ALSETLab material remains undecided.
+
+The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab material. `LICENSE` and `LICENSE-SCOPE.md` record that selection; third-party terms and all earlier numerical/build evidence remain unchanged. The preceding paragraph preserves the initial handoff-preparation state. The current review guide, cover-note draft and readiness record now reflect the selected license.

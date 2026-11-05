@@ -1,0 +1,50 @@
+[
+  {
+    "source": "evidence/gui-decay-20261104.json",
+    "destination": "gui-decay.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+  },
+  {
+    "source": "evidence/gui-coupled-20261104.json",
+    "destination": "gui-coupled.json",
+    "original_sha256": "3fb6ccada0f52dabf277bb25b7c60c3b10eccd017fc0a2f6477ec69806470605",
+    "normalized_sha256": "20d391a9947ed3f4a079662344497bb19f4447607a4318f57ccd345eb34c414f"
+  },
+  {
+    "source": "evidence/gui-coupled-linkage-20261104.txt",
+    "destination": "gui-coupled-linkage.txt",
+    "original_sha256": "730bb77e600b167140bb058491cf0141f9ca1f3f33ecc76cacf8bf9261c124a6",
+    "normalized_sha256": "21e19fc0542d37a6369bc6982a092335b5034d20a7455ed7727c4c57b7db71ed"
+  },
+  {
+    "source": "evidence/gui-loaded-app-plugin-20261104.txt",
+    "destination": "loaded-app-plugin.txt",
+    "original_sha256": "7ff2d2ce7f499de3962913456618f1931f3814d5ab928fd07985cee567ff0b2d",
+    "normalized_sha256": "049986e9a45b0859fae2026a45b8aa2967c58abf4564347529ce7d4a9a853509"
+  },
+  {
+    "source": "evidence/gui-relaunched-app-plugin-20261104.txt",
+    "destination": "relaunched-app-plugin.txt",
+    "original_sha256": "7ff2d2ce7f499de3962913456618f1931f3814d5ab928fd07985cee567ff0b2d",
+    "normalized_sha256": "049986e9a45b0859fae2026a45b8aa2967c58abf4564347529ce7d4a9a853509"
+  },
+  {
+    "source": "gui-acceptance/GuiDecay/GuiDecay_gui.csv",
+    "destination": "GuiDecay_gui.csv",
+    "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "normalized_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+  },
+  {
+    "source": "gui-acceptance/Coupled_FMI_CS/Coupled_FMI_CS_gui.csv",
+    "destination": "Coupled_FMI_CS_gui.csv",
+    "original_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "normalized_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+  },
+  {
+    "source": "gui-acceptance/GuiDecay.mo",
+    "destination": "GuiDecay.mo",
+    "original_sha256": "22fc937defe69792687db49b481ae2d5d710c50c04d65324cd5731052cdee71a",
+    "normalized_sha256": "22fc937defe69792687db49b481ae2d5d710c50c04d65324cd5731052cdee71a"
+  }
+]

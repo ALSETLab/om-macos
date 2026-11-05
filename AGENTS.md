@@ -16,3 +16,7 @@ Read README.md, REBUILD.md, docs/UPSTREAM-HANDOFF.md and the relevant results be
 Next scientific work is single-FMU input-discontinuity and initialization edge cases, then larger coupling only if supported by evidence. That work was paused at this checkpoint while preparing the repository.
 
 Fresh same-host rebuild completed 2026-11-02. Read results/FRESH-REBUILD-2026-11-02.txt/.json and docs/M2-LAPTOP-HANDOFF.md. The full recovery chain ran from new source/build/install/cache directories; existing Xcode/Homebrew and GUI preferences were reused. No clean-machine or M2-laptop result is claimed. Preserve original checkpoint-2026-11-01 and both dated evidence sets. New scientific stress testing remains paused.
+
+Continuation status, 2026-11-04: the M2 Max second-machine rebuild and interactive acceptance are complete; see results/M2MAX-LAPTOP-2026-11-03.txt and the separate OpenIPSL 3.1.0 follow-up. The preceding paragraph describes the original checkpoint only. Read docs/OM-TEAM-REVIEW.md and docs/PROJECT-NEXT-STEPS.md for handoff scope and remaining work. Preparing the private repository is authorized; contacting the OpenModelica team or changing repository access/visibility has not been requested. Preserve all dated evidence and keep new stress research paused.
+
+License selection, 2026-11-04: the user selected BSD-3-Clause for original ALSETLab material. Read LICENSE-SCOPE.md and retain all third-party licenses/notices. Do not blanket-relicense upstream code, patch context or generated material; historical evidence remains unchanged.

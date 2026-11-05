@@ -1,0 +1,8 @@
+compiler-version: PASS (0.023 s)
+export: PASS (8.947 s)
+architecture: PASS (0.009 s)
+dependencies: PASS (0.019 s)
+deployment: PASS (0.016 s)
+native: PASS (1.503 s)
+fmpy: PASS (1.279 s)
+PASS: /Users/USER/Developer/om-macos-build-m2max-20261103/openipsl-3.1.0-acceptance-20261104/fmi-base/fmi-acceptance-20261101-01/final/summary.json

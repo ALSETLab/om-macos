@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "Independent dlopen of each FFI library, with compiler runtime preloaded and no DYLD overrides",
+  "results": [
+    {
+      "library": "libModelicaExternalC.dylib",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "library": "libModelicaMatIO.dylib",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "library": "libModelicaIO.dylib",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "library": "libModelicaStandardTables.dylib",
+      "status": "PASS",
+      "stderr": ""
+    }
+  ]
+}

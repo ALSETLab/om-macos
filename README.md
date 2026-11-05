@@ -1,8 +1,10 @@
 # OpenModelica on Apple Silicon macOS
 
-Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Latest rebuild: **2026-11-02** (original checkpoint: 2026-11-01), OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
+Rebuild recipes, targeted patches, model fixtures, and validation evidence from an Apple M2 Pro Mac mini. Original-host rebuild: **2026-11-02** (original checkpoint: 2026-11-01), OpenModelica **v1.27.2**, macOS **27.2**, Xcode/SDK **27.2**.
 
 Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
+
+For the OpenModelica team, use the [maintainer review guide](docs/OM-TEAM-REVIEW.md), [patch review index](docs/PATCH-REVIEW-INDEX.md) and [project next steps](docs/PROJECT-NEXT-STEPS.md). They identify the tested baseline, reusable inputs, external-project changes and remaining requirements for supported macOS releases.
 
 | Accepted local scope | Evidence |
 | --- | --- |
@@ -16,6 +18,12 @@ Start with [REBUILD.md](REBUILD.md) to recover the installation and [the develop
 
 The coupled case covers two real-input dependency cases, four communication steps, repeated runs and an analytical reference. Maximum cross-host difference is 2.56e-14; continuous-time error converges at first order. These results do not establish general FMI compliance, nonlinear/event-rich coupling, FMI3, input interpolation, or algebraic-loop support. Nordic44 at tolerance 1e-8 still times out after its t=2 event. The full upstream regression suite and 3D animation were not validated.
 
+## M2 Max laptop continuation, 2026-11-03
+
+The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL, all documented numerical FMI routes, and actual interactive OMEdit acceptance completed2026-11-04. The starting inventory supports fresh dependency restoration on an existing laptop, not a pristine-machine claim. See [laptop results](results/M2MAX-LAPTOP-2026-11-03.txt) and [structured evidence](results/M2MAX-LAPTOP-2026-11-03.json). The original M2 Pro evidence is preserved.
+
+The user's package-manager OpenIPSL 3.1.0 also passes the four Mac mini cases and the ME/Modelica-FMI CS/CS-only numerical routes, with separate [2026-11-04 evidence](results/openipsl-3.1.0-20261104/README.md). The earlier pinned 3.2.0-dev result is preserved.
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.
@@ -23,15 +31,15 @@ The coupled case covers two real-input dependency cases, four communication step
 - `results/`, `logs/`: compact successful and failed evidence, plus selected numerical CSVs. They are intentionally tracked.
 - `locks/`: the Modelica-FMI Cargo lock and recorded Modelica package metadata. Python wheel hashes are in `scripts/fmi-requirements.txt`; toolchain inventories are in the build manifests.
 - `provenance/`: source-file hashes, privacy transformations and checksums for this snapshot.
-- `LICENSES/`, [third-party notices](THIRD_PARTY_NOTICES.md): original upstream notices; no blanket relicensing of upstream code.
+- [BSD-3-Clause license](LICENSE) and [scope](LICENSE-SCOPE.md): original ALSETLab material; `LICENSES/` and [third-party notices](THIRD_PARTY_NOTICES.md) preserve upstream terms.
 
 The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **reference snapshots**. Their resource paths have been normalized and their FMU GUIDs belong to the original exports. Regenerate them using the recipes before running on another installation. The source fixtures and validation runners are the reproducible inputs.
 
 ## Reproducibility boundary
 
-A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The user's separate M2 laptop is the next environment; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
+A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The subsequent M2 Max laptop result is recorded above; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
 
-The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **Clean-machine dependency installation and the M2 laptop run remain untested.** This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks passed on2026-11-04. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 

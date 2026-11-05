@@ -1,0 +1,6 @@
+setModelicaPath("/Users/USER/Developer/om-macos-build-m2max-20261103/libraries:/Users/USER/.openmodelica/libraries");
+getAvailablePackageVersions(Modelica,"");
+getErrorString();
+loadModel(Modelica,{"4.0.0"},requireExactVersion=true);
+getSourceFile(Modelica);
+getErrorString();

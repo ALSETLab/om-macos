@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,os,platform,subprocess,sys
+base=Path.home()/'Developer/om-macos-build-m2max-20261103'
+repo=Path.home()/'Developer/om-macos-m2max-20261103'
+if platform.machine()!='arm64' or platform.python_version()!='3.15.2':raise SystemExit('Requires recorded native Python3.15.2')
+root=base/'fmi-acceptance-20261101-01'; root.mkdir(exist_ok=False)
+venv=root/'fmpy-venv'
+subprocess.run([sys.executable,'-m','venv',str(venv)],check=True)
+env=dict(os.environ,PIP_CONFIG_FILE='/dev/null')
+for name in ['PIP_INDEX_URL','PIP_EXTRA_INDEX_URL','PIP_FIND_LINKS','PIP_TRUSTED_HOST','PYTHONPATH']:env.pop(name,None)
+subprocess.run([str(venv/'bin/python'),'-m','pip','--disable-pip-version-check','--no-input','install','--index-url','https://pypi.org/simple','--only-binary=:all:','--require-hashes','--no-cache-dir','--report',str(root/'pip-install.json'),'-r',str(repo/'scripts/fmi-requirements.txt')],check=True,env=env)
+subprocess.run([str(venv/'bin/python'),'-c','import fmpy,platform; print(platform.python_version(),platform.machine(),fmpy.__version__); assert fmpy.__version__=="0.3.32"'],check=True,env=env)

@@ -1,5 +1,7 @@
 # Developer handoff: native macOS v1.27.2
 
+For a current overview and review order, start with the [OpenModelica team review guide](OM-TEAM-REVIEW.md) and [patch review index](PATCH-REVIEW-INDEX.md). The failure table below preserves the original technical context; the second-machine result is now complete.
+
 The original host was an M2 Pro, macOS27.2, Xcode/SDK27.2, AppleClang21. Root source is `4f2b2b1d9475214ff7fdcf234133226e426c3fb9`; [recursive pins](../research/SOURCE-PINS-v1.27.2.json) and [GUI toolchain manifest](../results/GUI-BUILD-MANIFEST.json) fix the context. No upstream issue or PR was submitted by this work.
 
 | Failure or limitation | Scoped change | Local evidence |
@@ -32,4 +34,6 @@ Pending work: single-FMU discontinuous input and initialization cases; broader e
 
 ## Fresh repository rebuild
 
-The 2026-11-02 same-host rebuild reproduced the documented CLI/GUI, OpenIPSL and FMI acceptance routes from fresh source and generated inputs. See [the dated report](../results/FRESH-REBUILD-2026-11-02.txt) for recipe corrections and exact scope. Existing Xcode/Homebrew dependencies were reused; the separate M2 laptop test remains pending.
+The 2026-11-02 same-host rebuild reproduced the documented CLI/GUI, OpenIPSL and FMI acceptance routes from fresh source and generated inputs. See [the dated report](../results/FRESH-REBUILD-2026-11-02.txt) for recipe corrections and exact scope. Existing Xcode/Homebrew dependencies were reused.
+
+The [M2 Max second-machine rebuild](../results/M2MAX-LAPTOP-2026-11-03.txt) subsequently passed the documented build/numerical/interactive scope on 2026-11-03–04, including dependency restoration and fresh generated inputs. A separate [OpenIPSL 3.1.0 follow-up](../results/openipsl-3.1.0-20261104/README.md) passed the four cases, numerical FMI routes and Nordic44/CS-only GUI checks. Neither result establishes a pristine machine, portable distribution or full upstream regression/FMI compliance. Original evidence remains unchanged.

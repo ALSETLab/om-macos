@@ -1,0 +1,16 @@
+import subprocess,sys,time,json,os,pathlib
+base=pathlib.Path(__file__).resolve().parents[1]
+repo=base.parent/'om-macos-m2max-20261103'
+name=sys.argv[1]; cmd=sys.argv[2:]
+log=base/'evidence'/f'{name}.log'
+if log.exists(): raise SystemExit('Refusing to overwrite '+str(log))
+env=dict(os.environ,OM_BUILD_ROOT=str(base),OM_JAVA_HOME=str(base/'toolchains/amazon-corretto-11.jdk/Contents/Home'),DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer',HOMEBREW_NO_AUTO_UPDATE='1',HOMEBREW_NO_ANALYTICS='1')
+env['PATH']='/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin'
+env['OPENMODELICALIBRARY']=str(base/'libraries')
+env['PIP_CACHE_DIR']=str(base/'cache/pip')
+start=time.time()
+with log.open('w') as f:
+ p=subprocess.run(['/usr/bin/caffeinate','-i',*cmd],cwd=repo,env=env,stdout=f,stderr=subprocess.STDOUT)
+record={'name':name,'command':cmd,'started_epoch':start,'seconds':time.time()-start,'exit':p.returncode,'log':str(log)}
+(base/'evidence'/f'{name}.json').write_text(json.dumps(record,indent=2)+'\n')
+print(json.dumps(record));sys.exit(p.returncode)

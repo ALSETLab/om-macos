@@ -1,0 +1,9 @@
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/library-source-msl'...
+HEAD is now at bbdadca3e Update to d2dcb39e055ceb88fef5328a26255cdd094389bd
+Cloning into '/Users/USER/Developer/om-macos-build-m2max-20261103/library-source-openipsl'...
+HEAD is now at 9a595ebf Tests.Controls.PSSE.ES.URST5T: the machine's ETERM into ECOMP and VT, as PSS/E's URST5T senses the terminal voltage (#431)
+Restored Modelica 4.0.0+maint.om at bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8
+Restored ModelicaServices 4.0.0+maint.om at bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8
+Restored Complex 4.0.0+maint.om at bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8
+Restored OpenIPSL 3.2.0-dev at 9a595ebfe42696650108dbaa47b112cf7afb24e1
+Verify loaded versions and source paths in OMC before acceptance tests.

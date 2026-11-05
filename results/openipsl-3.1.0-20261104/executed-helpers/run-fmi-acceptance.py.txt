@@ -1,0 +1,16 @@
+from pathlib import Path
+import subprocess,os,json,time
+root=Path(__file__).resolve().parent;b=root.parent;base=root/'fmi-base';project=root/'test-project';py=b/'fmi-acceptance-20261101-01/fmpy-venv/bin/python';prefix=b/'install-gui-v1.27.2-apple-04';native=base/'fmi-acceptance-20261101-01/final/native/result.csv'
+env=dict(os.environ,OPENMODELICALIBRARY=str(root/'libraries'),DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer');env['PATH']='/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin'
+records=[]
+def run(name,args):
+ start=time.monotonic()
+ with (root/(name+'.log')).open('w') as f:p=subprocess.run(list(map(str,args)),env=env,cwd=project,stdout=f,stderr=subprocess.STDOUT,timeout=360)
+ records.append({'name':name,'command':list(map(str,args)),'exit':p.returncode,'seconds':time.monotonic()-start});(root/'fmi-stages.json').write_text(json.dumps(records,indent=2)+'\n');print(name,p.returncode,flush=True);assert p.returncode==0
+run('me-export',[py,project/'scripts/run-fmi-validation.py','--root',base/'fmi-acceptance-20261101-01/final','--install',prefix,'--libraries',root/'libraries'])
+run('me-import',[py,project/'scripts/check-fmi-repairs.py','--install',b/'fmi-repair-rebuild-01/install-test','--fmu',base/'fmi-acceptance-20261101-01/final/export/OpenIPSL_SMIB_FMU.fmu','--native',native,'--output-directory',root/'me-import-checks'])
+run('cs-controls',['/opt/homebrew/bin/python3',root/'build-cs-controls.py'])
+run('cs-repeated',[py,project/'scripts/check-cs-repairs.py','--root',base/'cs-repair-20261101-01','--reference',native,'--output',root/'cs-repeated'])
+run('cs-only',[py,project/'scripts/run-cs-only-acceptance.py','--base',base,'--root',root/'cs-only'])
+for p in [base/'fmi-acceptance-20261101-01/final/summary.json',root/'me-import-checks/summary.json',root/'cs-repeated/summary.json',root/'cs-only/summary.json']:assert json.loads(p.read_text())['status']=='PASS',p
+print('All OpenIPSL3.1 FMI routes PASS',flush=True)

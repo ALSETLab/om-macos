@@ -1,6 +1,6 @@
 # Recover the recorded installation
 
-The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused; clean dependency installation and the [separate M2 laptop test](docs/M2-LAPTOP-HANDOFF.md) remain pending.
+The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused in that run. The [M2 Max laptop continuation](results/M2MAX-LAPTOP-2026-11-03.txt) subsequently restored dependencies and passed the full documented CLI/GUI/OpenIPSL/FMI scope on2026-11-03–04; a pristine clean-machine test remains unclaimed. See [the handoff](docs/M2-LAPTOP-HANDOFF.md) for its original checklist and dated completion.
 
 Use a native ARM64 Mac, an unsynced build directory and a dedicated Bash session. These recipes recreate the recorded layout. Never run a checkout, patch or output-creation stage over an accepted directory. On the original Mac those directories already exist: choose a new root for a rebuild.
 
@@ -16,11 +16,13 @@ export BASE="$OM_BUILD_ROOT"
 export OMC="$BASE/install-gui-v1.27.2-apple-04/bin/omc"
 ```
 
+Set `OM_JAVA_HOME` to an isolated Corretto11 `Contents/Home` directory when preserving system Java installations. Its default remains the recorded system JDK path.
+
 `OM_BUILD_ROOT` is supported by the CLI/GUI/Qt build helpers. FMI runners accept `--base`, `--root` or explicit paths as shown below. Some historical diagnostic/report scripts still assume the original `~/Developer/om-macos-build` layout; they are not required to rebuild. Run code blocks here from the repository root unless an explicit `cd` is shown.
 
 ## 1. Toolchain and CLI
 
-Install Xcode and Corretto11 using their official distributions, select Xcode, and verify SDK/clang/JDK versions. Required Homebrew formula names for the CLI are `cmake ninja make ccache gettext boost pkgconf`; GUI additions are `qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph` and their dependencies. The Cocoa repair additionally needs `molten-vk vulkan-headers`. The FMI Python environment uses native Python3.15.2. These are dependency names, not a guarantee that the current formula versions match the recorded ones.
+Install Xcode and Corretto11 using their official distributions, select Xcode, and verify SDK/clang/JDK versions. Required Homebrew formula names for the CLI are `cmake ninja make ccache gettext boost pkgconf autoconf automake libtool`; GUI additions are `qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph` and their dependencies. The Cocoa repair additionally needs `molten-vk vulkan-headers`. The FMI Python environment uses native Python3.15.2. These are dependency names, not a guarantee that the current formula versions match the recorded ones.
 
 Review [the CLI recipe](plans/CLI-BUILD-RECIPE.txt), then execute each stage separately and inspect its log/exit status before the next:
 
@@ -64,9 +66,13 @@ cmake --build "$BASE/qt-cocoa-6.12.0-fix01/build03" --parallel 4
 python3 scripts/package-qt-cocoa-fix.py
 ```
 
-Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting. In Simulation Setup, use a filename in Result File; this version prepends its working directory even when an absolute path is entered. Preserve the generated CSV afterward for checking.
+Use the resulting `install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app`. The plugin is tied to Homebrew Qt6.12.0_2 private ABI. Rebuild or remove it when Qt changes. For isolated libraries, set OMEdit Options > Libraries > MODELICAPATH to `$BASE/libraries:$HOME/.openmodelica/libraries` (expand both variables to absolute paths when entering the GUI field); verify the pinned MSL loads and Install Library lists package names/versions after a cold launch. The package catalog requires the default user-library directory on MODELICAPATH; an isolated-only path loads pinned models but disables the package manager. Keep CLI/FMI test runners isolated with `OPENMODELICALIBRARY="$BASE/libraries"` as documented below. Set its working directory under the fresh build root. Repeat the bundle/dependency checks and actual GUI acceptance in the Qt recipe; static checks cannot establish visible Documentation, accessibility stability or plotting. In Simulation Setup, use a filename in Result File; this version prepends its working directory even when an absolute path is entered. Preserve the generated CSV afterward for checking.
 
 ## 3. Installed Modelica libraries and FMPy
+
+Installing a package and loading it into OMEdit are separate actions. If Install Library reports success but the package is absent from the Libraries tree, use File > Open Model/Library File(s) and select its installed `package.mo`, for example `$HOME/.openmodelica/libraries/OpenIPSL 3.1.0/package.mo`. Loading this release is separate from the pinned OpenIPSL3.2.0-dev numerical validation below.
+
+The additional [OpenIPSL 3.1.0 laptop acceptance](results/openipsl-3.1.0-20261104/README.md) reruns the same four cases and documented numerical FMU routes at revision `0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5`. Its source-adaptation patch records only version/revision substitutions; the validated recipe and numerical criteria remain unchanged.
 
 The official package-manager command in `models/install-gui-msl.mos` originally installed MSL4.0.0+maint.om. OpenIPSL3.2.0-dev was installed at a recorded revision. A later package index may resolve the same version name to a different commit. Use [the pinned library recovery guide](docs/LIBRARY-RECOVERY.md) and compare metadata before validation. For an isolated recovery, restore to `$BASE/libraries`, export `OPENMODELICALIBRARY="$BASE/libraries"`, and pass `--libraries "$BASE/libraries"` to the FMI/OpenIPSL runners. This avoids replacing existing packages.
 

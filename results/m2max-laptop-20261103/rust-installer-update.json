@@ -1,0 +1,5 @@
+{
+  "official_checksum_url": "https://static.rust-lang.org/rustup/dist/aarch64-apple-darwin/rustup-init.sha256",
+  "sha256": "63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f",
+  "reason": "Unversioned official installer changed; Rust toolchain remains pinned to 1.99.1"
+}
