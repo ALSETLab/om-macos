@@ -10,6 +10,7 @@ from pathlib import Path
 import signal
 import subprocess
 import time
+from modelica_profiles import OPENIPSL_PINS, render_fixture, validate_libraries
 
 CASES = [
     ("SMIB", "OpenIPSL.Examples.KundurSMIB.SMIB", 10, ["B1.v", "G1.machine.delta"]),
@@ -106,20 +107,22 @@ def main():
     parser.add_argument("--root", required=True, type=Path)
     parser.add_argument("--install", required=True, type=Path)
     parser.add_argument("--libraries", type=Path, default=Path.home()/".openmodelica/libraries")
-    parser.add_argument("--nordic-exe", required=True, type=Path)
+    parser.add_argument("--openipsl-version", choices=OPENIPSL_PINS, default="3.2.0-dev")
+    parser.add_argument("--nordic-exe", type=Path,
+                        help="Optional previously verified executable; default builds Nordic44 fresh")
     parser.add_argument("--initial-screen", action="store_true",
                         help="Reproduce the original 1e-6/1e-8 screen, including its recorded limitations")
     args = parser.parse_args()
+    args.root = args.root.expanduser().resolve()
+    args.install = args.install.expanduser().resolve()
+    libraries = args.libraries.expanduser().resolve()
+    pins = validate_libraries(libraries, args.openipsl_version)
     args.root.mkdir(parents=True, exist_ok=False)
     env = dict(os.environ)
-    env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+    env["PATH"] = os.environ.get("OM_VALIDATION_PATH", "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin")
     env["OPENMODELICAHOME"] = str(args.install)
-    libraries = args.libraries.expanduser().resolve()
     env["OPENMODELICALIBRARY"] = str(libraries)
-    library = libraries/"OpenIPSL 3.2.0-dev"
-    metadata = json.loads((library/"openmodelica.metadata.json").read_text())
-    if metadata["sha"] != "9a595ebfe42696650108dbaa47b112cf7afb24e1":
-        raise ValueError("Installed OpenIPSL revision has changed")
+    metadata = pins[f"OpenIPSL {args.openipsl_version}"]
     report = {"status": "RUNNING", "library": metadata,
               "compiler": str(args.install/"bin/omc"),
               "compiler_sha256": hashlib.sha256((args.install/"bin/omc").read_bytes()).hexdigest(),
@@ -135,15 +138,23 @@ def main():
         directory = args.root/name
         directory.mkdir()
         try:
-            if name == "Nordic44":
-                exe = args.nordic_exe
+            if name == "Nordic44" and args.nordic_exe:
+                exe = args.nordic_exe.expanduser().resolve()
                 case["build"] = {"reused_previously_verified_executable": str(exe),
                                  "flags": "--daeMode --tearingMethod=minimalTearing",
                                  "sha256": hashlib.sha256(exe.read_bytes()).hexdigest()}
+            elif name == "Nordic44":
+                case["fixture"] = render_fixture(Path(__file__).resolve().parents[1]/"models/Nordic44-MinimalTearing.mos",
+                                                 directory/"build.mos", args.openipsl_version)
+                case["build"] = run([str(args.install/"bin/omc"), str(directory/"build.mos")],
+                                    directory, directory/"build.log", env, 300)
+                exe = directory/"Nordic44_MinimalTearing"
+                if case["build"]["exit_code"] != 0 or not exe.exists():
+                    raise ValueError("Build failed; inspect build.log")
             else:
                 mos = '\n'.join([
                     'loadModel(Modelica,{"4.0.0"}); getErrorString();',
-                    'loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();',
+                    f'loadModel(OpenIPSL,{{"{args.openipsl_version}"}}); getErrorString();',
                     'setCommandLineOptions("--numProcs=4 -d=initialization"); getErrorString();',
                     f'buildModel({model},startTime=0,stopTime={stop},numberOfIntervals=1000,tolerance=1e-6,method="dassl",outputFormat="csv",fileNamePrefix="{name}",variableFilter="{"|".join(signals)}"); getErrorString();',
                 ]) + '\n'
@@ -181,7 +192,8 @@ def main():
     report["status"] = "PASS" if all(c["status"] == "PASS" for c in report["cases"]) else "REVIEW_REQUIRED"
     (args.root/"summary.json").write_text(json.dumps(report, indent=2)+'\n')
     print('Summary: '+str(args.root/"summary.json"), flush=True)
+    return 0 if report["status"] == "PASS" else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

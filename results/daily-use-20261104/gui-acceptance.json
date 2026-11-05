@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-11-05T04:51:34.544871+00:00",
+  "method": "Native Computer Use with app approval; selected process/dependency/profile reads and independent numerical CSV check. No alternate UI automation.",
+  "preview": {
+    "app": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app",
+    "cold_relaunch": "PASS; ModelicaServices, Complex and Modelica loaded",
+    "documentation": "PASS; GuiDecay heading, Native Mac GUI validation and analytical equation rendered",
+    "catalog": "PASS; Install Library names/versions populated (AES/main); name list included Modelica and OpenIPSL. No package installed or updated.",
+    "simulation": "PASS; fresh GUI translation/build and dassl simulation, t=0..1, interval=0.01, tolerance=1e-8, four jobs, CSV",
+    "plot": "PASS; x selected, visible red decay curve from 1 to approximately 0.367879 at t=1",
+    "loaded_images": [
+      "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+      "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+      "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtGui.framework/Versions/A/QtGui",
+      "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib"
+    ],
+    "managed_profile_paths": {
+      "modelicaPath-1": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries:/Users/USER/.openmodelica/libraries",
+      "workingDirectory": "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview/work"
+    },
+    "post_gui_signature": "PASS; codesign --verify --deep --strict",
+    "scope": "GUI decay and catalog/documentation acceptance; existing seven-stage package numerical FMI regression recorded separately. Mounted-image GUI not run."
+  },
+  "launcher": {
+    "app": "/Users/USER/Applications/OpenModelica 1.27.2 M2 Max.app",
+    "cold_launch": "PASS; exact accepted OMEdit executable PID 66126 and accessible welcome window",
+    "catalog": "PASS after final cold launch; AES/main populated, Full/Partial enabled; canceled without installing",
+    "loaded_images": [
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit",
+      "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtCore.framework/Versions/A/QtCore",
+      "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtGui.framework/Versions/A/QtGui",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib"
+    ],
+    "existing_profile_paths": {
+      "modelicaPath-1": "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries:/Users/USER/.openmodelica/libraries",
+      "workingDirectory": "/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance"
+    },
+    "process_guard": "PASS; while Preview OMEdit.bin PID 66049 ran, launcher refused and logged another installation. After normal quit, final launcher opened exact target.",
+    "review_fix": "Match OMEdit.bin as well as OMEdit in process guard; preserve previous launcher locally; add explicit handoff log entry.",
+    "computer_use_wrapper_timeout": "Transient launcher has no persistent window; getApp timed out waiting for wrapper. Successful handoff verified by process path and direct target window/catalog inspection."
+  },
+  "permissions": "App access worked after user selected Ask for approval. This establishes successful retry, not a general causal claim about Full Access.",
+  "screenshots_committed": false,
+  "stress_research": "paused",
+  "clean_machine_claim": false
+}

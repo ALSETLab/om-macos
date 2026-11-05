@@ -12,12 +12,13 @@ import subprocess
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("prefix", type=Path)
 parser.add_argument("executables", nargs="*", type=Path)
+parser.add_argument("--main", type=Path, help="Main compiler binary when prefix is an enclosing app bundle")
 parser.add_argument("--forbid-prefix", action="append", type=Path, default=[],
                     help="Reject dependencies below this prior build/install root (repeatable)")
 args = parser.parse_args()
 prefix = args.prefix.resolve()
 forbidden = [path.expanduser().resolve() for path in args.forbid_prefix]
-main = prefix / "bin/omc"
+main = (args.main or prefix / "bin/omc").resolve()
 host = subprocess.check_output(["sw_vers", "-productVersion"], text=True).strip()
 images = {}
 edges = []

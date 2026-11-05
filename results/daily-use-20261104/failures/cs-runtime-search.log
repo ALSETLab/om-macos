@@ -1,0 +1,8 @@
+FAIL
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/build-cs-controls.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/build-cs-controls.py", line 78, in main
+    raise ValueError("Simulator did not link to the selected repaired library")
+ValueError: Simulator did not link to the selected repaired library

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/run-regression.py", line 86, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/run-regression.py", line 29, in main
+    pins = validate_libraries(libraries, args.openipsl_version)
+  File "/path/to/om-macos/scripts/modelica_profiles.py", line 22, in validate_libraries
+    raise ValueError(f"Library revision changed: {name}; rebaseline explicitly")
+ValueError: Library revision changed: OpenIPSL 3.1.0; rebaseline explicitly

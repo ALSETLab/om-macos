@@ -1,0 +1,1199 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/StageA_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/ImportedStageA.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/StageA-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/ImportedStageB.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/StageB-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export/CoupledCSReference.Monolithic",
+        "-override=directGain=0.0",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/native-0.0.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/native-0.0.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.1",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.1,directGain=0.0",
+        "-stepSize=0.1",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.05",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.05,directGain=0.0",
+        "-stepSize=0.05",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.025",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.025,directGain=0.0",
+        "-stepSize=0.025",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export/CoupledCSReference.Monolithic",
+        "-override=directGain=0.25",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/native-0.25.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/native-0.25.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.1",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.1,directGain=0.25",
+        "-stepSize=0.1",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.05",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.05,directGain=0.25",
+        "-stepSize=0.05",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.025",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.025,directGain=0.25",
+        "-stepSize=0.025",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat3.csv",
+        "reverse"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat3.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat3.csv",
+        "reverse"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat3.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat3.log",
+      "exit": 0
+    }
+  ],
+  "cases": [
+    {
+      "directGain": 0.0,
+      "step": 0.1,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.1.csv",
+          "csv_sha256": "aca4f1ea8d6577184f6a87cb19630af631551f28aedf6a392033bc49a7a1d0fa",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963343385364,
+            "z": 0.010607834561151025,
+            "y": 0.014122963343385364
+          },
+          "recurrence_errors": {
+            "x": 9.924511212844322e-11,
+            "z": 7.935097023903381e-11,
+            "y": 9.924511212844322e-11
+          },
+          "native_errors": {
+            "x": 0.014122963200662364,
+            "z": 0.010607834740463534,
+            "y": 0.014122963200662364
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.1.csv",
+          "csv_sha256": "af6d5478ed908975b491d843f4c71804573a0eb396f8f600d263b2c18f523f48",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963343383532,
+            "z": 0.010607834561151191,
+            "y": 0.014122963343383532
+          },
+          "recurrence_errors": {
+            "x": 9.92477211525511e-11,
+            "z": 7.935169188399982e-11,
+            "y": 9.92477211525511e-11
+          },
+          "native_errors": {
+            "x": 0.014122963200660255,
+            "z": 0.01060783474046359,
+            "y": 0.014122963200660255
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.1296519275560968e-14,
+        "z": 4.0245584642661925e-15,
+        "y": 1.1296519275560968e-14
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.05,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.05.csv",
+          "csv_sha256": "7ea410c0a6f515f7a4d53df10762db925fcb0f30bd7cf1a8c2d36ed84ec4838c",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.007035986537229644,
+            "z": 0.0052863686822350875,
+            "y": 0.007035986537229644
+          },
+          "recurrence_errors": {
+            "x": 1.0547573925379083e-10,
+            "z": 5.0743909074668636e-11,
+            "y": 1.0547573925379083e-10
+          },
+          "native_errors": {
+            "x": 0.007035986400692695,
+            "z": 0.005286368877818665,
+            "y": 0.007035986400692695
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.05.csv",
+          "csv_sha256": "b3f351c84510c2e52e29cecec8ad74f39a0bb6825f2e162a53f239c30d22e17b",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.007035986537227479,
+            "z": 0.005286368682237141,
+            "y": 0.007035986537227479
+          },
+          "recurrence_errors": {
+            "x": 1.0547562823148837e-10,
+            "z": 5.0743714785639327e-11,
+            "y": 1.0547562823148837e-10
+          },
+          "native_errors": {
+            "x": 0.007035986400690808,
+            "z": 0.0052863688778207185,
+            "y": 0.007035986400690808
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.9984014443252818e-15,
+        "z": 2.5118795932144167e-15,
+        "y": 1.9984014443252818e-15
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.025,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.025.csv",
+          "csv_sha256": "27b5dd75329efb381ed65b2d2f8c594172c28ed6417373217d8905183f53d99c",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.003511102805705102,
+            "z": 0.002638479552748818,
+            "y": 0.003511102805705102
+          },
+          "recurrence_errors": {
+            "x": 2.448462543824803e-10,
+            "z": 1.6869965147048305e-10,
+            "y": 2.448462543824803e-10
+          },
+          "native_errors": {
+            "x": 0.003511102673461386,
+            "z": 0.002638479748332395,
+            "y": 0.003511102673461386
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.025.csv",
+          "csv_sha256": "ee32dd204d7040acad6d773434d4cce3adaa8dd8d29948fd93dcb0fcec5ece4e",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.0035111028057013827,
+            "z": 0.0026384795527481797,
+            "y": 0.0035111028057013827
+          },
+          "recurrence_errors": {
+            "x": 2.448474756278074e-10,
+            "z": 1.68698860436578e-10,
+            "y": 2.448474756278074e-10
+          },
+          "native_errors": {
+            "x": 0.003511102673458222,
+            "z": 0.0026384797483321176,
+            "y": 0.003511102673458222
+          }
+        }
+      },
+      "host_errors": {
+        "x": 3.774758283725532e-15,
+        "z": 6.38378239159465e-15,
+        "y": 3.774758283725532e-15
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.0125,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-h0.0125.csv",
+          "csv_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.0017537637611045875,
+            "z": 0.0013180091042784003,
+            "y": 0.0017537637611045875
+          },
+          "recurrence_errors": {
+            "x": 2.78404022058254e-10,
+            "z": 1.56768986681044e-10,
+            "y": 2.78404022058254e-10
+          },
+          "native_errors": {
+            "x": 0.0017537636325030137,
+            "z": 0.0013180093037832574,
+            "y": 0.0017537636325030137
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-h0.0125.csv",
+          "csv_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.001753763761104754,
+            "z": 0.0013180091042785114,
+            "y": 0.001753763761104754
+          },
+          "recurrence_errors": {
+            "x": 2.7840446614746384e-10,
+            "z": 1.5676920872564892e-10,
+            "y": 2.7840446614746384e-10
+          },
+          "native_errors": {
+            "x": 0.0017537636325023476,
+            "z": 0.001318009303783313,
+            "y": 0.0017537636325023476
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.886579864025407e-15,
+        "z": 1.0824674490095276e-15,
+        "y": 2.886579864025407e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.1,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.1.csv",
+          "csv_sha256": "c4798fb12650176ef2c2dbb4a8dd6acb03d1010844322888703f6e35ebe8ab5c",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.016800622385136965,
+            "z": 0.013975499913769063,
+            "y": 0.021846412602852694
+          },
+          "recurrence_errors": {
+            "x": 1.1961853729758332e-10,
+            "z": 1.0654749305061273e-10,
+            "y": 1.4479528687161292e-10
+          },
+          "native_errors": {
+            "x": 0.01680062231936802,
+            "z": 0.013975500127482665,
+            "y": 0.021846412534812787
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.1.csv",
+          "csv_sha256": "b64808cb585d3a089e5e6e8accf63295bbe3fab6c1e3855ff9ea4705034e4200",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.016800622385118757,
+            "z": 0.01397549991377034,
+            "y": 0.021846412602827214
+          },
+          "recurrence_errors": {
+            "x": 1.196170940076513e-10,
+            "z": 1.0654635507201249e-10,
+            "y": 1.447936770482272e-10
+          },
+          "native_errors": {
+            "x": 0.01680062231934981,
+            "z": 0.013975500127483803,
+            "y": 0.021846412534787196
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.5590640717609858e-14,
+        "z": 7.244205235679146e-15,
+        "y": 2.5590640717609858e-14
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.05,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.05.csv",
+          "csv_sha256": "34c9ad9b0dfb6ded502218f721bab76c26f69542799e323be2ff0fd8e1560bad",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.00841928081522314,
+            "z": 0.007006410437971955,
+            "y": 0.010953780769847987
+          },
+          "recurrence_errors": {
+            "x": 9.11337671993806e-11,
+            "z": 5.4293902707058805e-11,
+            "y": 1.0408476858181359e-10
+          },
+          "native_errors": {
+            "x": 0.008419280744157875,
+            "z": 0.007006410677749847,
+            "y": 0.010953780692090187
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.05.csv",
+          "csv_sha256": "c1ecb684361c5289ca97ef325c60a758fbaca8543ebeb4a47779acba9f4f72b7",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.008419280815221974,
+            "z": 0.007006410437970234,
+            "y": 0.010953780769845323
+          },
+          "recurrence_errors": {
+            "x": 9.113299004326336e-11,
+            "z": 5.4293708418029496e-11,
+            "y": 1.0408385264781828e-10
+          },
+          "native_errors": {
+            "x": 0.008419280744157431,
+            "z": 0.00700641067774832,
+            "y": 0.010953780692087967
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.9984014443252818e-15,
+        "z": 4.6629367034256575e-15,
+        "y": 2.609024107869118e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.025,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.025.csv",
+          "csv_sha256": "ba0c7764d820ad7a6a9581c8df3ccaa81605df642dabe3fdd54b28414b2de783",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.0042139419456020955,
+            "z": 0.0035075239355344956,
+            "y": 0.0054835509650198455
+          },
+          "recurrence_errors": {
+            "x": 2.5976418238649046e-10,
+            "z": 2.0578022619233138e-10,
+            "y": 3.1082519891256766e-10
+          },
+          "native_errors": {
+            "x": 0.004213941869026794,
+            "z": 0.0035075241753123876,
+            "y": 0.00548355088494229
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.025.csv",
+          "csv_sha256": "20c40d0695eab83f6003927777008a3b335d963908d0b4718812d62c54fa6cf5",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.004213941945601651,
+            "z": 0.003507523935534329,
+            "y": 0.005483550965019235
+          },
+          "recurrence_errors": {
+            "x": 2.5976684692174956e-10,
+            "z": 2.057820303047464e-10,
+            "y": 3.10828279781461e-10
+          },
+          "native_errors": {
+            "x": 0.004213941869027404,
+            "z": 0.0035075241753127206,
+            "y": 0.005483550884942512
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.886579864025407e-15,
+        "z": 1.9984014443252818e-15,
+        "y": 3.0808688933348094e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.0125,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-h0.0125.csv",
+          "csv_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.0021079559740678766,
+            "z": 0.0017547791202999485,
+            "y": 0.0027433684607490183
+          },
+          "recurrence_errors": {
+            "x": 3.170823603682038e-10,
+            "z": 2.629397810594014e-10,
+            "y": 3.7810310438146644e-10
+          },
+          "native_errors": {
+            "x": 0.002107955896150482,
+            "z": 0.0017547793660198374,
+            "y": 0.0027433683780102025
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-h0.0125.csv",
+          "csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.00210795597407043,
+            "z": 0.0017547791202992824,
+            "y": 0.00274336846075085
+          },
+          "recurrence_errors": {
+            "x": 3.170813056563304e-10,
+            "z": 2.6294111332703096e-10,
+            "y": 3.781024937588029e-10
+          },
+          "native_errors": {
+            "x": 0.002107955896151259,
+            "z": 0.0017547793660183941,
+            "y": 0.0027433683780100915
+          }
+        }
+      },
+      "host_errors": {
+        "x": 4.579669976578771e-15,
+        "z": 2.6645352591003757e-15,
+        "y": 4.551914400963142e-15
+      }
+    }
+  ],
+  "native": [
+    {
+      "directGain": 0.0,
+      "errors": {
+        "x": 3.733634512670392e-10,
+        "z": 5.730578234164341e-10,
+        "y": 3.733634512670392e-10
+      },
+      "csv_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77"
+    },
+    {
+      "directGain": 0.25,
+      "errors": {
+        "x": 3.8299508009487226e-10,
+        "z": 5.610922282350828e-10,
+        "y": 2.4902679918170634e-10
+      },
+      "csv_sha256": "b76aec2dddaf7f8ebea1e56d9c03a1cfb0bc1b810f4cd4d122e1bd1abf015b34"
+    }
+  ],
+  "comparison_stop": 5.0,
+  "modelica_simulation_stop": 5.00625,
+  "stop_note": "Run half the smallest communication step past t=5 so accumulated sample-clock rounding cannot omit its final event. Compare only 0..5.",
+  "criteria": {
+    "host_and_recurrence_max_abs": 2e-07,
+    "native_max_abs": 1e-07,
+    "convergence_ratio_range": [
+      1.7,
+      2.3
+    ],
+    "finest_continuous_max_abs": 0.005
+  },
+  "initialization_fix": "Generated wrappers only: set u_start during Initialization Mode; skip t=0 Step Mode setter.",
+  "prior_examples_absent": [
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/user-models/SMIB_FMI_CS_Only.mo",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/user-models/SMIB_FMI_CS.mo"
+  ],
+  "protected_hashes_before": {
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc": "c8b8a7923e424325951f12213df9cd4703c311a58743c8f74cb21c17dd86f729",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit": "f7032457cf89ab30ed4ef3a2a12cf25a6f46df6012c17fb50e4ca017a229073e",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "46e5295a43b00a9915c2a8229e367960d9ad8ca59361a3111f323a49118409e4"
+  },
+  "fmus": {
+    "StageA": {
+      "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/StageA.fmu",
+      "destination": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/StageA_ARM64.fmu",
+      "source_sha256": "fc821e2654f6e09673a1fea5297df1d6b9fcc19334886bc543f410e5b6db09a0",
+      "destination_sha256": "941eeadd3b45c45c4a26be0e4ef101b13ce8f1bab4344b9cf334b4e06bb32e90",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageA",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6 9\" dependenciesKind=\"dependent dependent dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_x",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "1.0"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_x)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_y)",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "_D_x_der",
+          "valueReference": "4",
+          "type": {}
+        },
+        {
+          "name": "_D_y_der",
+          "valueReference": "5",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "6",
+          "causality": "input",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "x",
+          "valueReference": "7",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "y",
+          "valueReference": "8",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "directGain",
+          "valueReference": "9",
+          "variability": "fixed",
+          "causality": "parameter",
+          "type": {
+            "start": "0.25"
+          }
+        }
+      ]
+    },
+    "StageB": {
+      "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/StageB_ARM64.fmu",
+      "source_sha256": "59482a260050619daf0d1526cb7cb33fa386665cae8c439989bf71feef6583f5",
+      "destination_sha256": "ed97c03d4564f0b6f80ebd91ead9523f06b2845b33844eaca2e1aeb1766a5cd8",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageB",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_z",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_z)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "_D_z_der",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "3",
+          "causality": "input",
+          "type": {
+            "start": "1.125"
+          }
+        },
+        {
+          "name": "z",
+          "valueReference": "4",
+          "causality": "output",
+          "type": {}
+        }
+      ]
+    }
+  },
+  "runtime_repairs": {
+    "StageA": {
+      "original_sha256": "dbdc2f6ce239fc113fdceecbce08580bd559a30cba23f42d965618d23fb6dba2",
+      "rebuilt_sha256": "fc821e2654f6e09673a1fea5297df1d6b9fcc19334886bc543f410e5b6db09a0",
+      "patch": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageA/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "e50ba8d6c33d36c0f812ae836643f1f0004c5dc1586dfdad9fa030d9fe3ab452",
+      "after_sha256": "6a6d9ebc718252cd08aed71aa277724e703690ecc5b73d8abd5db2b733ea4553",
+      "scope": "Real input changes in these two CS FMUs only"
+    },
+    "StageB": {
+      "original_sha256": "e2b07494e2ed0be7b67094640cac33fd62a8584d8189749ca8bde6818a35f551",
+      "rebuilt_sha256": "59482a260050619daf0d1526cb7cb33fa386665cae8c439989bf71feef6583f5",
+      "patch": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/runtime-StageB/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+      "after_sha256": "b607cff810dd699cd6fe24cce7a4454156f67d05d00739787c80af9eb294bc46",
+      "scope": "Real input changes in these two CS FMUs only"
+    }
+  },
+  "convergence": [
+    {
+      "directGain": 0.0,
+      "host": "fmpy",
+      "errors": [
+        0.014122963343385364,
+        0.007035986537229644,
+        0.003511102805705102,
+        0.0017537637611045875
+      ],
+      "ratios": [
+        2.0072470674377034,
+        2.003924956511398,
+        2.002038634607021
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.0,
+      "host": "modelica-fmi",
+      "errors": [
+        0.014122963343383532,
+        0.007035986537227479,
+        0.0035111028057013827,
+        0.001753763761104754
+      ],
+      "ratios": [
+        2.0072470674380605,
+        2.003924956512904,
+        2.00203863460471
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.25,
+      "host": "fmpy",
+      "errors": [
+        0.021846412602852694,
+        0.010953780769847987,
+        0.0054835509650198455,
+        0.0027433684607490183
+      ],
+      "ratios": [
+        1.9944175496910068,
+        1.997570705501475,
+        1.9988386698601466
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.25,
+      "host": "modelica-fmi",
+      "errors": [
+        0.021846412602827214,
+        0.010953780769845323,
+        0.005483550965019235,
+        0.00274336846075085
+      ],
+      "ratios": [
+        1.9944175496891658,
+        1.9975707055012115,
+        1.9988386698585894
+      ],
+      "passed": true
+    }
+  ],
+  "repeats": [
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat2.csv",
+      "csv_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.0-repeat3.csv",
+      "csv_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+      "reversed_fmpy_step_order": true
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat2.csv",
+      "csv_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.0-repeat3.csv",
+      "csv_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat2.csv",
+      "csv_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/fmpy-d0.25-repeat3.csv",
+      "csv_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "reversed_fmpy_step_order": true
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat2.csv",
+      "csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/modelica-fmi-d0.25-repeat3.csv",
+      "csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "reversed_fmpy_step_order": false
+    }
+  ],
+  "source_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+  "protected_unchanged": true,
+  "linked_libraries": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/import/CoupledFMU:\n\t/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libSimulationRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libOpenModelicaRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libomcgc.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n",
+  "gui_example": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.1.0/coupled/Coupled_FMI_CS.mo"
+}

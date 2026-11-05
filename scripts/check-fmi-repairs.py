@@ -33,7 +33,7 @@ def main():
     me = directory / "model-exchange"
     me.mkdir()
     env = dict(os.environ, OPENMODELICAHOME=str(install),
-               PATH="/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin")
+               PATH=os.environ.get("OM_VALIDATION_PATH", "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"))
     report = {"status": "RUNNING", "install": str(install), "fmu": str(fmu),
               "fmu_sha256": hashlib.sha256(fmu.read_bytes()).hexdigest(),
               "native": str(args.native.resolve()), "commands": [], "results": []}

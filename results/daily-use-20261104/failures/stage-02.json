@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "error": "codesign failed; see /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-02/codesign.log",
+  "scope": "Developer preview; ad-hoc signing only; Xcode/CLT required; GUI, relocation and numerical acceptance are separate",
+  "last_command": {
+    "argv": [
+      "/usr/bin/codesign",
+      "--force",
+      "--sign",
+      "-",
+      "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-02/OpenModelica 1.27.2 Preview.app"
+    ],
+    "exit": 1
+  }
+}

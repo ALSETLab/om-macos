@@ -14,6 +14,7 @@ import sys
 import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
+from modelica_profiles import OPENIPSL_PINS, render_fixture, validate_libraries
 
 PROJECT = Path(__file__).resolve().parents[1]
 SIGNALS = ["voltage", "rotorAngle", "speed"]
@@ -98,18 +99,26 @@ def main():
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--base", type=Path, default=Path.home()/"Developer/om-macos-build")
     parser.add_argument("--runs", type=int, default=5)
+    parser.add_argument("--libraries", type=Path, help="Defaults to BASE/libraries")
+    parser.add_argument("--openipsl-version", choices=OPENIPSL_PINS, default="3.2.0-dev")
+    parser.add_argument("--install", type=Path)
+    parser.add_argument("--modelica-fmi", type=Path)
+    parser.add_argument("--reference", type=Path)
     args = parser.parse_args()
     if args.runs < 1:
         parser.error("--runs must be positive")
     root, base = args.root.resolve(), args.base.resolve()
+    prefix = (args.install or base/"install-gui-v1.27.2-apple-04").resolve()
+    package = (args.modelica_fmi or base/"cs-repair-20261101-01/install-modelica-fmi/FMI").resolve()
+    reference = (args.reference or base/"fmi-acceptance-20261101-01/final/native/result.csv").resolve()
+    libraries = (args.libraries or base/"libraries").expanduser().resolve()
+    pins = validate_libraries(libraries, args.openipsl_version)
     root.mkdir(parents=True, exist_ok=False)
-    prefix = base/"install-gui-v1.27.2-apple-04"
-    package = base/"cs-repair-20261101-01/install-modelica-fmi/FMI"
-    reference = base/"fmi-acceptance-20261101-01/final/native/result.csv"
     env = os.environ.copy()
     env["OPENMODELICAHOME"] = str(prefix)
-    env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:" + env["PATH"]
-    report = {"status": "RUNNING", "root": str(root), "commands": [], "runs": {}}
+    env["OPENMODELICALIBRARY"] = str(libraries)
+    env["PATH"] = os.environ.get("OM_VALIDATION_PATH", "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:" + env["PATH"])
+    report = {"status": "RUNNING", "root": str(root), "commands": [], "runs": {}, "library_metadata": pins}
 
     def execute(command, cwd, log, timeout=180):
         with log.open("w") as f:
@@ -123,13 +132,13 @@ def main():
         export = root/"export"
         export.mkdir()
         source = PROJECT/"models/OpenIPSL_SMIB_CS_FMU.mo"
-        shutil.copy2(source, export/source.name)
+        report["fixture"] = render_fixture(source, export/source.name, args.openipsl_version)
         (export/"export.mos").write_text('''loadModel(Modelica,{"4.0.0"}); getErrorString();
-loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
+loadModel(OpenIPSL,{"OPENIPSL_VERSION"}); getErrorString();
 loadFile("OpenIPSL_SMIB_CS_FMU.mo"); getErrorString();
 setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode"); getErrorString();
 buildModelFMU(OpenIPSL_SMIB_CS_FMU,version="2.0",fmuType="cs",fileNamePrefix="SMIB_CS_ONLY",platforms={"static"}); getErrorString();
-''')
+'''.replace('OPENIPSL_VERSION', args.openipsl_version))
         execute([str(prefix/"bin/omc"), "export.mos"], export, export/"export.log")
         original, compatible = export/"SMIB_CS_ONLY.fmu", root/"SMIB_CS_ONLY_ARM64.fmu"
         with zipfile.ZipFile(original) as z:

@@ -14,4 +14,6 @@ __pycache__/
 *.fmu
 *.mat
 *.app/
+*.dmg
+*.pkg
 # Compact results and diagnostic .log files are deliberately versioned.

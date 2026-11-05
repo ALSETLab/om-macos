@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "private_config_location": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/profile-write-probe/openmodelica/omedit.ini",
+  "library_path_refreshed_for_current_app": true,
+  "working_directory_created": true,
+  "original_preferences_unchanged": true,
+  "load_pinned_modelica": "4.0.0",
+  "original_preferences_archived": false
+}

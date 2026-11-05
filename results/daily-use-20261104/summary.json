@@ -1,0 +1,44 @@
+{
+  "status": "PASS_WITH_RELEASE_GATES",
+  "date": "2026-11-04",
+  "default_branch_update": {
+    "pr": "https://github.com/ALSETLab/om-macos/pull/1",
+    "merged": true,
+    "merge_commit": "c23fed32c136e642f6a34a398d4e56c39c15aac9"
+  },
+  "installed_profile_regression": {
+    "3.1.0": "PASS",
+    "3.2.0-dev": "PASS"
+  },
+  "relocated_preview_regression": "PASS: all seven stages; packaged tool directory and system tools only",
+  "preview_source": "package-preview-08",
+  "preview_macho": "PASS: 110 roots / 110 images / 1375 edges, including ten newly generated executables; original build root and Homebrew forbidden",
+  "preview_signature": "PASS after relocation and all numerical tests; ad-hoc only",
+  "launcher": "PASS; final guarded cold launch, exact target/process, package catalog, and different-installation rejection",
+  "gui": "PASS; moved Preview documentation, catalog, fresh simulation, visible x plot and cold relaunch; see gui-acceptance.json",
+  "private_profile_helper": "PASS: current library path refreshed, separate working directory created, original preferences unchanged",
+  "source_criteria": "21 numerical functions/files unchanged; eight fixture renders match original 3.2.0-dev or previously accepted 3.1.0 bytes",
+  "preserved_prior_result_log_files": 337,
+  "new_stress_research": "paused",
+  "clean_machine_claim": false,
+  "release_gaps": [
+    "Developer ID/notarization identity unavailable",
+    "Complete transitive notice/source review pending",
+    "Fresh-user/second-host package acceptance pending"
+  ],
+  "fmpy_python": "Existing native 0.3.32 validation environment reused; its executable symlink is preserved to retain venv selection",
+  "artifact_scope": "Local developer preview only; no compiled binary uploaded or committed",
+  "developer_preview_dmg": {
+    "source_commit": "248c439a986a3983f19c3325348988ca4b906cc1",
+    "source_tree_dirty": false,
+    "bytes": 236649861,
+    "sha256": "6c8d6b1e93332071e5533b33e56026c19441a17a41cf84709260ae0e0dccb0ca",
+    "mounted_acceptance": "PASS",
+    "mounted_gui": "NOT_RUN",
+    "detached": true
+  },
+  "feature_pull_request": {
+    "url": "https://github.com/ALSETLab/om-macos/pull/2",
+    "acceptance": "GUI and numerical checks complete; review/merge state is tracked on GitHub"
+  }
+}

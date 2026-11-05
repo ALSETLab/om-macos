@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "unchanged_numerical_functions": [
+    "check-openipsl.py:run",
+    "check-openipsl.py:read_result",
+    "check-openipsl.py:compare",
+    "run-cs-only-acceptance.py:save",
+    "run-cs-only-acceptance.py:fmpy_worker",
+    "run-cs-only-acceptance.py:derivative_worker",
+    "run-coupled-cs.py:save",
+    "run-coupled-cs.py:sha",
+    "run-coupled-cs.py:exact",
+    "run-coupled-cs.py:recurrence",
+    "run-coupled-cs.py:read_grid",
+    "run-coupled-cs.py:errors",
+    "run-coupled-cs.py:write_csv",
+    "run-coupled-cs.py:fmpy_worker",
+    "run-coupled-cs.py:fix_initialization",
+    "run-coupled-cs.py:coupled_source",
+    "run-coupled-cs.py:rebuild_with_input_restart",
+    "run-coupled-cs.py:gui_source",
+    "check-cs-results.py:entire file",
+    "check-fmu-fmpy.py:entire file",
+    "check-numerical-result.py:entire file"
+  ],
+  "fixture_rendering": {
+    "3.1.0:OpenIPSL_SMIB_FMU.mo": {
+      "source_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+      "rendered_sha256": "48ccdf0f13f287417ba07e3979dffad06055ce9efc3c164093547064101f78f8",
+      "openipsl_version": "3.1.0"
+    },
+    "3.2.0-dev:OpenIPSL_SMIB_FMU.mo": {
+      "source_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+      "rendered_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+      "openipsl_version": "3.2.0-dev"
+    },
+    "3.1.0:OpenIPSL_SMIB_CS_FMU.mo": {
+      "source_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+      "rendered_sha256": "88d304d6263bf48dac773508497a4656122a8914eab28cfbf1c3875fdcbc5382",
+      "openipsl_version": "3.1.0"
+    },
+    "3.2.0-dev:OpenIPSL_SMIB_CS_FMU.mo": {
+      "source_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+      "rendered_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+      "openipsl_version": "3.2.0-dev"
+    },
+    "3.1.0:fmi-export.mos": {
+      "source_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+      "rendered_sha256": "d1cd9c7ee62318de68a262f7be24238dbb43979c3ae06f929432bec3b0ffd3dc",
+      "openipsl_version": "3.1.0"
+    },
+    "3.2.0-dev:fmi-export.mos": {
+      "source_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+      "rendered_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+      "openipsl_version": "3.2.0-dev"
+    },
+    "3.1.0:Nordic44-MinimalTearing.mos": {
+      "source_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+      "rendered_sha256": "8a286f2f52e3338bd4813fea6aadeedc1099d44824908980fc9cf4da3af01ab0",
+      "openipsl_version": "3.1.0"
+    },
+    "3.2.0-dev:Nordic44-MinimalTearing.mos": {
+      "source_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+      "rendered_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+      "openipsl_version": "3.2.0-dev"
+    }
+  }
+}

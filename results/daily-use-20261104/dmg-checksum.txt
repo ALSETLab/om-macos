@@ -1,0 +1,1 @@
+6c8d6b1e93332071e5533b33e56026c19441a17a41cf84709260ae0e0dccb0ca  OpenModelica-1.27.2-arm64-DeveloperPreview.dmg

@@ -1,0 +1,12 @@
+models: PASS
+FAIL: /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-regression-07/summary.json
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/run-regression.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/run-regression.py", line 74, in main
+    run("me-export", [python, scripts/"run-fmi-validation.py", "--root", export, "--install", prefix, *common], export/"summary.json")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/run-regression.py", line 58, in run
+    raise RuntimeError(f"{name} failed; inspect {root/(name+'.log')}")
+RuntimeError: me-export failed; inspect /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-regression-07/me-export.log

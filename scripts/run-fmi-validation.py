@@ -17,6 +17,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 import zipfile
+from modelica_profiles import OPENIPSL_PINS, render_fixture, validate_libraries
 
 
 def main():
@@ -27,6 +28,7 @@ def main():
                         help="Directory containing the pinned Modelica package installations")
     parser.add_argument("--check-omc-import", action="store_true",
                         help="Also run the known-unreliable OpenModelica re-import diagnostic")
+    parser.add_argument("--openipsl-version", choices=OPENIPSL_PINS, default="3.2.0-dev")
     args = parser.parse_args()
     root, install = args.root.expanduser().resolve(), args.install.expanduser().resolve()
     project = Path(__file__).resolve().parents[1]
@@ -39,22 +41,14 @@ def main():
     if not omc.is_file():
         parser.error("--install must contain bin/omc")
     libraries = args.libraries.expanduser().resolve()
-    expected = {
-        "OpenIPSL 3.2.0-dev": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
-        "Modelica 4.0.0+maint.om": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
-    }
-    pins = {}
-    for name, sha in expected.items():
-        pins[name] = json.loads((libraries/name/"openmodelica.metadata.json").read_text())
-        if pins[name]["sha"] != sha:
-            parser.error(f"Library revision changed: {name}; rebaseline explicitly")
+    pins = validate_libraries(libraries, args.openipsl_version)
     root.mkdir(parents=True)
     export, native = root/"export", root/"native"
     export.mkdir()
     native.mkdir()
     env = os.environ.copy()
     env.pop("PYTHONPATH", None)
-    env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+    env["PATH"] = os.environ.get("OM_VALIDATION_PATH", "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin")
     env["OPENMODELICAHOME"] = str(install)
     env["OPENMODELICALIBRARY"] = str(libraries)
     report = {"status": "RUNNING", "root": str(root), "install": str(install),
@@ -77,8 +71,8 @@ def main():
         print(f"{label}: PASS ({step['seconds']} s)", flush=True)
 
     try:
-        for name in ("OpenIPSL_SMIB_FMU.mo", "fmi-export.mos"):
-            shutil.copy2(project/"models"/name, export/name)
+        report["fixtures"] = {name: render_fixture(project/"models"/name, export/name, args.openipsl_version)
+                              for name in ("OpenIPSL_SMIB_FMU.mo", "fmi-export.mos")}
         for path in (project/"models/OpenIPSL_SMIB_FMU.mo", project/"models/fmi-export.mos",
                      Path(__file__).resolve(), project/"scripts/check-fmu-fmpy.py"):
             report["recipe_sha256"][str(path.relative_to(project))] = hashlib.sha256(path.read_bytes()).hexdigest()

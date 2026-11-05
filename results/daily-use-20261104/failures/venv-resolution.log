@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/run-fmi-validation.py", line 159, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/run-fmi-validation.py", line 35, in main
+    import fmpy
+ModuleNotFoundError: No module named 'fmpy'

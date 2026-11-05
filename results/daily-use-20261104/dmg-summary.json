@@ -1,0 +1,54 @@
+{
+  "status": "CREATED_AND_CHECKSUM_VERIFIED; GUI_AND_RELEASE_GATES_PENDING",
+  "source_app": "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app",
+  "commands": [
+    {
+      "argv": [
+        "/usr/bin/codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/ditto",
+        "/Users/USER/Developer/OpenModelica-preview-v2-20261104/OpenModelica 1.27.2 Preview.app",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/volume/OpenModelica 1.27.2 Preview.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "create",
+        "-srcfolder",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/volume",
+        "-volname",
+        "OpenModelica 1.27.2 Preview",
+        "-format",
+        "UDZO",
+        "-fs",
+        "HFS+",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/OpenModelica-1.27.2-arm64-DeveloperPreview.dmg"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "verify",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/OpenModelica-1.27.2-arm64-DeveloperPreview.dmg"
+      ],
+      "exit": 0
+    }
+  ],
+  "source_commit": "248c439a986a3983f19c3325348988ca4b906cc1",
+  "source_tree_dirty": false,
+  "release_scope": "Ad-hoc developer preview; GUI acceptance, notarization, transitive notice/source review and fresh-user/second-host acceptance are separate",
+  "image": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/OpenModelica-1.27.2-arm64-DeveloperPreview.dmg",
+  "bytes": 236649861,
+  "sha256": "6c8d6b1e93332071e5533b33e56026c19441a17a41cf84709260ae0e0dccb0ca"
+}

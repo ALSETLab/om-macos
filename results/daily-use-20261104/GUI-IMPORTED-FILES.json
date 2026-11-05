@@ -1,0 +1,44 @@
+[
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/gui-acceptance.json",
+    "destination": "gui-acceptance.json",
+    "original_sha256": "591e0f159aed337e0e6d8190607544375801e44b4bad453bee0a551efe727314",
+    "normalized_sha256": "fa875dc16acb7253132926606fbebab0c1dc3c0ff3eeed3c0d292871205c75a5",
+    "transformation": "personal home path normalized"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/preview-gui-decay.json",
+    "destination": "preview-gui-decay.json",
+    "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+    "transformation": "personal home path normalized"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/GuiDecay_preview_gui_res.csv",
+    "destination": "GuiDecay_preview_gui_res.csv",
+    "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "normalized_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "transformation": "none; numerical bytes preserved"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/preview-loaded-images-final.json",
+    "destination": "preview-loaded-images-gui.json",
+    "original_sha256": "d5da40b10d92d0bc129332b8c49a89a7567a8010f5f1781fb7ba5f9ab60ddbae",
+    "normalized_sha256": "30672720804a14736594cd6d7888d5a7d18616e61c0ab2849ae5e24b62940909",
+    "transformation": "personal home path normalized"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/launcher-created-guarded.json",
+    "destination": "launcher-created-guarded.json",
+    "original_sha256": "ff91e651c8c61435f6c455f3cee1a22e280927828342a93ec0cf2a554007a39c",
+    "normalized_sha256": "1ccc77bcfb2557187579a77e076e6f24898862a906293beb885ba0bdc35d4bdc",
+    "transformation": "personal home path normalized"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/gui-acceptance/launcher-handoff.log",
+    "destination": "launcher-handoff.log",
+    "original_sha256": "e37e3d6118745c9ae44ecccce0dcbe34cdd3e75950f567b46d248ffe294dad45",
+    "normalized_sha256": "e37e3d6118745c9ae44ecccce0dcbe34cdd3e75950f567b46d248ffe294dad45",
+    "transformation": "personal home path normalized"
+  }
+]

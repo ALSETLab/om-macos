@@ -1,0 +1,838 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/export",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/ImportedSMIBCSOnly.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-fmpy",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-fmpy",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-fmpy",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-3.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-fmpy",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-4.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-4.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-fmpy",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-5.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/fmpy-5.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-1.csv",
+        "-lv=LOG_STATS"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-2.csv",
+        "-lv=LOG_STATS"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-3.csv",
+        "-lv=LOG_STATS"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-4.csv",
+        "-lv=LOG_STATS"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-4.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly",
+        "-r=/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-5.csv",
+        "-lv=LOG_STATS"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/modelica-fmi-5.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--worker-derivatives",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/output-derivatives.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only",
+      "log": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/output-derivatives.log",
+      "exit": 0
+    }
+  ],
+  "runs": {
+    "fmpy": [
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.7171164390372695e-07,
+            "rms_error": 3.7701088743497645e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 6.899171935970116e-07,
+            "rms_error": 1.8593541843915086e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.0621448165437641e-08,
+            "rms_error": 2.8722604411081276e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 10001,
+        "post_sample_rows": 10001,
+        "result_sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.7171164390372695e-07,
+            "rms_error": 3.7701088743497645e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 6.899171935970116e-07,
+            "rms_error": 1.8593541843915086e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.0621448165437641e-08,
+            "rms_error": 2.8722604411081276e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 10001,
+        "post_sample_rows": 10001,
+        "result_sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.7171164390372695e-07,
+            "rms_error": 3.7701088743497645e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 6.899171935970116e-07,
+            "rms_error": 1.8593541843915086e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.0621448165437641e-08,
+            "rms_error": 2.8722604411081276e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 10001,
+        "post_sample_rows": 10001,
+        "result_sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.7171164390372695e-07,
+            "rms_error": 3.7701088743497645e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 6.899171935970116e-07,
+            "rms_error": 1.8593541843915086e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.0621448165437641e-08,
+            "rms_error": 2.8722604411081276e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 10001,
+        "post_sample_rows": 10001,
+        "result_sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.7171164390372695e-07,
+            "rms_error": 3.7701088743497645e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 6.899171935970116e-07,
+            "rms_error": 1.8593541843915086e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.0621448165437641e-08,
+            "rms_error": 2.8722604411081276e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 10001,
+        "post_sample_rows": 10001,
+        "result_sha256": "a1f4724a34c2ac002ada2d7337e17876349c5bd38cef2f200a7e5ab0cb75f682"
+      }
+    ],
+    "modelica-fmi": [
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.47016524953969e-07,
+            "rms_error": 2.6536277386322445e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 5.110439038613634e-07,
+            "rms_error": 1.4474676818945186e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.107778091480327e-08,
+            "rms_error": 2.4735068627249763e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.47016524953969e-07,
+            "rms_error": 2.6536277386322445e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 5.110439038613634e-07,
+            "rms_error": 1.4474676818945186e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.107778091480327e-08,
+            "rms_error": 2.4735068627249763e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.47016524953969e-07,
+            "rms_error": 2.6536277386322445e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 5.110439038613634e-07,
+            "rms_error": 1.4474676818945186e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.107778091480327e-08,
+            "rms_error": 2.4735068627249763e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.47016524953969e-07,
+            "rms_error": 2.6536277386322445e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 5.110439038613634e-07,
+            "rms_error": 1.4474676818945186e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.107778091480327e-08,
+            "rms_error": 2.4735068627249763e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 1.47016524953969e-07,
+            "rms_error": 2.6536277386322445e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 5.110439038613634e-07,
+            "rms_error": 1.4474676818945186e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 1.107778091480327e-08,
+            "rms_error": 2.4735068627249763e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+      }
+    ]
+  },
+  "library_metadata": {
+    "OpenIPSL 3.2.0-dev": {
+      "convertFromVersion": [
+        "0.8.0",
+        "0.8.1",
+        "1.0.0",
+        "1.5.0",
+        "2.0.0"
+      ],
+      "path": "OpenIPSL",
+      "provides": [
+        "3.0.0",
+        "3.0.1"
+      ],
+      "sha": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
+      "support": "noSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "Modelica": "4.0.0"
+      },
+      "version": "3.2.0-dev",
+      "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/9a595ebfe42696650108dbaa47b112cf7afb24e1.zip"
+    },
+    "Modelica 4.0.0+maint.om": {
+      "convertFromVersion": [
+        "3.0.0",
+        "3.0.1",
+        "3.1.0",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "path": "Modelica",
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "ModelicaServices": "4.0.0"
+      },
+      "version": "4.0.0+maint.om",
+      "wasm": {
+        "2": {
+          "generation": 1,
+          "sha256": "28e4024ddc3add44af20f2f46270cd80c796e0cb50b12c8de395df18738b2f3d",
+          "systemLibraries": [
+            "libc"
+          ],
+          "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Modelica-wasm32-wasip1-81091880883ed119.zip"
+        }
+      },
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "ModelicaServices 4.0.0+maint.om": {
+      "path": "ModelicaServices",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "Complex 4.0.0+maint.om": {
+      "path": "Complex.mo",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    }
+  },
+  "fixture": {
+    "source_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+    "rendered_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+    "openipsl_version": "3.2.0-dev"
+  },
+  "fmu_structure": {
+    "states": [
+      "G1.avr.vf1",
+      "G1.avr.vm",
+      "G1.avr.vr",
+      "G1.machine.delta",
+      "G1.machine.e1d",
+      "G1.machine.e1q",
+      "G1.machine.e2d",
+      "G1.machine.e2q",
+      "G1.machine.w",
+      "G1.pss.derivativeLag.TF.x_scaled[1]",
+      "G1.pss.imLeadLag.TF.x_scaled[1]",
+      "G1.pss.imLeadLag1.TF.x_scaled[1]"
+    ],
+    "co_simulation": {
+      "modelIdentifier": "SMIB_CS_ONLY",
+      "needsExecutionTool": "false",
+      "canHandleVariableCommunicationStepSize": "true",
+      "canInterpolateInputs": "true",
+      "maxOutputDerivativeOrder": "1",
+      "canRunAsynchronuously": "false",
+      "canBeInstantiatedOnlyOncePerProcess": "false",
+      "canNotUseMemoryManagementFunctions": "false",
+      "canGetAndSetFMUstate": "false",
+      "canSerializeFMUstate": "false",
+      "providesDirectionalDerivative": "false"
+    },
+    "model_exchange_present": false,
+    "guid": "{65d8c06b-eebe-49a1-988a-494847d2674e}"
+  },
+  "packaging": {
+    "source": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/export/SMIB_CS_ONLY.fmu",
+    "destination": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/SMIB_CS_ONLY_ARM64.fmu",
+    "source_sha256": "6af09ee62206e87e3136b2a1656b026d3dbf08a5d5c29a4512b9e2ee5304f9b6",
+    "destination_sha256": "7845036e871c0d6eb0d0c3452a4baf2617f19744fa8c4a9ee4b68bd46dd899d3",
+    "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+  },
+  "identical_within_each_host": {
+    "fmpy": true,
+    "modelica-fmi": true
+  },
+  "output_derivatives": {
+    "pass": true,
+    "points": [
+      {
+        "time": 0.1,
+        "derivatives": {
+          "voltage": 2.7889481872759935e-12,
+          "rotorAngle": 8.370884395220716e-12,
+          "speed": 1.627111144232783e-13
+        },
+        "central_difference": {
+          "voltage": 3.3306690738754696e-12,
+          "rotorAngle": 8.881784197001252e-12,
+          "speed": 0.0
+        },
+        "absolute_errors": {
+          "voltage": 5.417208865994761e-13,
+          "rotorAngle": 5.108998017805362e-13,
+          "speed": 1.627111144232783e-13
+        },
+        "absolute_limits": {
+          "voltage": 0.00010000000000333067,
+          "rotorAngle": 0.00010000000000888179,
+          "speed": 0.0001
+        },
+        "rotor_angle_equation_error": 0.0,
+        "pass": true
+      },
+      {
+        "time": 0.25,
+        "derivatives": {
+          "voltage": -1.5548173722210412e-12,
+          "rotorAngle": 7.784922487555266e-12,
+          "speed": -1.4180720090247892e-13
+        },
+        "central_difference": {
+          "voltage": -1.6653345369377348e-12,
+          "rotorAngle": 8.881784197001252e-12,
+          "speed": 0.0
+        },
+        "absolute_errors": {
+          "voltage": 1.1051716471669359e-13,
+          "rotorAngle": 1.0968617094459866e-12,
+          "speed": 1.4180720090247892e-13
+        },
+        "absolute_limits": {
+          "voltage": 0.00010000000000166534,
+          "rotorAngle": 0.00010000000000888179,
+          "speed": 0.0001
+        },
+        "rotor_angle_equation_error": 0.0,
+        "pass": true
+      },
+      {
+        "time": 0.75,
+        "derivatives": {
+          "voltage": -0.25630008707300883,
+          "rotorAngle": 2.0490775261140346,
+          "speed": -0.03747302493076178
+        },
+        "central_difference": {
+          "voltage": -0.25629997642773183,
+          "rotorAngle": 2.049077461960813,
+          "speed": -0.03747302280365794
+        },
+        "absolute_errors": {
+          "voltage": 1.1064527699611304e-07,
+          "rotorAngle": 6.415322140185253e-08,
+          "speed": 2.127103840288136e-09
+        },
+        "absolute_limits": {
+          "voltage": 0.0003562999764277318,
+          "rotorAngle": 0.002149077461960813,
+          "speed": 0.00013747302280365793
+        },
+        "rotor_angle_equation_error": 2.509104035652854e-13,
+        "pass": true
+      },
+      {
+        "time": 1.0,
+        "derivatives": {
+          "voltage": 0.15284514616407743,
+          "rotorAngle": -2.088617955306901,
+          "speed": -0.043629532554009774
+        },
+        "central_difference": {
+          "voltage": 0.1528455323590583,
+          "rotorAngle": -2.088617866643494,
+          "speed": -0.04362952772674067
+        },
+        "absolute_errors": {
+          "voltage": 3.8619498085590287e-07,
+          "rotorAngle": 8.86634068386627e-08,
+          "speed": 4.827269105278642e-09
+        },
+        "absolute_limits": {
+          "voltage": 0.0002528455323590583,
+          "rotorAngle": 0.002188617866643494,
+          "speed": 0.00014362952772674066
+        },
+        "rotor_angle_equation_error": 1.5485390747471683e-12,
+        "pass": true
+      },
+      {
+        "time": 2.0,
+        "derivatives": {
+          "voltage": 0.05091968866447851,
+          "rotorAngle": -1.2873738900963372,
+          "speed": -0.015525999195708897
+        },
+        "central_difference": {
+          "voltage": 0.05091968543036174,
+          "rotorAngle": -1.2873737923613238,
+          "speed": -0.015525997985599282
+        },
+        "absolute_errors": {
+          "voltage": 3.234116772998785e-09,
+          "rotorAngle": 9.773501341570068e-08,
+          "speed": 1.2101096149436108e-09
+        },
+        "absolute_limits": {
+          "voltage": 0.00015091968543036173,
+          "rotorAngle": 0.0013873737923613238,
+          "speed": 0.00011552599798559929
+        },
+        "rotor_angle_equation_error": 2.511324481702104e-13,
+        "pass": true
+      },
+      {
+        "time": 5.0,
+        "derivatives": {
+          "voltage": 0.006605932740246035,
+          "rotorAngle": -0.08061466896518103,
+          "speed": -0.0002960339350209784
+        },
+        "central_difference": {
+          "voltage": 0.006605931976433332,
+          "rotorAngle": -0.08061466304387643,
+          "speed": -0.000296033960123232
+        },
+        "absolute_errors": {
+          "voltage": 7.638127023229524e-10,
+          "rotorAngle": 5.9213045994210844e-09,
+          "speed": 2.5102253609077252e-11
+        },
+        "absolute_limits": {
+          "voltage": 0.00010660593197643334,
+          "rotorAngle": 0.00018061466304387642,
+          "speed": 0.00010029603396012324
+        },
+        "rotor_angle_equation_error": 7.533834667228234e-13,
+        "pass": true
+      },
+      {
+        "time": 9.0,
+        "derivatives": {
+          "voltage": 0.00021605688210003747,
+          "rotorAngle": -0.0016167103093263848,
+          "speed": 5.925578287602207e-06
+        },
+        "central_difference": {
+          "voltage": 0.000216056863511227,
+          "rotorAngle": -0.0016167102134811984,
+          "speed": 5.925577251097991e-06
+        },
+        "absolute_errors": {
+          "voltage": 1.858881047678805e-11,
+          "rotorAngle": 9.584518638819373e-11,
+          "speed": 1.0365042157900461e-12
+        },
+        "absolute_limits": {
+          "voltage": 0.00010021605686351123,
+          "rotorAngle": 0.0001016167102134812,
+          "speed": 0.0001000059255772511
+        },
+        "rotor_angle_equation_error": 0.0,
+        "pass": true
+      }
+    ],
+    "h": 0.0001,
+    "criterion": "central difference max error <= 1e-4 + 1e-3*abs(reference); rotor angle derivative identity error <= 1e-10",
+    "scope": "First derivatives at seven smooth times; fault discontinuities and input interpolation are not tested."
+  },
+  "source_sha256": "04302faf02a421829fddbf8bc414a0de0cee0d7c5f32e166c26da299fb7629e2",
+  "reference_sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb",
+  "linked_libraries": "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/regression-3.2.0-dev/cs-only/import/TestSMIBCSOnly:\n\t/Users/USER/Developer/om-macos-build-m2max-20261103/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libSimulationRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libOpenModelicaRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libomcgc.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n"
+}

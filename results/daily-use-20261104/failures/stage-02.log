@@ -1,0 +1,11 @@
+FAIL
+Traceback (most recent call last):
+  File "/path/to/om-macos/scripts/build-native-package.py", line 191, in <module>
+    main()
+    ~~~~^^
+  File "/path/to/om-macos/scripts/build-native-package.py", line 175, in main
+    run(["/usr/bin/codesign", "--force", "--sign", "-", app], "codesign")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/om-macos/scripts/build-native-package.py", line 57, in run
+    raise RuntimeError(f"{name} failed; see {root/(name+'.log')}")
+RuntimeError: codesign failed; see /Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-02/codesign.log

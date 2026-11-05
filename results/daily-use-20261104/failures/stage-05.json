@@ -1,0 +1,6 @@
+{
+  "status": "FAIL",
+  "error": "[Errno 17] File exists: '/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/package-preview-05/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/share/cmake'",
+  "scope": "Developer preview; ad-hoc signing only; Xcode/CLT required; GUI, relocation and numerical acceptance are separate",
+  "last_command": null
+}

@@ -1,0 +1,16 @@
+{
+  "status": "CREATED; COLD_LAUNCH_VALIDATION_PENDING",
+  "launcher": "/Users/USER/Applications/OpenModelica 1.27.2 M2 Max.app",
+  "target": "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app",
+  "environment_library_path": "/Users/USER/Developer/om-macos-build-m2max-20261103/libraries:/Users/USER/.openmodelica/libraries",
+  "working_directory": "/Users/USER/Developer/om-macos-build-m2max-20261103/gui-acceptance",
+  "protected_sha256": {
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/bin/omc": "c8b8a7923e424325951f12213df9cd4703c311a58743c8f74cb21c17dd86f729",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/MacOS/OMEdit": "f7032457cf89ab30ed4ef3a2a12cf25a6f46df6012c17fb50e4ca017a229073e",
+    "/Users/USER/Developer/om-macos-build-m2max-20261103/install-gui-v1.27.2-apple-04/Applications/OMEdit-QtFix.app/Contents/PlugIns/platforms/libqcocoa.dylib": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+    "/opt/homebrew/opt/qtbase/lib/QtCore.framework/Versions/A/QtCore": "5ef20b686ee05ec97105b0b7ec09e9c2e5a796e1243dbb5c6fdeb3d99033a4c8",
+    "/opt/homebrew/opt/qtbase/lib/QtGui.framework/Versions/A/QtGui": "0eb2e155c4c4ac02231e4a2adf0dfaa0dff39f8a49f86d0c097b1509735729a2"
+  },
+  "behavior": "Open exact app path; reuse existing instance. Launch-time hashes guard compiler/app/plugin/Qt private ABI. Existing OMEdit preferences remain in effect and can override environment library/working paths.",
+  "scope": "Local launcher only, not a relocatable app or signed distribution; original installation unchanged"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+  "problems": [],
+  "roots": 101,
+  "images": 101,
+  "dependency_edges": 1742,
+  "forbidden_prefixes": [
+    "/Users/USER/Developer/om-macos-build-m2max-20261103",
+    "/opt/homebrew"
+  ],
+  "raw_audit_sha256": "2ac10ea7a30482e6dc8ca1cd6b063f98d78e37212e1ff5340e756b3f59ef32f0"
+}
