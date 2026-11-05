@@ -1,0 +1,17 @@
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/mounted-decay/DmgDecay_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.0, numberOfIntervals = 100, tolerance = 1e-8, method = 'dassl', fileNamePrefix = 'DmgDecay', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.001570792,
+    timeBackend = 0.006717973,
+    timeSimCode = 0.002434826,
+    timeTemplates = 0.0026499120000000004,
+    timeCompile = 0.23657123000000002,
+    timeSimulation = 0.138627642,
+    timeTotal = 0.388727437
+end SimulationResult;
+""

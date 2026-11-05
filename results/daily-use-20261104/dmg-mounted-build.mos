@@ -1,0 +1,2 @@
+loadFile("GuiDecay.mo"); getErrorString();
+simulate(GuiDecay,startTime=0,stopTime=1,numberOfIntervals=100,tolerance=1e-8,method="dassl",outputFormat="csv",fileNamePrefix="DmgDecay"); getErrorString();

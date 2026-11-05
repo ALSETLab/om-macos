@@ -4,9 +4,9 @@
   "counts": {
     "python": 27,
     "shell": 3,
-    "json": 158,
-    "markdown_links": 225,
-    "files": 522
+    "json": 162,
+    "markdown_links": 229,
+    "files": 529
   },
   "errors": [],
   "numerical_profiles": [
@@ -15,5 +15,6 @@
     "moved preview 3.1.0 PASS"
   ],
   "gui_status": "PENDING_COMPUTER_USE_APPROVAL",
-  "prior_result_log_files_preserved": 337
+  "prior_result_log_files_preserved": 337,
+  "dmg_read_only_mount_acceptance": "PASS; no GUI run"
 }

@@ -28,5 +28,20 @@
     "Fresh-user/second-host package acceptance pending"
   ],
   "fmpy_python": "Existing native 0.3.32 validation environment reused; its executable symlink is preserved to retain venv selection",
-  "artifact_scope": "Local developer preview only; no compiled binary uploaded or committed"
+  "artifact_scope": "Local developer preview only; no compiled binary uploaded or committed",
+  "developer_preview_dmg": {
+    "source_commit": "248c439a986a3983f19c3325348988ca4b906cc1",
+    "source_tree_dirty": false,
+    "bytes": 236649861,
+    "sha256": "6c8d6b1e93332071e5533b33e56026c19441a17a41cf84709260ae0e0dccb0ca",
+    "mounted_acceptance": "PASS",
+    "mounted_gui": "NOT_RUN",
+    "detached": true
+  },
+  "feature_pull_request": {
+    "url": "https://github.com/ALSETLab/om-macos/pull/2",
+    "draft": true,
+    "merged": false,
+    "reason": "new-app GUI acceptance pending"
+  }
 }

@@ -390,5 +390,47 @@
     "original_sha256": "dc90d9420e1f1e0ad655f0f197dba7c2d51fdf0442ea7c7d55a1617a4a06bf10",
     "normalized_sha256": "dc90d9420e1f1e0ad655f0f197dba7c2d51fdf0442ea7c7d55a1617a4a06bf10",
     "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/summary.json",
+    "destination": "dmg-summary.json",
+    "original_sha256": "cf5897397e7844c65636a5d82aa72fcc220af5b10e5e3d785717c81cbb75a1b8",
+    "normalized_sha256": "d352e6ab57993b5972e34b97eca903f507097344f74793cfaeac45ceae357f4d",
+    "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/mounted-acceptance.json",
+    "destination": "dmg-mounted-acceptance.json",
+    "original_sha256": "de085f6ef7d0828e7905de8b988f10883c5427bb37e033560791805709df5b82",
+    "normalized_sha256": "de085f6ef7d0828e7905de8b988f10883c5427bb37e033560791805709df5b82",
+    "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/OpenModelica-1.27.2-arm64-DeveloperPreview.dmg.sha256",
+    "destination": "dmg-checksum.txt",
+    "original_sha256": "5edeca47cfc642296f87c7a838b2f9570779f4bf808bcc76bba97c7c05f53f97",
+    "normalized_sha256": "5edeca47cfc642296f87c7a838b2f9570779f4bf808bcc76bba97c7c05f53f97",
+    "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/mounted-decay/build.mos",
+    "destination": "dmg-mounted-build.mos",
+    "original_sha256": "082736721773fb5fd8829235c9bc5e69ff0084037fad3b0e31624773f0f349c5",
+    "normalized_sha256": "082736721773fb5fd8829235c9bc5e69ff0084037fad3b0e31624773f0f349c5",
+    "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/mounted-decay/compile-and-run.log",
+    "destination": "dmg-mounted-compile.log",
+    "original_sha256": "df5c13db20912dd26ae61974c8437a2974b1ce3c9779046412c7b7c8eee925a4",
+    "normalized_sha256": "260c238d0f212d0354ef7f3efb781b2bfcd4cd584dceb5a04ea4aea356deb6a8",
+    "transformation": "path normalization; diagnostic log trailing spaces removed"
+  },
+  {
+    "source": "$HOME/Developer/om-macos-build-m2max-20261103/daily-use-20261104/preview-dmg-01/mounted-macho.json",
+    "destination": "dmg-mounted-macho-summary.json",
+    "original_sha256": "d2dd19b151063f4486d0f114527705cfa2db1cea60fe2e9574435a05218847f6",
+    "normalized_sha256": "f7a491ab905fef57934fc7432baebae141ba2565083f15ef646151e3f7c7d600",
+    "transformation": "compact derived report plus path normalization"
   }
 ]

@@ -44,3 +44,11 @@ All failed roots/logs remain outside Git. The compact reports and selected faile
 ## Remaining release requirements
 
 The GUI checks require the new app identities to be available to Computer Use or manual verification. No valid Developer ID signing identity is installed. Notarization, complete transitive notice/source review and a fresh-user/second-host package test remain pending. This is an ad-hoc developer preview and a same-host relocation result, not a supported or notarized distribution and not a clean-machine test. See [daily use](../../docs/DAILY-USE.md) and [packaging](../../docs/NATIVE-PACKAGE.md).
+
+## Read-only DMG check
+
+The local developer-preview DMG was created from clean source snapshot `248c439a986a3983f19c3325348988ca4b906cc1`. It is **236,649,861 bytes**, SHA256 `6c8d6b1e93332071e5533b33e56026c19441a17a41cf84709260ae0e0dccb0ca`. The binary remains outside Git; [creation metadata](dmg-summary.json) and [checksum](dmg-checksum.txt) are recorded here.
+
+The image was verified, mounted read-only without browsing, and tested from that mounted app. Signature, CLI version and a fresh analytical decay pass; maximum trajectory error is 2.7321e-8. The app plus generated decay executable passes a [separate dependency audit](dmg-mounted-macho-summary.json): 101 roots/images, 1,237 edges, zero problems, with the old build root, Homebrew and the earlier moved app directory forbidden. [Mounted acceptance](dmg-mounted-acceptance.json). The image was detached normally. GUI execution from the image was not run, and the preview/release limitations above remain.
+
+[PR2](https://github.com/ALSETLab/om-macos/pull/2) contains this feature work as a draft while GUI access is pending. PR1 is already merged into the default branch; this feature PR has not been merged.
