@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "Code/diff and provenance review; numerical reports remain separate",
+  "review": "Toolchain parameter plumbing and selected-PATH CMake resolution only; no numerical changes",
+  "coupled_unchanged_function_ASTs": [
+    "save",
+    "sha",
+    "exact",
+    "recurrence",
+    "read_grid",
+    "errors",
+    "write_csv",
+    "fmpy_worker",
+    "fix_initialization",
+    "coupled_source",
+    "gui_source"
+  ],
+  "historical_result_log_files": 448,
+  "historical_result_log_changes": [],
+  "negative_control": {
+    "invalid_developer_dir": "argparse rejected nonexistent developer directory before creating result root",
+    "result_root_created": false
+  },
+  "GUI_status": "Functional checks executed; confirmed accessibility defect preserved; full GUI acceptance not granted",
+  "code_review_findings": []
+}

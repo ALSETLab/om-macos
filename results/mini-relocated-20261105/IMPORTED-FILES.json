@@ -1,0 +1,137 @@
+{
+  "normalization": "Personal home and per-user temporary roots replaced; original raw logs retained locally outside Git",
+  "files": [
+    {
+      "source": "results/native-isolation-02/summary.json",
+      "file": "native-isolation-02.json",
+      "raw_sha256": "ed9fab73ce33e568560a26fa50c352d5ea9ccda7fe190b1ca71337dcc7badef9",
+      "normalized_sha256": "99788e1e093fdeb32d89e1d850c787cd70964942541304347eeab4c2f2f32c10"
+    },
+    {
+      "source": "results/native-isolation-02/models/summary.json",
+      "file": "isolation-models.json",
+      "raw_sha256": "758874cb4caddf897454c824033058e1da141ccbffbe8ea58777c99a32d8f10a",
+      "normalized_sha256": "39a1dddf1fda1e220dd99a526630059abab93b96311bfb580be7d583a449ca70"
+    },
+    {
+      "source": "results/native-isolation-02/me-import/summary.json",
+      "file": "isolation-me-import.json",
+      "raw_sha256": "7cbe47fac651149cbef0b7f77b7a00d5251de3683da397743d9da94ce78eb7ef",
+      "normalized_sha256": "5d8c9dbca97f2f3c4fafb0bd2d7af2d052dfd5630369dc70820f36bdd15345db"
+    },
+    {
+      "source": "results/native-isolation-02/cs-repeat/summary.json",
+      "file": "isolation-cs-repeat.json",
+      "raw_sha256": "fb29e32164998e8ee56ea8b7352335c812150f3db0c86efa8121489b92e574a3",
+      "normalized_sha256": "b93890e175583b7012022fd3019d9be375faeb04728b1fef20877f39bb07473a"
+    },
+    {
+      "source": "results/full-regression-01/summary.json",
+      "file": "full-regression-01.json",
+      "raw_sha256": "bce8fbced50c8dadf9c06c7164c7265b935af43fc5fe4c9c122945aa7dc7dd50",
+      "normalized_sha256": "f472003fc896c843e89a951b3a1d80c4ed316892233d931b00c811181cfb72ff"
+    },
+    {
+      "source": "results/full-regression-01/models/summary.json",
+      "file": "regression-models.json",
+      "raw_sha256": "b0f69dab856a194180786c420c8b8ecf8d63d41feb345f324448ca50a4c84053",
+      "normalized_sha256": "2f5cf5dc05bfad93f74705c5dc49d49023bd040d2abdd33a19c3ec8b02710a67"
+    },
+    {
+      "source": "results/full-regression-01/me-export/summary.json",
+      "file": "regression-me-export.json",
+      "raw_sha256": "04cad774ee56cb44b87f0185d6a47453cf21f19879db82c4cb0b3a5e1ebd1b65",
+      "normalized_sha256": "1c8c385a180f9ae44da0d659b63748365d3e0323b7f37f684a2870579f710909"
+    },
+    {
+      "source": "results/full-regression-01/me-import/summary.json",
+      "file": "regression-me-import.json",
+      "raw_sha256": "98f7de3693721a76e8f35f5f801f46d20046d1e1457bba6d9aacd35ac3a8b6c2",
+      "normalized_sha256": "80475560a560dc0bdf1e8d2484ff61f4aa1179a82f7b243ca020a4c628a1915b"
+    },
+    {
+      "source": "results/full-regression-01/cs-controls/summary.json",
+      "file": "regression-cs-build.json",
+      "raw_sha256": "498e3d985e60e6cdba85e5dd6e4e213675f62ae01fe51ff0b5ed3bada8deb270",
+      "normalized_sha256": "eb1908fc69e813bfbcac3ad42f7afcacb90b0a66ff4b115d59f03b2820e551e9"
+    },
+    {
+      "source": "results/full-regression-01/cs-repeat/summary.json",
+      "file": "regression-cs-repeat.json",
+      "raw_sha256": "423e9d4bc31017576d051c39095596e8ebb599f30980f0f3d2fb68b5652f01ab",
+      "normalized_sha256": "bf1f76b571aa1f9823b7fc1767d42772b4a4896c8984c57e9454ba903cc0ad5d"
+    },
+    {
+      "source": "results/full-regression-01/cs-only/summary.json",
+      "file": "regression-cs-only.json",
+      "raw_sha256": "db3f21ce63510b8778220e62297efdf256daf2ebdae828fbd0ad9ecb9470c8ef",
+      "normalized_sha256": "5c5ba54d12bb062100f6510a79569f0e3c227073d213bff4dfa303efa2082074"
+    },
+    {
+      "source": "results/full-regression-01/coupled/summary.json",
+      "file": "coupled-failed-01.json",
+      "raw_sha256": "124acb218ae2501b41b69c1dc0d650d2da1618babdb7af57ceaaf7da8f962707",
+      "normalized_sha256": "d2397866d2ceb96640059b4ec7240dbdf501f8090b20954c75f792f6adf282dd"
+    },
+    {
+      "source": "results/coupled-rerun-01/summary.json",
+      "file": "coupled-rerun-01.json",
+      "raw_sha256": "62411faa7f28afb1ab87d8cd146419409f309b78533fa6fe0df0d23bef7a8894",
+      "normalized_sha256": "eaa328369fff0bb0bae17866b2db7441bf40a4015dd86a9a263c567c574dbb79"
+    },
+    {
+      "source": "results/post-validator-homebrew.txt",
+      "file": "post-validator-homebrew.txt",
+      "raw_sha256": "42e637eebf304cf8b659a629d2374b92f9c0e8533f9c2965c181a92ac3ada1c3",
+      "normalized_sha256": "42e637eebf304cf8b659a629d2374b92f9c0e8533f9c2965c181a92ac3ada1c3"
+    },
+    {
+      "source": "gui/GUI-CHECKLIST.txt",
+      "file": "GUI-CHECKLIST.txt",
+      "raw_sha256": "b1f57efae03717dd9fda50d228943a3465a9b85104ce62b2f9924731f2e005ee",
+      "normalized_sha256": "93df6b1b60b472d4bcc253944abefea87bed62a3ef37984941e42208e81b6455"
+    },
+    {
+      "source": "results/initial-host-inventory.txt",
+      "file": "initial-host-inventory.txt",
+      "raw_sha256": "ddea9bd1bc0d3dedc4af493859563c72e7f76ed3de7150d62d262a119dfb9b3a",
+      "normalized_sha256": "cfc1b1ef9b3ce42b334b03ee38eec85c44e5063be6fa67aaadcf7467db42cea6"
+    },
+    {
+      "source": "results/native-isolation-01/summary.json",
+      "file": "native-isolation-01.json",
+      "raw_sha256": "c5e3d25b5d4e44db983cde2e851c8d393a4ddf20b56f8c6ee0bea6f7fc50dfe2",
+      "normalized_sha256": "78cafd549fd62e303766c250f3e6f64d9689a235ef0906b98e0d05c8c24c9f37"
+    },
+    {
+      "source": "results/gui-validation.json",
+      "file": "gui-validation.json",
+      "raw_sha256": "e20439bbb29d825f9d40fc3141b00c1ffa40512c4fd498f1567914640b167219",
+      "normalized_sha256": "cb58f79dcf66facab7b175a757fdef4327a6e43f1c9d04d8cc7000c7959fa457"
+    },
+    {
+      "source": "results/gui-process-evidence.json",
+      "file": "gui-process-evidence.json",
+      "raw_sha256": "a096412790fd6602c6668ae113512139285d45066ee92d5c896fe4ce10bed6a4",
+      "normalized_sha256": "56509d18e93da4be2b85b8abba2fe056fa93bfe99c1e06793120a6c8375408c9"
+    },
+    {
+      "source": "results/omedit-timeout-sample.txt",
+      "file": "omedit-accessibility-sample.txt",
+      "raw_sha256": "479c0f946e71e137183c905e594d02b9081ac32e02763cd56824f8dc5cf9d1b7",
+      "normalized_sha256": "479c0f946e71e137183c905e594d02b9081ac32e02763cd56824f8dc5cf9d1b7"
+    },
+    {
+      "source": "gui/work/GuiDecay/GuiDecay_mini_final.csv",
+      "file": "gui-decay-final.csv",
+      "raw_sha256": "f17979f3683410a2a95eb8dc921e5a80a53f58aa2c0b8211a169a3c67c5d983c",
+      "normalized_sha256": "f17979f3683410a2a95eb8dc921e5a80a53f58aa2c0b8211a169a3c67c5d983c"
+    },
+    {
+      "source": "gui/work/Coupled_FMI_CS/Coupled_FMI_CS_mini.csv",
+      "file": "gui-coupled.csv",
+      "raw_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "normalized_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    }
+  ]
+}

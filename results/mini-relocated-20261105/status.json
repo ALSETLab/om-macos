@@ -1,0 +1,118 @@
+{
+  "status": "NUMERICAL_PASS; GUI_FUNCTIONAL_CHECKS_WITH_CONFIRMED_ACCESSIBILITY_DEFECT",
+  "date_local": "2026-11-05",
+  "time_zone": "America/New_York",
+  "scope": "Relocated notice-integrated preview acceptance; not a compiler source rebuild",
+  "handoff_commit": "05c8c6a08d39ca52107b5923bd0ebf3828ff294b",
+  "branch": "mini/relocated-acceptance-20261105",
+  "host": {
+    "model": "Mac mini Mac14,12",
+    "chip": "Apple M2 Pro",
+    "memory_gib": 32,
+    "macOS": "27.2",
+    "build": "26B123",
+    "physical_identity_relative_to_original_host": "Not established; same model/chip does not prove different physical hardware"
+  },
+  "initial_state": {
+    "full_xcode": false,
+    "developer_directory": "/Library/Developer/CommandLineTools",
+    "sdk": "27.2",
+    "clang": "21.0.0 (clang-2100.4.1.1)",
+    "homebrew": "7.0.12",
+    "homebrew_formulae": {
+      "gh": "2.103.3"
+    },
+    "apple_python": "3.9.6",
+    "git": "2.54.0 (Apple Git-157)",
+    "changes_before_this_session": "CLT and Homebrew present at first inventory; agent installed no dependencies"
+  },
+  "transfer": {
+    "status": "PASS",
+    "checksum_entries": 6,
+    "source_archive_initially_absent": "Arrived during session; reverified complete checksum set",
+    "zip_sha256": "d6262c7142f1cf64025fcf0d82d33c4ba092869ab1c1ce1c379a88e7601d9c04",
+    "source_archive_sha256": "0e6a124051cd96b0e8402fdf915cca30209341b172e52176c02743935cff0101"
+  },
+  "app": {
+    "signature_deep_strict": "PASS",
+    "quarantine": "Present and preserved",
+    "gatekeeper_assessment": "Rejected by spctl --assess --type execute --verbose=4",
+    "first_version_stage_exit": -9,
+    "interpretation": "Signal 9 with empty output is consistent with launch enforcement; no numerical stage ran",
+    "security_changes": "None; owner asked to approve this specific app through macOS",
+    "owner_launch_approval": "Owner replied done after request to approve specific app via macOS Privacy & Security > Open Anyway",
+    "quarantine_after_approval": "Present; flags changed from 0081 to 00c1. No agent xattr removal or security-policy change",
+    "version_after_approval": "PASS",
+    "post_numerical_signature": "PASS"
+  },
+  "computer_use": {
+    "local_inventory": "Available; local desktop apps listed",
+    "terminal": "Denied for safety reasons",
+    "finder": "Not approved",
+    "screenshot": "Native screenshots observed; historical baseline preserved; screenshots not committed",
+    "GUI_acceptance": "FUNCTIONAL_CHECKS_EXECUTED_WITH_UNREPAIRED_DEFECT",
+    "current_state": "Resolved after owner switched from Full Access to approval-based mode; native app operated directly",
+    "manual_checklist": "GUI-CHECKLIST.txt",
+    "latest_diagnosis": "GUI result-tree expansion caused a confirmed Qt Cocoa accessibility exception; owner Force Quit; recovery, normal quit/relaunch and final functional checks succeeded",
+    "report": "gui-validation.json"
+  },
+  "native_isolation": {
+    "status": "PASS",
+    "report": "native-isolation-02.json",
+    "stages": [
+      "denial control",
+      "compiler version",
+      "four OpenIPSL cases",
+      "fresh ME export",
+      "native reference",
+      "five ME imports and OMSimulator",
+      "fresh decay/dual-SMIB CS build",
+      "five CS repeats per control",
+      "deep/strict signature"
+    ]
+  },
+  "external_fmpy": "PASS; fresh native ARM64 Python 3.15.2/FMPy 0.3.32; 19 hash-locked wheels",
+  "source_kit": {
+    "manifest_files_matching": 14192,
+    "manifest_entries": 14193,
+    "exception": "sources/repaired-OMSimulator/3rdParty/sundials-5.4.0/test/._testRunner",
+    "expected_sha256": "6157a7536f9dd8653724a74de99196c04d5d98ddc990edea384958b4d8d5aa4e",
+    "archive_member_sha256": "a62d943ffa6983657a4cfb157e640f4b808c9946369ae57ea8e2da9b517f3f42",
+    "archive_member_bytes": 163,
+    "archive_member_magic": "00051607 (AppleDouble)",
+    "interpretation": "Archive passes transfer checksum; internal sidecar differs from source-file manifest and macOS tar consumes it as metadata. Preserve exception for source-kit packaging correction; no complete source integrity claim"
+  },
+  "remaining": [
+    "High effort diagnosis and separate-candidate repair/revalidation of Qt Cocoa result-tree accessibility failure",
+    "Sanitized results review and private PR/merge",
+    "Source-kit AppleDouble sidecar packaging exception",
+    "Complete source/notice/static-link/Chromium mapping and replacement route",
+    "Developer ID/notarization owner setup"
+  ],
+  "preservation": {
+    "earlier_evidence": "Unmodified",
+    "working_installations": "Preserved",
+    "quarantine": "Preserved",
+    "upstream_contact": "None",
+    "stress_research": "Paused",
+    "credentials_screenshots_binaries": "Not committed"
+  },
+  "clean_machine_acceptance_claim": false,
+  "numerical_regression": {
+    "status": "PASS_ACROSS_PRIMARY_RUN_AND_SCOPED_RERUN",
+    "primary_driver_report": "full-regression-01.json",
+    "primary_driver_status": "FAIL preserved: coupled runner hardcoded absent /opt/homebrew/bin/cmake",
+    "stages_before_failure": [
+      "models",
+      "ME export/FMPy",
+      "five ME imports/OMSimulator",
+      "CS build",
+      "CS repeats",
+      "genuine CS-only/repeats/output derivatives"
+    ],
+    "coupled_rerun": "PASS; coupled-rerun-01.json",
+    "repair": "Resolve CMake from selected validation PATH and record it; bundled CMake selected. Numerical functions/criteria unchanged",
+    "fresh_fmus_wrappers": true,
+    "compiler_source_rebuild": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "processes": [
+    "16288 S       13:36   0.0 /private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin"
+  ],
+  "loaded_app_components": [
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/QtWebEngineCore",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources_100p.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources_200p.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_locales/en-GB.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/icudtl.dat",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_devtools_resources.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/icudtl.dat",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources_100p.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources_200p.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_resources.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_devtools_resources.pak",
+    "/private/tmp/REDACTED/AppTranslocation/323091E5-1153-42EA-8029-89D6C0911E61/d/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Resources/qtwebengine_locales/en-GB.pak"
+  ]
+}

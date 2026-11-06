@@ -1,0 +1,12 @@
+{
+  "status": "FAIL",
+  "files_checked": 14192,
+  "manifest": "results/release-readiness-20261105/source-kit-files.sha256",
+  "scope": "Transferred source-kit integrity only; no source build or complete distribution review",
+  "errors": [
+    {
+      "file": "sources/repaired-OMSimulator/3rdParty/sundials-5.4.0/test/._testRunner",
+      "error": "missing"
+    }
+  ]
+}

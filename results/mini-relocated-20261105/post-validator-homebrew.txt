@@ -1,0 +1,10 @@
+ca-certificates 2026-11-05
+gh 2.103.3
+lz4 1.11.0
+mpdecimal 4.0.1
+openssl@4 4.1.0
+python@3.15 3.15.2
+readline 8.3.6
+sqlite 3.54.1
+xz 5.8.4
+zstd 1.5.7_1

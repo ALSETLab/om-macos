@@ -23,7 +23,11 @@ def main():
     parser.add_argument("--modelica-fmi", type=Path)
     parser.add_argument("--app", type=Path)
     parser.add_argument("--packaged-toolchain", action="store_true", help="Use only INSTALL/bin and system tools, excluding Homebrew from PATH")
+    parser.add_argument("--developer-dir", type=Path, default=Path("/Applications/Xcode.app/Contents/Developer"),
+                        help="Explicit developer toolchain profile; default retains validated full Xcode")
     args = parser.parse_args()
+    if not args.developer_dir.is_dir():
+        parser.error("--developer-dir must identify an installed developer directory")
     base, root, libraries = args.base.resolve(), args.root.resolve(), args.libraries.resolve()
     if root.exists() or "Dropbox" in root.parts:
         parser.error("--root must be new and outside Dropbox")
@@ -35,7 +39,7 @@ def main():
     python = (args.python or base/"fmi-acceptance-20261101-01/fmpy-venv/bin/python").expanduser().absolute()
     project = Path(__file__).resolve().parents[1]
     scripts = project/"scripts"
-    env = dict(os.environ, OPENMODELICALIBRARY=str(libraries), DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer")
+    env = dict(os.environ, OPENMODELICALIBRARY=str(libraries), DEVELOPER_DIR=str(args.developer_dir.resolve()))
     env["PYTHONDONTWRITEBYTECODE"] = "1"  # Keep signed packaged Python bindings immutable.
     env["PATH"] = "/opt/homebrew/opt/make/libexec/gnubin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
     if args.packaged_toolchain:
@@ -45,7 +49,7 @@ def main():
     common = ["--libraries", libraries, "--openipsl-version", args.openipsl_version]
     root.mkdir(parents=True)
     report = {"status": "RUNNING", "suite": args.suite, "library_metadata": pins, "stages": [],
-              "python": str(python), "validation_environment": {key: env.get(key) for key in ["PATH", "CMAKE_GENERATOR", "PYTHONDONTWRITEBYTECODE"]},
+              "python": str(python), "validation_environment": {key: env.get(key) for key in ["PATH", "DEVELOPER_DIR", "CMAKE_GENERATOR", "PYTHONDONTWRITEBYTECODE"]},
               "scope": "Existing documented numerical acceptance only; no compiler rebuild, GUI check or new stress research"}
 
     def run(name, command, summary):

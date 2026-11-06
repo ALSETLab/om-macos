@@ -35,3 +35,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Daily-use and developer-preview work, 2026-11-04
 
 `results/daily-use-20261104/` separately records the two pinned-version numerical runs and the moved developer-preview numerical/dependency checks. Its import manifest identifies source files and normalization/compaction. The archive preserves packaging failures and keeps GUI/tool-approval and release gaps explicit. Native helper source is original ALSETLab BSD-3-Clause material; copied runtime/Qt/tool components retain upstream terms. Compiled apps, DMGs and complete local logs remain outside Git. All 337 earlier result/log files at `1eaabc2` are preserved.
+
+## Mini relocated-app continuation, 2026-11-05
+
+`results/mini-relocated-20261105/` contains separately sanitized initial inventory, failed and successful native/FMI reports, external-validator metadata and signing/static-audit summaries. Its import manifest records raw and normalized hashes; source/build/app/cache/full-log trees remain outside Git. Earlier dated evidence is unchanged. Toolchain selection and coupled CMake resolution changed only driver plumbing; numerical functions and criteria remain unchanged. GUI and complete distribution review remain open.

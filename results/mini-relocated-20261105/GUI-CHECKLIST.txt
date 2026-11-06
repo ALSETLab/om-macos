@@ -1,0 +1,40 @@
+MINI VISIBLE OMEDIT CHECKS — NOT YET EXECUTED
+
+Use this exact owner-approved app:
+/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app
+
+1. Launch visibly. In Options > General, set working directory to:
+/Users/USER/Developer/om-mini-acceptance-20261105/gui/work
+Confirm pinned Modelica 4.0.0 loads. Do not change security settings or renderer isolation.
+
+2. File > Open Model/Library File(s):
+/Users/USER/Developer/om-mini-acceptance-20261105/gui/models/GuiDecay.mo
+Open Documentation: the Native Mac GUI validation heading and analytic formula must render.
+Edit only the description text to identify the Mini, save the copied model, then simulate.
+Simulation Setup: start 0, stop 1, interval 0.01, tolerance 1e-8, CSV, four processors, variable filter x.
+Use filename GuiDecay_mini.csv (no absolute path). Plot x; expect x(1) about 0.3678794412.
+
+3. Open Install Library. Confirm names and versions appear. Install OpenIPSL 3.1.0.
+A successful installation is separate from loading it. Explicitly open its installed package.mo:
+/Users/USER/.openmodelica/libraries/OpenIPSL 3.1.0/package.mo
+Expand the OpenIPSL tree and Examples. Report the actual installed version/path if different; do not silently choose another release.
+
+4. Open the packaged repaired FMI library, then the two newly generated CS-only files in this order:
+/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/package.mo
+/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/cs-only/import/ImportedSMIBCSOnly.mo
+/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/cs-only/import/TestSMIBCSOnly.mo
+Simulate TestSMIBCSOnly: start 0, stop 10, interval 0.001, tolerance 1e-8, CSV, four processors, filter voltage|rotorAngle|speed.
+Filename TestSMIBCSOnly_mini.csv. Plot voltage. These wrappers/FMUs were regenerated on this Mini.
+
+5. Open this new standalone coupled model:
+/Users/USER/Developer/om-mini-acceptance-20261105/results/coupled-rerun-01/Coupled_FMI_CS.mo
+Simulate Coupled_FMI_CS: start 0, stop 5.00625, interval 0.0125, tolerance 1e-10, CSV, four processors, filter x|z|y.
+Keep communicationStep at 0.0125 and directGain at 0.25. Filename Coupled_FMI_CS_mini.csv.
+Plot x and z; report whether both curves are visible.
+
+6. Quit OMEdit normally, relaunch the same app, reopen GuiDecay and check Documentation and the populated catalog again.
+The launcher manages its private working-directory preference on launch; keep the CSV files from this run in the fresh Developer work directory above.
+
+Reply with PASS/FAIL for launch, Documentation, edit/save/decay plot, catalog install, explicit OpenIPSL load/tree, CS voltage plot, coupled plot, and cold relaunch.
+Record exact errors. Numerical CSV checks and final signature verification will be performed separately by the agent.
+No screenshot, credentials or binaries will be committed.

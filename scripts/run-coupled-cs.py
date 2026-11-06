@@ -171,7 +171,7 @@ end {class_name};
 '''
 
 
-def rebuild_with_input_restart(original, root, execute):
+def rebuild_with_input_restart(original, root, execute, cmake):
     """Rebuild only this FMU's runtime copy; no installed runtime mutation."""
     name = original.stem
     folder = root/('runtime-'+name)
@@ -197,11 +197,11 @@ def rebuild_with_input_restart(original, root, execute):
     patch = folder/'input-restart.patch'
     patch.write_text(''.join(difflib.unified_diff(before.splitlines(True), after.splitlines(True),
         fromfile='a/fmu2_model_interface.c', tofile='b/fmu2_model_interface.c')))
-    execute(['/opt/homebrew/bin/cmake', '-S', unpacked/'sources', '-B', build, '-G', 'Ninja',
+    execute([cmake, '-S', unpacked/'sources', '-B', build, '-G', 'Ninja',
         '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_C_COMPILER=/usr/bin/clang',
         '-DCMAKE_OSX_ARCHITECTURES=arm64', '-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2'],
         folder, folder/'configure.log')
-    execute(['/opt/homebrew/bin/cmake', '--build', build, '--parallel', '4', '--target', 'create_fmu'],
+    execute([cmake, '--build', build, '--parallel', '4', '--target', 'create_fmu'],
         folder, folder/'build.log')
     rebuilt = folder/(name+'.fmu')
     if not rebuilt.is_file():
@@ -267,6 +267,10 @@ def main():
             raise RuntimeError(f'Exit {result.returncode}: {log}')
 
     try:
+        cmake = shutil.which('cmake', path=env['PATH'])
+        if args.restart_input_solver and cmake is None:
+            raise ValueError('CMake not found on selected validation PATH')
+        report['cmake'] = cmake
         export = root/'export'
         export.mkdir()
         source = PROJECT/'models/CoupledCSReference.mo'
@@ -287,7 +291,7 @@ buildModel(CoupledCSReference.Monolithic,startTime=0,stopTime=5,numberOfInterval
         for name in ['StageA', 'StageB']:
             original, compatible = export/(name+'.fmu'), root/(name+'_ARM64.fmu')
             if args.restart_input_solver:
-                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute)
+                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute, cmake)
             metadata = prepare(original, compatible)
             with zipfile.ZipFile(original) as z:
                 xml = ET.fromstring(z.read('modelDescription.xml'))

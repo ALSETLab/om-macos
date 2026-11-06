@@ -1,0 +1,55 @@
+Recorded UTC: 2026-11-06T02:09:46Z
+ProductName:		macOS
+ProductVersion:		27.2
+BuildVersion:		26B123
+machdep.cpu.brand_string: Apple M2 Pro
+hw.model: Mac14,12
+hw.memsize: 34359738368
+hw.ncpu: 10
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   926Gi    33Gi   870Gi     4%    463k  9.1G    0%   /System/Volumes/Data
+Selected developer directory: /Library/Developer/CommandLineTools
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+27.2
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
+26.5
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX26.sdk
+26.5
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX27.2.sdk
+27.2
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk
+27.2
+Homebrew: /opt/homebrew/bin/brew
+Homebrew 7.0.12
+gh 2.103.3
+Homebrew absent at /usr/local/bin/brew
+Tool not on PATH: cmake
+Tool not on PATH: ninja
+Tool path only (not executed): make = /usr/bin/make
+Tool not on PATH: gmake
+Tool not on PATH: ccache
+Tool not on PATH: gettext
+Tool not on PATH: pkgconf
+Tool path only (not executed): git = /usr/bin/git
+Tool path only (not executed): java = /usr/bin/java
+Tool path only (not executed): python3 = /usr/bin/python3
+Tool not on PATH: cargo
+Tool not on PATH: rustc
+Present: /Library/Developer/CommandLineTools
+Present: /Library/Java/JavaVirtualMachines
+Absent: /Library/Frameworks/Python.framework
+Absent: /opt/local
+Absent: /Users/USER/.openmodelica
+Absent: /Users/USER/.config/openmodelica
+Present: /Users/USER/Library/Caches/Homebrew
+Relevant app: /Applications/ChatGPT.app
+com.apple.pkg.CLTools_SDK_macOS13
+com.apple.pkg.CLTools_SDK_macOS12
+com.apple.pkg.CLTools_Executables
+com.apple.pkg.CLTools_SDK_macOS_LMOS
+com.apple.pkg.CLTools_SDK_macOS14
+com.apple.pkg.CLTools_SDK_macOS_NMOS
+com.apple.pkg.CLTools_SDK_macOS110
+com.apple.pkg.CLTools_SwiftBackDeploy
+com.apple.pkg.CLTools_macOS_SDK
+Scope: conventional roots/selected tools only; not proof that no custom installation exists.

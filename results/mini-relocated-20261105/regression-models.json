@@ -1,0 +1,629 @@
+{
+  "status": "PASS",
+  "library": {
+    "convertFromVersion": [
+      "0.8.0",
+      "0.8.1",
+      "1.0.0",
+      "1.5.0",
+      "2.0.0"
+    ],
+    "path": "OpenIPSL",
+    "provides": [
+      "3.0.0",
+      "3.0.1"
+    ],
+    "sha": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+    "support": "support",
+    "uses": {
+      "Complex": "4.0.0",
+      "Modelica": "4.0.0"
+    },
+    "version": "3.1.0",
+    "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5.zip"
+  },
+  "compiler": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+  "compiler_sha256": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8",
+  "initial_screen": false,
+  "criterion": "max absolute difference / max(1, peak absolute tighter result) <= 1e-3, away from event windows",
+  "scope": "Same-compiler tolerance consistency; not independent reference verification. SMIB is intentionally unstable.",
+  "cases": [
+    {
+      "name": "SMIB",
+      "model": "OpenIPSL.Examples.KundurSMIB.SMIB",
+      "stop_time": 10,
+      "signals": [
+        "B1.v",
+        "G1.machine.delta"
+      ],
+      "tolerances": [
+        "1e-8",
+        "1e-10"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+          "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 2.065,
+        "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/SMIB",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/base",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.17,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/base/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 0.7455932815944545,
+            "G1.machine.delta": 1773.139949300675
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/SMIB",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/tight",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-10",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.103,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/SMIB/tight/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 0.7455927659315987,
+            "G1.machine.delta": 1773.13995180495
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 995,
+        "event_times_excluded_with_one_interval_margin": [
+          0.5000000000000306,
+          0.5000000000015072,
+          0.5700000000000186,
+          0.5700000000015715
+        ],
+        "signals": {
+          "B1.v": {
+            "max_abs_difference": 1.1963656752156382e-05,
+            "rms_difference": 5.45868042023816e-06,
+            "normalizing_scale": 1.0,
+            "max_normalized_difference": 1.1963656752156382e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "G1.machine.delta": {
+            "max_abs_difference": 4.938132269671769e-05,
+            "rms_difference": 3.250955230635696e-05,
+            "normalizing_scale": 1773.13995180495,
+            "max_normalized_difference": 2.784964753991949e-08,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "IEEE9",
+      "model": "OpenIPSL.Examples.IEEE9.IEEE_9_Buses",
+      "stop_time": 20,
+      "signals": [
+        "B7.v",
+        "B8.v",
+        "B9.v"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-8"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+          "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 3.343,
+        "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/IEEE9",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/base",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=20",
+            "-stepSize=0.02",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.452,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/base/runtime.log",
+          "rows": 1016,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 20.0,
+            "B7.v": 1.045046020246567,
+            "B8.v": 1.033630139144292,
+            "B9.v": 1.048232528178176
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/IEEE9",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/tight",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=20",
+            "-stepSize=0.02",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.644,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE9/tight/runtime.log",
+          "rows": 1016,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 20.0,
+            "B7.v": 1.045046192721959,
+            "B8.v": 1.03363106506425,
+            "B9.v": 1.048234472602408
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 992,
+        "event_times_excluded_with_one_interval_margin": [
+          2.000000000004003,
+          2.000000000400023,
+          3.00000000000601,
+          3.000000000600031,
+          3.100000000006238,
+          3.100000000620041,
+          3.100706944472004,
+          3.100706992568475,
+          3.100929372607606,
+          3.100929424178841,
+          3.100929506009422,
+          3.100929532631614,
+          3.100929557668869,
+          3.10092982179643
+        ],
+        "signals": {
+          "B7.v": {
+            "max_abs_difference": 2.3154620143017723e-05,
+            "rms_difference": 7.095428263840951e-06,
+            "normalizing_scale": 1.087279997161948,
+            "max_normalized_difference": 2.129591292349407e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B8.v": {
+            "max_abs_difference": 2.0245304539923126e-05,
+            "rms_difference": 5.378363009444103e-06,
+            "normalizing_scale": 1.076176474575272,
+            "max_normalized_difference": 1.881225339730012e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B9.v": {
+            "max_abs_difference": 2.2928213647022133e-05,
+            "rms_difference": 6.132248044508968e-06,
+            "normalizing_scale": 1.092699895111085,
+            "max_normalized_difference": 2.0983083964413878e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "IEEE14",
+      "model": "OpenIPSL.Examples.IEEE14.IEEE_14_Buses",
+      "stop_time": 10,
+      "signals": [
+        "B1.v",
+        "B2.v",
+        "B3.v",
+        "B6.v",
+        "B8.v"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-8"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+          "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 5.315,
+        "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/IEEE14",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/base",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 1.458,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/base/runtime.log",
+          "rows": 1132,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 1.060196293387806,
+            "B2.v": 1.045171790009774,
+            "B3.v": 1.010219599802369,
+            "B6.v": 1.070135695932319,
+            "B8.v": 1.090106324089664
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/IEEE14",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/tight",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 1.958,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/IEEE14/tight/runtime.log",
+          "rows": 1144,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 1.060196809715964,
+            "B2.v": 1.045172193864794,
+            "B3.v": 1.010219874998534,
+            "B6.v": 1.07013600784105,
+            "B8.v": 1.09010657196878
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 946,
+        "event_times_excluded_with_one_interval_margin": [
+          1.000000000002014,
+          1.000000000200007,
+          1.124770267553848,
+          1.124771928776554,
+          1.200000000002403,
+          1.200000000240012,
+          1.200001474622754,
+          1.200001474892433,
+          1.200007922875052,
+          1.200007923208693,
+          1.200008040960999,
+          1.200008041204764,
+          1.200011808871838,
+          1.200011814050617,
+          1.200014825402954,
+          1.200014825646983,
+          1.210619720997848,
+          1.210619946206936,
+          1.211616735402235,
+          1.211616812138233,
+          1.214759091682271,
+          1.214759216111215,
+          1.214886988948169,
+          1.214887102841461,
+          1.218458399499568,
+          1.218458529695207,
+          1.218678939696452,
+          1.218678982713675,
+          1.220585331371519,
+          1.22058552095174,
+          1.220680353011771,
+          1.220680357334075,
+          1.220680578467126,
+          1.220680578468399,
+          1.22068058369282,
+          1.221039714109082,
+          1.221039909144498,
+          1.223699341076343,
+          1.223699349239954,
+          1.223886795916044,
+          1.223886891685139,
+          1.223887678539991,
+          1.223887678559457,
+          1.223887775582414,
+          1.223888612593406,
+          1.22515507837809,
+          1.225155538742869,
+          1.227583461608535,
+          1.227584139766156,
+          1.228424669114737,
+          1.228424978150447,
+          1.228711437559783,
+          1.228711455317928,
+          1.228713510442546,
+          1.228713521321068,
+          1.228713521427784,
+          1.228713724857084,
+          1.232602665766376,
+          1.232603461166922,
+          1.233301647399325,
+          1.233301802909849,
+          1.233314092452136,
+          1.233314096304404,
+          1.233314186125727,
+          1.233314189960637,
+          1.233314292287305,
+          1.234473891327559,
+          1.234475348718134,
+          1.242579538191642,
+          1.242579825740767,
+          1.244483157577329,
+          1.24448345848238,
+          1.244577633964901,
+          1.244577745813148,
+          1.244577857682816,
+          1.244577968618662,
+          1.24457807196821,
+          1.244578852813222,
+          1.62243925046827,
+          1.622441291928572,
+          1.710878716335086,
+          1.710878924589412,
+          1.789088137615938,
+          1.78909020417075,
+          1.862863143684323,
+          1.862866315471873,
+          1.934658895541308,
+          1.93466470357933,
+          2.005082097037607,
+          2.005083334143899,
+          2.073558745173975,
+          2.07355992052441,
+          2.139240166404293,
+          2.1392439978128,
+          2.201518528102891,
+          2.201523378549846,
+          2.260013947976173,
+          2.260018039010427,
+          2.314420549401923,
+          2.314426278393201,
+          2.36440201085356,
+          2.364409083482369,
+          2.409502497148804,
+          2.409509561702921,
+          2.449076512232434,
+          2.449083493995574,
+          2.482231965351409,
+          2.482239062593678,
+          2.507816182317039,
+          2.507823621205079,
+          2.524627973445831,
+          2.524635822834093,
+          2.532441586323445,
+          2.532449551089282,
+          2.53411640821183,
+          2.53412476841525,
+          2.534188536457545,
+          2.534196811138682,
+          2.534196941093374,
+          2.534196969889069,
+          3.101420554836766,
+          3.101431031721847,
+          3.10143103190246,
+          3.138937833237233,
+          3.138949768277686,
+          3.163933783691308,
+          3.163946312171623,
+          3.178371401819428,
+          3.178384459491702,
+          3.183860169094966,
+          3.183875091269052,
+          3.184657245714675,
+          3.184672373478118,
+          3.184673345981825,
+          3.184688446637384,
+          3.184688453097721
+        ],
+        "signals": {
+          "B1.v": {
+            "max_abs_difference": 1.2329335379313022e-06,
+            "rms_difference": 5.265294795781062e-07,
+            "normalizing_scale": 1.166703484851071,
+            "max_normalized_difference": 1.0567668254532431e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B2.v": {
+            "max_abs_difference": 1.0059245119098392e-06,
+            "rms_difference": 4.216231691007381e-07,
+            "normalizing_scale": 1.128429405831997,
+            "max_normalized_difference": 8.914376980172417e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B3.v": {
+            "max_abs_difference": 7.858559980533641e-07,
+            "rms_difference": 3.2876046082252983e-07,
+            "normalizing_scale": 1.067552526722009,
+            "max_normalized_difference": 7.361286478955628e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B6.v": {
+            "max_abs_difference": 8.449824409062501e-07,
+            "rms_difference": 3.357071112258777e-07,
+            "normalizing_scale": 1.135670507006237,
+            "max_normalized_difference": 7.440383770586106e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B8.v": {
+            "max_abs_difference": 7.894675571051835e-07,
+            "rms_difference": 2.761579028366444e-07,
+            "normalizing_scale": 1.149005338218538,
+            "max_normalized_difference": 6.870878061621579e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "Nordic44",
+      "model": "OpenIPSL.Examples.N44.Original.Nordic44_Original_Case",
+      "stop_time": 10,
+      "signals": [
+        "bus_7020.v",
+        "G1_bus6500.gENSAL.SPEED"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-7"
+      ],
+      "fixture": {
+        "source_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+        "rendered_sha256": "8a286f2f52e3338bd4813fea6aadeedc1099d44824908980fc9cf4da3af01ab0",
+        "openipsl_version": "3.1.0"
+      },
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+          "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 115.628,
+        "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/Nordic44_MinimalTearing",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/base",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 1.298,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/base/runtime.log",
+          "rows": 1004,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "bus_7020.v": 1.000011212789923,
+            "G1_bus6500.gENSAL.SPEED": -1.449644537320607e-05
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/Nordic44_MinimalTearing",
+            "-inputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44",
+            "-outputPath=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/tight",
+            "-r=/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-7",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.765,
+          "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/models/Nordic44/tight/runtime.log",
+          "rows": 1004,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "bus_7020.v": 1.00001107999531,
+            "G1_bus6500.gENSAL.SPEED": -1.446997367199933e-05
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 998,
+        "event_times_excluded_with_one_interval_margin": [
+          2.000000000040019,
+          2.000000000400044
+        ],
+        "signals": {
+          "bus_7020.v": {
+            "max_abs_difference": 2.4553807898008984e-07,
+            "rms_difference": 9.384891088040537e-08,
+            "normalizing_scale": 1.000725317926813,
+            "max_normalized_difference": 2.453601148902351e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "G1_bus6500.gENSAL.SPEED": {
+            "max_abs_difference": 4.6699677578589897e-08,
+            "rms_difference": 1.6851317288380445e-08,
+            "normalizing_scale": 1.0,
+            "max_normalized_difference": 4.6699677578589897e-08,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    }
+  ]
+}
