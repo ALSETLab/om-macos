@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "method": "Local source/diff review by implementing agent; not independent/upstream approval",
+  "prior_result_log_files_preserved": 507,
+  "controls": "8 passed under system Python3.9 and external Python3.15",
+  "source_script_binding": "Current writer/verifier/packaging/fresh-user/test/Cocoa patch inputs equal copies in paired kit",
+  "numerical_changes": "None; r1 metadata/signature only. Earlier full candidate acceptance retained separately. Mounted decay newly executed.",
+  "reviewed": [
+    "Every nonmetadata baseline source hash enforced; AppleDouble is recorded as metadata, not an ignored source mismatch",
+    "No recovered code is executed by source assembly/verification",
+    "Archive verifier rejects corrupt/undeclared/duplicate/unsafe/nonregular entries and app mismatch",
+    "Paired source kit is checked before packaging; output roots are fresh",
+    "CLT/run-name arguments preserve historical defaults; shell arguments quoted; writable GUI fixture uses test account output",
+    "Preparation UID guard precedes copying/running; credentials/login remain owner actions",
+    "No global dependency/security changes, account changes, upstream messages or binary uploads"
+  ],
+  "findings": [],
+  "remaining": [
+    "Owner Standard-account login/GUI observations",
+    "Static/Chromium compiled-component coverage and applicable terms review",
+    "Full Qt-framework replacement/hardened signing validation",
+    "Developer ID/notarization"
+  ],
+  "static": {
+    "status": "PASS",
+    "scope": "Static repository checks only; no build or numerical rerun",
+    "counts": {
+      "python": 40,
+      "shell": 5,
+      "json": 264,
+      "markdown_links": 386,
+      "files": 673
+    },
+    "errors": []
+  },
+  "new_archive_AppleDouble_path_entries": 0,
+  "mounted_image_detach": "PASS"
+}

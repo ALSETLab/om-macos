@@ -1,0 +1,29 @@
+{
+  "status": "PASS_SOURCE_PAYLOAD_WITH_METADATA_EXCEPTION",
+  "outer_sha256": "0e6a124051cd96b0e8402fdf915cca30209341b172e52176c02743935cff0101",
+  "manifest_entries": 14193,
+  "matching_entries": 14192,
+  "metadata_exception": {
+    "path": "sources/repaired-OMSimulator/3rdParty/sundials-5.4.0/test/._testRunner",
+    "manifest_sha256": "6157a7536f9dd8653724a74de99196c04d5d98ddc990edea384958b4d8d5aa4e",
+    "archive_sha256": "a62d943ffa6983657a4cfb157e640f4b808c9946369ae57ea8e2da9b517f3f42"
+  },
+  "missing": [],
+  "nonmetadata_mismatches": [],
+  "metadata": {
+    "path": "sources/repaired-OMSimulator/3rdParty/sundials-5.4.0/test/._testRunner",
+    "bytes": 163,
+    "sha256": "a62d943ffa6983657a4cfb157e640f4b808c9946369ae57ea8e2da9b517f3f42",
+    "AppleDouble_magic": "0x51607",
+    "native_tar_exit": 0,
+    "native_extraction_sidecar_exists": false,
+    "native_runner_sha256_matches": true,
+    "native_runner_xattr_names": [
+      "com.apple.provenance"
+    ],
+    "prior_extraction_runner_xattr_names": [
+      "com.apple.provenance"
+    ]
+  },
+  "scope": "All 14192 nonmetadata manifest entries match raw archive bytes. The sole AppleDouble record has different archive bytes and is consumed by macOS tar. Original sidecar bytes are not recovered; all originals are preserved and no source-content mismatch is waived."
+}

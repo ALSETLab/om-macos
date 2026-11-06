@@ -1,0 +1,30 @@
+{
+  "status": "LOCAL_ARTIFACTS_VERIFIED",
+  "app": "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-r1/OpenModelica 1.27.2 Mini Preview r1.app",
+  "source_kit": {
+    "path": "/Users/USER/Developer/om-mini-release-20261106-01/source/candidate-source-kit-02/OpenModelica-1.27.2-Mini-r1-SourceKit.tar.gz",
+    "sha256": "430fcd1339466222766cadd21b9858adeb72799983fe56c8d5b5cc88a57c4943",
+    "bytes": 1392795430
+  },
+  "dmg": {
+    "path": "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/OpenModelica-1.27.2-Mini-Preview-r1-20261106.dmg",
+    "sha256": "cd7c3fa957b5c15571c702a0123100868d176378d8ffa42581d4a98ec1018b8a",
+    "bytes": 1634978755
+  },
+  "shared_kit": "/Users/Shared/om-macos-mini-r1-20261106",
+  "compiler_sha256": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8",
+  "cocoa_plugin_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+  "source_kit_app_binding_entries": 15623,
+  "current_build_input_files_match_kit": [
+    "scripts/source_kit.py",
+    "scripts/extend-package-source-kit.py",
+    "scripts/verify-package-source-kit.py",
+    "scripts/create-preview-dmg.py",
+    "scripts/prepare-fresh-user-kit.py",
+    "tests/test_source_kit.py",
+    "scripts/qt-cocoa-CMakeLists.txt",
+    "patches/qt-6.12.0-accessibility-lifetime.patch",
+    "patches/qt-6.12.0-accessibility-destroy-event.patch"
+  ],
+  "not_uploaded": true
+}

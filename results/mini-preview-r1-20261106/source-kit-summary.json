@@ -1,0 +1,18 @@
+{
+  "status": "PASS_INTEGRITY_AND_APP_BINDING; DISTRIBUTION_REVIEW_OPEN",
+  "files_verified": 14425,
+  "archive_sha256": "430fcd1339466222766cadd21b9858adeb72799983fe56c8d5b5cc88a57c4943",
+  "app_payload_match": true,
+  "scope": "Archive integrity and declared app binding only; not complete source or license clearance",
+  "baseline_source_entries": 14192,
+  "metadata_exceptions": [
+    {
+      "path": "sources/repaired-OMSimulator/3rdParty/sundials-5.4.0/test/._testRunner",
+      "manifest_sha256": "6157a7536f9dd8653724a74de99196c04d5d98ddc990edea384958b4d8d5aa4e",
+      "archive_sha256": "a62d943ffa6983657a4cfb157e640f4b808c9946369ae57ea8e2da9b517f3f42",
+      "bytes": 163,
+      "disposition": "Omitted AppleDouble metadata; raw archive bytes preserved separately"
+    }
+  ],
+  "app_payload_entries": 15623
+}

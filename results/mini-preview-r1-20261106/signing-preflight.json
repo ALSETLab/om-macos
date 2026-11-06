@@ -1,0 +1,1010 @@
+{
+  "status": "NOT_READY",
+  "scope": "Inspect a local preview for signing prerequisites; no keychain changes/uploads.",
+  "developer_id_application_identities": 0,
+  "images": [
+    {
+      "image": "Contents/Frameworks/QtConcurrent.framework/Versions/A/QtConcurrent",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtCore5Compat.framework/Versions/A/QtCore5Compat",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtDBus.framework/Versions/A/QtDBus",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtGui.framework/Versions/A/QtGui",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtNetwork.framework/Versions/A/QtNetwork",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtOpenGL.framework/Versions/A/QtOpenGL",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtOpenGLWidgets.framework/Versions/A/QtOpenGLWidgets",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtPdf.framework/Versions/A/QtPdf",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtPositioning.framework/Versions/A/QtPositioning",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtPrintSupport.framework/Versions/A/QtPrintSupport",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQml.framework/Versions/A/QtQml",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQmlMeta.framework/Versions/A/QtQmlMeta",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQmlModels.framework/Versions/A/QtQmlModels",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQmlWorkerScript.framework/Versions/A/QtQmlWorkerScript",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQuick.framework/Versions/A/QtQuick",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtQuickWidgets.framework/Versions/A/QtQuickWidgets",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtSerialPort.framework/Versions/A/QtSerialPort",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtSvg.framework/Versions/A/QtSvg",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtWebChannel.framework/Versions/A/QtWebChannel",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtWebEngineCore.framework/Versions/A/QtWebEngineCore",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtWebEngineWidgets.framework/Versions/A/QtWebEngineWidgets",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtWidgets.framework/Versions/A/QtWidgets",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/QtXml.framework/Versions/A/QtXml",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libOpenThreads.21.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libb2.1.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libbrotlicommon.1.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libbrotlidec.1.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libcrypto.4.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libdbus-1.3.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libdouble-conversion.3.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libfontconfig.1.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libfreetype.6.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libgio-2.0.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libglib-2.0.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libgmodule-2.0.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libgobject-2.0.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libgraphite2.3.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libgthread-2.0.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libharfbuzz.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libicudata.79.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libicui18n.79.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libicuuc.79.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libintl.8.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libjpeg.8.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libmd4c.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosg.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosgDB.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosgGA.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosgText.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosgUtil.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libosgViewer.161.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libpcre2-16.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libpcre2-8.0.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libpng16.16.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libssl.4.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Frameworks/libzstd.1.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/MacOS/OMEdit",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/MacOS/OMEdit.bin",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/MacOS/configure-profile",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/MacOS/omc",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/iconengines/libqsvgicon.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/imageformats/libqgif.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/imageformats/libqico.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/imageformats/libqjpeg.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/imageformats/libqpdf.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/imageformats/libqsvg.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/networkinformation/libqapplenetworkinformation.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/networkinformation/libqglib.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/platforms/libqcocoa.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/position/libqtposition_cl.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/position/libqtposition_nmea.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/position/libqtposition_positionpoll.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/styles/libqmacstyle.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/tls/libqcertonlybackend.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/tls/libqopensslbackend.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/PlugIns/tls/libqsecuretransportbackend.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.release-original.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/bin/OMSimulator",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/bin/make",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/bin/ninja",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/bin/omc",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/bin/omc-diff",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/ffi/libModelicaExternalC.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/ffi/libModelicaIO.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/ffi/libModelicaMatIO.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/ffi/libModelicaStandardTables.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libModelicaFMI.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libOMPlotLib.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libOMSimulator.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libOpenModelicaRuntimeC.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libSimulationRuntimeC.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libomcgc.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libomqwt.6.1.5.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/lib/omc/libomsensplugin.dylib",
+      "metadata_exit": 0,
+      "hardened_runtime_required": false,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    },
+    {
+      "image": "Contents/Resources/omc/libexec/cmake/bin/cmake",
+      "metadata_exit": 0,
+      "hardened_runtime_required": true,
+      "ad_hoc": true,
+      "developer_id_authority": false,
+      "hardened_runtime": false,
+      "secure_timestamp": false,
+      "entitlements": {}
+    }
+  ],
+  "limitations": "Identity names/keys/account data intentionally omitted. Entitlement suitability, notarization acceptance and Gatekeeper execution still require separate tests.",
+  "uploads_performed": false,
+  "keychain_modified": false
+}

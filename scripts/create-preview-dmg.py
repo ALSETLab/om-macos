@@ -3,6 +3,9 @@
 import argparse
 import hashlib
 import json
+import re
+import shutil
+from source_kit import verify as verify_source_kit
 from pathlib import Path
 import subprocess
 
@@ -11,7 +14,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--app", type=Path, required=True)
     parser.add_argument("--root", type=Path, required=True, help="New output directory outside this repository")
+    parser.add_argument("--source-kit", type=Path, help="Verified matching source kit to include in the image")
+    parser.add_argument("--artifact-name", default="OpenModelica-1.27.2-arm64-DeveloperPreview")
     args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", args.artifact_name):
+        parser.error("Use a single safe artifact basename")
+    source_report = verify_source_kit(args.source_kit, args.app) if args.source_kit else None
     app, root = args.app.resolve(), args.root.resolve()
     project = Path(__file__).resolve().parents[1]
     if root.is_relative_to(project) or root.exists() or not (app/"Contents/Info.plist").is_file():
@@ -34,6 +42,10 @@ def main():
         run(["/usr/bin/codesign", "--verify", "--deep", "--strict", app], "verify-source-signature")
         volume = root/"volume"
         volume.mkdir()
+        if args.source_kit:
+            shutil.copyfile(args.source_kit, volume/"SourceKit.tar.gz")
+            (volume/"SourceKit.tar.gz.sha256").write_text(source_report["archive_sha256"]+"  SourceKit.tar.gz\n")
+            report["source_kit"] = source_report
         run(["/usr/bin/ditto", app, volume/app.name], "copy-app")
         (volume/"Applications").symlink_to("/Applications")
         (volume/"README.txt").write_text("""OpenModelica 1.27.2 Apple Silicon Developer Preview
@@ -53,7 +65,10 @@ The app uses its own preview settings/work profile under
 It does not replace the validated installed-prefix app or take over .mo
 associations. The CLI entry is App.app/Contents/MacOS/omc.
 """)
-        image = root/"OpenModelica-1.27.2-arm64-DeveloperPreview.dmg"
+        if args.source_kit:
+            with (volume/"README.txt").open("a") as readme:
+                readme.write("\nSourceKit.tar.gz contains the matching source inputs, local patches, notices,\nrecipes and payload binding. SHA256SUMS and the supplied verifier cover it.\nSource/integrity preparation does not establish complete distribution clearance.\n")
+        image = root/(args.artifact_name+".dmg")
         run(["/usr/bin/hdiutil", "create", "-srcfolder", volume, "-volname", "OpenModelica 1.27.2 Preview",
              "-format", "UDZO", "-fs", "HFS+", image], "create-image")
         run(["/usr/bin/hdiutil", "verify", image], "verify-image")

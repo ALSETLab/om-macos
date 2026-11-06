@@ -1,0 +1,279 @@
+{
+  "status": "TECHNICAL_INVENTORY_UPDATED; DISTRIBUTION_REVIEW_OPEN",
+  "app_payload_entries": 15623,
+  "mach_o_images": 100,
+  "installed_static_archives": 54,
+  "static_archives": [
+    "Contents/Resources/omc/lib/omc/libModelicaMatIO.a",
+    "Contents/Resources/omc/lib/omc/libOMSimulatorLua.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolband.a",
+    "Contents/Resources/omc/lib/omc/libOMSimulator.a",
+    "Contents/Resources/omc/lib/omc/libcminpack.a",
+    "Contents/Resources/omc/lib/omc/libsimdjson.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsollapackdense.a",
+    "Contents/Resources/omc/lib/omc/libtbb.a",
+    "Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolpcg.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunnonlinsolnewton.a",
+    "Contents/Resources/omc/lib/omc/libzmq.a",
+    "Contents/Resources/omc/lib/omc/libsundials_ida.a",
+    "Contents/Resources/omc/lib/omc/libklu.a",
+    "Contents/Resources/omc/lib/omc/libsundials_nvecserial.a",
+    "Contents/Resources/omc/lib/omc/libsuitesparseconfig.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunmatrixband.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolspgmr.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsoldense.a",
+    "Contents/Resources/omc/lib/omc/libsundials_nvecmanyvector.a",
+    "Contents/Resources/omc/lib/omc/libbtf.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunnonlinsolfixedpoint.a",
+    "Contents/Resources/omc/lib/omc/libmetis.a",
+    "Contents/Resources/omc/lib/omc/libumfpack.a",
+    "Contents/Resources/omc/lib/omc/libSimulationRuntimeFMI.a",
+    "Contents/Resources/omc/lib/omc/libsundials_idas.a",
+    "Contents/Resources/omc/lib/omc/libcminpacks.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolsptfqmr.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsollapackband.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolspfgmr.a",
+    "Contents/Resources/omc/lib/omc/libsundials_cvodes.a",
+    "Contents/Resources/omc/lib/omc/libcdaskr.a",
+    "Contents/Resources/omc/lib/omc/libModelicaStandardTables.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolspbcgs.a",
+    "Contents/Resources/omc/lib/omc/libModelicaIO.a",
+    "Contents/Resources/omc/lib/omc/libexpat.a",
+    "Contents/Resources/omc/lib/omc/libzlib.a",
+    "Contents/Resources/omc/lib/omc/libsundials_kinsol.a",
+    "Contents/Resources/omc/lib/omc/liblis.a",
+    "Contents/Resources/omc/lib/omc/libfmilib.a",
+    "Contents/Resources/omc/lib/omc/libffi.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunmatrixsparse.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunmatrixdense.a",
+    "Contents/Resources/omc/lib/omc/libamd.a",
+    "Contents/Resources/omc/lib/omc/libsundials_arkode.a",
+    "Contents/Resources/omc/lib/omc/libsundials_cvode.a",
+    "Contents/Resources/omc/lib/omc/libModelicaExternalC.a",
+    "Contents/Resources/omc/lib/omc/libParModelicaAuto.a",
+    "Contents/Resources/omc/lib/omc/libsundials_sunlinsolklu.a",
+    "Contents/Resources/omc/lib/omc/libomcruntime.a",
+    "Contents/Resources/omc/lib/omc/libcolamd.a",
+    "Contents/Resources/omc/lib/omc/omsi/libOMSIBase_static.a",
+    "Contents/Resources/omc/lib/omc/omsi/libOMSISolver_static.a",
+    "Contents/Resources/omc/lib/omc/omsi/libOMSIC_static.a"
+  ],
+  "retained_notice_files_verified": 3583,
+  "added_notice_patch_files": 3,
+  "recorded_deployed_homebrew_formulae": [
+    {
+      "name": "brotli",
+      "versions": [
+        "1.2.1"
+      ],
+      "declared_license_expression": "MIT"
+    },
+    {
+      "name": "cmake",
+      "versions": [
+        "4.4.5"
+      ],
+      "declared_license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "dbus",
+      "versions": [
+        "1.16.2_1"
+      ],
+      "declared_license_expression": "AFL-2.1 OR GPL-2.0-or-later"
+    },
+    {
+      "name": "double-conversion",
+      "versions": [
+        "3.4.0"
+      ],
+      "declared_license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "fontconfig",
+      "versions": [
+        "2.18.3"
+      ],
+      "declared_license_expression": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain"
+    },
+    {
+      "name": "freetype",
+      "versions": [
+        "2.15.0"
+      ],
+      "declared_license_expression": "FTL"
+    },
+    {
+      "name": "gettext",
+      "versions": [
+        "1.0"
+      ],
+      "declared_license_expression": "GPL-3.0-or-later AND LGPL-2.1-or-later"
+    },
+    {
+      "name": "glib",
+      "versions": [
+        "2.90.1"
+      ],
+      "declared_license_expression": "LGPL-2.1-or-later"
+    },
+    {
+      "name": "graphite2",
+      "versions": [
+        "1.3.15"
+      ],
+      "declared_license_expression": "MIT OR MPL-2.0 OR LGPL-2.1-or-later OR GPL-2.0-or-later"
+    },
+    {
+      "name": "harfbuzz",
+      "versions": [
+        "15.0.0_1"
+      ],
+      "declared_license_expression": "MIT"
+    },
+    {
+      "name": "icu4c@79",
+      "versions": [
+        "79.1"
+      ],
+      "declared_license_expression": "Unicode-3.0"
+    },
+    {
+      "name": "jpeg-turbo",
+      "versions": [
+        "3.2.1"
+      ],
+      "declared_license_expression": "IJG AND Zlib AND BSD-3-Clause"
+    },
+    {
+      "name": "libb2",
+      "versions": [
+        "0.98.1"
+      ],
+      "declared_license_expression": "CC0-1.0"
+    },
+    {
+      "name": "libpng",
+      "versions": [
+        "1.6.59"
+      ],
+      "declared_license_expression": "libpng-2.0"
+    },
+    {
+      "name": "make",
+      "versions": [
+        "4.4.1"
+      ],
+      "declared_license_expression": "GPL-3.0-only"
+    },
+    {
+      "name": "md4c",
+      "versions": [
+        "0.6.0"
+      ],
+      "declared_license_expression": "MIT"
+    },
+    {
+      "name": "ninja",
+      "versions": [
+        "1.13.2"
+      ],
+      "declared_license_expression": "Apache-2.0"
+    },
+    {
+      "name": "open-scene-graph",
+      "versions": [
+        "3.6.5_2"
+      ],
+      "declared_license_expression": "LGPL-2.1-or-later WITH WxWindows-exception-3.1"
+    },
+    {
+      "name": "openssl@4",
+      "versions": [
+        "4.1.0"
+      ],
+      "declared_license_expression": "Apache-2.0"
+    },
+    {
+      "name": "pcre2",
+      "versions": [
+        "10.49"
+      ],
+      "declared_license_expression": "BSD-3-Clause"
+    },
+    {
+      "name": "qt5compat",
+      "versions": [
+        "6.12.0_2"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-2-Clause AND BSD-3-Clause"
+    },
+    {
+      "name": "qtbase",
+      "versions": [
+        "6.12.0_2"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only"
+    },
+    {
+      "name": "qtdeclarative",
+      "versions": [
+        "6.12.0_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-2-Clause AND BSD-3-Clause"
+    },
+    {
+      "name": "qtpositioning",
+      "versions": [
+        "6.12.0_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause AND BSL-1.0 AND MIT"
+    },
+    {
+      "name": "qtserialport",
+      "versions": [
+        "6.12.0_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause"
+    },
+    {
+      "name": "qtsvg",
+      "versions": [
+        "6.12.0_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause"
+    },
+    {
+      "name": "qtwebchannel",
+      "versions": [
+        "6.12.0_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause"
+    },
+    {
+      "name": "qtwebengine",
+      "versions": [
+        "6.11.2_1"
+      ],
+      "declared_license_expression": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND Apache-2.0 AND blessing AND BSD-2-Clause AND LGPL-2.1-or-later AND libpng-2.0 AND MIT AND MPL-1.1 AND NCL AND SGI-B-2.0 AND SunPro AND Zlib AND LicenseRef-Homebrew-public-domain"
+    },
+    {
+      "name": "zstd",
+      "versions": [
+        "1.5.7_1"
+      ],
+      "declared_license_expression": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT"
+    }
+  ],
+  "baseline_source_snapshots": 9,
+  "baseline_homebrew_archives_and_patches": 33,
+  "locked_registry_crate_sources": 195,
+  "additional_header_source_archives": 2,
+  "gaps": [
+    "Formula license expressions and complete file hashing do not identify every statically linked or compiled Chromium component",
+    "Applicable combined-payload terms and compiler/runtime exceptions still require final review",
+    "A local Cocoa replacement/rebuild route is documented/tested; full Qt framework replacement under future hardened signing is not validated"
+  ],
+  "scope": "Concrete inventory and source recovery; no legal-clearance or complete corresponding-source certification"
+}

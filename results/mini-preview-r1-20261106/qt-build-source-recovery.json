@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Recorded Homebrew archive/patch recovery only; not complete corresponding-source or legal clearance",
+  "inputs": [
+    {
+      "formula": "molten-vk",
+      "name": "molten-vk",
+      "url": "https://github.com/KhronosGroup/MoltenVK/archive/refs/tags/v1.4.2.tar.gz",
+      "sha256": "6864db532f1dbbdb621a8d0ec13f24edae318fd9269dd3dd0cdff791334bb1cb",
+      "spdx_id": "SPDXRef-Archive-molten-vk-src",
+      "method": "downloaded recorded URL",
+      "status": "VERIFIED",
+      "file": "/Users/USER/Developer/om-mini-release-20261106-01/cache/qt-build-sources-01/molten-vk/6864db532f1d-v1.4.2.tar.gz",
+      "bytes": 1260733
+    },
+    {
+      "formula": "vulkan-headers",
+      "name": "vulkan-headers",
+      "url": "https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz",
+      "sha256": "4a078be12bef21cfebc09d878b77a63cff9d68f899254a0b00d0e37ef73e7f7e",
+      "spdx_id": "SPDXRef-Archive-vulkan-headers-src",
+      "method": "downloaded recorded URL",
+      "status": "VERIFIED",
+      "file": "/Users/USER/Developer/om-mini-release-20261106-01/cache/qt-build-sources-01/vulkan-headers/4a078be12bef-vulkan-sdk-1.4.363.0.tar.gz",
+      "bytes": 3416321
+    }
+  ]
+}

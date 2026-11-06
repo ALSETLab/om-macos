@@ -1,0 +1,14 @@
+{
+  "status": "PREPARED_AND_CHECKED; OWNER_LOGIN_PENDING",
+  "same_account_refusal_exit": 2,
+  "same_account_refusal_message": "Run this kit from a newly created macOS account, not the preparation account.",
+  "no_test_outputs_created": true,
+  "developer_dir": "/Library/Developer/CommandLineTools",
+  "run_name": "om-package-mini-r1-fresh-user-20261106",
+  "app_payload_match": true,
+  "source_archive_match": true,
+  "signature": "deep strict PASS",
+  "shared_results_mode": "1777",
+  "omtest_account_exists_on_this_Mini": false,
+  "source_verifier": "8 controls PASS under system Python3.9 and external Python3.15"
+}

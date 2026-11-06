@@ -43,3 +43,7 @@ The isolation and regression runners accept `--developer-dir /Library/Developer/
 ## Separate Cocoa repair candidate, 2026-11-06
 
 The [dated repair report](../results/qt-a11y-destroy-event-20261106/README.md) supersedes the GUI blocker for its separate candidate and documented scope. A controlled stale-cell fixture reproduces the original exception in the control plugin; the narrow destruction-event guard and active-accessibility checks pass. Fresh native isolation, full numerical regression and visible OMEdit simulations/plots/result-tree changes/normal cold relaunch pass. The original preview and prior failure remain preserved. Follow the [new recipe](QT-COCOA-DESTROY-EVENT.md) for an explicit two-patch Cocoa build; no wildcard patches or original-install replacement. Table-cache warnings, full accessibility coverage, corresponding-source/distribution review and signing remain open.
+
+## Source-paired Mini preview r1, 2026-11-06
+
+The [r1 preparation report](../results/mini-preview-r1-20261106/README.md) records a versioned notice/source copy, paired verified source archive and successful mounted CLI/decay/signature checks. This adds no runtime code change or compiler rebuild. The checked fresh-account kit is `/Users/Shared/om-macos-mini-r1-20261106`; follow [its owner-login instructions](MINI-PREVIEW-R1.md). No new-account result is claimed yet. Distribution/component/terms review and signing remain open.

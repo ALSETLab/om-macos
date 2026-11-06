@@ -1,0 +1,9 @@
+{
+  "status": "PRESERVED",
+  "archive_manifest": "14192 nonmetadata entries match; the sole AppleDouble metadata record differs and is stored separately in new kit evidence",
+  "native_tar_sidecar_selection": "Explicit selection of the AppleDouble entry returns not found; selecting testRunner succeeds and preserves its source hash. Both logs retained.",
+  "diagnostic_helper_iterations": "Initial all-entry assertion and unavailable Python listxattr call were corrected; native xattr utility records names only.",
+  "source_kit_attempt_01": "Stopped with SIGINT/exit130 after identifying repeated random gzip seeks; partial tree and log retained",
+  "source_kit_attempt_02": "Single-pass extraction; complete archive and app binding PASS",
+  "scope": "No source-content mismatch was waived; original metadata bytes are not recovered; no source compilation was performed"
+}

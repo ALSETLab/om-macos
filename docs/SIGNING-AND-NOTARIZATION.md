@@ -27,3 +27,7 @@ The agent can prepare the signed app and DMG after identity setup. The owner the
 The eventual workflow is `notarytool submit --keychain-profile PROFILE --wait`, inspect Apple's result/log, staple with `xcrun stapler staple`, then verify with `stapler validate` and Gatekeeper assessment. Submission uploads the binary to Apple's notarization service; perform it once the exact candidate has passed local checks and the owner has configured the required account credentials. See [Apple's custom workflow](https://developer.apple.com/documentation/security/customizing-the-notarization-workflow).
 
 After signing/notarization, repeat GUI Documentation/catalog/simulation/plotting and the documented native/FMI regression. Test the quarantined downloaded artifact under a fresh account and on the clean-install Mac mini. A notarization ticket is a security check, not proof of numerical correctness, license compliance, older-macOS support or a clean-machine result. Contact with the OpenModelica team remains on hold until preparation is complete.
+
+## Mini r1 preflight, 2026-11-06
+
+The [r1 report](../results/mini-preview-r1-20261106/signing-preflight.json) finds zero Developer ID Application identities; the local CLT notarytool is available. No keychain change or upload was made. The source-paired DMG remains an ad-hoc local preview. Fresh-account execution, applicable component/terms review and the full replacement/relink route under future hardened signing remain separate prerequisites.

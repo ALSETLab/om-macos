@@ -1,0 +1,65 @@
+{
+  "normalization": "Home/repository/temp paths only; numerical values and hashes unchanged",
+  "files": [
+    {
+      "origin": "results/source-archive-verification.json",
+      "destination": "source-archive-verification.json",
+      "original_sha256": "9f04d949f290f1b738f6ef0316c8a11ddefe6e10f1f4e717ac57a89502a7a370",
+      "normalized_sha256": "9f04d949f290f1b738f6ef0316c8a11ddefe6e10f1f4e717ac57a89502a7a370"
+    },
+    {
+      "origin": "results/versioned-preview.json",
+      "destination": "versioned-preview.json",
+      "original_sha256": "7f40e7586bc1e4b55c859a648edfe4143c35645a649abf39a17e95f6cd4d6114",
+      "normalized_sha256": "942f4c9c1f9e762371418338095b349fada855bdc35e3e5edef23e72eb83cb84"
+    },
+    {
+      "origin": "source/candidate-source-kit-02/summary.json",
+      "destination": "source-kit-summary.json",
+      "original_sha256": "03eda81ef7d1bf2538a1cf74be31523c53b9c8dcd3f24468d24691a0a5a314a6",
+      "normalized_sha256": "03eda81ef7d1bf2538a1cf74be31523c53b9c8dcd3f24468d24691a0a5a314a6"
+    },
+    {
+      "origin": "cache/qt-build-sources-01/summary.json",
+      "destination": "qt-build-source-recovery.json",
+      "original_sha256": "5ba0e700a2c8332bdf5f985f570b70879515bb5ea0107dee34fa3c1df4efff49",
+      "normalized_sha256": "03b2a034aa1c3cef6f3bfde05368327f1fda21819ce831da1c5749f1e82ccac2"
+    },
+    {
+      "origin": "results/fresh-user-preflight.json",
+      "destination": "fresh-user-preflight.json",
+      "original_sha256": "453de05c23fc400e19a105102ef3d3f32ab383672314f83473d09b7c691553e7",
+      "normalized_sha256": "453de05c23fc400e19a105102ef3d3f32ab383672314f83473d09b7c691553e7"
+    },
+    {
+      "origin": "/Users/Shared/om-macos-mini-r1-20261106/kit.json",
+      "destination": "fresh-user-kit.json",
+      "original_sha256": "9c557f3bd727a81a55f991b183dad7d6aafd6131eb62740e45a1cef506da1f94",
+      "normalized_sha256": "9c557f3bd727a81a55f991b183dad7d6aafd6131eb62740e45a1cef506da1f94"
+    },
+    {
+      "origin": "results/dmg-mounted-01/summary.json",
+      "destination": "dmg-mounted.json",
+      "original_sha256": "6b5fce852678215781505803063bc8f13bf5279ff31f87069a70a5e196c332e4",
+      "normalized_sha256": "6b5fce852678215781505803063bc8f13bf5279ff31f87069a70a5e196c332e4"
+    },
+    {
+      "origin": "install/preview-dmg-01/summary.json",
+      "destination": "dmg-build.json",
+      "original_sha256": "2d9d3c4bf53a913f414711d9868c6b52767d698a61866c38e076ebdf7fa9547b",
+      "normalized_sha256": "ada680585c2042adf358f5e8b74695cffdb579d99a1864dbf34990e136837ec7"
+    },
+    {
+      "origin": "results/signing-01/summary.json",
+      "destination": "signing-preflight.json",
+      "original_sha256": "9a5e3c5f3768ee9026f4ebd3b01bea30ec0a639c03636f2b24732e0870098862",
+      "normalized_sha256": "9a5e3c5f3768ee9026f4ebd3b01bea30ec0a639c03636f2b24732e0870098862"
+    },
+    {
+      "origin": "results/phase-start-inventory.txt",
+      "destination": "phase-start-inventory.txt",
+      "original_sha256": "85d7a4432b93085d29c7eec2343d75b93b7d52425d0f79c7cd123f6e724d4edc",
+      "normalized_sha256": "e4587969d06dd9136a0270de2ea3d4f38aabf01320fd425c5cc0d7b687150835"
+    }
+  ]
+}

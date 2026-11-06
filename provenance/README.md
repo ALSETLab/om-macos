@@ -43,3 +43,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Mini Cocoa destruction-event candidate, 2026-11-06
 
 `results/qt-a11y-destroy-event-20261106/` separately records the exact-source Cocoa-only control/repaired builds, final portable native probe, full numerical/isolation reruns, visible GUI acceptance and final linkage/signature checks. Raw/sanitized report hashes and a surviving-log receipt are included. Some early scratch probe names were reused; that limitation and excluded development runs are explicit. Final acceptance roots are fresh and preserved. The original preview payload and all earlier dated evidence are unchanged. No compiled artifact or screenshot was added.
+
+## Mini preview r1 source pairing, 2026-11-06
+
+`results/mini-preview-r1-20261106/` adds separately sanitized source/metadata, r1 payload, artifact, mounted, fresh-user-preflight and signing reports. The import manifest preserves original/normalized hashes. The raw archive matches every nonmetadata historical source entry; the sole differing AppleDouble metadata record is classified and preserved separately in the new kit. Source-kit attempt01 was stopped for random-gzip-read cost; attempt02 streams once and passes. Original archives/apps/dated evidence remain unchanged. Binary/source artifacts remain outside Git.
