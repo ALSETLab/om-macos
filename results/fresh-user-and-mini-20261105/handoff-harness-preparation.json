@@ -1,0 +1,17 @@
+{
+  "scope": "Laptop handoff harness preparation only; not a Mini result",
+  "attempts": [
+    {
+      "root": "handoff-isolation-01",
+      "status": "FAIL",
+      "reason": "Synthetic outer sandbox made Homebrew stat raise PermissionError before report creation; original output preserved locally."
+    },
+    {
+      "root": "handoff-isolation-02",
+      "status": "FAIL",
+      "reason": "Nested sandbox-exec could not apply its policy. Its sandbox_apply Operation not permitted was insufficient evidence of file denial. This experimental attempt is not a passing isolation test."
+    }
+  ],
+  "correction": "Final harness always creates a readable result-local control, denies it, and requires both its filename and Operation not permitted in the cat error. It does not depend on a Homebrew input. Real direct probe under handoff-isolation-04 policy: readable before sandbox, cat exit1 with named-file denial. Full subsequent numerical run reported separately.",
+  "raw_logs": "Preserved outside Git in the separate local attempt roots; no target state changed."
+}

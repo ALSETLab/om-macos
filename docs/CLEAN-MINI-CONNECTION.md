@@ -1,5 +1,7 @@
 # Connect the clean-install Mac mini
 
+**Current route:** continue locally on the Mini using the [one-transfer handoff](MINI-LOCAL-HANDOFF.md). The SSH procedure below is retained as prepared history; it is not required. Laptop reachability failed before authentication. Native remote pairing also failed twice at its security-requirements check. No remote session was established.
+
 The owner screenshot confirms M2 Pro/32GiB and macOS27.2/build26B123. It records no selected developer directory and no brew/cmake/ninja on PATH; Xcode.app, conventional Homebrew roots and other library/cache paths still need direct inventory. No target installation or authenticated shell test has run. See [baseline](../results/fresh-user-and-mini-20261105/screenshot-baseline.json).
 
 ## Built-in SSH on the same network
