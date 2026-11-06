@@ -1,0 +1,50 @@
+{
+  "status": "FAIL",
+  "scope": "Exercise packaged native routes with a fresh HOME and denied old dependencies.\n\nUses the existing model/FMI recipes and numerical checks. This process sandbox\ntest is neither a new macOS account nor a pristine OS/second-machine test.\n",
+  "blocked_paths": [
+    "/opt/homebrew",
+    "/Users/USER/Developer/om-mini-absent-old-build",
+    "/Users/USER/.openmodelica",
+    "/Users/USER/.config/openmodelica",
+    "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview",
+    "/Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/denial-control.txt"
+  ],
+  "environment": {
+    "HOME": "/Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/home",
+    "TMPDIR": "/Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/tmp/",
+    "PATH": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "OM_VALIDATION_PATH": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "DEVELOPER_DIR": "/Library/Developer/CommandLineTools",
+    "OPENMODELICAHOME": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+    "OPENMODELICALIBRARY": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries",
+    "CMAKE_GENERATOR": "Ninja",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "LANG": "en_US.UTF-8",
+    "XDG_CONFIG_HOME": "/Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/home/.config"
+  },
+  "stages": [
+    {
+      "name": "version",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/MacOS/omc",
+        "--version"
+      ],
+      "exit": -9
+    }
+  ],
+  "clean_machine_claim": false,
+  "not_exercised": [
+    "new macOS account/login session",
+    "clean OS/second host",
+    "GUI in sandbox",
+    "independent FMPy host",
+    "CS-only/coupled cases"
+  ],
+  "denial_control": {
+    "kind": "fresh-result-file",
+    "path": "/Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/denial-control.txt",
+    "exit": 1,
+    "stderr": "cat: /Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/denial-control.txt: Operation not permitted\n"
+  },
+  "error": "version failed; preserved log: /Users/USER/Developer/om-mini-acceptance-20261105/results/native-isolation-01/logs/version.log"
+}

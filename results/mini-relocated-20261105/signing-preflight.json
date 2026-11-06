@@ -1,0 +1,13 @@
+{
+  "valid_identity_count": 0,
+  "developer_id_application_count": 0,
+  "notarytool_available": true,
+  "app_identifier": "org.alsetlab.openmodelica.preview",
+  "signature": "adhoc",
+  "code_directory_flags": "0x2(adhoc)",
+  "team_identifier": null,
+  "keychain_changes": false,
+  "apple_upload": false,
+  "developer_membership": "Owner previously reports none; no enrollment/payment authorized",
+  "notarization": "NOT_PERFORMED"
+}

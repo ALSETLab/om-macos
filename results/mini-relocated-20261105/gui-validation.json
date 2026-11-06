@@ -1,0 +1,173 @@
+{
+  "status": "FUNCTIONAL_CHECKS_EXECUTED; ACCESSIBILITY_DEFECT_CONFIRMED; FULL_GUI_ACCEPTANCE_NOT_GRANTED",
+  "method": "Direct native Computer Use AX observations and screenshots; independent local CSV checks",
+  "permission_history": "Full Access requests were denied without a dialog. Owner switched to approval-based mode; one request timed out, then access succeeded. This is the observed session sequence, not a universal product diagnosis.",
+  "launch": {
+    "visible": true,
+    "app_translocation": true,
+    "app_source": "Verified transferred notice-integrated preview; unchanged",
+    "private_profile": "Launcher-managed ALSETLab preview profile; no copied laptop preferences",
+    "GUI_working_directory": "/Users/USER/Developer/om-mini-acceptance-20261105/gui/work",
+    "libraries_auto_loaded": [
+      "Modelica 4.0.0",
+      "Complex",
+      "ModelicaServices"
+    ]
+  },
+  "documentation": {
+    "rendered_HTML": "PASS",
+    "heading": "Native Mac GUI validation",
+    "analytic_text": "x(t) = exp(-t), x(1) = 0.3678794412",
+    "after_normal_cold_relaunch": "PASS"
+  },
+  "edit_save": {
+    "status": "PASS",
+    "file": "/Users/USER/Developer/om-mini-acceptance-20261105/gui/models/GuiDecay.mo",
+    "description_changed_to": "Mini GUI validation",
+    "equations_changed": false,
+    "saved_sha256": "ca4fe548a61800ed9b29fabe4c2f3235a6e183a3a8a1b37ec86948de9a1d2d03",
+    "reopened_after_normal_quit": true
+  },
+  "catalog": {
+    "populated_names_versions": "PASS initially and after normal cold relaunch",
+    "OpenIPSL_install_action": "3.1.0 recognized as already installed in app; skipped, not a fresh download",
+    "actual_fresh_install": "ModelicaReference 4.0.0+maint.om",
+    "fresh_install_sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+    "fresh_install_source": "Official OpenModelica-ModelicaStandardLibrary repository",
+    "explicit_load": "ModelicaReference package.mo opened separately and appeared in Libraries tree",
+    "OpenIPSL_explicit_load": "Bundled OpenIPSL 3.1.0 package.mo opened separately; Examples expanded to IEEE9, IEEE14, KundurSMIB, N44 and other packages"
+  },
+  "decay": {
+    "status": "PASS",
+    "result": "/Users/USER/Developer/om-mini-acceptance-20261105/gui/work/GuiDecay/GuiDecay_mini_final.csv",
+    "result_sha256": "f17979f3683410a2a95eb8dc921e5a80a53f58aa2c0b8211a169a3c67c5d983c",
+    "check": {
+      "model": "decay",
+      "rows": 102,
+      "final_time": 1.0,
+      "final_value": 0.3678794523833791,
+      "expected_value": 0.36787944117144233,
+      "absolute_error": 1.1211936767896447e-08,
+      "maximum_trajectory_error": 2.7320617101977973e-08,
+      "acceptance_absolute_tolerance": 0.0001,
+      "status": "PASS"
+    },
+    "visible_x_plot": "PASS on initial correctly formatted CSV",
+    "final_cold_run_workers": 4,
+    "final_build_prefix": "GuiDecayCold",
+    "final_compilation_observed": "make -j4 -f GuiDecayCold.makefile",
+    "initial_operator_error": "First format-selection click did not change MAT to CSV despite CSV filename; initial MAT file preserved as GuiDecay_mini.csv. Correct CSV rerun preserved separately; final cold run confirms four workers."
+  },
+  "cs_only": {
+    "status": "PASS",
+    "model": "TestSMIBCSOnly with freshly generated ImportedSMIBCSOnly",
+    "start": 0,
+    "stop": 10,
+    "interval": 0.001,
+    "tolerance": 1e-08,
+    "workers": 4,
+    "format": "csv",
+    "variable_filter": "voltage|rotorAngle|speed",
+    "result": "/Users/USER/Developer/om-mini-acceptance-20261105/gui/work/TestSMIBCSOnly/TestSMIBCSOnly_mini.csv",
+    "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6",
+    "comparison": {
+      "pass": true,
+      "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+      "compared_points": 9995,
+      "regular_points": 10001,
+      "events_excluded_with_0.001s_margin": [
+        0.5000000000015028,
+        0.570000000001578
+      ],
+      "signals": {
+        "voltage": {
+          "max_abs_error": 1.47016524953969e-07,
+          "rms_error": 2.6536277386322525e-08,
+          "reference_peak": 1.047357159626681,
+          "absolute_limit": 0.00010573571596266812,
+          "pass": true
+        },
+        "rotorAngle": {
+          "max_abs_error": 5.110439038613634e-07,
+          "rms_error": 1.4474676818945223e-07,
+          "reference_peak": 2.010339297377166,
+          "absolute_limit": 0.00020203392973771662,
+          "pass": true
+        },
+        "speed": {
+          "max_abs_error": 1.107778091480327e-08,
+          "rms_error": 2.473506862725001e-09,
+          "reference_peak": 1.008973563694382,
+          "absolute_limit": 0.0001018973563694382,
+          "pass": true
+        }
+      },
+      "raw_rows": 28932,
+      "post_sample_rows": 10001,
+      "result_sha256": "3137e1e0045b68155ddc5a0fa7b2db56515d5abe88726946bb35fcb6b477fad6"
+    },
+    "visible_voltage_plot": "PASS"
+  },
+  "coupled": {
+    "status": "PASS for simulation/numerics and recovered plot; intervening tree crash recorded separately",
+    "model": "Fresh Coupled_FMI_CS with regenerated StageA/StageB wrappers and FMUs",
+    "start": 0,
+    "stop": 5.00625,
+    "interval": 0.0125,
+    "tolerance": 1e-10,
+    "workers": 4,
+    "communicationStep": 0.0125,
+    "directGain": 0.25,
+    "format": "csv",
+    "result": "/Users/USER/Developer/om-mini-acceptance-20261105/gui/work/Coupled_FMI_CS/Coupled_FMI_CS_mini.csv",
+    "result_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+    "CLI_reference": "/Users/USER/Developer/om-mini-acceptance-20261105/results/coupled-rerun-01/modelica-fmi-d0.25-h0.0125.csv",
+    "max_abs_GUI_CLI_grid_errors": {
+      "x": 0.0,
+      "z": 0.0,
+      "y": 0.0
+    },
+    "criterion": 2e-07,
+    "comparison_pass": true,
+    "visible_x_z_plots": "PASS after restarting and opening this saved CSV as the only result"
+  },
+  "defect": {
+    "status": "CONFIRMED; NOT_REPAIRED",
+    "trigger_observed": "After three successful GUI simulations, clear Variables filter previously set to voltage, collapse the expanded CS-only result, then expand coupled result while accessibility active. One observed occurrence; minimal reproducer not yet established.",
+    "symptom": "All app-specific Computer Use calls timed out; process remained present",
+    "sample_main_thread": [
+      "VariablesTreeView::mouseReleaseEvent",
+      "QTreeViewPrivate::expand",
+      "QTreeViewPrivate::updateAccessibility",
+      "QAccessibleTable::modelChange",
+      "QAccessibleCache::deleteInterface",
+      "QCocoaAccessibility::notifyAccessibilityUpdate",
+      "QMacAccessibilityElement initWithId:role:",
+      "NSArray objectAtIndexedSubscript",
+      "objc_exception_throw",
+      "abort",
+      "OMEdit signalHandler",
+      "CrashReportDialog::createGDBBacktrace",
+      "QProcessPrivate::waitForDeadChild",
+      "forkfd_wait4/read"
+    ],
+    "diagnostic_method": "One-second read-only /usr/bin/sample; raw report retained locally and sanitized copy in repository",
+    "source_reasoning": "Pinned Qt 6.12.0 qcocoaaccessibilityelement.mm: initWithId:role: rebuilds table representations, then relies on Q_ASSERT before indexing rows at source line 153 and columns at line 172. The accepted b74d6cb lifetime patch does not alter this method. Stale/out-of-range row indexing after a model change is a candidate explanation, not a validated repair.",
+    "related_warning_after_cold_launch": "[QtWarning] Cell requested for row 0 is out of bounds for table with 0 rows! Resizing table model.",
+    "loaded_plugin": "App-local PlugIns/platforms/libqcocoa.dylib under App Translocation",
+    "loaded_plugin_sha256": "724a3f158361cd1ea14ec11d31ef1628ed24d9f21d198a5308737d5bfd7c71c2",
+    "owner_recovery": "Owner Force Quit after stack capture; app relaunched successfully",
+    "recommendation": "High effort diagnosis would help. Preserve candidate; isolate minimal accessibility row-change reproducer; inspect post-update row/column guards; validate any ABI-matched plugin repair only in a separate app copy with fresh tests."
+  },
+  "normal_quit_relaunch": {
+    "normal_quit_confirmation": "PASS after recovery and saved-result plot",
+    "translocation_removed_on_exit": true,
+    "normal_cold_relaunch": "PASS",
+    "Documentation_catalog": "PASS",
+    "fresh_simulation_after_normal_cold_launch": "PASS"
+  },
+  "post_GUI_deep_strict_signature": "PASS",
+  "upstream_contact": "None",
+  "screenshots": "Observed in Computer Use; no screenshots committed",
+  "release_acceptance": "NOT_GRANTED; accessibility defect and distribution/signing review remain open"
+}

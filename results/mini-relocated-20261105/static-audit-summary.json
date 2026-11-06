@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "Installed Mach-O images and supplied simulators; recursive non-system load commands. Excludes static archives, system shared-cache internals, and dlopen-only dependencies.",
+  "images": 100,
+  "dependency_edges": 1223,
+  "forbidden_prefixes": [
+    "/Users/USER/Developer/om-mini-absent-old-build",
+    "/opt/homebrew"
+  ],
+  "problems": [],
+  "raw_report": "Retained locally outside Git"
+}

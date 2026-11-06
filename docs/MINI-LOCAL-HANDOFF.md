@@ -33,3 +33,9 @@ python3 scripts/run-regression.py --base NEW_RESERVED_BASE --root NEW_RESULT_ROO
 Existing laptop numerical/GUI work is complete and preserved. The laptop omtest account exists but its login/test remains unrun; the clean-install Mini run is the selected next validation route and does not require returning to that account. Do not remove laptop installations. New scientific stress research stays paused. Do not contact the OpenModelica team, change repository visibility/access, or claim supported macOS distribution until the remaining preparation is complete and outreach is authorized.
 
 If a failure needs substantial new diagnosis, preserve its logs and flag that High effort may help, as requested. A failed remote setup is not a reason to restart the SSH/pairing work.
+
+## Recorded Mini continuation, 2026-11-05
+
+The [local Mini report](../results/mini-relocated-20261105/README.md) records numerical acceptance under CLT/SDK 27.2, starting with CLT/Homebrew already installed. This profile is separate from the full-Xcode baseline and is not a source rebuild. After the owner switched to approval-based mode, direct GUI checks exercised Documentation, edit/save, catalog install/load, OpenIPSL browsing, fresh CS/coupled simulation/plots and normal cold relaunch. A confirmed Qt Cocoa accessibility exception during result-tree expansion blocks full GUI acceptance; preserve its sample and diagnose in a separate candidate.
+
+The isolation and regression runners accept `--developer-dir /Library/Developer/CommandLineTools` for this explicit profile. Their default remains `/Applications/Xcode.app/Contents/Developer`. The coupled runner resolves CMake from its selected validation PATH, so `--packaged-toolchain` uses the bundled tool without requiring Homebrew CMake. Preserve both initial launch/portability failures and fresh successful reruns.

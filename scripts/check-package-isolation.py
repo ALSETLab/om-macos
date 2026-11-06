@@ -16,7 +16,11 @@ def main():
     parser.add_argument('--app', type=Path, required=True)
     parser.add_argument('--old-base', type=Path, required=True)
     parser.add_argument('--root', type=Path, required=True)
+    parser.add_argument('--developer-dir', type=Path, default=Path('/Applications/Xcode.app/Contents/Developer'),
+                        help='Explicit developer toolchain profile; default retains validated full Xcode')
     args = parser.parse_args()
+    if not args.developer_dir.is_dir():
+        parser.error('--developer-dir must identify an installed developer directory')
     app, root, old = args.app.resolve(), args.root.resolve(), args.old_base.resolve()
     project = Path(__file__).resolve().parents[1]
     if (root.exists() or root.is_relative_to(project) or root.is_relative_to(old)
@@ -41,7 +45,7 @@ def main():
     env = {'HOME': str(root/'home'), 'TMPDIR': str(root/'tmp')+'/',
            'PATH': str(prefix/'bin')+':/usr/bin:/bin:/usr/sbin:/sbin',
            'OM_VALIDATION_PATH': str(prefix/'bin')+':/usr/bin:/bin:/usr/sbin:/sbin',
-           'DEVELOPER_DIR': '/Applications/Xcode.app/Contents/Developer',
+           'DEVELOPER_DIR': str(args.developer_dir.resolve()),
            'OPENMODELICAHOME': str(prefix), 'OPENMODELICALIBRARY': str(libraries),
            'CMAKE_GENERATOR': 'Ninja', 'PYTHONDONTWRITEBYTECODE': '1', 'LANG': 'en_US.UTF-8',
            'XDG_CONFIG_HOME': str(root/'home/.config')}

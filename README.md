@@ -28,6 +28,10 @@ The second-machine rebuild passes CLI, compiler/FFI/link checks, OpenIPSL, all d
 
 The user's package-manager OpenIPSL 3.1.0 also passes the four Mac mini cases and the ME/Modelica-FMI CS/CS-only numerical routes, with separate [2026-11-04 evidence](results/openipsl-3.1.0-20261104/README.md). The earlier pinned 3.2.0-dev result is preserved.
 
+## Mini relocated-app continuation, 2026-11-05
+
+The transferred notice-integrated preview now passes every documented numerical route under an explicit CLT/SDK 27.2 profile, including a fresh coupled rerun after correcting the runner’s CMake lookup. This is relocated-app acceptance, not a compiler rebuild. Starting inventory already contains CLT/Homebrew. Direct GUI functional checks were exercised, but a confirmed Qt Cocoa result-tree accessibility failure blocks full GUI acceptance; release review remains open. See [Mini evidence](results/mini-relocated-20261105/README.md).
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.

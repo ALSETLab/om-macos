@@ -1,0 +1,59 @@
+{
+  "status": "FAIL",
+  "root": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/export",
+      "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/runtime-StageA/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/runtime-StageA/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/runtime-StageA",
+      "log": "/Users/USER/Developer/om-mini-acceptance-20261105/results/full-regression-01/coupled/runtime-StageA/configure.log"
+    }
+  ],
+  "cases": [],
+  "native": [],
+  "comparison_stop": 5.0,
+  "modelica_simulation_stop": 5.00625,
+  "stop_note": "Run half the smallest communication step past t=5 so accumulated sample-clock rounding cannot omit its final event. Compare only 0..5.",
+  "criteria": {
+    "host_and_recurrence_max_abs": 2e-07,
+    "native_max_abs": 1e-07,
+    "convergence_ratio_range": [
+      1.7,
+      2.3
+    ],
+    "finest_continuous_max_abs": 0.005
+  },
+  "initialization_fix": "Generated wrappers only: set u_start during Initialization Mode; skip t=0 Step Mode setter.",
+  "prior_examples_absent": [
+    "/Users/USER/Developer/om-mini-absent-old-build/user-models/SMIB_FMI_CS_Only.mo",
+    "/Users/USER/Developer/om-mini-absent-old-build/user-models/SMIB_FMI_CS.mo"
+  ],
+  "protected_hashes_before": {
+    "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8",
+    "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "14212dac609717910c8b38357aa9900c31db0c55722efbdda30facb9b19129d7",
+    "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "2cb437a83afc329873b4a22e9e97118c279ffc84681a5f909fd9f06be48316a6"
+  },
+  "fmus": {},
+  "runtime_repairs": {},
+  "error": "[Errno 2] No such file or directory: '/opt/homebrew/bin/cmake'"
+}
