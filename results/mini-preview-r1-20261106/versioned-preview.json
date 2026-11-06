@@ -1,0 +1,20 @@
+{
+  "status": "STAGED; MOUNTED_TEST_PENDING",
+  "app": "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-r1/OpenModelica 1.27.2 Mini Preview r1.app",
+  "changes_from_accepted_candidate": [
+    "Contents/MacOS/OMEdit",
+    "Contents/Resources/Notices/THIRD_PARTY_NOTICES.md",
+    "Contents/_CodeSignature/CodeResources"
+  ],
+  "added_notice_files": [
+    "Contents/Resources/Notices/Mini-r1/README.txt",
+    "Contents/Resources/Notices/Mini-r1/qt-6.12.0-accessibility-destroy-event.patch",
+    "Contents/Resources/Notices/Mini-r1/qt-6.12.0-accessibility-lifetime.patch"
+  ],
+  "entry_machine_code_unchanged": true,
+  "all_other_existing_payload_unchanged": true,
+  "accepted_candidate_unchanged": true,
+  "plugin_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+  "signature": "deep strict PASS",
+  "scope": "Versioned copy plus notice/provenance metadata and enclosing signature only; prior runtime acceptance retained separately"
+}

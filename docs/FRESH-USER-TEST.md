@@ -39,3 +39,7 @@ bash /Users/Shared/om-macos-fresh-user-20261105/run-fresh-user.sh
 Then follow `GUI-CHECKLIST.txt`: launch the copied app under ~/Applications, check pinned MSL and populated Install Library names/versions, render GuiDecay Documentation, simulate and plot x, explicitly load packaged OpenIPSL's package.mo, and quit/reopen normally. Record exact errors. An ad-hoc app test does not establish notarized Gatekeeper behavior; repeat download/quarantine assessment on the final signed artifact later.
 
 After switching back, the agent can inspect the shared numerical logs and recorded user observations, sanitize paths and update the separate dated evidence. Keep the test account and output for review; no automatic account deletion is part of this procedure.
+
+## Mini r1 kit, 2026-11-06
+
+The laptop kit above is preserved. On this Mini the checked kit is `/Users/Shared/om-macos-mini-r1-20261106`, using the Cocoa-repaired r1 app and paired source archive. Read [the current instructions](MINI-PREVIEW-R1.md). The launcher now accepts explicit `--developer-dir` and `--run-name`; this kit selects CLT27.2 and `om-package-mini-r1-fresh-user-20261106`, retaining older defaults for existing recipes. It creates writable GUI fixtures after native success. Preflight proves preparation-account refusal; owner creation/login and actual new-account execution remain pending.

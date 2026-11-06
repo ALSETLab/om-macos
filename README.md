@@ -36,6 +36,10 @@ The transferred notice-integrated preview now passes every documented numerical 
 
 A separate candidate with a newly compiled Cocoa accessibility plugin now passes the documented GUI and full numerical acceptance under CLT/SDK27.2. The original preview and earlier evidence are unchanged. See [the repair and limits](results/qt-a11y-destroy-event-20261106/README.md) and [reproduction recipe](docs/QT-COCOA-DESTROY-EVENT.md). This is a Cocoa-only rebuild and relocated-app result; distribution review/signing remain open.
 
+## Mini source-paired preview r1, 2026-11-06
+
+A versioned copy now carries source/patch notices and a paired checksum-verified source kit. Read-only mounted CLI/decay/signature and source binding pass. The checked Standard-account kit is ready; owner login and distribution/signing review remain open. See [r1 preparation](results/mini-preview-r1-20261106/README.md).
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.

@@ -1,0 +1,61 @@
+{
+  "status": "CREATED_AND_CHECKSUM_VERIFIED; GUI_AND_RELEASE_GATES_PENDING",
+  "source_app": "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-r1/OpenModelica 1.27.2 Mini Preview r1.app",
+  "commands": [
+    {
+      "argv": [
+        "/usr/bin/codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-r1/OpenModelica 1.27.2 Mini Preview r1.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/ditto",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-r1/OpenModelica 1.27.2 Mini Preview r1.app",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/volume/OpenModelica 1.27.2 Mini Preview r1.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "create",
+        "-srcfolder",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/volume",
+        "-volname",
+        "OpenModelica 1.27.2 Preview",
+        "-format",
+        "UDZO",
+        "-fs",
+        "HFS+",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/OpenModelica-1.27.2-Mini-Preview-r1-20261106.dmg"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "verify",
+        "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/OpenModelica-1.27.2-Mini-Preview-r1-20261106.dmg"
+      ],
+      "exit": 0
+    }
+  ],
+  "source_commit": "3da785f21fc4f53554f33e3c248851ec7d784f40",
+  "source_tree_dirty": true,
+  "release_scope": "Ad-hoc developer preview; GUI acceptance, notarization, transitive notice/source review and fresh-user/second-host acceptance are separate",
+  "source_kit": {
+    "status": "PASS",
+    "files_verified": 14425,
+    "archive_sha256": "430fcd1339466222766cadd21b9858adeb72799983fe56c8d5b5cc88a57c4943",
+    "app_payload_match": true,
+    "scope": "Archive integrity and declared app binding only; not complete source or license clearance"
+  },
+  "image": "/Users/USER/Developer/om-mini-release-20261106-01/install/preview-dmg-01/OpenModelica-1.27.2-Mini-Preview-r1-20261106.dmg",
+  "bytes": 1634978755,
+  "sha256": "cd7c3fa957b5c15571c702a0123100868d176378d8ffa42581d4a98ec1018b8a"
+}

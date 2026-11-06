@@ -1,0 +1,415 @@
+{
+  "scope": "Raw local preparation evidence; source/binary artifacts outside Git",
+  "files": [
+    {
+      "path": "results/dmg-build-01.log",
+      "sha256": "f4d1220ff5885960fe61126646a9b076a95a1b825e34a7e06194ec609dd6460b",
+      "bytes": 61
+    },
+    {
+      "path": "results/dmg-mounted-01/attach.log",
+      "sha256": "4fb2bef43efa8919f290bedac94786fa8cdfc6db7268f8bdb7edd44b2ea346f7",
+      "bytes": 1386
+    },
+    {
+      "path": "results/dmg-mounted-01/decay-check.log",
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "bytes": 298
+    },
+    {
+      "path": "results/dmg-mounted-01/detach.log",
+      "sha256": "3231fbeb18feb79f4c6a5d9a71b996ac8b2d7395aec69244f3c6c472435e572a",
+      "bytes": 112
+    },
+    {
+      "path": "results/dmg-mounted-01/mounted-decay-build.log",
+      "sha256": "145fb47d67b44052834f35e46ca0ea08170897ffc13b55e52c49d2398b708a44",
+      "bytes": 892
+    },
+    {
+      "path": "results/dmg-mounted-01/mounted-signature-after.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/dmg-mounted-01/mounted-signature-before.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/dmg-mounted-01/mounted-version.log",
+      "sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa",
+      "bytes": 14
+    },
+    {
+      "path": "results/dmg-mounted-01/summary.json",
+      "sha256": "6b5fce852678215781505803063bc8f13bf5279ff31f87069a70a5e196c332e4",
+      "bytes": 1426
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1",
+      "sha256": "b4737ab296f3e15dfd34729f719608929c44dc441c97b837c0c356449724fad3",
+      "bytes": 79360
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1.c",
+      "sha256": "1ce009c651d8c38b27f81550b8dfbe7c8bda807fdfb8f9b057cb82003300286d",
+      "bytes": 14652
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1.libs",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1.log",
+      "sha256": "5a85889a51668a4914b30b01757a9f0dd6aa37c67b5ee8ba869f384a5451b06a",
+      "bytes": 164
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1.makefile",
+      "sha256": "9211a1eee891dbea8fda33af48ab56c03d7a25afb358bbbeef6c3b37024c83da",
+      "bytes": 3101
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1.o",
+      "sha256": "8d0571be0c95ef8e4ccab42cc0b079d02c8d406e5aae5ea9d082d24d8b95e9dd",
+      "bytes": 28120
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_01exo.c",
+      "sha256": "c7afa9019916db3c425de226a08be5799c5da62bbc0713112b16d6f363b0048f",
+      "bytes": 358
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_01exo.o",
+      "sha256": "a9825af623dcd1bb126da9295f65f8e0c2e7c4bf8b43dab73688a9dadb6ac60d",
+      "bytes": 632
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_02nls.c",
+      "sha256": "4a9e6bff47f70e2e7b7654bff8f9d1da79d4ce90195c5273d0181e0123410073",
+      "bytes": 248
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_02nls.o",
+      "sha256": "620460355df8fbe949180b2612f48b1a84c5c6eeaff53f8427f8a8154927d4dd",
+      "bytes": 336
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_03lsy.c",
+      "sha256": "25a3a022775369187d4fb1383d37f0d7989cbdc9058f2b8f166036b0fbd03665",
+      "bytes": 228
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_03lsy.o",
+      "sha256": "620460355df8fbe949180b2612f48b1a84c5c6eeaff53f8427f8a8154927d4dd",
+      "bytes": 336
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_04set.c",
+      "sha256": "67fa0128fcacb2b493ddf636b21b040ccc762c5d8727f1d69e9ddcd5a8600a66",
+      "bytes": 344
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_04set.o",
+      "sha256": "c301f2e3be47698c68bc679105d981d0de0abd5351b7a534f4cc2ebdf639bd7e",
+      "bytes": 544
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_05evt.c",
+      "sha256": "d95e57fa94fef42dcbf79c4c1dab31a3758a0d33ee400b928535e140549561cb",
+      "bytes": 1545
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_05evt.o",
+      "sha256": "b1beb1cf975c6ba0637021f9373b23f47d44f857261aa915054f29878fcf082e",
+      "bytes": 1512
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_06inz.c",
+      "sha256": "f4749c61569a489db667ab29a1d06bf375600ce72b43fa374bf5a7ddacad5c1f",
+      "bytes": 1576
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_06inz.o",
+      "sha256": "fcfead874edd719405bbd9038a595e75f442671224f7da43c6bcab8c3eb0e5ff",
+      "bytes": 1320
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_07dly.c",
+      "sha256": "ca9b35330aee59ca88e2edf484a40e37f8a98cc9b30a65374916eaa13a2c7ebd",
+      "bytes": 260
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_07dly.o",
+      "sha256": "8a9409a0ba3db096d8a4acd43618574a276f442df57735ff9eb665cdb825388f",
+      "bytes": 544
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_08bnd.c",
+      "sha256": "d877cde86b89daf836b5ddd3cf683ee73ab47afd3def154811ae87caa4b507cc",
+      "bytes": 1085
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_08bnd.o",
+      "sha256": "16e5ec35b41686f093069da40761ed963694de0804987cc4416080e62aaa90f4",
+      "bytes": 1376
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_09alg.c",
+      "sha256": "33f6ec1d04ebd9971bef5abc1937f3894d933825f8264622d3684d79a1c4c85c",
+      "bytes": 603
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_09alg.o",
+      "sha256": "b3e7e7b773331677c290afea945d423d951bae716ca92494bdf1ec61dfe247b6",
+      "bytes": 856
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_10asr.c",
+      "sha256": "f18036cccb4fe940740d2c89c51c729305b9f84e9c1fa9d475caf5c7b2e73c93",
+      "bytes": 289
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_10asr.o",
+      "sha256": "417f0e249164ea3c106cfb19dafbc9f256fa46cb4e446859476299c7099a4280",
+      "bytes": 552
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_11mix.c",
+      "sha256": "49d5d15ba7955c4b8343199079ff4d697b9add57f432a8839997dd04c389ee1f",
+      "bytes": 239
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_11mix.h",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_11mix.o",
+      "sha256": "620460355df8fbe949180b2612f48b1a84c5c6eeaff53f8427f8a8154927d4dd",
+      "bytes": 336
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_12jac.c",
+      "sha256": "ceb87f2a7a1e248c6479b34cb35c9790e1e33f9221490e91fa2203a912ac1363",
+      "bytes": 4516
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_12jac.h",
+      "sha256": "b6f3ecd3ed2246233b438f6f9a09307db314cecc1933ccc705dc0bd19979135b",
+      "bytes": 3494
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_12jac.o",
+      "sha256": "45535a322f25b8ecdbc8e89387d7b49c953a4913822196f477ac2c19ba298aed",
+      "bytes": 3816
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_13opt.c",
+      "sha256": "2f6764aba737c240aa60e6663299d83c6dc451a80d7425d18edfa83d7db6312c",
+      "bytes": 1821
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_13opt.h",
+      "sha256": "8fc0684538a54c27e20530be3aabdf9134722bea5f7022e266e88b2b333d2dbd",
+      "bytes": 717
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_13opt.o",
+      "sha256": "67fc31caae26e526fbf9b6737ac2c12893fb3c35d260d885928699eaa349e062",
+      "bytes": 1608
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_14lnz.c",
+      "sha256": "31b43cdc9076787f979cf03a7b2bf065f16339c4c605fb1668fbab656d18a6d8",
+      "bytes": 560
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_14lnz.o",
+      "sha256": "7d5aaf632aa70cbbcb773f3281697c2c30c0178048672b4fd9124f23041ccc14",
+      "bytes": 1120
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_15syn.c",
+      "sha256": "e81ac502985735a9f8e4249c34d08efa800a917f4f08319693f0a8198dfd91cb",
+      "bytes": 1254
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_15syn.o",
+      "sha256": "c8836af1075d31579dad6610cd5cff1ab02ae003b4b8e5f6f0fca836c05217b6",
+      "bytes": 1528
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_16dae.c",
+      "sha256": "13da3216577529e0c975eaad07145da8fdc21ac7fda61526416be3b1e7d515f4",
+      "bytes": 224
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_16dae.h",
+      "sha256": "9c1f3fc2e695b0f163d5c1ce8ddaade8a5694894a58c4f85a5ef237f389d78fe",
+      "bytes": 69
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_16dae.o",
+      "sha256": "bac0be95e90ff39ed650611672e84954908b60cd4e249885b4c1d852cbbbd5c1",
+      "bytes": 544
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_17inl.c",
+      "sha256": "b3324a46a1f6e1469ecb21ded106bf807d0ac94e6339d13f286f44a0c86f1f98",
+      "bytes": 231
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_17inl.o",
+      "sha256": "0dc7fff25c71979a2adab3c8beed90ab2f93aca4b6ef282c0c960760f80082d1",
+      "bytes": 544
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_18spd.c",
+      "sha256": "c6ba56f68d8c00d8c1ae195e621fda403de9f9d3e2082c733af7fe93b2eccce1",
+      "bytes": 396
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_18spd.o",
+      "sha256": "c74b76cd7c33c6bcc9d44ee34b9a934e80b82c29be4cf3231d5edbc553bc0b0d",
+      "bytes": 664
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_JacA.bin",
+      "sha256": "c363a7bc246a6180ed9330821f26c31b9a43d94a8462e5d95d8d6face2253822",
+      "bytes": 16
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_external_functions.json",
+      "sha256": "ace810d7e2cbb4f8c40ce09dc8e191ae466adb4e1a7d49c59f2215b411d38b05",
+      "bytes": 4
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_functions.c",
+      "sha256": "c08564cfe6f6cc931bdcfa340bfd6562d3b962af6d04c929254d1ace9ddd4b6e",
+      "bytes": 183
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_functions.h",
+      "sha256": "651af458d3bc3db8cd6f69bc463c6a78c2b5a4b6efda0ce891c0baac30d81c38",
+      "bytes": 325
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_functions.o",
+      "sha256": "620460355df8fbe949180b2612f48b1a84c5c6eeaff53f8427f8a8154927d4dd",
+      "bytes": 336
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_includes.h",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_info.json",
+      "sha256": "9244b9d0c8b19a2f2ca8db49eaeeab78797a3c51b82235d5ad4bbb795f23f2eb",
+      "bytes": 1166
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_init.xml",
+      "sha256": "09c6f0df01726e625d4a38366b89de90bd444730af9fdd445b1f06aca2b7bee5",
+      "bytes": 5243
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_literals.h",
+      "sha256": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+      "bytes": 69
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_model.h",
+      "sha256": "7cd77f352faa68b2082528c5ddca650797e9a541c861c6143ccf9ae638b74779",
+      "bytes": 6990
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_records.c",
+      "sha256": "7514851be78ba198101391e672b1504412ff821332cbeb59b51ad3f67f664941",
+      "bytes": 281
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_records.o",
+      "sha256": "620460355df8fbe949180b2612f48b1a84c5c6eeaff53f8427f8a8154927d4dd",
+      "bytes": 336
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/DecayMountedR1_res.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "bytes": 4505
+    },
+    {
+      "path": "results/dmg-mounted-01/working directory with spaces/run.mos",
+      "sha256": "55c900dd995bb384ebaaebf0d1350465f2f9abb658517e5c8e53d0ee0685355e",
+      "bytes": 248
+    },
+    {
+      "path": "results/executed-mounted-check.py",
+      "sha256": "756dca92a881bd229c0856042a69b4d2e798484198e8bdd89e5c34e4fbbde0cf",
+      "bytes": 2939
+    },
+    {
+      "path": "results/executed-source-metadata-check.py",
+      "sha256": "d20a5cf704b0276a1aba6a8e64bd12a8147658f13c2dcffd7caee8716037d0e7",
+      "bytes": 3037
+    },
+    {
+      "path": "results/fresh-user-preflight.json",
+      "sha256": "453de05c23fc400e19a105102ef3d3f32ab383672314f83473d09b7c691553e7",
+      "bytes": 621
+    },
+    {
+      "path": "results/fresh-user-preparation-01.log",
+      "sha256": "9c557f3bd727a81a55f991b183dad7d6aafd6131eb62740e45a1cef506da1f94",
+      "bytes": 968
+    },
+    {
+      "path": "results/metadata-native-extract-02.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/metadata-native-extract-03.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "results/metadata-native-extract.log",
+      "sha256": "ea313655f28523fd48b60abc2bc1d4ec87322222f0cead45c2551a09517f4c47",
+      "bytes": 158
+    },
+    {
+      "path": "results/phase-start-inventory.txt",
+      "sha256": "85d7a4432b93085d29c7eec2343d75b93b7d52425d0f79c7cd123f6e724d4edc",
+      "bytes": 2645
+    },
+    {
+      "path": "results/signing-01/summary.json",
+      "sha256": "9a5e3c5f3768ee9026f4ebd3b01bea30ec0a639c03636f2b24732e0870098862",
+      "bytes": 30548
+    },
+    {
+      "path": "results/source-archive-verification.json",
+      "sha256": "9f04d949f290f1b738f6ef0316c8a11ddefe6e10f1f4e717ac57a89502a7a370",
+      "bytes": 1337
+    },
+    {
+      "path": "results/source-kit-build-01.log",
+      "sha256": "85c8b576191a371e228b921c1723580b75c029252a4c7f76e13d71f1e34094ce",
+      "bytes": 1237
+    },
+    {
+      "path": "results/source-kit-build-02.log",
+      "sha256": "03eda81ef7d1bf2538a1cf74be31523c53b9c8dcd3f24468d24691a0a5a314a6",
+      "bytes": 820
+    },
+    {
+      "path": "results/versioned-preview.json",
+      "sha256": "7f40e7586bc1e4b55c859a648edfe4143c35645a649abf39a17e95f6cd4d6114",
+      "bytes": 988
+    }
+  ]
+}

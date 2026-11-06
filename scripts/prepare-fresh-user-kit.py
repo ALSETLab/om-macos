@@ -4,10 +4,12 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shlex
 import shutil
 import subprocess
+from source_kit import verify as verify_source_kit
 
 
 def main():
@@ -15,13 +17,22 @@ def main():
     parser.add_argument('--app', type=Path, required=True)
     parser.add_argument('--old-base', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--developer-dir', type=Path, default=Path('/Applications/Xcode.app/Contents/Developer'))
+    parser.add_argument('--run-name', default='om-package-fresh-user-20261105')
+    parser.add_argument('--source-kit', type=Path, help='Matching source archive to include for the test account')
     args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", args.run_name):
+        parser.error("Use a single safe run-directory name")
     app, output = args.app.resolve(), args.output.resolve()
     if output.exists() or output.is_relative_to(app) or not output.is_relative_to('/Users/Shared'):
         parser.error('Use a new local directory below /Users/Shared')
+    source_report = verify_source_kit(args.source_kit, app) if args.source_kit else None
     project = Path(__file__).resolve().parents[1]
     subprocess.run(['/usr/bin/codesign', '--verify', '--deep', '--strict', app], check=True)
     output.mkdir(parents=True)
+    if args.source_kit:
+        shutil.copyfile(args.source_kit, output/'SourceKit.tar.gz')
+        (output/'SourceKit.tar.gz.sha256').write_text(source_report['archive_sha256']+'  SourceKit.tar.gz\n')
     target = output/app.name
     subprocess.run(['/usr/bin/ditto', str(app), str(target)], check=True)
     recipe = output/'recipe'; recipe.mkdir()
@@ -39,7 +50,7 @@ kit="$(cd "$(dirname "$0")" && pwd -P)"
 fi
 source_app="$kit/"{shlex.quote(app.name)}
 target="$HOME/Applications/"{shlex.quote(app.name)}
-root="$HOME/Developer/om-package-fresh-user-20261105"
+root="$HOME/Developer/"{shlex.quote(args.run_name)}
 [[ ! -e "$target" && ! -e "$root" ]] || {{ echo 'Test app/output already exists; preserve it and choose a fresh kit/run.'; exit 2; }}
 mkdir -p "$HOME/Applications" "$HOME/Developer"
 /usr/bin/ditto "$source_app" "$target"
@@ -48,11 +59,16 @@ mkdir "$result"
 export PYTHONDONTWRITEBYTECODE=1
 status=0
 /usr/bin/python3 -B "$kit/recipe/scripts/check-package-isolation.py" --app "$target" \\
-  --old-base {shlex.quote(str(args.old_base.resolve()))} --root "$root" > "$result/run.log" 2>&1 || status=$?
+  --old-base {shlex.quote(str(args.old_base.resolve()))} --root "$root" \\
+  --developer-dir {shlex.quote(str(args.developer_dir.resolve()))} > "$result/run.log" 2>&1 || status=$?
 if [[ -f "$root/summary.json" ]]; then cp "$root/summary.json" "$result/summary.json"; fi
 chmod 755 "$result"
 chmod 644 "$result/run.log"
 if [[ -f "$result/summary.json" ]]; then chmod 644 "$result/summary.json"; fi
+if [[ "$status" == 0 ]]; then
+  mkdir -p "$root/gui/models" "$root/gui/work"
+  cp "$kit/recipe/models/GuiDecay.mo" "$root/gui/models/GuiDecay.mo"
+fi
 echo "Native test exit: $status; results: $result"
 echo "GUI checklist: $kit/GUI-CHECKLIST.txt"
 exit "$status"
@@ -64,7 +80,8 @@ exit "$status"
 1. In Finder open the copied Preview app under ~/Applications.
 2. Confirm ModelicaServices, Complex and Modelica appear in Libraries.
 3. Open Install Library. Confirm Name/Version populate; cancel without installing.
-4. Open recipe/models/GuiDecay.mo from this kit. Open Documentation View and
+4. Set Options > General > Working Directory to TEST_ROOT/gui/work.
+   Open TEST_ROOT/gui/models/GuiDecay.mo (your writable copy). Open Documentation View and
    confirm the Native Mac GUI validation heading and equation are visible.
 5. Simulation Setup: stop 1, interval 0.01, tolerance 1e-8, four processors,
    CSV output. Use a filename for Result File. Simulate and select x for plotting.
@@ -77,13 +94,15 @@ warnings through an unrecorded workaround. This is an ad-hoc local preview;
 signed/notarized Gatekeeper acceptance is a separate test.
 
 Native results are in this kit's results/<numeric-user-id>/ directory. The
-full generated outputs stay in ~/Developer/om-package-fresh-user-20261105.
+full generated outputs stay in TEST_ROOT.
 This is a new-account test on an existing OS, not a clean-machine result.
-''')
+'''.replace('TEST_ROOT', str(Path('~')/'Developer'/args.run_name)))
     record = {'status': 'PREPARED; NEW_ACCOUNT_RUN_PENDING', 'kit': str(output),
               'preparation_uid': os.getuid(), 'app': str(target),
               'original_app_unchanged': True, 'scope': __doc__,
-              'requirements': 'New standard local account/login; existing licensed Xcode/SDK; no Homebrew install',
+              'requirements': 'New standard local account/login; selected existing developer tools/SDK; no Homebrew install',
+              'developer_dir': str(args.developer_dir.resolve()), 'run_name': args.run_name,
+              'source_kit': source_report,
               'compiler_sha256': hashlib.sha256((target/'Contents/Resources/omc/bin/omc').read_bytes()).hexdigest()}
     (output/'kit.json').write_text(json.dumps(record, indent=2)+'\n')
     print(json.dumps(record, indent=2))

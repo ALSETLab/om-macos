@@ -1,0 +1,94 @@
+Recorded UTC: 2026-11-06T06:02:24Z
+ProductName:		macOS
+ProductVersion:		27.2
+BuildVersion:		26B123
+machdep.cpu.brand_string: Apple M2 Pro
+hw.model: Mac14,12
+hw.memsize: 34359738368
+hw.ncpu: 10
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   926Gi    41Gi   862Gi     5%    635k  9.0G    0%   /System/Volumes/Data
+Selected developer directory: /Library/Developer/CommandLineTools
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+27.2
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
+26.5
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX26.sdk
+26.5
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX27.2.sdk
+27.2
+SDK: /Library/Developer/CommandLineTools/SDKs/MacOSX27.sdk
+27.2
+Homebrew: /opt/homebrew/bin/brew
+Homebrew 7.0.12
+brotli 1.2.1
+ca-certificates 2026-11-05
+cairo 1.18.6
+dbus 1.16.2_1
+double-conversion 3.4.0
+fontconfig 2.18.3
+freetype 2.15.0
+gettext 1.0
+gh 2.103.3
+glib 2.90.1
+graphite2 1.3.15
+harfbuzz 15.1.0
+icu4c@79 79.1
+jpeg-turbo 3.2.1
+json-c 0.19
+libb2 0.98.1
+libpng 1.6.59
+libunistring 1.5
+libx11 1.8.14
+libxau 1.0.12
+libxcb 1.17.0
+libxdmcp 1.1.5
+libxext 1.3.7
+libxrender 0.9.13
+lz4 1.11.0
+lzo 2.10
+md4c 0.6.0
+molten-vk 1.4.2
+mpdecimal 4.0.1
+openssl@4 4.1.0
+pcre2 10.49
+pixman 0.46.4
+python@3.15 3.15.2
+qtbase 6.12.0_2
+readline 8.3.6
+sqlite 3.54.1
+vulkan-headers 1.4.363.0
+xorgproto 2026.1
+xz 5.8.4
+zstd 1.5.7_1
+Homebrew absent at /usr/local/bin/brew
+Tool not on PATH: cmake
+Tool not on PATH: ninja
+Tool path only (not executed): make = /usr/bin/make
+Tool not on PATH: gmake
+Tool not on PATH: ccache
+Tool path only (not executed): gettext = /opt/homebrew/bin/gettext
+Tool not on PATH: pkgconf
+Tool path only (not executed): git = /usr/bin/git
+Tool path only (not executed): java = /usr/bin/java
+Tool path only (not executed): python3 = /opt/homebrew/bin/python3
+Tool not on PATH: cargo
+Tool not on PATH: rustc
+Present: /Library/Developer/CommandLineTools
+Present: /Library/Java/JavaVirtualMachines
+Absent: /Library/Frameworks/Python.framework
+Absent: /opt/local
+Present: /Users/USER/.openmodelica
+Absent: /Users/USER/.config/openmodelica
+Present: /Users/USER/Library/Caches/Homebrew
+Relevant app: /Applications/ChatGPT.app
+com.apple.pkg.CLTools_SDK_macOS13
+com.apple.pkg.CLTools_SDK_macOS12
+com.apple.pkg.CLTools_Executables
+com.apple.pkg.CLTools_SDK_macOS_LMOS
+com.apple.pkg.CLTools_SDK_macOS14
+com.apple.pkg.CLTools_SDK_macOS_NMOS
+com.apple.pkg.CLTools_SDK_macOS110
+com.apple.pkg.CLTools_SwiftBackDeploy
+com.apple.pkg.CLTools_macOS_SDK
+Scope: conventional roots/selected tools only; not proof that no custom installation exists.
