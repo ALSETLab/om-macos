@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-11-05T23:17:17.794223+00:00",
+  "fresh_account": {
+    "name": "omtest",
+    "uid": 503,
+    "administrator": false,
+    "verification": "no omtest is NOT a member of admin",
+    "created_by_owner": true,
+    "login_and_tests": "NOT_RUN"
+  },
+  "kit": {
+    "path": "/Users/Shared/om-macos-fresh-user-20261105",
+    "signature": "PASS; deep strict verification",
+    "shell_syntax": "PASS",
+    "reported_results": 0
+  },
+  "apple_developer_membership": "Owner confirms no membership; no purchase, enrollment or credential change made",
+  "m1_host": {
+    "owner_reports": "M1 Mac mini with fresh OS installation; only ChatGPT installed",
+    "starting_inventory": "PENDING; no commands run on M1",
+    "tool_connection": "No M1 registered among available Desktop Commander devices",
+    "clean_machine_claim": "Not yet verified"
+  },
+  "scope": "Laptop account/kit checks only; second-host state is explicitly user-reported",
+  "inventory_helper": "Syntax and execution checked on existing M2 Max only. No M1 inventory run claimed."
+}

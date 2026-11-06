@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-11-05T23:17:17.794223+00:00",
+  "fresh_account": {
+    "name": "omtest",
+    "uid": 503,
+    "administrator": false,
+    "verification": "no omtest is NOT a member of admin",
+    "created_by_owner": true,
+    "login_and_tests": "NOT_RUN"
+  },
+  "kit": {
+    "path": "/Users/Shared/om-macos-fresh-user-20261105",
+    "signature": "PASS; deep strict verification",
+    "shell_syntax": "PASS",
+    "reported_results": 0
+  },
+  "apple_developer_membership": "Owner confirms no membership; no purchase, enrollment or credential change made",
+  "scope": "Laptop account/kit checks only; second-host state is explicitly user-reported",
+  "inventory_helper": "Syntax and execution checked on existing M2 Max only. No clean-install Mac mini inventory run claimed.",
+  "clean_mini_host": {
+    "owner_reports": "Mac mini M2 Pro with fresh OS installation; only ChatGPT installed",
+    "starting_inventory": "PENDING; no commands run on this Mac mini",
+    "tool_connection": "No clean-install Mac mini registered among available Desktop Commander devices",
+    "clean_machine_claim": "Not yet verified",
+    "physical_identity_relative_to_original_m2_pro": "Not established; keep run evidence separate without assuming different hardware"
+  },
+  "owner_model_correction": {
+    "recorded_at_utc": "2026-11-05T23:22:04.075280+00:00",
+    "previous_label": "M1",
+    "corrected_label": "M2 Pro",
+    "basis": "Owner correction; hardware inventory still pending"
+  }
+}

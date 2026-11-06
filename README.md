@@ -8,7 +8,7 @@ For the OpenModelica team, use the [maintainer review guide](docs/OM-TEAM-REVIEW
 
 For the named launcher and version-selectable acceptance command, see [daily use](docs/DAILY-USE.md). The separate [developer-preview packaging work](docs/NATIVE-PACKAGE.md) keeps relocation/signing requirements distinct from the validated installed-prefix baseline.
 
-The [2026-11-05 release preparation](results/release-readiness-20261105/README.md) adds verified source/notice recovery, a notice-integrated preview copy and successful native checks with Homebrew/old build paths denied. [Fresh-account testing](docs/FRESH-USER-TEST.md), [license review](docs/PACKAGE-LICENSE-REVIEW.md) and [signing setup](docs/SIGNING-AND-NOTARIZATION.md) remain separate from a supported-release claim. Existing installations are preserved; OM team contact is on hold.
+The [2026-11-05 release preparation](results/release-readiness-20261105/README.md) adds verified source/notice recovery, a notice-integrated preview copy and successful native checks with Homebrew/old build paths denied. [Fresh-account testing](docs/FRESH-USER-TEST.md), [license review](docs/PACKAGE-LICENSE-REVIEW.md) and [signing setup](docs/SIGNING-AND-NOTARIZATION.md) remain separate from a supported-release claim. Existing installations are preserved; OM team contact is on hold. Continue the clean-install Mini work with the [local transfer handoff](docs/MINI-LOCAL-HANDOFF.md).
 
 | Accepted local scope | Evidence |
 | --- | --- |

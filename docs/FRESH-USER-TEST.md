@@ -6,10 +6,10 @@ Updated 2026-11-05. Removing Homebrew/OpenModelica from the working account is u
 | --- | --- | --- |
 | Fresh HOME plus enforced denied dependency paths | Old Homebrew/build/user-library paths cannot be read or written by the tested process tree; fresh outputs/settings | Different macOS user, pristine OS, second host or Gatekeeper download acceptance |
 | New standard macOS account plus the same dependency denial | Different UID/login/profile, no copied user libraries/preferences, fresh package copy and outputs | Pristine OS; existing Xcode/SDK and system configuration are shared |
-| Later M1 Mac mini with recorded starting inventory | Additional physical hardware/host; repeat final package and download/signing checks | A clean machine unless its starting state actually supports that claim |
+| Clean-install Mac mini (owner corrects to M2 Pro) with recorded starting inventory | Additional physical hardware/host; repeat final package and download/signing checks | A clean machine unless its starting state actually supports that claim |
 | Optional separate fresh OS volume/VM | Separately installed OS and toolchain prerequisites | Physical-host equivalence for a VM; requires separate setup/storage/reboot planning |
 
-Do not erase a disk or remove the working toolchain to approximate a clean OS. A separate OS installation is the stronger route if the later M1 is unavailable and clean-OS evidence becomes necessary; it is not required to complete the immediate fresh-account test. Record the M1's supported OS/SDK before assuming the current macOS27.2 deployment target will run there.
+Do not erase a disk or remove the working toolchain to approximate a clean OS. A separate OS installation is the stronger route if the clean-install Mac mini is unavailable and clean-OS evidence becomes necessary; it is not required to complete the immediate fresh-account test. Record the clean-install Mac mini's supported OS/SDK before assuming the current macOS27.2 deployment target will run there.
 
 ## Process-isolation result
 

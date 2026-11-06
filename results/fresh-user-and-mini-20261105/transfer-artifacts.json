@@ -1,0 +1,33 @@
+{
+  "scope": "Laptop transfer artifact verification only; no Mini execution",
+  "recipe_commit": "a16821f727e3ec1c8ff115615ee701d2de97661d",
+  "zip": {
+    "file": "OpenModelica-Mini-TestKit.zip",
+    "bytes": 239968367,
+    "sha256": "d6262c7142f1cf64025fcf0d82d33c4ba092869ab1c1ce1c379a88e7601d9c04",
+    "fresh_extraction": "PASS",
+    "extracted_app_deep_strict_signature": "PASS",
+    "extracted_recipe_checksums": "PASS",
+    "recipe_checksum_files": 584
+  },
+  "source_archive": {
+    "file": "OpenModelica-SourceKit.tar.gz",
+    "bytes": 1383912759,
+    "sha256": "0e6a124051cd96b0e8402fdf915cca30209341b172e52176c02743935cff0101",
+    "copied_archive_hash": "PASS"
+  },
+  "status": "PASS",
+  "target_copy_verification": "PENDING; owner must copy the whole transfer folder to the Mini and verify there",
+  "not_in_git": [
+    "app binary ZIP",
+    "complete source archive",
+    "offline Git bundle"
+  ],
+  "remaining": [
+    "clean-install Mini acceptance",
+    "complete distribution source/license/replacement route review",
+    "Developer ID and notarization"
+  ],
+  "new_stress_research": "PAUSED",
+  "om_team_contact": "ON_HOLD"
+}

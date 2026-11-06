@@ -1,0 +1,60 @@
+{
+  "status": "SCREENSHOT_BASELINE_RECORDED; FULL_INVENTORY_PENDING",
+  "recorded_at_utc": "2026-11-05T23:31:06.360640+00:00",
+  "source": {
+    "method": "Manual transcription of attached user screenshot; commands run by owner on target Mac, not by agent",
+    "image_name": "Screenshot 2026-11-05 182433.png",
+    "sha256": "36310c157f4541a7c91fee88f8605daad36d638c05945357b66ca7206e0998cc",
+    "image_committed": false
+  },
+  "observed": {
+    "chip": "Apple M2 Pro",
+    "ram_bytes": 34359738368,
+    "ram_gib": 32,
+    "macOS": "27.2",
+    "build": "26B123",
+    "root_filesystem": {
+      "size_printed": "926Gi",
+      "used_printed": "13Gi",
+      "available_printed": "876Gi",
+      "capacity_printed": "2%",
+      "mount": "/"
+    },
+    "selected_developer_directory": null,
+    "xcode_select_result": "Unable to get active developer directory",
+    "command_v": {
+      "brew": "not found on PATH",
+      "cmake": "not found on PATH",
+      "ninja": "not found on PATH",
+      "make": "/usr/bin/make",
+      "python3": "/usr/bin/python3"
+    },
+    "tools_executed": [
+      "sw_vers",
+      "sysctl",
+      "df",
+      "xcode-select -p",
+      "command -v"
+    ]
+  },
+  "not_established": [
+    "Xcode.app presence",
+    "SDK/CLT installation and functionality",
+    "Homebrew outside PATH/conventional roots",
+    "Modelica libraries/preferences/caches",
+    "Physical identity relative to original validated M2 Pro"
+  ],
+  "owner_reports": "Fresh OS installation with only ChatGPT added; chip corrected from M1 to M2 Pro",
+  "candidate_os_check": {
+    "LSMinimumSystemVersion": "27.2",
+    "observed_os_meets_declared_minimum": true,
+    "runtime_validation": "NOT_RUN"
+  },
+  "connection": {
+    "remote_device_registered": false,
+    "bonjour_attempt": "Mac-46.local did not resolve from laptop; this does not establish network topology",
+    "network_relation": "Owner asked whether machines share local network"
+  },
+  "clean_machine_result_claim": false,
+  "software_installed_on_target_by_agent": false
+}

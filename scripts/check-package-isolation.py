@@ -30,6 +30,10 @@ def main():
     blocked = [Path('/opt/homebrew'), old, Path.home()/'.openmodelica',
                Path.home()/'.config/openmodelica',
                Path.home()/'Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview']
+    # Use a real readable file even when Homebrew has never been installed.
+    canary = root/'denial-control.txt'
+    canary.write_text('OpenModelica isolation control\n')
+    blocked.append(canary)
     policy = root/'isolation.sb'
     policy.write_text('(version 1)\n(allow default)\n(deny file-read* file-write* '+
                       ' '.join('(subpath '+json.dumps(str(p))+')' for p in blocked)+')\n')
@@ -65,13 +69,12 @@ def main():
     scripts = project/'scripts'
     try:
         # A real readable input must become inaccessible under exactly this policy.
-        canary = Path('/opt/homebrew/README.md')
-        if not canary.is_file() or not canary.read_bytes():
-            raise ValueError('Homebrew negative-control input unavailable')
         control = subprocess.run(sandbox+['/bin/cat', str(canary)], env=env,
                                  capture_output=True, text=True)
-        report['denial_control'] = {'path': str(canary), 'exit': control.returncode, 'stderr': control.stderr}
-        if control.returncode == 0 or 'Operation not permitted' not in control.stderr:
+        report['denial_control'] = {'kind': 'fresh-result-file', 'path': str(canary),
+                                    'exit': control.returncode, 'stderr': control.stderr}
+        if (control.returncode == 0 or 'Operation not permitted' not in control.stderr
+                or str(canary) not in control.stderr):
             raise ValueError('Sandbox did not demonstrate intended denial')
         run('version', [app/'Contents/MacOS/omc', '--version'])
         run('models', [*python, scripts/'check-openipsl.py', '--root', root/'models',
