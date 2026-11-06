@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FOR_DOCUMENTED_LOCAL_GUI_SCOPE",
+  "method": "Direct native Computer Use AX and screenshot observations; independent numerical CSV checks",
+  "candidate": "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app",
+  "launch": "PASS; normal macOS App Translocation; no quarantine or security-setting change",
+  "profile": "Existing launcher-managed Mini preview profile reused; work directory reset explicitly to fresh Developer results/gui-01/work",
+  "documentation": "Rendered heading, edited description and analytic formula; PASS again after normal cold relaunch",
+  "edit_save": "Fresh GuiDecay description changed through visible editor; equations unchanged; saved and reopened",
+  "catalog": "Populated names/versions; ModelicaReference 4.0.0 install action reports already installed/skipping; explicit package.mo load then appears in tree. Earlier actual fresh install remains in 2026-11-05 evidence. Populated again after cold relaunch.",
+  "OpenIPSL": "Bundled 3.1.0 package explicitly loaded; Examples expanded to IEEE9, IEEE14, KundurSMIB, N44 and others",
+  "simulations": {
+    "decay": {
+      "stop": 1,
+      "interval": 0.01,
+      "tolerance": 1e-08,
+      "workers": 4,
+      "CSV": "GuiDecay_qt_repair.csv",
+      "visible_plot": "x"
+    },
+    "cs_only": {
+      "stop": 10,
+      "interval": 0.001,
+      "tolerance": 1e-08,
+      "workers": 4,
+      "filter": "voltage|rotorAngle|speed",
+      "CSV": "TestSMIBCSOnly_qt_repair.csv",
+      "visible_plot": "voltage",
+      "wrapper_source": "New full-regression-01/cs-only/import, generated here"
+    },
+    "coupled": {
+      "stop": 5.00625,
+      "interval": 0.0125,
+      "tolerance": 1e-10,
+      "workers": 4,
+      "communicationStep": 0.0125,
+      "directGain": 0.25,
+      "CSV": "Coupled_FMI_CS_qt_repair.csv",
+      "visible_plots": [
+        "x",
+        "z"
+      ],
+      "wrapper_source": "New full-regression-01/coupled, generated here"
+    }
+  },
+  "accessibility_regression": {
+    "initial_saved_CSV_filter_clear_collapse_expand_cycles": 3,
+    "after_three_new_GUI_simulations_filter_clear_collapse_expand_cycles": 10,
+    "mouse_expansion": "Saved and fresh coupled result disclosure clicked after filtering/clearing/collapse; no exception/hang",
+    "all_accessibility_left_active": true,
+    "warning": "Qt Cell requested for row ... out of bounds ... Resizing table model warnings still appear; this does not establish complete accessibility semantics or a fix for every table-cache defect"
+  },
+  "normal_quit": "Clicked ordinary quit confirmation; process absence independently verified",
+  "cold_relaunch": "PASS; fresh process and new App Translocation path; Documentation/catalog pass",
+  "final_signature": "deep strict PASS",
+  "screenshots": "Observed locally; not committed"
+}

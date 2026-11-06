@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "method": "Local source/diff review and evidence audit by implementing agent; no independent or upstream approval implied",
+  "reviewed_changes": [
+    "ObjectDestroyed guard only; other Cocoa event cases unchanged",
+    "Native peer invalidate/remove/release remains in existing Qt cache teardown; no accessibility disable",
+    "Probe uses explicit SelectItems positive check, controlled stale cell and original bundled Qt runtime",
+    "Portable runner requires matching loaded plugin and a single bundled Qt framework set; fresh roots, bounded timeouts",
+    "Staging helper copies app and limits changed existing files to Cocoa/signatures; launcher machine code and original payload checked",
+    "No compiler, FMI equations, communication steps or numerical tolerances changed",
+    "No original dated result/log edits; no compiled binaries, screenshots, credentials or account settings committed"
+  ],
+  "remaining_known_limits": [
+    "Full Qt/accessibility suite not run; resize warnings remain",
+    "Staging helper argument interface derived from executed fixed-path prototype; not a second app-copy execution",
+    "Some initial scratch probe logs overwritten before unique-run output roots were introduced"
+  ],
+  "code_review_findings": [],
+  "prior_result_log_files_preserved": 479,
+  "positive_probe_final_active_checks": "Every successful final portable probe log contains active=1",
+  "static_repository": {
+    "status": "PASS",
+    "scope": "Static repository checks only; no build or numerical rerun",
+    "counts": {
+      "python": 36,
+      "shell": 5,
+      "json": 250,
+      "markdown_links": 365,
+      "files": 652
+    },
+    "errors": []
+  },
+  "git_diff_check": "PASS with core.whitespace=-blank-at-eol for blank unified-diff context; no code whitespace errors"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "STAGED; GUI_AND_NUMERICAL_PENDING",
+  "candidate": "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app",
+  "original": "/Users/USER/Developer/om-mini-acceptance-20261105/install/test-kit/OpenModelica 1.27.2 Preview.app",
+  "original_unchanged": true,
+  "entry_text_unchanged": true,
+  "changed_files": [
+    "Contents/_CodeSignature/CodeResources",
+    "Contents/MacOS/OMEdit",
+    "Contents/PlugIns/platforms/libqcocoa.dylib"
+  ],
+  "original_plugin_sha256": "724a3f158361cd1ea14ec11d31ef1628ed24d9f21d198a5308737d5bfd7c71c2",
+  "candidate_plugin_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+  "signature": "ad-hoc, deep strict passes",
+  "qt_runtime": "Original bundled Qt 6.12.0 unchanged",
+  "scope": "Cocoa plugin-only rebuild, relocated OpenModelica app; not OpenModelica source rebuild"
+}

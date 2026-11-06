@@ -1,0 +1,311 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+  "install": "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+  "library_directory": "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+  "library_metadata": {
+    "OpenIPSL 3.1.0": {
+      "convertFromVersion": [
+        "0.8.0",
+        "0.8.1",
+        "1.0.0",
+        "1.5.0",
+        "2.0.0"
+      ],
+      "path": "OpenIPSL",
+      "provides": [
+        "3.0.0",
+        "3.0.1"
+      ],
+      "sha": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+      "support": "support",
+      "uses": {
+        "Complex": "4.0.0",
+        "Modelica": "4.0.0"
+      },
+      "version": "3.1.0",
+      "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5.zip"
+    },
+    "Modelica 4.0.0+maint.om": {
+      "convertFromVersion": [
+        "3.0.0",
+        "3.0.1",
+        "3.1.0",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "path": "Modelica",
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "ModelicaServices": "4.0.0"
+      },
+      "version": "4.0.0+maint.om",
+      "wasm": {
+        "2": {
+          "generation": 1,
+          "sha256": "28e4024ddc3add44af20f2f46270cd80c796e0cb50b12c8de395df18738b2f3d",
+          "systemLibraries": [
+            "libc"
+          ],
+          "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Modelica-wasm32-wasip1-81091880883ed119.zip"
+        }
+      },
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "ModelicaServices 4.0.0+maint.om": {
+      "path": "ModelicaServices",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "Complex 4.0.0+maint.om": {
+      "path": "Complex.mo",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    }
+  },
+  "steps": [
+    {
+      "label": "compiler-version",
+      "command": [
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc/bin/omc",
+        "--version"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export",
+      "exit_code": 0,
+      "seconds": 0.016
+    },
+    {
+      "label": "export",
+      "command": [
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc/bin/omc",
+        "fmi-export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export",
+      "exit_code": 0,
+      "seconds": 6.329
+    },
+    {
+      "label": "architecture",
+      "command": [
+        "/usr/bin/file",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+      "exit_code": 0,
+      "seconds": 0.005
+    },
+    {
+      "label": "dependencies",
+      "command": [
+        "/usr/bin/otool",
+        "-L",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+      "exit_code": 0,
+      "seconds": 0.011
+    },
+    {
+      "label": "deployment",
+      "command": [
+        "/usr/bin/xcrun",
+        "vtool",
+        "-show-build",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+      "exit_code": 0,
+      "seconds": 0.008
+    },
+    {
+      "label": "native",
+      "command": [
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export/SMIB_native",
+        "-inputPath=/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export",
+        "-outputPath=/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native",
+        "-r=/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native/result.csv",
+        "-lv=LOG_STATS,LOG_EVENTS"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native",
+      "exit_code": 0,
+      "seconds": 0.189
+    },
+    {
+      "label": "fmpy",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/check-fmu-fmpy.py",
+        "--fmu",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+        "--native",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native/result.csv",
+        "--output-directory",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+      "exit_code": 0,
+      "seconds": 1.01
+    }
+  ],
+  "recipe_sha256": {
+    "models/OpenIPSL_SMIB_FMU.mo": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+    "models/fmi-export.mos": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+    "scripts/run-fmi-validation.py": "4c71c88f405c84d76f579be9f81daddd40d78a1714938aa1f391cf67cbc607f4",
+    "scripts/check-fmu-fmpy.py": "619be3e87b9b4f73ec702856d01757c3e494dcf6ba9ac095fa4cd85e887dff60"
+  },
+  "fixtures": {
+    "OpenIPSL_SMIB_FMU.mo": {
+      "source_sha256": "5b15c5dcdf14e995f2a6be4f8ef956836e46d0f0bd61310cada503d3ec058f75",
+      "rendered_sha256": "48ccdf0f13f287417ba07e3979dffad06055ce9efc3c164093547064101f78f8",
+      "openipsl_version": "3.1.0"
+    },
+    "fmi-export.mos": {
+      "source_sha256": "01e929f76c9a60b8c1b6423ff76152ab32b241dc3ceab61ba4c352cff41e8a43",
+      "rendered_sha256": "d1cd9c7ee62318de68a262f7be24238dbb43979c3ae06f929432bec3b0ffd3dc",
+      "openipsl_version": "3.1.0"
+    }
+  },
+  "fmu_sha256": "85f6cf74764bdcd50086e9685f0df272c9c52b46ff414bbd9f72397018c89088",
+  "fmu": {
+    "path": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+    "bytes": 1191931,
+    "entries": 276,
+    "binary_path": "binaries/darwin64/OpenIPSL_SMIB_FMU.dylib",
+    "description": {
+      "fmiVersion": "2.0",
+      "modelName": "OpenIPSL_SMIB_FMU",
+      "guid": "{725c4efc-c424-48f1-8017-ceb6774bc751}",
+      "description": "SMIB with AVR/PSS and explicit FMI output signals",
+      "version": "",
+      "generationTool": "OpenModelica Compiler v1.27.2-cmake",
+      "generationDateAndTime": "2026-11-06T00:20:59Z",
+      "variableNamingConvention": "structured",
+      "numberOfEventIndicators": "9"
+    },
+    "model_exchange": {
+      "modelIdentifier": "OpenIPSL_SMIB_FMU",
+      "needsExecutionTool": "false",
+      "completedIntegratorStepNotNeeded": "false",
+      "canBeInstantiatedOnlyOncePerProcess": "false",
+      "canNotUseMemoryManagementFunctions": "false",
+      "canGetAndSetFMUstate": "false",
+      "canSerializeFMUstate": "false",
+      "providesDirectionalDerivative": "false"
+    },
+    "default_experiment": {
+      "startTime": "0.0",
+      "stopTime": "10.0",
+      "tolerance": "1e-8",
+      "stepSize": "0.001"
+    },
+    "outputs": [
+      {
+        "name": "rotorAngle",
+        "valueReference": "90",
+        "description": "Generator rotor angle",
+        "causality": "output"
+      },
+      {
+        "name": "speed",
+        "valueReference": "91",
+        "description": "Generator rotor speed (per unit)",
+        "causality": "output"
+      },
+      {
+        "name": "voltage",
+        "valueReference": "102",
+        "description": "Generator bus voltage",
+        "causality": "output"
+      }
+    ]
+  },
+  "architecture": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib: Mach-O 64-bit dynamically linked shared library arm64\n",
+  "dependencies": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib:\n\t@rpath/OpenIPSL_SMIB_FMU.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n",
+  "deployment": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/audit/OpenIPSL_SMIB_FMU.dylib:\nLoad command 10\n      cmd LC_BUILD_VERSION\n  cmdsize 32\n platform MACOS\n    minos 27.2\n      sdk 27.2\n   ntools 1\n     tool LD\n  version 27106.1\n",
+  "independent_runtime": {
+    "status": "PASS",
+    "fmpy_version": "0.3.32",
+    "fmpy_platform": "aarch64-darwin",
+    "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "architecture": "arm64",
+    "fmu_sha256": "85f6cf74764bdcd50086e9685f0df272c9c52b46ff414bbd9f72397018c89088",
+    "native_sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb",
+    "solver": "CVode",
+    "relative_tolerance": 1e-08,
+    "output_interval": 0.001,
+    "stop_time": 10,
+    "validation_issues": [],
+    "comparison": {
+      "pass": true,
+      "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+      "compared_points": 9995,
+      "regular_points": 10001,
+      "events_excluded_with_0.001s_margin": [
+        0.5000000000000093,
+        0.5000000000015028,
+        0.5700000000000064,
+        0.570000000001578
+      ],
+      "signals": {
+        "voltage": {
+          "max_abs_error": 2.3122885894899525e-07,
+          "rms_error": 4.358679056517404e-08,
+          "reference_peak": 1.047357159626681,
+          "absolute_limit": 0.00010573571596266812,
+          "pass": true
+        },
+        "rotorAngle": {
+          "max_abs_error": 8.274768523719445e-07,
+          "rms_error": 2.151828611232581e-07,
+          "reference_peak": 2.010339297377166,
+          "absolute_limit": 0.00020203392973771662,
+          "pass": true
+        },
+        "speed": {
+          "max_abs_error": 1.3647416752249342e-08,
+          "rms_error": 3.314765660459315e-09,
+          "reference_peak": 1.008973563694382,
+          "absolute_limit": 0.0001018973563694382,
+          "pass": true
+        }
+      }
+    },
+    "rows": 10005,
+    "all_values_finite": true,
+    "final_values": {
+      "time": 10.0,
+      "voltage": 0.9996615025066494,
+      "rotorAngle": 1.4134597523395,
+      "speed": 0.9999984326427911
+    },
+    "seconds": 0.899
+  },
+  "acceptance_scope": "FMI 2.0 Model Exchange export and independent FMPy execution",
+  "roundtrip": {
+    "status": "NOT_RUN",
+    "note": "Known event-iteration failure; use --check-omc-import to diagnose"
+  }
+}

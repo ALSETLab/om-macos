@@ -39,3 +39,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Mini relocated-app continuation, 2026-11-05
 
 `results/mini-relocated-20261105/` contains separately sanitized initial inventory, failed and successful native/FMI reports, external-validator metadata and signing/static-audit summaries. Its import manifest records raw and normalized hashes; source/build/app/cache/full-log trees remain outside Git. Earlier dated evidence is unchanged. Toolchain selection and coupled CMake resolution changed only driver plumbing; numerical functions and criteria remain unchanged. GUI and complete distribution review remain open.
+
+## Mini Cocoa destruction-event candidate, 2026-11-06
+
+`results/qt-a11y-destroy-event-20261106/` separately records the exact-source Cocoa-only control/repaired builds, final portable native probe, full numerical/isolation reruns, visible GUI acceptance and final linkage/signature checks. Raw/sanitized report hashes and a surviving-log receipt are included. Some early scratch probe names were reused; that limitation and excluded development runs are explicit. Final acceptance roots are fresh and preserved. The original preview payload and all earlier dated evidence are unchanged. No compiled artifact or screenshot was added.

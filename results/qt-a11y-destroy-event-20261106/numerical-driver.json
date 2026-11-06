@@ -1,0 +1,49 @@
+[
+  {
+    "name": "native-isolation-01",
+    "exit": 0,
+    "command": [
+      "python3",
+      "/path/to/om-macos/scripts/check-package-isolation.py",
+      "--app",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app",
+      "--old-base",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/unused-old-build",
+      "--root",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/results/native-isolation-01",
+      "--developer-dir",
+      "/Library/Developer/CommandLineTools"
+    ]
+  },
+  {
+    "name": "full-regression-01",
+    "exit": 0,
+    "command": [
+      "python3",
+      "/path/to/om-macos/scripts/run-regression.py",
+      "--base",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/unused-build-base",
+      "--root",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01",
+      "--libraries",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+      "--openipsl-version",
+      "3.1.0",
+      "--suite",
+      "all",
+      "--python",
+      "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+      "--install",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+      "--me-install",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+      "--modelica-fmi",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries/FMI",
+      "--app",
+      "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app",
+      "--packaged-toolchain",
+      "--developer-dir",
+      "/Library/Developer/CommandLineTools"
+    ]
+  }
+]

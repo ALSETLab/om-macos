@@ -1,0 +1,11 @@
+ACTIVE: real Qt tree accessibility; no FMUs or OMEdit
+STALE_PRECONDITION: rows=0 cellRow=0 valid=1
+DESTROY: id=2147483649 valid=1 row=0 column=0
+CLEANUP: Qt interface and native peer both absent
+POSITIVE: live native peer, focus, selection action, checkable state and accessibility active
+DESTROYED_COUNT: 1 active=1
+PASS: completed row-change scenario with accessibility active
+DESTROY: id=2147483648 valid=0 row=-99 column=-99
+DESTROY: id=2147483651 valid=0 row=-1 column=-1
+DESTROY: id=2147483652 valid=0 row=-99 column=-99
+DESTROY: id=2147483650 valid=0 row=-99 column=-99

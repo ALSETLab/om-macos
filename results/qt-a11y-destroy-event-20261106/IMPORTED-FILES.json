@@ -1,0 +1,119 @@
+{
+  "normalization": "Home/repository/per-user temporary paths normalized; numeric values and hashes retained",
+  "files": [
+    {
+      "origin": "results/candidate-source.json",
+      "destination": "candidate-source.json",
+      "original_sha256": "79d2704596104a33b6dbd07fce35a2174acb2b342ca352571841bdd51f262786",
+      "normalized_sha256": "79d2704596104a33b6dbd07fce35a2174acb2b342ca352571841bdd51f262786"
+    },
+    {
+      "origin": "results/starting-inputs.json",
+      "destination": "starting-inputs.json",
+      "original_sha256": "5adf68c988663da46af351c3547addb671c6074bf2f6e35a39ddad29c039a0a5",
+      "normalized_sha256": "5adf68c988663da46af351c3547addb671c6074bf2f6e35a39ddad29c039a0a5"
+    },
+    {
+      "origin": "results/patch-check.json",
+      "destination": "patch-check.json",
+      "original_sha256": "4649d96fe369faabf6692130ef3dd45bb868cfd01195fc6eca43829575e5ca81",
+      "normalized_sha256": "4649d96fe369faabf6692130ef3dd45bb868cfd01195fc6eca43829575e5ca81"
+    },
+    {
+      "origin": "results/post-gui-process.json",
+      "destination": "post-gui-process.json",
+      "original_sha256": "ef42be594602afd03a2c19f8f17eae9c73a79fcb6461022071b2dbf934f132a3",
+      "normalized_sha256": "8a1ef59191184292f6d22226603f3ebfadab192303d1b474cdc6da17230ef85b"
+    },
+    {
+      "origin": "results/candidate-numerical-driver.json",
+      "destination": "numerical-driver.json",
+      "original_sha256": "462aba91569d49cd3b1469937660d54aa35e9f296e913480d4c8da4f319aa5d6",
+      "normalized_sha256": "511ba5126806d9f3ed7fae98abfabb40e9db68ff3263d366dcece4faf1f5761a"
+    },
+    {
+      "origin": "results/native-isolation-01/summary.json",
+      "destination": "native-isolation.json",
+      "original_sha256": "a7dad7e37b570f6c39cd3842c752535c30aa61d69cb63dc2d2d6113af2a6567e",
+      "normalized_sha256": "ef729cd8f7d5fa3bf23d9d1007fb88d81fb1a11d92edbe046964f484a4234e33"
+    },
+    {
+      "origin": "results/full-regression-01/summary.json",
+      "destination": "full-regression.json",
+      "original_sha256": "6c02ebda61fa84f731ebcd7320fd0428f332e1e712f45664f7a17f65fc50bd46",
+      "normalized_sha256": "60c4723e50bc7da1665ed2fc89dbe796ec3b435c356a88fa958e4764317666ba"
+    },
+    {
+      "origin": "results/full-regression-01/models/summary.json",
+      "destination": "models.json",
+      "original_sha256": "700a99dc927b42388aedd9b3a6176caa9a64b3d72915d58f426a305b96bbac17",
+      "normalized_sha256": "5879d2c499e24a07d65ddfd3eaacbc45c514b0fb5c5c2fa422f2b10e7dc26a32"
+    },
+    {
+      "origin": "results/full-regression-01/me-export/summary.json",
+      "destination": "me-export.json",
+      "original_sha256": "dd431590ab39d9223d8e832fd32ee8a95fb5c7098b1f6f5c400e8340d633f737",
+      "normalized_sha256": "e0c2c2c47ee7ce3e747cadea1cbb3b2c8102807ac2a32a8fa31017fdf488cc2b"
+    },
+    {
+      "origin": "results/full-regression-01/me-export/fmpy/summary.json",
+      "destination": "me-fmpy.json",
+      "original_sha256": "921c77378d52951084e4d8e50aa42c8b49c705cf4c3e5c6d0b619005a783b8eb",
+      "normalized_sha256": "921c77378d52951084e4d8e50aa42c8b49c705cf4c3e5c6d0b619005a783b8eb"
+    },
+    {
+      "origin": "results/full-regression-01/me-import/summary.json",
+      "destination": "me-import.json",
+      "original_sha256": "c5000920d70325eff82f6747d3c7f3ae938e158f3252eb023848e6efa6504dc4",
+      "normalized_sha256": "87959b769a39036fe5e05ba8f2819e3cc394b0ed62a576965a3b46c49dd05f6d"
+    },
+    {
+      "origin": "results/full-regression-01/cs-controls/summary.json",
+      "destination": "cs-build.json",
+      "original_sha256": "b02e15b022f85c7160236120471e0c675bfb1167ba8c66adc6644bca9f1e3d56",
+      "normalized_sha256": "9f4ad36db974c031e7918d5425e8d36a1a75bc8d4be3192a63351680ac1ee004"
+    },
+    {
+      "origin": "results/full-regression-01/cs-repeat/summary.json",
+      "destination": "cs-repeat.json",
+      "original_sha256": "942d7f32d40ceb200d646f70eead7d005d9d029914579cc7b4344abbeb1221dc",
+      "normalized_sha256": "efa729c5a9b901d403327b03df8ca0bfc73418ec7698e968dd1b4558bd893092"
+    },
+    {
+      "origin": "results/full-regression-01/cs-only/summary.json",
+      "destination": "cs-only.json",
+      "original_sha256": "e86653319460c69037c782308e889c43c2e7e472c3516076a209b63f4a89f145",
+      "normalized_sha256": "17eeeeca962d513edca532761a5483ba74e72c1c941aa164f328503f07f49911"
+    },
+    {
+      "origin": "results/full-regression-01/coupled/summary.json",
+      "destination": "coupled.json",
+      "original_sha256": "afbf11b326a096f6c6579832550d977dac5fd8563c98ebdb6492c0432b09ce5f",
+      "normalized_sha256": "b1c81a568d01e5d07d3749fcbf8c6d7d21bf14dff67a9d6cbeb61f2641441f2a"
+    },
+    {
+      "origin": "results/portable-probe-control-01/summary.json",
+      "destination": "probe-control.json",
+      "original_sha256": "f393b84901af4f76085d1b1550a8ca4a5775b45d96829821e134b78ad826f3e3",
+      "normalized_sha256": "f393b84901af4f76085d1b1550a8ca4a5775b45d96829821e134b78ad826f3e3"
+    },
+    {
+      "origin": "results/portable-probe-repaired-01/summary.json",
+      "destination": "probe-repaired.json",
+      "original_sha256": "d432dd7249271993a6e88856fe9c5247327e15b80f75da59b54377184cce6e82",
+      "normalized_sha256": "d432dd7249271993a6e88856fe9c5247327e15b80f75da59b54377184cce6e82"
+    },
+    {
+      "origin": "results/gui-01/numerical-checks.json",
+      "destination": "gui-numerical.json",
+      "original_sha256": "99e9b3f4d390c4f6091a424a701b7b4e56d48a14977233de2e4f98d766144e18",
+      "normalized_sha256": "99e9b3f4d390c4f6091a424a701b7b4e56d48a14977233de2e4f98d766144e18"
+    },
+    {
+      "origin": "install/candidate-01/summary.json",
+      "destination": "staged-candidate.json",
+      "original_sha256": "22ab452cec4ecf1ff553a80fc60374112e1cb31d5a343d1f02306feb617a83b0",
+      "normalized_sha256": "47387bfe5848fe9615cbc3cb830f9d37a171d090e056b2b8b43c4f881a4fced2"
+    }
+  ]
+}

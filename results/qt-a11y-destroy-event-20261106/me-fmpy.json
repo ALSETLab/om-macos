@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "fmpy_version": "0.3.32",
+  "fmpy_platform": "aarch64-darwin",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "architecture": "arm64",
+  "fmu_sha256": "85f6cf74764bdcd50086e9685f0df272c9c52b46ff414bbd9f72397018c89088",
+  "native_sha256": "7c1f8418caf9527502c19d14306ba21ccd700a74ad3b9c10217e6a99174d7ddb",
+  "solver": "CVode",
+  "relative_tolerance": 1e-08,
+  "output_interval": 0.001,
+  "stop_time": 10,
+  "validation_issues": [],
+  "comparison": {
+    "pass": true,
+    "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+    "compared_points": 9995,
+    "regular_points": 10001,
+    "events_excluded_with_0.001s_margin": [
+      0.5000000000000093,
+      0.5000000000015028,
+      0.5700000000000064,
+      0.570000000001578
+    ],
+    "signals": {
+      "voltage": {
+        "max_abs_error": 2.3122885894899525e-07,
+        "rms_error": 4.358679056517404e-08,
+        "reference_peak": 1.047357159626681,
+        "absolute_limit": 0.00010573571596266812,
+        "pass": true
+      },
+      "rotorAngle": {
+        "max_abs_error": 8.274768523719445e-07,
+        "rms_error": 2.151828611232581e-07,
+        "reference_peak": 2.010339297377166,
+        "absolute_limit": 0.00020203392973771662,
+        "pass": true
+      },
+      "speed": {
+        "max_abs_error": 1.3647416752249342e-08,
+        "rms_error": 3.314765660459315e-09,
+        "reference_peak": 1.008973563694382,
+        "absolute_limit": 0.0001018973563694382,
+        "pass": true
+      }
+    }
+  },
+  "rows": 10005,
+  "all_values_finite": true,
+  "final_values": {
+    "time": 10.0,
+    "voltage": 0.9996615025066494,
+    "rotorAngle": 1.4134597523395,
+    "speed": 0.9999984326427911
+  },
+  "seconds": 0.899
+}
