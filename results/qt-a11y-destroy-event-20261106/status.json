@@ -1,0 +1,41 @@
+{
+  "status": "PASS_FOR_LOCAL_CANDIDATE_SCOPE",
+  "date": "2026-11-06",
+  "branch": "mini/qt-a11y-row-change-20261105",
+  "scope": "Qt Cocoa-only rebuild against exact Qt 6.12.0_2 private headers; relocated OpenModelica v1.27.2 app; CLT/SDK 27.2",
+  "OpenModelica_source_rebuild": false,
+  "pristine_machine_or_new_account_claim": false,
+  "original_preview_payload_files_checked": 15620,
+  "original_preview_unchanged": true,
+  "candidate_plugin_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+  "source_archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+  "patches_applied": [
+    "qt-6.12.0-accessibility-lifetime.patch",
+    "qt-6.12.0-accessibility-destroy-event.patch"
+  ],
+  "builds": {
+    "control": "47 steps, original lifetime patch only",
+    "repaired": "47 steps, lifetime plus ObjectDestroyed guard"
+  },
+  "dependencies": {
+    "qtbase": "6.12.0_2",
+    "molten-vk": "1.4.2",
+    "vulkan-headers": "1.4.363.0",
+    "installation": "After initial host inventory and prior native acceptance; Homebrew auto-update/cleanup disabled; full local installation log retained"
+  },
+  "numerical": {
+    "native_isolation": "PASS",
+    "full_regression_all": "PASS",
+    "fresh_FMUs_and_wrappers": true,
+    "external_validator": "Existing Mini-created ARM64 Python 3.15.2 / FMPy environment; no laptop venv copy"
+  },
+  "original_M2_Pro_M2_Max_evidence": "Preserved; no earlier dated result or log modified",
+  "remaining": [
+    "Full Qt/accessibility suite not run; table-cache warnings remain",
+    "Local patch has not undergone upstream maintainer review",
+    "Distribution/source/terms review and updated corresponding-source packaging remain open",
+    "Developer ID and notarization remain open"
+  ],
+  "upstream_contact": "None",
+  "scientific_stress_research": "Paused"
+}

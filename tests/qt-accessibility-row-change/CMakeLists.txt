@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.25)
+project(QtAccessibilityRowChangeProbe LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Qt6 6.12.0 EXACT REQUIRED COMPONENTS Core Gui Widgets CorePrivate GuiPrivate)
+add_executable(row-change-probe main.cpp)
+target_link_libraries(row-change-probe PRIVATE Qt6::Widgets Qt6::Gui Qt6::Core Qt6::GuiPrivate)

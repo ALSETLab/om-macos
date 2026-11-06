@@ -1,0 +1,5 @@
+ACTIVE: real Qt tree accessibility; no FMUs or OMEdit
+STALE_PRECONDITION: rows=0 cellRow=0 valid=1
+DESTROY: id=2147483649 valid=1 row=0 column=0
+*** Terminating app due to uncaught exception 'NSRangeException', reason: '*** -[__NSArrayM objectAtIndexedSubscript:]: index 0 beyond bounds for empty array'
+	3   libqcocoa.dylib                     0x000000010676b568 -[QMacAccessibilityElement initWithId:role:] + 392

@@ -32,6 +32,10 @@ The user's package-manager OpenIPSL 3.1.0 also passes the four Mac mini cases an
 
 The transferred notice-integrated preview now passes every documented numerical route under an explicit CLT/SDK 27.2 profile, including a fresh coupled rerun after correcting the runner’s CMake lookup. This is relocated-app acceptance, not a compiler rebuild. Starting inventory already contains CLT/Homebrew. Direct GUI functional checks were exercised, but a confirmed Qt Cocoa result-tree accessibility failure blocks full GUI acceptance; release review remains open. See [Mini evidence](results/mini-relocated-20261105/README.md).
 
+## Mini Cocoa repair, 2026-11-06
+
+A separate candidate with a newly compiled Cocoa accessibility plugin now passes the documented GUI and full numerical acceptance under CLT/SDK27.2. The original preview and earlier evidence are unchanged. See [the repair and limits](results/qt-a11y-destroy-event-20261106/README.md) and [reproduction recipe](docs/QT-COCOA-DESTROY-EVENT.md). This is a Cocoa-only rebuild and relocated-app result; distribution review/signing remain open.
+
 ## Repository contents
 
 - `scripts/`, `models/`, `patches/`: build and validation inputs. Read [patch status](patches/FMI-PATCH-STATUS.txt); two event-runtime patches are excluded experiments.

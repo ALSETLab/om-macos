@@ -142,3 +142,7 @@ After the compiler/app, FMPy and Modelica-FMI library exist, use a fresh output 
 This exports new FMUs, scopes the changed-input solver repair to them, fixes generated initialization, runs the step sweep/repetitions and writes a fresh `Coupled_FMI_CS.mo`. Load the repaired `FMI/package.mo`, then this new model in OMEdit. Follow [FMI-COUPLED-RECIPE.txt](plans/FMI-COUPLED-RECIPE.txt) for GUI settings and CSV comparison. The original GUI/CLI CSV pair is included in `results/reference` and is byte-identical.
 
 Keep each stage's commands, versions, exit status and numerical criteria. A regenerated FMU can have a new GUID/timestamp/archive hash; compare source pins, interface, architecture, dependencies and numerical output. Do not claim a new machine passed based only on the archived results.
+
+## Additional Mini Cocoa repair, 2026-11-06
+
+The separate [destruction-event recipe](docs/QT-COCOA-DESTROY-EVENT.md) extends the lifetime backport with one explicitly named local patch for Qt6.12.0_2. It includes a controlled failing/passing native regression and a separate relocated-app copy. [Dated evidence](results/qt-a11y-destroy-event-20261106/README.md) records Cocoa-only compilation plus GUI/numerical reruns; the original OpenModelica source rebuilds and installed previews remain unchanged.

@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "suite": "all",
+  "library_metadata": {
+    "OpenIPSL 3.1.0": {
+      "convertFromVersion": [
+        "0.8.0",
+        "0.8.1",
+        "1.0.0",
+        "1.5.0",
+        "2.0.0"
+      ],
+      "path": "OpenIPSL",
+      "provides": [
+        "3.0.0",
+        "3.0.1"
+      ],
+      "sha": "0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5",
+      "support": "support",
+      "uses": {
+        "Complex": "4.0.0",
+        "Modelica": "4.0.0"
+      },
+      "version": "3.1.0",
+      "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/0ee96c3bcf71330916fbaba60a82eeaac5e1ffb5.zip"
+    },
+    "Modelica 4.0.0+maint.om": {
+      "convertFromVersion": [
+        "3.0.0",
+        "3.0.1",
+        "3.1.0",
+        "3.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "path": "Modelica",
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "uses": {
+        "Complex": "4.0.0",
+        "ModelicaServices": "4.0.0"
+      },
+      "version": "4.0.0+maint.om",
+      "wasm": {
+        "2": {
+          "generation": 1,
+          "sha256": "28e4024ddc3add44af20f2f46270cd80c796e0cb50b12c8de395df18738b2f3d",
+          "systemLibraries": [
+            "libc"
+          ],
+          "zipfile": "https://libraries.openmodelica.org/precompiled/wasm32-wasip1/omc-1/Modelica-wasm32-wasip1-81091880883ed119.zip"
+        }
+      },
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "ModelicaServices 4.0.0+maint.om": {
+      "path": "ModelicaServices",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "1.2.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    },
+    "Complex 4.0.0+maint.om": {
+      "path": "Complex.mo",
+      "provides": [
+        "1.0.0",
+        "1.1.0",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "sha": "bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8",
+      "support": "fullSupport",
+      "version": "4.0.0+maint.om",
+      "zipfile": "https://github.com/OpenModelica/OpenModelica-ModelicaStandardLibrary/archive/bbdadca3e90d73e42b9c86e184e8a5fb2a8120a8.zip"
+    }
+  },
+  "stages": [
+    {
+      "name": "models",
+      "command": [
+        "/Library/Developer/CommandLineTools/usr/bin/python3",
+        "/path/to/om-macos/scripts/check-openipsl.py",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/models",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--libraries",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/models/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 147.578
+    },
+    {
+      "name": "me-export",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-fmi-validation.py",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--libraries",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 7.825
+    },
+    {
+      "name": "me-import",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/check-fmi-repairs.py",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--fmu",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+        "--native",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native/result.csv",
+        "--output-directory",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-import"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-import/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 6.985
+    },
+    {
+      "name": "cs-build",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/build-cs-controls.py",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-controls",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--modelica-fmi",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries/FMI",
+        "--libraries",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-controls/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 11.551
+    },
+    {
+      "name": "cs-repeat",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/check-cs-repairs.py",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-controls",
+        "--reference",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native/result.csv",
+        "--output",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-repeat"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-repeat/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 2.124
+    },
+    {
+      "name": "cs-only",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-cs-only-acceptance.py",
+        "--base",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/unused-build-base",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--modelica-fmi",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries/FMI",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-only",
+        "--reference",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/me-export/native/result.csv",
+        "--libraries",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/cs-only/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 14.904
+    },
+    {
+      "name": "coupled",
+      "command": [
+        "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+        "/path/to/om-macos/scripts/run-coupled-cs.py",
+        "--base",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/unused-build-base",
+        "--install",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc",
+        "--modelica-fmi",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/libraries/FMI",
+        "--app",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app",
+        "--root",
+        "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/coupled",
+        "--restart-input-solver"
+      ],
+      "summary": "/Users/USER/Developer/om-qt-a11y-20261105-01/results/full-regression-01/coupled/summary.json",
+      "exit": 0,
+      "status": "PASS",
+      "seconds": 19.325
+    }
+  ],
+  "python": "/Users/USER/Developer/om-mini-acceptance-20261105/cache/fmpy-venv/bin/python",
+  "validation_environment": {
+    "PATH": "/Users/USER/Developer/om-qt-a11y-20261105-01/install/candidate-01/OpenModelica 1.27.2 A11y Candidate.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "DEVELOPER_DIR": "/Library/Developer/CommandLineTools",
+    "CMAKE_GENERATOR": "Ninja",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "scope": "Existing documented numerical acceptance only; no compiler rebuild, GUI check or new stress research"
+}

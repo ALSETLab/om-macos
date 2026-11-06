@@ -1,0 +1,16 @@
+--- a/src/plugins/platforms/cocoa/qcocoaaccessibility.mm
++++ b/src/plugins/platforms/cocoa/qcocoaaccessibility.mm
+@@ -28,6 +28,13 @@
+ 
+ void QCocoaAccessibility::notifyAccessibilityUpdate(QAccessibleEvent *event)
+ {
++    // Cache removal invalidates an existing native element and posts its
++    // destruction notification. Do not create a native peer for an interface
++    // being deleted: a table cell can still be valid while its row is no
++    // longer present in the updated table representation.
++    if (event->type() == QAccessible::ObjectDestroyed)
++        return;
++
+     if (!isActive() || !event->accessibleInterface() || !event->accessibleInterface()->isValid())
+         return;
+     QMacAccessibilityElement *element = [QMacAccessibilityElement elementWithId: event->uniqueId()];

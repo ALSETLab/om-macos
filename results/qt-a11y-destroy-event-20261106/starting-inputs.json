@@ -1,0 +1,5 @@
+{
+  "qt_source_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+  "baseline_patch": "b74d6cb3c5e8418602494ae549b60839d88ef858",
+  "scope": "Cocoa accessibility diagnosis and separate candidate only"
+}

@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "scope": "Controlled stale-cell fixture; not a natural minimal OMEdit reproducer",
+  "expected_control_abort": false,
+  "original_plugin_unchanged": true,
+  "source_plugin_sha256": "59acc85cdc03c2e5dd1331f94a39e3f186c8cb2b8102eb75e888432e27377c98",
+  "probe_sha256": "20925dc6b99097c22068cfcc6114bb40bbc05d7dc1f22971e57b712853d1cf7c",
+  "runs": [
+    {
+      "mode": "tree",
+      "exit": 0,
+      "started": true,
+      "expected_plugin_loaded": true,
+      "single_bundled_qt_runtime": true,
+      "destroy_events": 2404,
+      "positive_accessibility_check": true,
+      "pass_marker": true,
+      "expected_outcome": true
+    },
+    {
+      "mode": "root",
+      "exit": 0,
+      "started": true,
+      "expected_plugin_loaded": true,
+      "single_bundled_qt_runtime": true,
+      "destroy_events": 6,
+      "positive_accessibility_check": true,
+      "pass_marker": true,
+      "expected_outcome": true
+    },
+    {
+      "mode": "materialized",
+      "exit": 0,
+      "started": true,
+      "expected_plugin_loaded": true,
+      "single_bundled_qt_runtime": true,
+      "destroy_events": 2404,
+      "positive_accessibility_check": true,
+      "pass_marker": true,
+      "expected_outcome": true
+    },
+    {
+      "mode": "stale-destroy-unmaterialized",
+      "exit": 0,
+      "started": true,
+      "expected_plugin_loaded": true,
+      "single_bundled_qt_runtime": true,
+      "destroy_events": 5,
+      "positive_accessibility_check": true,
+      "pass_marker": true,
+      "expected_outcome": true
+    },
+    {
+      "mode": "stale-destroy-materialized",
+      "exit": 0,
+      "started": true,
+      "expected_plugin_loaded": true,
+      "single_bundled_qt_runtime": true,
+      "destroy_events": 5,
+      "positive_accessibility_check": true,
+      "pass_marker": true,
+      "expected_outcome": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "patch_sha256": "7dcaa11387eb4ab9383dddba4f3c787ae1b7b4398654142e369a9d0e62b9b146",
+  "applied_source_sha256": "99606e77b6e9e5ccaa660fabffab0275417dc80ce033921943b7fd6f856a2672",
+  "matches_built_source": true
+}
