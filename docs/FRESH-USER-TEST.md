@@ -46,4 +46,4 @@ The laptop kit above is preserved. On this Mini the checked kit is `/Users/Share
 
 ## Mini r2 retry, 2026-11-07
 
-The real Mini Standard-account r1 run failed on nested owner-only bundle resources. Its app/output/logs remain preserved. The replacement Shared kit is `/Users/Shared/om-macos-mini-r2-20261107`, with a new r2 app/output name and copy payload/mode/ACL/signature gates. Use [the current r2 instructions](MINI-PREVIEW-R2.md). Owner-account native/mounted tests pass; actual Standard-account and visible GUI retry remain pending. The existing test account has already been used, so do not call this a pristine account.
+The real Mini Standard-account r1 run failed on nested owner-only bundle resources. Its app/output/logs remain preserved. The replacement Shared kit is `/Users/Shared/om-macos-mini-r2-reviewed-20261107`, with a new r2 app/output name and copy payload/mode/ACL/signature gates. Use [the current r2 instructions](MINI-PREVIEW-R2.md). Owner-account native/mounted tests pass; actual Standard-account and visible GUI retry remain pending. The existing test account has already been used, so do not call this a pristine account.

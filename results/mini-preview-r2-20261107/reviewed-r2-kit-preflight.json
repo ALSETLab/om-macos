@@ -1,0 +1,30 @@
+{
+  "status": "PASS_STATIC_AND_INTEGRITY_PREFLIGHT; TEST_UID_RERUN_PENDING",
+  "checks": [
+    {
+      "name": "shared-copy",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "uid-guard",
+      "exit": 2,
+      "expected": 2
+    },
+    {
+      "name": "bash-syntax",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "signature",
+      "exit": 0,
+      "expected": 0
+    }
+  ],
+  "kit": "/Users/Shared/om-macos-mini-r2-reviewed-20261107",
+  "mode_checks": "755 shared/recipe dirs; 644 source/manifest/instructions; 1777 results",
+  "quarantine_equal_original": true,
+  "test_account_outputs_created": false,
+  "scope": "Preparation UID501 only; not a UID502 login/runtime result"
+}

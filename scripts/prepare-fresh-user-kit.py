@@ -13,6 +13,13 @@ from source_kit import verify as verify_source_kit, payload
 from package_access import normalize, require_access
 
 
+def copied_app_manifest(app, target):
+    reference = payload(app)
+    if payload(target) != reference:
+        raise ValueError('Incomplete shared app copy')
+    return {'app_payload': reference, 'access': require_access(target)}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--app', type=Path, required=True)
@@ -35,6 +42,7 @@ def main():
     output.chmod(0o755)
     if args.source_kit:
         shutil.copyfile(args.source_kit, output/'SourceKit.tar.gz')
+        (output/'SourceKit.tar.gz').chmod(0o644)
         (output/'SourceKit.tar.gz.sha256').write_text(source_report['archive_sha256']+'  SourceKit.tar.gz\n')
     target = output/app.name
     subprocess.run(['/usr/bin/ditto', str(app), str(target)], check=True)
@@ -42,11 +50,10 @@ def main():
     for name in ['scripts', 'models']:
         shutil.copytree(project/name, recipe/name,
                         ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
-    normalize(output)  # Only the fresh shared app/source/recipe copy, before results exists.
-    require_access(target)
-    if payload(target) != payload(app):
-        raise ValueError('Incomplete shared app copy')
-    (output/'copy-manifest.json').write_text(json.dumps({'app_payload': payload(app), 'access': access}, indent=2)+'\n')
+    normalize(recipe)  # Preserve safe app modes and its exact source-kit mode binding.
+    manifest = copied_app_manifest(app, target)
+    access = manifest['access']  # Bind the actual copied app, after all mutations.
+    (output/'copy-manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
     (output/'copy-manifest.json').chmod(0o644)
     (output/'results').mkdir(mode=0o1777)
     (output/'results').chmod(0o1777)  # Separate users can leave their own reports.

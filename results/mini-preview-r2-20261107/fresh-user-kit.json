@@ -1,8 +1,8 @@
 {
   "status": "PREPARED; NEW_ACCOUNT_RUN_PENDING",
-  "kit": "/Users/Shared/om-macos-mini-r2-20261107",
+  "kit": "/Users/Shared/om-macos-mini-r2-reviewed-20261107",
   "preparation_uid": 501,
-  "app": "/Users/Shared/om-macos-mini-r2-20261107/OpenModelica 1.27.2 Mini Preview r2.app",
+  "app": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/OpenModelica 1.27.2 Mini Preview r2.app",
   "original_app_unchanged": true,
   "scope": "Stage a local test kit for a different macOS account without uninstalling tools.",
   "requirements": "New standard local account/login; selected existing developer tools/SDK; no Homebrew install",
@@ -10,8 +10,8 @@
   "run_name": "om-package-mini-r2-fresh-user-20261107",
   "source_kit": {
     "status": "PASS",
-    "files_verified": 14429,
-    "archive_sha256": "8ba077fc8a3c1e439c625d4aa0a7943fd5ac132f88bf76deff6086f7f84b42c7",
+    "files_verified": 14430,
+    "archive_sha256": "d73797667c578db2dc13db3aceb633a22f7ecc2550efb76114c4030a54c4e8a4",
     "app_payload_match": true,
     "app_access": {
       "status": "PASS",

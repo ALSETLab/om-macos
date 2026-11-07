@@ -1,0 +1,77 @@
+{
+  "status": "CREATED_AND_CHECKSUM_VERIFIED; GUI_AND_RELEASE_GATES_PENDING",
+  "source_app": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-r2/OpenModelica 1.27.2 Mini Preview r2.app",
+  "commands": [
+    {
+      "argv": [
+        "/usr/bin/codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-r2/OpenModelica 1.27.2 Mini Preview r2.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/ditto",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-r2/OpenModelica 1.27.2 Mini Preview r2.app",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2/volume/OpenModelica 1.27.2 Mini Preview r2.app"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "create",
+        "-srcfolder",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2/volume",
+        "-volname",
+        "OpenModelica 1.27.2 Preview",
+        "-format",
+        "UDZO",
+        "-fs",
+        "HFS+",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2/OpenModelica-1.27.2-Mini-Preview-r2-20261107.dmg"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/hdiutil",
+        "verify",
+        "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2/OpenModelica-1.27.2-Mini-Preview-r2-20261107.dmg"
+      ],
+      "exit": 0
+    }
+  ],
+  "source_commit": "eacb03c6c5a7aa3d105a863385fcec3b23548f7b",
+  "package_access": {
+    "status": "PASS",
+    "entries_checked": 20984,
+    "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "source_tree_dirty": true,
+  "release_scope": "Ad-hoc developer preview; GUI acceptance, notarization, transitive notice/source review and fresh-user/second-host acceptance are separate",
+  "source_kit": {
+    "status": "PASS",
+    "files_verified": 14429,
+    "archive_sha256": "8ba077fc8a3c1e439c625d4aa0a7943fd5ac132f88bf76deff6086f7f84b42c7",
+    "app_payload_match": true,
+    "app_access": {
+      "status": "PASS",
+      "entries_checked": 20984,
+      "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+      "acl_entries": 0,
+      "issues": [],
+      "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+    },
+    "scope": "Archive integrity, declared app binding and static access audit; not a login/runtime or license clearance"
+  },
+  "image": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2/OpenModelica-1.27.2-Mini-Preview-r2-20261107.dmg",
+  "bytes": 1634028940,
+  "sha256": "a2e537e035001cafcbf938a4e977333ca3d06f5ce2650523c8d293f572a2b0af"
+}

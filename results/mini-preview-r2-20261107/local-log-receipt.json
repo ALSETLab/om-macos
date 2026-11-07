@@ -1,5 +1,5 @@
 {
-  "scope": "Surviving raw local report/log files, kept outside Git; generated FMUs/CSVs remain under their fresh roots",
+  "scope": "Surviving raw local logs/reports/scripts; artifacts and generated runtime outputs remain outside Git",
   "files": [
     {
       "path": "results/dmg-mounted-01/attach.log",
@@ -57,9 +57,74 @@
       "sha256": "9244b9d0c8b19a2f2ca8db49eaeeab78797a3c51b82235d5ad4bbb795f23f2eb"
     },
     {
+      "path": "results/dmg-mounted-reviewed-01/attach.log",
+      "bytes": 1386,
+      "sha256": "a3dcd4dc0f766e16b452082a9f5178070f9740c7d09fb7f88c245ab6bc2a298e"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/decay-check.log",
+      "bytes": 298,
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/detach.log",
+      "bytes": 112,
+      "sha256": "3231fbeb18feb79f4c6a5d9a71b996ac8b2d7395aec69244f3c6c472435e572a"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/mounted-decay-build.log",
+      "bytes": 919,
+      "sha256": "edd2f0547e84ace3b5bb003f724ff55ba858fa2958b86cff827744d0b4f9f1b0"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/mounted-signature-after.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/mounted-signature-before.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/mounted-version.log",
+      "bytes": 14,
+      "sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/summary.json",
+      "bytes": 1776,
+      "sha256": "b069935f7ed37d26d67ef47a9dcbd57f07f430ec652e3ae6a1c91467340b6d04"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/working directory with spaces/DecayMountedR2Reviewed.log",
+      "bytes": 164,
+      "sha256": "5a85889a51668a4914b30b01757a9f0dd6aa37c67b5ee8ba869f384a5451b06a"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/working directory with spaces/DecayMountedR2Reviewed_external_functions.json",
+      "bytes": 4,
+      "sha256": "ace810d7e2cbb4f8c40ce09dc8e191ae466adb4e1a7d49c59f2215b411d38b05"
+    },
+    {
+      "path": "results/dmg-mounted-reviewed-01/working directory with spaces/DecayMountedR2Reviewed_info.json",
+      "bytes": 1166,
+      "sha256": "9244b9d0c8b19a2f2ca8db49eaeeab78797a3c51b82235d5ad4bbb795f23f2eb"
+    },
+    {
+      "path": "results/dmg-r2-reviewed.log",
+      "bytes": 61,
+      "sha256": "f4d1220ff5885960fe61126646a9b076a95a1b825e34a7e06194ec609dd6460b"
+    },
+    {
       "path": "results/dmg-r2.log",
       "bytes": 61,
       "sha256": "f4d1220ff5885960fe61126646a9b076a95a1b825e34a7e06194ec609dd6460b"
+    },
+    {
+      "path": "results/executed-mounted-r2-reviewed.py",
+      "bytes": 2983,
+      "sha256": "fcfaea4a89e40093aa2c34ef86e72e5aec1aa340c9d2830b223eeaa8cb67aaa2"
     },
     {
       "path": "results/executed-mounted-r2.py",
@@ -67,9 +132,19 @@
       "sha256": "d54c24ea19ea3eb06293b9c59b4ea372d0381a6b54200b7beca6920d0f2e143e"
     },
     {
+      "path": "results/executed-reviewed-preflight.py",
+      "bytes": 2334,
+      "sha256": "f32302898ea57fe0f63a532aaedecc0be2c701984183b032f11b94d229415ff7"
+    },
+    {
       "path": "results/mounted-r2-driver.log",
       "bytes": 1776,
       "sha256": "cfa3903ad541372c2a54d7afedf4c6191a0040fb7ee1c03f04d0e2add8585ddc"
+    },
+    {
+      "path": "results/mounted-r2-reviewed-driver.log",
+      "bytes": 1776,
+      "sha256": "b069935f7ed37d26d67ef47a9dcbd57f07f430ec652e3ae6a1c91467340b6d04"
     },
     {
       "path": "results/original-preservation-check.json",
@@ -542,6 +617,11 @@
       "sha256": "d1398aec522801aa0b866f232d27235c3b4ff8d14c57727a32f9086f301133d3"
     },
     {
+      "path": "results/prepare-r2-reviewed-kit.log",
+      "bytes": 1782,
+      "sha256": "93c028bcd10b123608d1e9fc6ede3b8b7a99abcf4395c70d5edc064ab5cdae2c"
+    },
+    {
       "path": "results/r1-models.log",
       "bytes": 1354,
       "sha256": "486791da3c75f0063ccb867d1f646adb3e99567984e631fffcdef947aed0fa79"
@@ -592,9 +672,64 @@
       "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
     },
     {
+      "path": "results/reviewed-app-equivalence.json",
+      "bytes": 234,
+      "sha256": "579b90a4755413a95e1454862d02f4e6a9df8bf202c82ddace88c7facfcefa62"
+    },
+    {
+      "path": "results/reviewed-preflight-bash-syntax.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/reviewed-preflight-shared-copy.log",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "results/reviewed-preflight-signature.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/reviewed-preflight-uid-guard.log",
+      "bytes": 78,
+      "sha256": "cd454560fee940a7a6876974e9d63b6afcf66a52ea6f753895284d2b55b24dc7"
+    },
+    {
+      "path": "results/reviewed-r2-kit-preflight.json",
+      "bytes": 711,
+      "sha256": "53e4bcfe6217f6ae81196d9104d766cc978160239ea1ebd68a8faff222cca143"
+    },
+    {
+      "path": "results/reviewed-r2-shared-copy-check.json",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "results/reviewed-unit-tests-python315.log",
+      "bytes": 1832,
+      "sha256": "62507e46f9b2b289df0baa6990fc9563acb22ffdf316b99c998a8574c73a87b5"
+    },
+    {
+      "path": "results/reviewed-unit-tests-system-python39.log",
+      "bytes": 1319,
+      "sha256": "bd72a7f6340ea42d963d56a6beb5b9bb49393b10adf64da0d2315a495eb8e39b"
+    },
+    {
+      "path": "results/source-kit-r2-reviewed.log",
+      "bytes": 1154,
+      "sha256": "12bf6a25c2dc5e346a2dc01022b958de51a31b84fd06aca5045b22611cd304f1"
+    },
+    {
       "path": "results/source-kit-r2.log",
       "bytes": 1154,
       "sha256": "d1deb59307a58b2082ccbf69de78bc12771903b89f411ee7d27c5635e7dc1aae"
+    },
+    {
+      "path": "results/stage-r2-reviewed.log",
+      "bytes": 704,
+      "sha256": "9aed2b8c9ad49a6b6da0b9e8205dd5de41316cc9acee20fe44effa760f85ba5b"
     },
     {
       "path": "results/stage-r2.log",

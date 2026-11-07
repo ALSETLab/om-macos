@@ -7,6 +7,11 @@ import subprocess
 from package_access import audit, normalize, require_access
 from source_kit import payload
 
+def verify_unchanged_payload(original, app, before):
+    if payload(app) != before or payload(original) != before:
+        raise ValueError('Copied or original app payload changed')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ['app', 'root']: parser.add_argument('--'+name,type=Path,required=True)
@@ -26,7 +31,7 @@ if __name__ == '__main__':
     subprocess.run(['/usr/bin/ditto',str(original),str(app)],check=True)
     changes = normalize(app)
     after_access = require_access(app)
-    assert payload(app)==before and payload(original)==before
+    verify_unchanged_payload(original, app, before)
     subprocess.run(['/usr/bin/codesign','--verify','--deep','--strict',str(app)],check=True)
     report={'status':'PASS_METADATA_ONLY; RUNTIME_RERUN_PENDING','app':str(app),
             'original_access':before_access,'access':after_access,'changes':changes,

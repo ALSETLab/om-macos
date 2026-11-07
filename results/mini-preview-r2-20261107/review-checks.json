@@ -3,16 +3,16 @@
   "reviewer": "Codex primary agent; no independent human review claimed",
   "old_result_log_files_preserved": 524,
   "checks": {
-    "unit_tests": "12 PASS under Python3.15 and system Python3.9",
-    "static_repository": "PASS: 44 Python, 5 shell, 281 JSON, 415 local links before this receipt",
+    "unit_tests": "14 PASS under Python3.15.2 and system Python3.9.6, including optimized integrity and actual-copy-mode regressions",
+    "static_repository": "PASS before final receipt/checksum refresh; rerun recorded externally",
     "diff_whitespace": "PASS",
-    "recipe_source_binding": "10 changed recipe/test inputs match paired r2 source snapshot",
+    "recipe_source_binding": "10 current recipe/test inputs match regenerated reviewed source snapshot",
     "original_app": "Payload/symlinks/modes and quarantine preserved",
     "copy_failure_negative": "Actual partial r1 app fails payload/mode/access gate",
     "package_metadata": "20984 entries audited; ACL0; source/app/mode binding PASS",
     "owner_native_isolation": "PASS; newly generated numerical inputs; not new-account/FMPy/CS-only/coupled",
     "read_only_mounted_image": "PASS: signature/source/access/version/analytical decay/detach",
-    "prepared_shared_kit": "PASS: copy/signature/mode preflight, Bash syntax, preparation-UID guard"
+    "prepared_shared_kit": "Reviewed kit PASS: exact payload/modes, signature, quarantine, permissions, Bash and owner UID guard"
   },
   "code_review": [
     "Permission normalization touches fresh staged copies only; skips symlinks and rejects special bits",
@@ -32,5 +32,15 @@
     "Pristine OS/account",
     "Complete distribution/license/signing clearance"
   ],
-  "remaining": "Owner logs into existing omtest and runs prepared r2 kit, then reports native and direct GUI outcomes"
+  "remaining": "Owner actual omtest run/visible GUI using reviewed Shared kit; Standard-account runtime still pending",
+  "automated_review": {
+    "initial_head": "17f92ae55400d4a85a5c111714de94890200a779",
+    "findings": 3,
+    "resolutions": [
+      "Final builder access audit after final signing/verification",
+      "Preserve safe app modes and bind actual copied app manifest; normalize only recipe/source metadata",
+      "Unconditional staging payload check active under optimized Python"
+    ],
+    "validation": "14 tests under both interpreters; optimized-Python staging; regenerated paired source/kit/DMG and read-only mounted checks"
+  }
 }

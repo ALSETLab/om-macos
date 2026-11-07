@@ -1,0 +1,24 @@
+test_corrupt_source_rejected (test_source_kit.SourceKitIntegrity.test_corrupt_source_rejected) ... ok
+test_duplicate_checksum_rejected (test_source_kit.SourceKitIntegrity.test_duplicate_checksum_rejected) ... ok
+test_duplicate_entry_rejected (test_source_kit.SourceKitIntegrity.test_duplicate_entry_rejected) ... ok
+test_modified_app_rejected (test_source_kit.SourceKitIntegrity.test_modified_app_rejected) ... ok
+test_symlink_rejected (test_source_kit.SourceKitIntegrity.test_symlink_rejected) ... ok
+test_traversal_rejected (test_source_kit.SourceKitIntegrity.test_traversal_rejected) ... ok
+test_undeclared_entry_rejected (test_source_kit.SourceKitIntegrity.test_undeclared_entry_rejected) ... ok
+test_valid_and_app_binding (test_source_kit.SourceKitIntegrity.test_valid_and_app_binding) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.014s
+
+OK
+test_copy_gate_rejects_missing_resource (test_package_access.PackageAccess.test_copy_gate_rejects_missing_resource) ... ok
+test_copy_manifest_tracks_actual_safe_modes (test_package_access.PackageAccess.test_copy_manifest_tracks_actual_safe_modes) ... ok
+test_external_symlink_is_not_modified_and_is_rejected (test_package_access.PackageAccess.test_external_symlink_is_not_modified_and_is_rejected) ... ok
+test_integrity_gate_survives_python_optimization (test_package_access.PackageAccess.test_integrity_gate_survives_python_optimization) ... ok
+test_owner_execute_only_is_rejected (test_package_access.PackageAccess.test_owner_execute_only_is_rejected) ... ok
+test_private_source_rejected_and_copy_repaired_without_byte_change (test_package_access.PackageAccess.test_private_source_rejected_and_copy_repaired_without_byte_change) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.294s
+
+OK
