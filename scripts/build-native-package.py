@@ -15,6 +15,7 @@ import shlex
 import shutil
 import subprocess
 from modelica_profiles import OPENIPSL_PINS, validate_libraries
+from package_access import normalize, require_access
 
 MAGIC = {bytes.fromhex(x) for x in ("cffaedfe", "feedfacf", "cafebabe", "bebafeca", "cafebabf", "bfbafeca")}
 
@@ -177,6 +178,8 @@ def main():
                 target = notices/'homebrew-sbom'/formula['name']/'sbom.spdx.json'
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+        report["permission_changes"] = normalize(app)
+        report["package_access"] = require_access(app)
         # Sign leaves before enclosing frameworks/helper apps and the outer app.
         for image in images(app):
             command = ["/usr/bin/codesign", "--force", "--sign", "-"]

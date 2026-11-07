@@ -1,0 +1,1591 @@
+{
+  "status": "FAIL_NONOWNER_ACCESS",
+  "issues": [
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/omc/bin/OMSimulatorPython3",
+      "mode": "0o700",
+      "kind": "file"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/UsersGuide",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Icons",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Interfaces",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/NonElectrical",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Sensors",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Machines",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Sources",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Events",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/VSD",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/FACTS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Buses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Essentials",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Banks",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/utils",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/docs",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/scripts",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Solar",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Renewable",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Loads",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Wind",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Machines",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/ThreePhase",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Sources",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Branches",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Events",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/FACTS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Banks",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/NonElectrical",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/UsersGuide/ReleaseNotes",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/NamsskoganGrid",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/AKD",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/IEEE14",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/RaPIdExperiments",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/IEEE9",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/KundurSMIB",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/SevenBus",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/OpenCPS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/NonElectrical/Logical",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/NonElectrical/Functions",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/NonElectrical/Continuous",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/NonElectrical/Nonlinear",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/GenerationGroup",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Examples",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/ESData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/AC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/ST",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/PSSData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/DC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Examples/PFData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/ESData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Steam",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/SynCondensor",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/TurbGovData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/PSSData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Combustion",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Hydro",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Steam/Nuclear",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Steam/Fossil",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Anderson/Steam/Fossil/CrossCompound",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Examples/PFData/BusData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Examples/PFData/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/Examples/PFData/LoadData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/ESData/AC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/ESData/ST",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Data/PowerPlant/IEEE421/ESData/DC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/AKD/System",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/AKD/Components",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/AKD/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_1",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_2",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Additional_Material",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_3",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/IEEE14/Generation_Groups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Groups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Support",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/RaPIdExperiments/Line_Aggregation",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/RaPIdExperiments/Generator_Aggregation",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/IEEE9/Generation_Groups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Original",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Base_Case",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/KundurSMIB/Generation_Groups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/N44_Original_Systems",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/N44_Base_Case_Systems",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/SevenBus/Generators",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/OpenCPS/NoiseInjections",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/OpenCPS/Controls",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/OpenCPS/Generators",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/OpenCPS/Breakers",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/IEEEMicrogrid",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/TwoArea",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/TwoAreaOld",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/ThreeArea",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/Discretization",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/TwoArea/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/TwoAreaOld/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/ThreeArea/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/PSATSystems/Discretization/DiscreteAVR",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/IEEEMicrogrid/GeneratorGroups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/IEEEMicrogrid/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/PfData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/GeneratorGroups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/PfData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GUnitTest",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/PfData/BusData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/PfData/TrafoData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/PfData/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/PfData/LoadData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GUnitTest/PfDataSMIB",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/STG1",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/CTG2",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/DynParamRecords",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/STG2",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/CTG1",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/DynParamRecords/ESData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/DynParamRecords/TGData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/DynParamRecords/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusA/GenerationGroups/DynParamRecords/PSSData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/PfData/BusData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/PfData/TrafoData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/PfData/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Microgrids/UniversityCampus/CampusB/PfData/LoadData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/N44_Base_Case_Systems/Generators",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_1",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_1Mod",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_2",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_1/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_1Mod/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/DAEMode/SMIB_Examples/Example_2/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Original/Generators",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Original/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Base_Case/Generators",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/N44/Base_Case/Data",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Groups/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Groups/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/TwoAreas/Groups/PSSE/AVR",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_1/Network",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_1/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_2/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Additional_Material/Notebook_Tutorial",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_3/Generation_Groups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/Instructions",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/PFData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/Experiments",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/Utilities",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/BaseModels",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/PFData/BusData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/PFData/TrafoData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/PFData/MachineData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/PFData/LoadData",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/BaseModels/BaseNetwork",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Examples/Tutorial/Example_4/BaseModels/GeneratingUnits",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Solar/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Solar/PowerFactory",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Renewable/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Loads/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Wind/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Wind/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Wind/GE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/CGMES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Machines/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Machines/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Sources/SourcesWithRealInputs",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Sources/SourcesBehindImpedance",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Branches/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Branches/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Branches/Generic",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Banks/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/NonElectrical/Nonlinear",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/CGMES/ES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/CGMES/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSAT/AVR",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSAT/OEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSAT/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE/COMP",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE/UEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE/ES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE/PSS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Controls/PSSE/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Tests/Wind/PSSE/WT4G",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/utils/pf2rec",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/docs/ULTC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/docs/ULTC/src",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/docs/ULTC/src/Modelica",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/docs/ULTC/src/figs",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4/AutomatingAnalysis",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4/PFRecordCreation",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4/SMIBSystemAssembly",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4/PopulatingRecords",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Resources/images/example_4/DefiningGenerationGroups",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads/NoiseInjections",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/GE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/Simulink",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/CGMES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Machines/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Machines/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Loads",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Buses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Banks",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Sources/SourceBehindImpedance",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches/Simulink",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches/Generic",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/VSD/Generic",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/FACTS/PSAT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Banks/Simulink",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Banks/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/AddOnBlocks",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/ElectricalController",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/InverterInterface",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/WindDriveTrain",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/PlantController",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/ElectricalController/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/InverterInterface/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/WindDriveTrain/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Renewables/PSSE/PlantController/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/VSD/Generic/PowerElectronics",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/VSD/Generic/ControllerLogic",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Branches/Simulink/LTC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Sources/SourceBehindImpedance/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Sources/SourceBehindImpedance/VoltageSources",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/Transformer",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/MonoTri",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/Lines",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/Transformer/TransfConnection",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/MonoTri/LineFcn",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/MonoTri/MonoTriFcn",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/ThreePhase/Branches/MonoTri/TransformerFcn",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Machines/PSAT/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Machines/PSSE/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/Simulink/OEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/Simulink/ES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/Simulink/PSS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/Simulink/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/CGMES/ES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/CGMES/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSAT/AVR",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSAT/OEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSAT/PSS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSAT/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/OEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/COMP",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/UEL",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/ES",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/PSS",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/TG",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/ES/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/PSS/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/TG/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/TG/BaseClasses/GGOV1",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Controls/PSSE/TG/BaseClasses/WEHGOV",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSAT/PSAT_Type_3",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSSE/Submodels",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSSE/WT3G",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/PSSE/WT4G",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/GE/Type_3",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/GE/Type_3/Generator",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/GE/Type_3/Electrical_Control",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Wind/GE/Type_3/Turbine",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads/PSAT/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Loads/PSSE/BaseClasses",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PSAT/ConstantPQPV",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory/General",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory/DIgSILENT",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory/WECC",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory/DIgSILENT/Auxiliary",
+      "mode": "0o700",
+      "kind": "directory"
+    },
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0/Electrical/Solar/PowerFactory/WECC/PVD1",
+      "mode": "0o700",
+      "kind": "directory"
+    }
+  ],
+  "count": 317
+}

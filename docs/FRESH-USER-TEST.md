@@ -43,3 +43,7 @@ After switching back, the agent can inspect the shared numerical logs and record
 ## Mini r1 kit, 2026-11-06
 
 The laptop kit above is preserved. On this Mini the checked kit is `/Users/Shared/om-macos-mini-r1-20261106`, using the Cocoa-repaired r1 app and paired source archive. Read [the current instructions](MINI-PREVIEW-R1.md). The launcher now accepts explicit `--developer-dir` and `--run-name`; this kit selects CLT27.2 and `om-package-mini-r1-fresh-user-20261106`, retaining older defaults for existing recipes. It creates writable GUI fixtures after native success. Preflight proves preparation-account refusal; owner creation/login and actual new-account execution remain pending.
+
+## Mini r2 retry, 2026-11-07
+
+The real Mini Standard-account r1 run failed on nested owner-only bundle resources. Its app/output/logs remain preserved. The replacement Shared kit is `/Users/Shared/om-macos-mini-r2-20261107`, with a new r2 app/output name and copy payload/mode/ACL/signature gates. Use [the current r2 instructions](MINI-PREVIEW-R2.md). Owner-account native/mounted tests pass; actual Standard-account and visible GUI retry remain pending. The existing test account has already been used, so do not call this a pristine account.

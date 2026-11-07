@@ -1,0 +1,10 @@
+version: PASS
+FAIL: /Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/summary.json
+Traceback (most recent call last):
+  File "/Users/Shared/om-macos-mini-r1-20261106/recipe/scripts/check-package-isolation.py", line 114, in <module>
+    main()
+  File "/Users/Shared/om-macos-mini-r1-20261106/recipe/scripts/check-package-isolation.py", line 84, in main
+    run('models', [*python, scripts/'check-openipsl.py', '--root', root/'models',
+  File "/Users/Shared/om-macos-mini-r1-20261106/recipe/scripts/check-package-isolation.py", line 65, in run
+    raise RuntimeError(name+' failed; preserved log: '+str(root/'logs'/(name+'.log')))
+RuntimeError: models failed; preserved log: /Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/logs/models.log

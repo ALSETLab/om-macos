@@ -1,0 +1,36 @@
+{
+  "status": "PASS_LOCAL_CODE_AND_EVIDENCE_REVIEW",
+  "reviewer": "Codex primary agent; no independent human review claimed",
+  "old_result_log_files_preserved": 524,
+  "checks": {
+    "unit_tests": "12 PASS under Python3.15 and system Python3.9",
+    "static_repository": "PASS: 44 Python, 5 shell, 281 JSON, 415 local links before this receipt",
+    "diff_whitespace": "PASS",
+    "recipe_source_binding": "10 changed recipe/test inputs match paired r2 source snapshot",
+    "original_app": "Payload/symlinks/modes and quarantine preserved",
+    "copy_failure_negative": "Actual partial r1 app fails payload/mode/access gate",
+    "package_metadata": "20984 entries audited; ACL0; source/app/mode binding PASS",
+    "owner_native_isolation": "PASS; newly generated numerical inputs; not new-account/FMPy/CS-only/coupled",
+    "read_only_mounted_image": "PASS: signature/source/access/version/analytical decay/detach",
+    "prepared_shared_kit": "PASS: copy/signature/mode preflight, Bash syntax, preparation-UID guard"
+  },
+  "code_review": [
+    "Permission normalization touches fresh staged copies only; skips symlinks and rejects special bits",
+    "Mode manifest supplements unchanged file/symlink content binding; zero ACL required",
+    "New launcher captures copy log and verifies copied payload/access/signature before native stages",
+    "Early failures publish readable shared logs; existing target/output guard preserves failed runs",
+    "Existing source/DMG helper argument defaults retained; unreadable apps now deliberately rejected",
+    "No numerical models, tolerances, equations, repeat counts or accepted Cocoa patches changed"
+  ],
+  "interpreter_versions": [
+    "Python 3.15.2",
+    "Python 3.9.6"
+  ],
+  "not_claimed": [
+    "R2 Standard-account runtime or visible GUI acceptance",
+    "OpenModelica compiler or complete Qt rebuild",
+    "Pristine OS/account",
+    "Complete distribution/license/signing clearance"
+  ],
+  "remaining": "Owner logs into existing omtest and runs prepared r2 kit, then reports native and direct GUI outcomes"
+}

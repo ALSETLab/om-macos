@@ -47,3 +47,7 @@ The [dated repair report](../results/qt-a11y-destroy-event-20261106/README.md) s
 ## Source-paired Mini preview r1, 2026-11-06
 
 The [r1 preparation report](../results/mini-preview-r1-20261106/README.md) records a versioned notice/source copy, paired verified source archive and successful mounted CLI/decay/signature checks. This adds no runtime code change or compiler rebuild. The checked fresh-account kit is `/Users/Shared/om-macos-mini-r1-20261106`; follow [its owner-login instructions](MINI-PREVIEW-R1.md). No new-account result is claimed yet. Distribution/component/terms review and signing remain open.
+
+## Standard-account failure and r2 retry, 2026-11-07
+
+The owner completed a real Mini Standard-account r1 login/run, which failed during resource copying before model compilation. The historical r1 preflight did not audit nested mode metadata. Preserve its partial copy/logs; use the new `/Users/Shared/om-macos-mini-r2-20261107` kit and [r2 instructions](MINI-PREVIEW-R2.md). [New evidence](../results/mini-preview-r2-20261107/README.md) records the permissions-only correction and successful preparation-account native/mounted checks. Actual r2 account/GUI results remain pending; no compiler rebuild or clean-machine claim is added.

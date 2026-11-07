@@ -1,0 +1,25 @@
+{
+  "status": "PASS_METADATA_ONLY; RUNTIME_RERUN_PENDING",
+  "app": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-r2/OpenModelica 1.27.2 Mini Preview r2.app",
+  "original_access": {
+    "status": "FAIL",
+    "entries_checked": 20984,
+    "mode_manifest_sha256": "54f2cf5341b6a0f47a29a0b212699e60acf8b6baa41e2262520efcedf9076ce5",
+    "acl_entries": 0,
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test",
+    "issues_count": 317
+  },
+  "access": {
+    "status": "PASS",
+    "entries_checked": 20984,
+    "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "signed_payload_bytes_symlinks_unchanged": true,
+  "original_unchanged": true,
+  "signature": "deep strict PASS; no re-signing needed",
+  "quarantine": "Not cleared or changed",
+  "permission_changes_count": 320
+}

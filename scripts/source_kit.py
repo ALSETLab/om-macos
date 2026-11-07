@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import tarfile
+from package_access import require_access
 
 
 def stream_sha(stream):
@@ -64,8 +65,14 @@ def verify(archive, app=None):
             if stream_sha(stream) != digest:
                 raise ValueError('Checksum mismatch: '+name)
         candidate = json.loads(tar.extractfile(members[prefix+'Candidate/CANDIDATE.json']).read())
-        if app is not None and payload(app) != candidate['app_payload']:
-            raise ValueError('Source kit does not match supplied app payload')
+        access = None
+        if app is not None:
+            if payload(app) != candidate['app_payload']:
+                raise ValueError('Source kit does not match supplied app payload')
+            access = require_access(app)
+            expected = candidate.get('app_access', {}).get('mode_manifest_sha256')
+            if expected and access['mode_manifest_sha256'] != expected:
+                raise ValueError('App permission metadata differs from source-kit binding')
     return {'status': 'PASS', 'files_verified': len(records), 'archive_sha256': sha(archive),
-            'app_payload_match': app is not None,
-            'scope': 'Archive integrity and declared app binding only; not complete source or license clearance'}
+            'app_payload_match': app is not None, 'app_access': access,
+            'scope': 'Archive integrity, declared app binding and static access audit; not a login/runtime or license clearance'}

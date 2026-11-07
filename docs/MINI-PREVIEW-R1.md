@@ -47,3 +47,7 @@ bash /Users/Shared/om-macos-mini-r1-20261106/run-fresh-user.sh
 The launcher refuses the preparation UID and previous app/output roots, copies the app into that account's Applications folder, and runs native dependency isolation. Generated outputs and writable GUI fixtures stay under `~/Developer/om-package-mini-r1-fresh-user-20261106`. Follow the kit's GUI checklist for Documentation, a new decay simulation/plot, catalog, explicit OpenIPSL loading and cold relaunch. Shared reports go to the kit's separate results/numeric-UID directory. No password, account setting or screenshot belongs in Git. A different-UID login/GUI result cannot be inferred from current-account process isolation.
 
 The older helper defaults retain full Xcode and its historical run name. Pass the two options above for this Mini profile. No existing app, user library, dependency or account is removed. New scientific stress research and OM team contact remain paused. Signing identity setup, agreements and any enrollment payment remain separate owner actions.
+
+## Subsequent failed account run, 2026-11-07
+
+The real Standard-account run failed on owner-only OpenIPSL/OMSimulator resources; the r1 preparation checks above missed nested mode metadata. Preserve its partial copy and outputs. Follow [r2 instructions](MINI-PREVIEW-R2.md) using a fresh app/output name; [the new report](../results/mini-preview-r2-20261107/README.md) records the failure and correction. No Standard-account acceptance is granted to r1.
