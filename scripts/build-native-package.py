@@ -15,6 +15,7 @@ import shlex
 import shutil
 import subprocess
 from modelica_profiles import OPENIPSL_PINS, validate_libraries
+from package_access import normalize, require_access
 
 MAGIC = {bytes.fromhex(x) for x in ("cffaedfe", "feedfacf", "cafebabe", "bebafeca", "cafebabf", "bfbafeca")}
 
@@ -177,6 +178,7 @@ def main():
                 target = notices/'homebrew-sbom'/formula['name']/'sbom.spdx.json'
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+        report["permission_changes"] = normalize(app)
         # Sign leaves before enclosing frameworks/helper apps and the outer app.
         for image in images(app):
             command = ["/usr/bin/codesign", "--force", "--sign", "-"]
@@ -189,6 +191,8 @@ def main():
             run(["/usr/bin/codesign", "--force", "--sign", "-", bundle], "codesign")
         run(["/usr/bin/codesign", "--force", "--sign", "-", app], "codesign")
         run(["/usr/bin/codesign", "--verify", "--deep", "--strict", app], "codesign-verify")
+        # codesign can create new metadata under the current umask. Audit the final tree.
+        report["package_access"] = require_access(app)
         report["protected_unchanged"] = all(hashlib.sha256(p.read_bytes()).hexdigest() == report["protected_before"][str(p)] for p in protected)
         if not report["protected_unchanged"]:
             raise ValueError("Accepted installation changed")

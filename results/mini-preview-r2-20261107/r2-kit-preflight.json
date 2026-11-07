@@ -1,0 +1,24 @@
+{
+  "status": "PASS_STATIC_AND_INTEGRITY_PREFLIGHT; TEST_UID_RERUN_PENDING",
+  "checks": [
+    {
+      "name": "r2-shared-copy",
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "r1-partial-copy-negative",
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "name": "r2-preparation-uid-guard",
+      "exit": 2,
+      "expected": 2
+    }
+  ],
+  "shared_app_signature": "deep strict PASS",
+  "shared_parent_recipe_and_metadata_modes": "PASS",
+  "test_account_outputs_created": false,
+  "scope": "Checks run as preparation UID501; no new UID502 login/runtime acceptance claimed"
+}

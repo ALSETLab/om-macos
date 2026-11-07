@@ -1,0 +1,67 @@
+{
+  "status": "FAIL",
+  "scope": "Exercise packaged native routes with a fresh HOME and denied old dependencies.\n\nUses the existing model/FMI recipes and numerical checks. This process sandbox\ntest is neither a new macOS account nor a pristine OS/second-machine test.\n",
+  "blocked_paths": [
+    "/opt/homebrew",
+    "/Users/USER/Developer/om-mini-acceptance-20261105",
+    "/Users/USER/.openmodelica",
+    "/Users/USER/.config/openmodelica",
+    "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview",
+    "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/denial-control.txt"
+  ],
+  "environment": {
+    "HOME": "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/home",
+    "TMPDIR": "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/tmp/",
+    "PATH": "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "OM_VALIDATION_PATH": "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "DEVELOPER_DIR": "/Library/Developer/CommandLineTools",
+    "OPENMODELICAHOME": "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/omc",
+    "OPENMODELICALIBRARY": "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/libraries",
+    "CMAKE_GENERATOR": "Ninja",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "LANG": "en_US.UTF-8",
+    "XDG_CONFIG_HOME": "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/home/.config"
+  },
+  "stages": [
+    {
+      "name": "version",
+      "command": [
+        "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/MacOS/omc",
+        "--version"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "models",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/Users/Shared/om-macos-mini-r1-20261106/recipe/scripts/check-openipsl.py",
+        "--root",
+        "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/models",
+        "--install",
+        "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/omc",
+        "--libraries",
+        "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r1.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "exit": 1
+    }
+  ],
+  "clean_machine_claim": false,
+  "not_exercised": [
+    "new macOS account/login session",
+    "clean OS/second host",
+    "GUI in sandbox",
+    "independent FMPy host",
+    "CS-only/coupled cases"
+  ],
+  "denial_control": {
+    "kind": "fresh-result-file",
+    "path": "/Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/denial-control.txt",
+    "exit": 1,
+    "stderr": "cat: /Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/denial-control.txt: Operation not permitted\n"
+  },
+  "error": "models failed; preserved log: /Users/USER/Developer/om-package-mini-r1-fresh-user-20261106/logs/models.log"
+}

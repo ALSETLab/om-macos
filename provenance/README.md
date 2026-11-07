@@ -47,3 +47,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Mini preview r1 source pairing, 2026-11-06
 
 `results/mini-preview-r1-20261106/` adds separately sanitized source/metadata, r1 payload, artifact, mounted, fresh-user-preflight and signing reports. The import manifest preserves original/normalized hashes. The raw archive matches every nonmetadata historical source entry; the sole differing AppleDouble metadata record is classified and preserved separately in the new kit. Source-kit attempt01 was stopped for random-gzip-read cost; attempt02 streams once and passes. Original archives/apps/dated evidence remain unchanged. Binary/source artifacts remain outside Git.
+
+## Mini permissions correction, 2026-11-07
+
+`results/mini-preview-r2-20261107/` separately preserves sanitized real Standard-account r1 failure logs, permission inventory, metadata-only r2 staging, source/archive binding, owner-account native/mounted tests and preparation gates. Its import manifest records raw/normalized hashes and the explicitly compacted duplicate staging lists; raw logs/artifacts remain outside Git. Old dated reports/logs are unchanged. Runtime payload bytes, symlinks and quarantine were retained; no source rebuild or r2 Standard-account/GUI acceptance is claimed.

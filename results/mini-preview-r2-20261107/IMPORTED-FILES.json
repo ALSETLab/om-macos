@@ -1,0 +1,187 @@
+{
+  "normalization": "Personal home/repository/temp paths only; numerical values and hashes retained; r2 staging duplicates compacted explicitly",
+  "files": [
+    {
+      "origin": "results/r1-test-summary.json",
+      "destination": "r1-failed-native.json",
+      "original_sha256": "979c0857dc4fd5d5f06c6fe5e916892d91042d6f7f9310b390ac3201e0bf852b",
+      "normalized_sha256": "3192bb4902da81fe72ca5e56ea2a371655a10b81839ff23fb3ce646785bb0ecc",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r1-test-run.log",
+      "destination": "r1-failed-run.log",
+      "original_sha256": "ea88e7cae1db91aa711501fc5f7cf23f4407c806cad0ae2c42dfdde73049213c",
+      "normalized_sha256": "46be1681379b3fe330c281369861c07bfd776ace0038fe294034f852ec6a1d8b",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r1-models.log",
+      "destination": "r1-failed-models.log",
+      "original_sha256": "486791da3c75f0063ccb867d1f646adb3e99567984e631fffcdef947aed0fa79",
+      "normalized_sha256": "64fefe90cf99d60ece302ebc4af0cb88087d63901fc00ccd8be046d7f0bc3aa7",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r1-permission-inventory.json",
+      "destination": "r1-permission-inventory.json",
+      "original_sha256": "5b029d0efc88bfff78606cba5ecc761127c159b43a24431fb08b2934ee68c560",
+      "normalized_sha256": "5b029d0efc88bfff78606cba5ecc761127c159b43a24431fb08b2934ee68c560",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r1-partial-copy-negative.json",
+      "destination": "r1-partial-copy-negative.json",
+      "original_sha256": "8409cb75e99f01cef364249e715eb283987618d7fd3a65cdc9372d829c3f7f80",
+      "normalized_sha256": "8409cb75e99f01cef364249e715eb283987618d7fd3a65cdc9372d829c3f7f80",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r2-kit-preflight.json",
+      "destination": "r2-kit-preflight.json",
+      "original_sha256": "09a60cc8ea367e4c31d3e21b969f9f659f5e08f0b4dfd3b90070d3988bde9192",
+      "normalized_sha256": "09a60cc8ea367e4c31d3e21b969f9f659f5e08f0b4dfd3b90070d3988bde9192",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/r2-shared-copy-check.json",
+      "destination": "r2-shared-copy-check.json",
+      "original_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalized_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/original-preservation-check.json",
+      "destination": "original-preservation-check.json",
+      "original_sha256": "825586b4e70529a77c3d429128192f8d8b1ec1b82b0d3882ceca5c2e52aa6ba3",
+      "normalized_sha256": "825586b4e70529a77c3d429128192f8d8b1ec1b82b0d3882ceca5c2e52aa6ba3",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/owner-isolation-r2/summary.json",
+      "destination": "r2-owner-isolation.json",
+      "original_sha256": "0239b5d561c8feed73ebafb8cc5b0aacdbb88d848dd36a36f48c1939eb3da254",
+      "normalized_sha256": "a475edbd5b8908043ab46377c31ee0b65ff040e9d722e6f14f78a846eeddea56",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/dmg-mounted-01/summary.json",
+      "destination": "r2-mounted.json",
+      "original_sha256": "cfa3903ad541372c2a54d7afedf4c6191a0040fb7ee1c03f04d0e2add8585ddc",
+      "normalized_sha256": "cfa3903ad541372c2a54d7afedf4c6191a0040fb7ee1c03f04d0e2add8585ddc",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "source/candidate-source-kit-r2/summary.json",
+      "destination": "initial-source-kit-summary.json",
+      "original_sha256": "d1deb59307a58b2082ccbf69de78bc12771903b89f411ee7d27c5635e7dc1aae",
+      "normalized_sha256": "d1deb59307a58b2082ccbf69de78bc12771903b89f411ee7d27c5635e7dc1aae",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "install/preview-dmg-r2/summary.json",
+      "destination": "initial-dmg-build.json",
+      "original_sha256": "b903582ddfea0b2acc642849212c8b3fe0316889376266f5889943e5f28b5c86",
+      "normalized_sha256": "df76a8dff366dfa408ed2d0090177e256adf56db8f505d85e5ec7d781aa519da",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/unit-tests-python315.log",
+      "destination": "unit-tests-python315.log",
+      "original_sha256": "1954d66e781bd1e64627ec30ee1644fa26b69fc957e7e4c480650622f9e849a3",
+      "normalized_sha256": "1954d66e781bd1e64627ec30ee1644fa26b69fc957e7e4c480650622f9e849a3",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "results/unit-tests-system-python39.log",
+      "destination": "unit-tests-system-python39.log",
+      "original_sha256": "7e0bb8d0646db7865550a7fbc15b680c0643fcdee951cb5cb77e78ee109ede2f",
+      "normalized_sha256": "7e0bb8d0646db7865550a7fbc15b680c0643fcdee951cb5cb77e78ee109ede2f",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "install/preview-r2/summary.json",
+      "destination": "r2-staging.json",
+      "original_sha256": "ad847b855b2535145f190b5388d434f2b22e6d01d3c029dd2bc3e9f699c873be",
+      "normalized_sha256": "07ebfc577ace3a56b9416d4a8504953f262d5ecedb2b2169e931c7e317328ba3",
+      "transformation": "Home/repository/temp path normalization; compacted duplicate mode/path lists"
+    },
+    {
+      "origin": "SHARED_R2_KIT/kit.json",
+      "destination": "initial-fresh-user-kit.json",
+      "original_sha256": "d1398aec522801aa0b866f232d27235c3b4ff8d14c57727a32f9086f301133d3",
+      "normalized_sha256": "d1398aec522801aa0b866f232d27235c3b4ff8d14c57727a32f9086f301133d3",
+      "transformation": "Home/repository/temp path normalization"
+    },
+    {
+      "origin": "source/candidate-source-kit-r2-reviewed-01/summary.json",
+      "destination": "source-kit-summary.json",
+      "original_sha256": "12bf6a25c2dc5e346a2dc01022b958de51a31b84fd06aca5045b22611cd304f1",
+      "normalized_sha256": "12bf6a25c2dc5e346a2dc01022b958de51a31b84fd06aca5045b22611cd304f1",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "install/preview-dmg-r2-reviewed-01/summary.json",
+      "destination": "dmg-build.json",
+      "original_sha256": "079def29279118064d77e552d7669f9c49dccad4968895cb2fa9b56f46f7e383",
+      "normalized_sha256": "45361b05669f31e7fe615586ad6c2120369ea857257b78a185e40c6c72171b73",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "SHARED_REVIEWED_R2_KIT/kit.json",
+      "destination": "fresh-user-kit.json",
+      "original_sha256": "93c028bcd10b123608d1e9fc6ede3b8b7a99abcf4395c70d5edc064ab5cdae2c",
+      "normalized_sha256": "93c028bcd10b123608d1e9fc6ede3b8b7a99abcf4395c70d5edc064ab5cdae2c",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/reviewed-unit-tests-python315.log",
+      "destination": "reviewed-unit-tests-python315.log",
+      "original_sha256": "62507e46f9b2b289df0baa6990fc9563acb22ffdf316b99c998a8574c73a87b5",
+      "normalized_sha256": "62507e46f9b2b289df0baa6990fc9563acb22ffdf316b99c998a8574c73a87b5",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/reviewed-unit-tests-system-python39.log",
+      "destination": "reviewed-unit-tests-system-python39.log",
+      "original_sha256": "bd72a7f6340ea42d963d56a6beb5b9bb49393b10adf64da0d2315a495eb8e39b",
+      "normalized_sha256": "bd72a7f6340ea42d963d56a6beb5b9bb49393b10adf64da0d2315a495eb8e39b",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/reviewed-r2-kit-preflight.json",
+      "destination": "reviewed-r2-kit-preflight.json",
+      "original_sha256": "53e4bcfe6217f6ae81196d9104d766cc978160239ea1ebd68a8faff222cca143",
+      "normalized_sha256": "53e4bcfe6217f6ae81196d9104d766cc978160239ea1ebd68a8faff222cca143",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/reviewed-r2-shared-copy-check.json",
+      "destination": "reviewed-r2-shared-copy-check.json",
+      "original_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalized_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/reviewed-app-equivalence.json",
+      "destination": "reviewed-app-equivalence.json",
+      "original_sha256": "579b90a4755413a95e1454862d02f4e6a9df8bf202c82ddace88c7facfcefa62",
+      "normalized_sha256": "579b90a4755413a95e1454862d02f4e6a9df8bf202c82ddace88c7facfcefa62",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "results/dmg-mounted-reviewed-01/summary.json",
+      "destination": "reviewed-r2-mounted.json",
+      "original_sha256": "b069935f7ed37d26d67ef47a9dcbd57f07f430ec652e3ae6a1c91467340b6d04",
+      "normalized_sha256": "b069935f7ed37d26d67ef47a9dcbd57f07f430ec652e3ae6a1c91467340b6d04",
+      "transformation": "Personal home/repository/temp paths only"
+    },
+    {
+      "origin": "install/preview-r2-reviewed-01/summary.json",
+      "destination": "reviewed-r2-staging.json",
+      "original_sha256": "d0d00179164c7428ecf82befc9bc21f5abb1f372847f5745f97427f564e50206",
+      "normalized_sha256": "256e7234bf37a8dc8355445a4c1da4e93e21a4017ccb7f6ea53f19add754ce91",
+      "transformation": "Personal home/repository/temp paths only; duplicate staging paths compacted"
+    }
+  ]
+}

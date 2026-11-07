@@ -62,3 +62,7 @@ Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs
 The validated installed-prefix app depends on its local prefix and Homebrew libraries. That baseline app is not relocatable. A separate [developer-preview relocation result](results/daily-use-20261104/README.md) passes numerical/dependency/signature and same-host GUI checks, with release requirements still pending. Historical machine paths are normalized to `/Users/USER` and `/path/to/om-macos`; they are evidence labels, not commands to paste unchanged.
 
 Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 -c provenance/SHA256SUMS` to verify the checkpoint. See [provenance notes](provenance/README.md).
+
+## Mini permissions correction, 2026-11-07
+
+The actual Standard-account r1 run failed on owner-only packaged resources. A separate r2 copy preserves runtime bytes/signatures/quarantine, passes access/integrity and owner-account native/mounted checks, and is ready for the account retry. [Failure and correction](results/mini-preview-r2-20261107/README.md), [current instructions](docs/MINI-PREVIEW-R2.md). Actual r2 account/GUI acceptance remains pending.

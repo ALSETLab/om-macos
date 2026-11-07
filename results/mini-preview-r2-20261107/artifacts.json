@@ -1,0 +1,30 @@
+{
+  "status": "LOCAL_ARTIFACTS_VERIFIED; STANDARD_ACCOUNT_RERUN_PENDING",
+  "app": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-r2-reviewed-01/OpenModelica 1.27.2 Mini Preview r2.app",
+  "source_kit": {
+    "path": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/source/candidate-source-kit-r2-reviewed-01/OpenModelica-1.27.2-Mini-r2-SourceKit.tar.gz",
+    "sha256": "d73797667c578db2dc13db3aceb633a22f7ecc2550efb76114c4030a54c4e8a4",
+    "bytes": 1392852535
+  },
+  "dmg": {
+    "path": "/Users/USER/Developer/om-mini-permission-fix-20261107-01/install/preview-dmg-r2-reviewed-01/OpenModelica-1.27.2-Mini-Preview-r2-20261107.dmg",
+    "sha256": "d12fabfdbb068cc061e1f2548cc3da230550ef8fbca7dd505c5fd4616f06a0ee",
+    "bytes": 1634301104
+  },
+  "shared_kit": "/Users/Shared/om-macos-mini-r2-reviewed-20261107",
+  "compiler_sha256": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8",
+  "cocoa_plugin_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+  "source_kit_recipe_binding_files": [
+    "scripts/build-native-package.py",
+    "scripts/create-preview-dmg.py",
+    "scripts/extend-package-source-kit.py",
+    "scripts/prepare-fresh-user-kit.py",
+    "scripts/source_kit.py",
+    "scripts/package_access.py",
+    "scripts/audit-package-access.py",
+    "scripts/stage-readable-preview.py",
+    "tests/test_package_access.py",
+    "tests/test_source_kit.py"
+  ],
+  "not_uploaded": true
+}

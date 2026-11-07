@@ -13,6 +13,8 @@ import shutil
 import subprocess
 import tarfile
 from source_kit import payload, safe_name, sha, verify
+from package_access import require_access
+import re
 
 
 def save(path, value):
@@ -25,7 +27,11 @@ def main():
     for name in ['archive', 'app', 'qt-root', 'extra-sources', 'root']:
         parser.add_argument('--'+name, type=Path, required=True)
     parser.add_argument('--archive-sha256', required=True)
+    parser.add_argument('--artifact-name', default='OpenModelica-1.27.2-Mini-r1-SourceKit')
     args = parser.parse_args()
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*', args.artifact_name):
+        parser.error('Use a single safe artifact basename')
+    app_access = require_access(args.app)
     project = Path(__file__).resolve().parents[1]
     root = args.root.resolve()
     protected = [project, args.app.resolve(), args.qt_root.resolve(), args.extra_sources.resolve()]
@@ -132,7 +138,7 @@ def main():
               'recipe_working_tree_snapshot': True,
               'qt_source': 'sources/homebrew/qtbase/a951bd163c7b-qtbase-everywhere-src-6.12.0.tar.xz',
               'qt_private_ABI': 'Homebrew qtbase 6.12.0_2; ARM64; CLT/SDK 27.2',
-              'qt_build_sources': dependencies, 'app_payload': app_data,
+              'qt_build_sources': dependencies, 'app_payload': app_data, 'app_access': app_access,
               'precompiled_source_fixtures': 'Historical upstream OMSimulator test fixtures retained as evidence; never used as compiler rebuild inputs',
               'scope': __doc__, 'remaining': ['Compiled static/Chromium component coverage and applicable terms review',
                'Full Qt-library replacement/relink and hardened-signing validation', 'Fresh Standard-account login/test', 'Developer ID and notarization']}
@@ -167,7 +173,7 @@ Read Candidate/recipe/docs/PACKAGE-LICENSE-REVIEW.md for open review items.
             data = resolved.read_bytes(); path.unlink(); path.write_bytes(data)
     files = [p for p in sorted(kit.rglob('*')) if p.is_file()]
     (kit/'SHA256SUMS').write_text(''.join(sha(p)+'  '+str(p.relative_to(kit))+'\n' for p in files))
-    archive = root/'OpenModelica-1.27.2-Mini-r1-SourceKit.tar.gz'
+    archive = root/(args.artifact_name+'.tar.gz')
     with tarfile.open(archive, 'w:gz', format=tarfile.PAX_FORMAT) as tar:
         tar.add(kit, arcname='source-kit', recursive=True)
     result = verify(archive, args.app)

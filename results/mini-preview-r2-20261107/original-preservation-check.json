@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "original_mode_manifest_unchanged": true,
+  "original_restrictive_entries": 317,
+  "quarantine_presence_original": true,
+  "quarantine_presence_copy": true,
+  "quarantine_bytes_equal": true,
+  "hardware": "Mac14,12",
+  "architecture": "arm64"
+}

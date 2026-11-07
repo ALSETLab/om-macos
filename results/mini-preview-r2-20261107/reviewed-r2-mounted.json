@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "Read-only mounted packaging/CLI/decay/source binding; not a new GUI/full regression or fresh-account result",
+  "commands": [
+    {
+      "name": "attach",
+      "exit": 0
+    },
+    {
+      "name": "mounted-signature-before",
+      "exit": 0
+    },
+    {
+      "name": "mounted-version",
+      "exit": 0
+    },
+    {
+      "name": "mounted-decay-build",
+      "exit": 0
+    },
+    {
+      "name": "decay-check",
+      "exit": 0
+    },
+    {
+      "name": "mounted-signature-after",
+      "exit": 0
+    }
+  ],
+  "source_kit": {
+    "status": "PASS",
+    "files_verified": 14430,
+    "archive_sha256": "d73797667c578db2dc13db3aceb633a22f7ecc2550efb76114c4030a54c4e8a4",
+    "app_payload_match": true,
+    "app_access": {
+      "status": "PASS",
+      "entries_checked": 20984,
+      "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+      "acl_entries": 0,
+      "issues": [],
+      "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+    },
+    "scope": "Archive integrity, declared app binding and static access audit; not a login/runtime or license clearance"
+  },
+  "decay": {
+    "model": "decay",
+    "rows": 102,
+    "final_time": 1.0,
+    "final_value": 0.3678794523833791,
+    "expected_value": 0.36787944117144233,
+    "absolute_error": 1.1211936767896447e-08,
+    "maximum_trajectory_error": 2.7320617101977973e-08,
+    "acceptance_absolute_tolerance": 0.0001,
+    "status": "PASS"
+  },
+  "version": "v1.27.2-cmake",
+  "image_sha256": "d12fabfdbb068cc061e1f2548cc3da230550ef8fbca7dd505c5fd4616f06a0ee",
+  "result_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+  "read_only_attach": true,
+  "detach_exit": 0
+}

@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 from source_kit import verify as verify_source_kit
+from package_access import require_access
 from pathlib import Path
 import subprocess
 
@@ -20,6 +21,7 @@ def main():
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", args.artifact_name):
         parser.error("Use a single safe artifact basename")
     source_report = verify_source_kit(args.source_kit, args.app) if args.source_kit else None
+    access = source_report["app_access"] if source_report else require_access(args.app)
     app, root = args.app.resolve(), args.root.resolve()
     project = Path(__file__).resolve().parents[1]
     if root.is_relative_to(project) or root.exists() or not (app/"Contents/Info.plist").is_file():
@@ -27,6 +29,7 @@ def main():
     root.mkdir(parents=True)
     report = {"status": "RUNNING", "source_app": str(app), "commands": [],
               "source_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=project, text=True).strip(),
+              "package_access": access,
               "source_tree_dirty": bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=project, text=True).strip()),
               "release_scope": "Ad-hoc developer preview; GUI acceptance, notarization, transitive notice/source review and fresh-user/second-host acceptance are separate"}
 

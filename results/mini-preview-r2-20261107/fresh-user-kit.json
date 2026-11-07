@@ -1,0 +1,41 @@
+{
+  "status": "PREPARED; NEW_ACCOUNT_RUN_PENDING",
+  "kit": "/Users/Shared/om-macos-mini-r2-reviewed-20261107",
+  "preparation_uid": 501,
+  "app": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/OpenModelica 1.27.2 Mini Preview r2.app",
+  "original_app_unchanged": true,
+  "scope": "Stage a local test kit for a different macOS account without uninstalling tools.",
+  "requirements": "New standard local account/login; selected existing developer tools/SDK; no Homebrew install",
+  "developer_dir": "/Library/Developer/CommandLineTools",
+  "run_name": "om-package-mini-r2-fresh-user-20261107",
+  "source_kit": {
+    "status": "PASS",
+    "files_verified": 14430,
+    "archive_sha256": "d73797667c578db2dc13db3aceb633a22f7ecc2550efb76114c4030a54c4e8a4",
+    "app_payload_match": true,
+    "app_access": {
+      "status": "PASS",
+      "entries_checked": 20984,
+      "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+      "acl_entries": 0,
+      "issues": [],
+      "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+    },
+    "scope": "Archive integrity, declared app binding and static access audit; not a login/runtime or license clearance"
+  },
+  "app_access": {
+    "status": "PASS",
+    "entries_checked": 20984,
+    "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "post_copy_checks": [
+    "full payload",
+    "permission metadata",
+    "non-owner access",
+    "deep strict signature"
+  ],
+  "compiler_sha256": "f8b93dfd4d6d41d5e27fbe0104c2e224606d79b797bfe95cb17cf899a8cfcfd8"
+}

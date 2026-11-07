@@ -1,0 +1,16 @@
+{
+  "status": "FAIL",
+  "entries_checked": 18830,
+  "mode_manifest_sha256": "dc23c0d28e10d1aecbe880b2c62f81d9a8bf9a610444b7476f3f03b97bb3649d",
+  "acl_entries": 0,
+  "issues": [
+    {
+      "path": "Contents/Resources/libraries/OpenIPSL 3.1.0",
+      "mode": "0o700",
+      "error": "Non-owner access missing or unsafe write/special bits"
+    }
+  ],
+  "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test",
+  "payload_match": false,
+  "mode_manifest_match": false
+}
