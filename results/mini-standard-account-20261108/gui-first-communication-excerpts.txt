@@ -1,0 +1,85 @@
+28454: 
+28455: getAvailablePackageVersions(AES,"") 13:21:16:710
+28456: {"main"} 13:21:16:710
+28457: #s#; 0.000000; 2.296000; 'getAvailablePackageVersions(AES,"")'
+28458: 
+28459: countMessages() 13:21:16:710
+28460: (0,0,0) 13:21:16:710
+30030: 
+30031: installPackage(AES,"main",true) 13:21:27:620
+30032: true 13:21:28:738
+30033: #s#; 1.118000; 3.414000; 'installPackage(AES,"main",true)'
+30034: 
+30035: countMessages() 13:21:28:739
+30036: (1,0,0) 13:21:28:739
+30048: end OpenModelica.Scripting.SourceInfo;,
+30049:     message = "Package installed successfully (SHA a9ed19c0e27bb9214261b23327830e4f9e219dd7).",
+30050:     kind = .OpenModelica.Scripting.ErrorKind.scripting,
+30051:     level = .OpenModelica.Scripting.ErrorLevel.notification,
+30052:     id = 609
+30069: end OpenModelica.Scripting.SourceInfo;,
+30070:     message = "Package installed successfully (SHA a9ed19c0e27bb9214261b23327830e4f9e219dd7).",
+30071:     kind = .OpenModelica.Scripting.ErrorKind.scripting,
+30072:     level = .OpenModelica.Scripting.ErrorLevel.notification,
+30073:     id = 609
+30105: currentError.message 13:21:28:746
+30106: "Package installed successfully (SHA a9ed19c0e27bb9214261b23327830e4f9e219dd7)." 13:21:28:746
+30107: #s#; 0.000000; 3.421000; 'currentError.message'
+30108: 
+30109: currentError.kind 13:21:28:746
+30120: 
+30121: getAvailableLibraryVersions(AES) 13:21:28:748
+30122: {"main"} 13:21:28:748
+30123: #s#; 0.000000; 3.421000; 'getAvailableLibraryVersions(AES)'
+30124: 
+30125: getAvailableLibraryVersions(Complex) 13:21:28:749
+30126: {"4.0.0+maint.om"} 13:21:28:749
+30164: 
+30165: getAvailableLibraryVersions(AES) 13:21:52:555
+30166: {"main"} 13:21:52:555
+30167: #s#; 0.000000; 3.421000; 'getAvailableLibraryVersions(AES)'
+30168: 
+30169: getAvailableLibraryVersions(Complex) 13:21:52:556
+30170: {"4.0.0+maint.om"} 13:21:52:556
+30192: 
+30193: cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01") 13:22:07:967
+30194: "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01" 13:22:07:967
+30195: #s#; 0.000000; 3.421000; 'cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01")'
+30196: 
+30197: setModelicaPath("/private/tmp/REDACTED/AppTranslocation/AA844132-EC3E-439B-8A96-8A24BB88E4B4/d/OpenModelica 1.27.2 Mini Preview r2.app/Contents/Resources/libraries:/Users/USER/.openmodelica/libraries") 13:22:07:968
+30198: true 13:22:07:968
+30208: 
+30209: getAvailableLibraryVersions(AES) 13:22:07:969
+30210: {"main"} 13:22:07:970
+30211: #s#; 0.000000; 3.421000; 'getAvailableLibraryVersions(AES)'
+30212: 
+30213: getAvailableLibraryVersions(Complex) 13:22:07:970
+30214: {"4.0.0+maint.om"} 13:22:07:970
+30280: 
+30281: loadFile("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/models-20261108-01/GuiDecay.mo","UTF-8",true,true,false,false) 13:22:34:023
+30282: true 13:22:34:023
+30283: #s#; 0.000000; 3.423000; 'loadFile("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/models-20261108-01/GuiDecay.mo","UTF-8",true,true,false,false)'
+30284: 
+30285: countMessages() 13:22:34:023
+30286: (0,0,0) 13:22:34:023
+30408: 
+30409: cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay") 13:23:49:178
+30410: "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay" 13:23:49:178
+30411: #s#; 0.000000; 3.701000; 'cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay")'
+30412: 
+30413: clearCommandLineOptions() 13:23:49:185
+30414: true 13:23:49:185
+30496: 
+30497: cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01") 13:23:49:221
+30498: "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01" 13:23:49:221
+30499: #s#; 0.000000; 3.736000; 'cd("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01")'
+30500: 
+30501: readSimulationResultSize("/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay/GuiDecayMiniR2_20261108.csv") 13:23:49:916
+30502: 102 13:23:49:917
+30524: 
+30525: loadFile("/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app/Contents/Resources/libraries/OpenIPSL 3.1.0/package.mo","UTF-8",true,true,false,false) 13:24:35:026
+30526: true 13:24:35:298
+30527: #s#; 0.271000; 4.007000; 'loadFile("/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app/Contents/Resources/libraries/OpenIPSL 3.1.0/package.mo","UTF-8",true,true,false,false)'
+30528: 
+30529: countMessages() 13:24:35:300
+30530: (0,0,0) 13:24:35:300

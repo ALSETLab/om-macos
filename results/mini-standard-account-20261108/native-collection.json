@@ -1,0 +1,26 @@
+{
+  "status": "PASS_NATIVE_REAL_STANDARD_ACCOUNT; GUI_PENDING",
+  "collection_uid": 501,
+  "console_owner": "omtest 502",
+  "shared_result_uid": 502,
+  "report_owner_uids": {
+    "copy-app.log": 502,
+    "copy-signature.log": 502,
+    "copy-validation.json": 502,
+    "copy-validation.log": 502,
+    "native-logs/cs-build.log": 502,
+    "native-logs/cs-repeat.log": 502,
+    "native-logs/me-export.log": 502,
+    "native-logs/me-import-oms.log": 502,
+    "native-logs/models.log": 502,
+    "native-logs/native-reference.log": 502,
+    "native-logs/signature.log": 502,
+    "native-logs/version.log": 502,
+    "run.log": 502,
+    "summary.json": 502
+  },
+  "owner_confirmation": "Owner reports r2 command done in omtest; native stage logs and generated summaries read directly",
+  "scope": "Native dependency-isolation acceptance under actual Standard-account login; not GUI/FMPy/CS-only/coupled or pristine OS/account acceptance",
+  "gui_control": "Computer Use Finder home resolves to original UID501 account; target UID502 session reattachment requested",
+  "prior_evidence_preserved": true
+}

@@ -1,0 +1,257 @@
+{
+  "scope": "Compact sanitized reports, CSV/source fixture and selected logs only; full logs/binaries/screenshots stay outside Git",
+  "files": [
+    {
+      "origin": "SHARED_R2/results/502/summary.json",
+      "destination": "native-summary.json",
+      "original_sha256": "5b4870d925ac66485d0f3105d9c1964f1e46aa2431917cdbff58520c3d96e5b0",
+      "normalized_sha256": "aefcc49cf1b8d85ec19cc1df6ebca6f68a61089489920b59b6e632c1df3d69da",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/copy-validation.json",
+      "destination": "native-copy-validation.json",
+      "original_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalized_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/run.log",
+      "destination": "native-run.log",
+      "original_sha256": "aff02531c712994e8d2597af8b30399b1b4f403011b52a80b5bff1fd0c9b24ca",
+      "normalized_sha256": "f86d9782e1b3b9b2f16eb70ca9367d8591d93f5d8af7e5caf809c98c1f93792e",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/copy-signature.log",
+      "destination": "native-copy-signature.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/version.log",
+      "destination": "native-version.log",
+      "original_sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa",
+      "normalized_sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/models.log",
+      "destination": "native-models.log",
+      "original_sha256": "d25499c625ab545e3486d7f054c2f95273c1310e9c16560db48771a69b2a5956",
+      "normalized_sha256": "5517f169d859b0601744fe8d864332918c086ef30634c78d96d4e20d341f34b4",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/me-export.log",
+      "destination": "native-me-export.log",
+      "original_sha256": "e5fa17def9c57892831e538adbc0acfc2fa0889fabcaf4fb7940e52905f366ab",
+      "normalized_sha256": "1a6821c8d8da586600dedda0f4a60d2d58b2c6a97baba5f35af11465325d3ad7",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/native-reference.log",
+      "destination": "native-native-reference.log",
+      "original_sha256": "0c2c51c0834863660185c886fdc4d75424ba250822bce6feba673b888c6e80df",
+      "normalized_sha256": "0c2c51c0834863660185c886fdc4d75424ba250822bce6feba673b888c6e80df",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/me-import-oms.log",
+      "destination": "native-me-import-oms.log",
+      "original_sha256": "4af2efae082824fb2613937ea3ffbf576ca17d9eba6240fcf9d4dba296a4e5c6",
+      "normalized_sha256": "ff7408b66835a313ad04f0d384c7967c62eb303e20384b96fb48567b5b25458c",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/cs-build.log",
+      "destination": "native-cs-build.log",
+      "original_sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "normalized_sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/cs-repeat.log",
+      "destination": "native-cs-repeat.log",
+      "original_sha256": "c85f2656c43eb9ad5aeb9859004f5e3d21c35475059a169af6cb41927d116f0c",
+      "normalized_sha256": "1a9348aec4bb612a0c1a01a408f912c566360d2efdbd959622f35b480d9ec5ea",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_R2/results/502/native-logs/signature.log",
+      "destination": "native-signature.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_RUN/models/summary.json",
+      "destination": "openipsl.json",
+      "original_sha256": "529de13dd6dad80f6ab82f2faa46b70e40563147597cddd4d815706e62a4a0c4",
+      "normalized_sha256": "1e046c21ab948d2e19070ad32fe6ee2249358a7c621c5da39fa7b5cadce12751",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_RUN/me-import/summary.json",
+      "destination": "me-import.json",
+      "original_sha256": "c6b97b8e7904f6910c765b05f4b5edf4aab75e0c48996265257e8cdb1d8da02c",
+      "normalized_sha256": "89cd176fa0dee5f70355f32c8002be98276d5a02682edf07533b625e7bb158f6",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_RUN/me-import/oms/summary.json",
+      "destination": "omsimulator.json",
+      "original_sha256": "70665b587593add19b2130c0bb9541892ad9b2723a5f8651f4e695abdccf53c1",
+      "normalized_sha256": "dcd3c263a2f683b96ccf4fda1edc1dee32740c497cf3a4c273ec8a5c9c7eaf8f",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_RUN/cs-controls/summary.json",
+      "destination": "cs-controls.json",
+      "original_sha256": "f184ec1dee03c6a419737233f207a146bdbe22588f523a6bec5ae5a5656259a5",
+      "normalized_sha256": "f9953421001a9ad95ad8b8a071adc4f266ef515f7d2805c97defb3bc21cc93f4",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_RUN/cs-repeat/summary.json",
+      "destination": "cs-repeat.json",
+      "original_sha256": "e297f7e731dbab1089d69bc65e779b7498c4260284dc35dff28200d3099bd2ef",
+      "normalized_sha256": "2d603be4acd8465aed771c45f59d1f8305697c81ac8e4c21723b9db6556a05cd",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/GUI-REPORT.txt",
+      "destination": "gui-first-report.txt",
+      "original_sha256": "27e418517143111cd2ebab59abdb1004df9b95b77cfdbbb9ba30a4e7615d6153",
+      "normalized_sha256": "1d73cacdf11a78b4e0d7330dec25363b4b97cba01d70fca74a63a1658084c432",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/summary.json",
+      "destination": "gui-first-summary.json",
+      "original_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244",
+      "normalized_sha256": "d790807bbaf18f2b2f6a25883eea7aa8ce57584f3b1a48f7f41e5d953a30f6a7",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/numerical-check.json",
+      "destination": "gui-numerical.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/codesign-verification.txt",
+      "destination": "gui-signature.txt",
+      "original_sha256": "84fb91ec9c1012654dd760556712187baf758f67bf15b69cde2e349daec3a439",
+      "normalized_sha256": "456ff17b553f943f0dea5675309a5f0d946d37c2b99a69bda8e4c39996ba13d9",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/package-access-audit.json",
+      "destination": "gui-package-audit.json",
+      "original_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalized_sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_GUI_RUN/communication-excerpts.txt",
+      "destination": "gui-first-communication-excerpts.txt",
+      "original_sha256": "6521657df86e80a609d1b56a6ea6aaebd4955f084eff9e3d20c3923e32759c2a",
+      "normalized_sha256": "60198ef462e2a43beb9833bcab6d15d63c52a9a0b889d1e4953f9bbd0295e99b",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_GUI/GuiDecay/GuiDecayMiniR2_20261108.csv",
+      "destination": "GuiDecay.csv",
+      "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "normalized_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "TEST_ACCOUNT_GUI/models-20261108-01/GuiDecay.mo",
+      "destination": "GuiDecay.mo",
+      "original_sha256": "57c8e916b224d3a6d5c293fbad563d2e9138a6c435d85ea3bca119cf45d2cdf2",
+      "normalized_sha256": "57c8e916b224d3a6d5c293fbad563d2e9138a6c435d85ea3bca119cf45d2cdf2",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/B-RECHECK.txt",
+      "destination": "b-recheck-report.txt",
+      "original_sha256": "f33b56e54f1e847df53d94abdb8665d97f24338b71f4c73408520e241d95e47f",
+      "normalized_sha256": "90c15900afbb9cd4afd73a1d6039a7f04eaa0c4e2891e95d27ee4139a5bbd733",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/summary.json",
+      "destination": "b-recheck-summary.json",
+      "original_sha256": "11187707438590d8a14650e4b1b79a65fea30d81254449dded8926ca5cde22e9",
+      "normalized_sha256": "3aba9bba54f5117c430343fc70cd44f2c15a9e5e46ea9442db86b15e7f377e3d",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/before-inventory.json",
+      "destination": "b-before-inventory.json",
+      "original_sha256": "6a0eddfa1e44dd96bc0b469ad3d4d386c52311009b6a2280877e16b079c6d0d6",
+      "normalized_sha256": "388664878f585b6ec04f572a7044f35a7671eb0ba06dbaf470f7227e2c70f87a",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/after-inventory.json",
+      "destination": "b-after-inventory.json",
+      "original_sha256": "6a0eddfa1e44dd96bc0b469ad3d4d386c52311009b6a2280877e16b079c6d0d6",
+      "normalized_sha256": "388664878f585b6ec04f572a7044f35a7671eb0ba06dbaf470f7227e2c70f87a",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/before-evidence.json",
+      "destination": "b-before-evidence.json",
+      "original_sha256": "0d84d9e7cbbb48e6d4db4412557ef66c9bedf48b8cde5f93f717a40a4a868b5d",
+      "normalized_sha256": "6c630f1aef7c070d96de9083913b585d21339a276b18f0ff7ca36b042a749d24",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/after-evidence.json",
+      "destination": "b-after-evidence.json",
+      "original_sha256": "e829d6aeb9f241121cf16a6b9ffbc9fb7d29f5a728c98d168a8b8273882079e3",
+      "normalized_sha256": "0023027e73047616e31a119545afd217b1a88a33702470f5681e2f2f5e296561",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "SHARED_B_RECHECK/evidence-manifest.json",
+      "destination": "b-evidence-manifest.json",
+      "original_sha256": "30119f6c36ea229a5e35c811bd456850f5cc3ac2c4e43e9bacf2a1f9469e4747",
+      "normalized_sha256": "30119f6c36ea229a5e35c811bd456850f5cc3ac2c4e43e9bacf2a1f9469e4747",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "LOCAL_COLLECTION/gui/evidence-review-01.json",
+      "destination": "gui-first-review.json",
+      "original_sha256": "79287829c1ed9951ed1f02b8c3c1294579090b1c9cd42b2f260bce823dfc6b2f",
+      "normalized_sha256": "79287829c1ed9951ed1f02b8c3c1294579090b1c9cd42b2f260bce823dfc6b2f",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "LOCAL_COLLECTION/gui/b-recheck-review-01.json",
+      "destination": "b-review.json",
+      "original_sha256": "39cbb5e7501ec85ba73b150e675ea792f0d3fe9d6880fe2e704b21e10a3bb37f",
+      "normalized_sha256": "39cbb5e7501ec85ba73b150e675ea792f0d3fe9d6880fe2e704b21e10a3bb37f",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "LOCAL_COLLECTION/results/collection.json",
+      "destination": "native-collection.json",
+      "original_sha256": "efad3d8032d518b5c1075a5e3fab52757888aa1a3ef7aa0055d9aecaf2b1b62d",
+      "normalized_sha256": "efad3d8032d518b5c1075a5e3fab52757888aa1a3ef7aa0055d9aecaf2b1b62d",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    },
+    {
+      "origin": "LOCAL_COLLECTION/gui/reviewed-numerical-check.json",
+      "destination": "collector-numerical-check.json",
+      "original_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "normalized_sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+    }
+  ]
+}

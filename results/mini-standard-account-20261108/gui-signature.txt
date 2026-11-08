@@ -1,0 +1,5 @@
+Command: /usr/bin/codesign --verify --deep --strict '/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app'
+Exit status: 0
+STDOUT:
+
+STDERR:

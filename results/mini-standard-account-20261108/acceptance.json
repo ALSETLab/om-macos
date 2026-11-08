@@ -1,0 +1,55 @@
+{
+  "status": "PASS_AFTER_SEPARATE_B_RETRY",
+  "date": "2026-11-08",
+  "profile": "M2 Pro Mini; relocated ad-hoc r2 preview; CLT/SDK27.2; existing Standard account UID502",
+  "native_status": "PASS",
+  "gui_checks": {
+    "A": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    },
+    "B": {
+      "status": "PASS",
+      "source": "b-recheck-summary.json"
+    },
+    "C": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    },
+    "D": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    },
+    "E": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    },
+    "F": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    },
+    "G": {
+      "status": "PASS",
+      "source": "gui-first-summary.json"
+    }
+  },
+  "initial_gui_run_status": "FAIL (agent installed AES instead of canceling); original report unchanged",
+  "b_retry_status": "PASS (positive Cancel observation; unchanged 56 package.mo hashes and directories; zero new available-log install calls)",
+  "gui_decay_maximum_trajectory_error": 2.7320617101977973e-08,
+  "gui_decay_tolerance": 0.0001,
+  "post_gui_signature": "PASS",
+  "post_gui_payload_and_mode_binding": "PASS; 20984 entries; ACL0",
+  "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+  "evidence_provenance": "Owner-run UID502 native harness and separate UID502 Work agents for GUI; UID501 collector independently verified evidence hashes, numerical CSV, inventories and log prefixes",
+  "remaining_side_effect": "AES main remains in test-account library cache, installed during first GUI B error; retained and documented",
+  "not_claimed": [
+    "Pristine OS or unused account",
+    "OpenModelica compiler/source rebuild",
+    "Independent FMPy or genuine CS-only/coupled rerun under this Standard account",
+    "Full upstream/Qt accessibility or FMI conformance",
+    "Developer ID/notarization or complete distribution/terms clearance"
+  ],
+  "earlier_numerical_scope": "Earlier Mini Cocoa candidate full numerical/GUI evidence remains separate; no new account-wide full regression claim",
+  "stress_research": "paused",
+  "upstream_contact": "not performed"
+}

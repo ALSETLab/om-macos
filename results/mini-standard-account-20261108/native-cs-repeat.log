@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/cs-controls",
+  "identical_within_each_case": {
+    "decay": true,
+    "smibcs": true
+  }
+}

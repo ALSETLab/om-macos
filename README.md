@@ -66,3 +66,7 @@ Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 
 ## Mini permissions correction, 2026-11-07
 
 The actual Standard-account r1 run failed on owner-only packaged resources. A separate r2 copy preserves runtime bytes/signatures/quarantine, passes access/integrity and owner-account native/mounted checks, and is ready for the account retry. [Failure and correction](results/mini-preview-r2-20261107/README.md), [current instructions](docs/MINI-PREVIEW-R2.md). Actual r2 account/GUI acceptance remains pending.
+
+## Mini Standard-account acceptance, 2026-11-08
+
+The r2 preview passes actual Standard-account native isolation and baseline GUI checks after a separate catalog/cancel B retry. The initial agent installation error and retained AES side effect remain documented. See [acceptance and limits](results/mini-standard-account-20261108/README.md) and [account workflow](docs/MINI-STANDARD-ACCOUNT.md). This adds account/GUI evidence, not a compiler rebuild or release clearance.

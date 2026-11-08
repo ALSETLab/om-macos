@@ -51,3 +51,7 @@ The [r1 preparation report](../results/mini-preview-r1-20261106/README.md) recor
 ## Standard-account failure and r2 retry, 2026-11-07
 
 The owner completed a real Mini Standard-account r1 login/run, which failed during resource copying before model compilation. The historical r1 preflight did not audit nested mode metadata. Preserve its partial copy/logs; use the new `/Users/Shared/om-macos-mini-r2-reviewed-20261107` kit and [r2 instructions](MINI-PREVIEW-R2.md). [New evidence](../results/mini-preview-r2-20261107/README.md) records the permissions-only correction and successful preparation-account native/mounted checks. Actual r2 account/GUI results remain pending; no compiler rebuild or clean-machine claim is added.
+
+## Real Standard-account acceptance, 2026-11-08
+
+The [account report](../results/mini-standard-account-20261108/README.md) now records UID502 native isolation and baseline GUI acceptance after a separate B retry. A new Work session in the target login supplied the GUI observations; the preparation Work session could not retarget itself to UID502. The first B agent error installed AES; its failed report and side effect remain, while the explicit Cancel retry verifies unchanged installed inventory and zero new available-log install calls. No further account creation or native rerun is needed for this completed profile. Complete source/component/terms review and signing remain open.

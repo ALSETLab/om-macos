@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-08",
+  "timezone": "America/New_York",
+  "overall_status": "FAIL",
+  "reason": "Check B cancel-without-installation requirement violated by agent; A and C-G pass. No application functional failure inferred from this deviation.",
+  "account": {
+    "shell_user": "omtest",
+    "shell_uid": 502,
+    "console_user": "omtest",
+    "console_uid": 502,
+    "GUI_home": "/Users/USER",
+    "process_identity_evidence": "Activity Monitor native GUI inspector",
+    "first_PID": 52991,
+    "first_executable": "/private/tmp/REDACTED/AppTranslocation/AA844132-EC3E-439B-8A96-8A24BB88E4B4/d/OpenModelica 1.27.2 Mini Preview r2.app/Contents/MacOS/OMEdit.bin",
+    "first_process_terminated": true,
+    "cold_PID": 53178,
+    "cold_executable": "/private/tmp/REDACTED/AppTranslocation/344A689F-5C0E-4CFE-9CA1-1EF3F4118F3E/d/OpenModelica 1.27.2 Mini Preview r2.app/Contents/MacOS/OMEdit.bin",
+    "OMEdit_user": "omtest",
+    "OMEdit_uid": 502
+  },
+  "app": "/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app",
+  "checks": {
+    "A": {
+      "status": "PASS",
+      "observation": "Visible OMEdit launch; Libraries tree contained ModelicaServices, Complex, Modelica. Activity Monitor inspector: PID 52991, User omtest (502), executable path recorded. About OMEdit: connected to v1.27.2-cmake without encryption support; OMSimulator v2.1.3.post17-g81bd489-arm64fix1-mac-notlm; compiled/running Qt 6.12.0."
+    },
+    "B": {
+      "status": "FAIL",
+      "failure_type": "AGENT_CHECKLIST_DEVIATION",
+      "observation": "Install Library showed populated Name AES and Version main; expanding Name exposed AES, AdvancedNoise, AixLib, Buildings, Modelica, ModelicaServices, OpenIPSL and others. An AX item click did not change the selection; subsequent m/Return keyboard input unintentionally activated OK. OMEdit notification and compiler communication log confirm installPackage(AES,\"main\",true) succeeded. Required cancel-without-installation was violated. No removal attempted. Later cold-launch catalog was canceled correctly (G). This is not evidence of an application catalog defect."
+    },
+    "C": {
+      "status": "PASS",
+      "observation": "Options > General Working Directory changed through GUI to fresh work path. Opened fresh GuiDecay.mo via native file picker, edited only the first-line model description to identify Standard-account r2 check 20261108 UID502, and saved with Command-S. Screenshot showed GuiDecay tab without dirty asterisk. Disk verification confirms changed description with model name, k=1, x(start=1,fixed=true), der(x)=-k*x preserved. Communication log confirms new working directory and generated CSV resides there."
+    },
+    "D": {
+      "status": "PASS",
+      "observation": "Opened Documentation View. First capture was unpainted; subsequent screenshot visibly rendered GuiDecay, Native Mac GUI validation heading, explanatory paragraph, and x(t)=exp(-t), x(1)=0.3678794412. Acceptance is based on the rendered screenshot, not only AX text."
+    },
+    "E": {
+      "status": "PASS",
+      "observation": "Simulation Setup displayed start 0, stop 1, interval 0.01, tolerance 1e-08; processors changed from 10 to 4 and verified. Output changed mat -> plt -> csv; result name GuiDecayMiniR2_20261108.csv. GUI compilation showed make -j4. GUI reported Simulation of GuiDecay finished and The simulation finished successfully. Collapsed/re-expanded CSV result root using screenshot coordinates, revealing der(x), k and x. Selected x; screenshot visibly showed red x curve decreasing from 1 at t=0 to about 0.368 at t=1. Result tree items were not exposed in AX, so coordinate actions were used. Existing checker PASS."
+    },
+    "F": {
+      "status": "PASS",
+      "observation": "Explicitly opened original copied app Contents/Resources/libraries/OpenIPSL 3.1.0/package.mo through OMEdit native file picker. OpenIPSL appeared in Libraries; expanded tree exposed Copyright, UsersGuide, Examples, Electrical, NonElectrical, Data, Interfaces, Icons, Types, Tests. This was loaded source, separate from catalog presence."
+    },
+    "G": {
+      "status": "PASS",
+      "observation": "Command-Q and Confirm Quit OK used normally. Activity Monitor inspector explicitly showed PID 52991 (Terminated). Cold launched same original full app path; rebound newly observed translocated app path. Activity Monitor confirmed new PID 53178, omtest (502). Libraries contained ModelicaServices, Complex, Modelica. Install Library again showed Name AES, Version main; clicked Cancel and verified return to main window. App left running after checks."
+    }
+  },
+  "paths": {
+    "report": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/results/502/gui-20261108-01",
+    "fixture": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/models-20261108-01/GuiDecay.mo",
+    "working_directory": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01",
+    "CSV": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay/GuiDecayMiniR2_20261108.csv",
+    "full_logs_first_launch": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/logs-first-launch",
+    "full_logs_cold_relaunch": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/logs-cold-relaunch",
+    "simulation_log": "/Users/USER/Developer/om-package-mini-r2-fresh-user-20261107/gui/work-20261108-01/GuiDecay/GuiDecay.log"
+  },
+  "fixture_sha256": "57c8e916b224d3a6d5c293fbad563d2e9138a6c435d85ea3bca119cf45d2cdf2",
+  "csv_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+  "numerical_check": {
+    "model": "decay",
+    "rows": 102,
+    "final_time": 1.0,
+    "final_value": 0.3678794523833791,
+    "expected_value": 0.36787944117144233,
+    "absolute_error": 1.1211936767896447e-08,
+    "maximum_trajectory_error": 2.7320617101977973e-08,
+    "acceptance_absolute_tolerance": 0.0001,
+    "status": "PASS"
+  },
+  "codesign": {
+    "status": "PASS",
+    "exit_status": 0,
+    "command": "/usr/bin/codesign --verify --deep --strict '/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app'"
+  },
+  "package_access_audit": {
+    "status": "PASS",
+    "entries_checked": 20984,
+    "mode_manifest_sha256": "616b9e0c70854c5c20d224b9306783473b0b46b3950ef50bc52c80a4bdd0a173",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test",
+    "payload_match": true,
+    "mode_manifest_match": true
+  },
+  "deviations": [
+    "Install Library showed populated Name AES and Version main; expanding Name exposed AES, AdvancedNoise, AixLib, Buildings, Modelica, ModelicaServices, OpenIPSL and others. An AX item click did not change the selection; subsequent m/Return keyboard input unintentionally activated OK. OMEdit notification and compiler communication log confirm installPackage(AES,\"main\",true) succeeded. Required cancel-without-installation was violated. No removal attempted. Later cold-launch catalog was canceled correctly (G). This is not evidence of an application catalog defect."
+  ],
+  "limitations": [
+    "Relocated-app acceptance in existing Standard account on existing OS; native harness was not rerun.",
+    "No compiler rebuild, pristine OS, supported release, notarization, independent FMPy or new CS coupling claim.",
+    "No security settings, quarantine or Gatekeeper changes made.",
+    "Shell ps was sandbox-denied; Computer Use Terminal access was safety-denied. Activity Monitor supplied exact process UID/path and termination evidence. Desktop Commander was offline and was not used for GUI.",
+    "Initial getApp(original path) returned Running application not found while launching translocated app. Bound observed translocation path. Cold launch used a new translocation path.",
+    "GUI output warns about missing translation files; first-launch Qt output includes missing Sans-serif font alias and table-row cache warning. No crash or hang observed.",
+    "AES main installed unintentionally under /Users/USER/.openmodelica/libraries; retained and documented."
+  ],
+  "screenshots": "Inspected locally through Computer Use; no screenshot files exported or uploaded."
+}

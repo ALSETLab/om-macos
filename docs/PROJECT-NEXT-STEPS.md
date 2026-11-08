@@ -1,6 +1,8 @@
 # Project next steps
 
-Updated 2026-11-05. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
+Updated 2026-11-08. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
+
+Original 2026-11-05 overview: The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
 
 | Task | Current state | Completion evidence |
 | --- | --- | --- |
@@ -8,9 +10,9 @@ Updated 2026-11-05. The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up
 | Freeze a named laptop baseline | Complete: `validated-m2max-2026-11-04` points to `060d919` | Annotated acceptance tag; original M2 Pro tag unchanged; no binary release claimed |
 | Reliable everyday launcher | Complete: final guarded cold launch, exact app target, catalog and different-installation rejection pass | [Daily use](DAILY-USE.md) and [dated evidence](../results/daily-use-20261104/README.md); original apps preserved |
 | Version-selectable regression commands | Complete numerical scope: both pinned versions pass the documented model/FMI routes | Explicit revision checks, fresh Nordic44/FMUs/wrappers, unchanged criteria and negative controls; [results](../results/daily-use-20261104/README.md) |
-| Distributable app/package | Ad-hoc preview passes moved-package numerical/dependency/signature and same-host GUI checks; release gates remain | [Packaging](NATIVE-PACKAGE.md): Developer ID/notarization, transitive notice/source review and fresh-user/second-host acceptance remain |
+| Distributable app/package | Ad-hoc preview passes moved-package numerical/dependency/signature and same-host GUI checks; release gates remain | [Packaging](NATIVE-PACKAGE.md): Mini Standard-account acceptance now passes after a recorded B retry; Developer ID/notarization, transitive notice/source review and current-package second-host/release tests remain |
 | Recover sources/notices for binary review | 33 Homebrew archive/patch inputs and 195 locked crate archives verified; 3,583 notice/attribution files integrated into a separate copy; complete coverage/terms review remains | [License review](PACKAGE-LICENSE-REVIEW.md) and [dated evidence](../results/release-readiness-20261105/README.md) |
-| Test without removing working tools | Native OpenIPSL/ME/OMSimulator/CS process-isolation checks pass; a different-account kit is prepared; Standard omtest account verified, login/test run pending | [Fresh-user procedure](FRESH-USER-TEST.md); no pristine-machine claim; clean-install M2 Pro inventory pending |
+| Test without removing working tools | Mini actual Standard-account native isolation and baseline GUI pass after a separate B retry; original failure/AES side effect retained | [Standard-account evidence](../results/mini-standard-account-20261108/README.md); no pristine-machine/account claim |
 | Set up Developer ID/notarization | Xcode/notarytool available, zero valid Developer ID Application identities; owner confirms no membership; enrollment/team decision pending | [Signing guide](SIGNING-AND-NOTARIZATION.md); no certificate creation, keychain changes or Apple upload performed |
 | New scientific FMU stress research | Paused at the user's instruction | Resume only when requested; existing validation does not establish the proposed new cases |
 
