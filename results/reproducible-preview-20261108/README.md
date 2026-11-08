@@ -22,3 +22,7 @@ Qt WebEngine/PDF provider SBOMs explicitly declare incomplete third-party covera
 The full Qt/Chromium source rebuild, codec/combined-work distribution terms, Developer ID/hardened replacement and notarization remain release gates. The framework test used recorded installed Qt binaries and locally rebuilt Cocoa; see [procedure](../../docs/QT-REPLACEMENT.md). This final candidate has not rerun the other Mini's real Standard-account login/full OMEdit GUI baseline. Prior Mini acceptance belongs to its exact r2 artifact.
 
 All binary/source trees, full logs and CSVs stay under a fresh external `om-macos-release-build-20261108-01` root. [Import hashes](IMPORTED-FILES.json) record normalization of paths in repository evidence. No upstream contact, public upload, visibility change, enrollment or working-installation replacement occurred.
+
+The exact final notice-integrated copy also passes a fresh native-launcher Decay compile/simulation (202 rows, maximum analytical error2.7321e-8, limit1e-6) and deep strict signature verification; [smoke result](final-smoke.json).
+
+The paired source archive verifies **14,290 files**, exact final app payload and its mode manifest: [binding](source-kit-binding.json), [artifact hash/location](artifacts.json). The recipe snapshot is commit`f4b5806`; later commits add artifact evidence only. No compiled apps/source caches are stored in Git.

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rows": 202,
+  "max_abs": 2.7320617101977973e-08,
+  "limit": 1e-06,
+  "app": "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app",
+  "scope": "Final notice-integrated copy: native launcher, fresh Decay compile/simulation and signature"
+}

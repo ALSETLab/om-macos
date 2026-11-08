@@ -180,5 +180,17 @@
     "file": "executed-builder.py.txt",
     "original_sha256": "a0120f3f15e37d2a5a4b63f2c18a337d08e9f6d700ef23354bc5abfeefb7f498",
     "normalized_sha256": "a0120f3f15e37d2a5a4b63f2c18a337d08e9f6d700ef23354bc5abfeefb7f498"
+  },
+  {
+    "origin": "final-smoke/summary.json",
+    "file": "final-smoke.json",
+    "original_sha256": "bab52c38fdbf963f2b7812d96da407483fe2e904225669cbe0ac75a85ae80c4f",
+    "normalized_sha256": "56620e4f822e36335d6d55fc64f15c92ecaff5d6c7eab62456290d8858b115cf"
+  },
+  {
+    "origin": "OpenModelica-1.27.2-Reconstructed-20261108-SourceKit.tar.gz.summary.json",
+    "file": "source-kit-binding.json",
+    "original_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef",
+    "normalized_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef"
   }
 ]
