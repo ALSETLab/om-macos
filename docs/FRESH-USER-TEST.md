@@ -47,3 +47,7 @@ The laptop kit above is preserved. On this Mini the checked kit is `/Users/Share
 ## Mini r2 retry, 2026-11-07
 
 The real Mini Standard-account r1 run failed on nested owner-only bundle resources. Its app/output/logs remain preserved. The replacement Shared kit is `/Users/Shared/om-macos-mini-r2-reviewed-20261107`, with a new r2 app/output name and copy payload/mode/ACL/signature gates. Use [the current r2 instructions](MINI-PREVIEW-R2.md). Owner-account native/mounted tests pass; actual Standard-account and visible GUI retry remain pending. The existing test account has already been used, so do not call this a pristine account.
+
+## Mini Standard-account result, 2026-11-08
+
+The actual r2 Standard-account native run and baseline GUI acceptance are complete for this profile, with a separately recorded B retry and unchanged failed first report. Read [the result](../results/mini-standard-account-20261108/README.md) and [target-account Work procedure](MINI-STANDARD-ACCOUNT.md). The account had already been used; the accidental AES install remains preserved. Independent FMPy/CS-only/coupled acceptance in this account and a pristine OS/account are not claimed. Other-host/current-release and signing tests remain separate.

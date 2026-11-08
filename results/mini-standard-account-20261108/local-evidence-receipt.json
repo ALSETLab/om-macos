@@ -1,0 +1,275 @@
+{
+  "scope": "Surviving raw collected files under fresh unsynced Developer root; large logs remain local",
+  "files": [
+    {
+      "path": "results/collection.json",
+      "bytes": 1095,
+      "sha256": "efad3d8032d518b5c1075a5e3fab52757888aa1a3ef7aa0055d9aecaf2b1b62d"
+    },
+    {
+      "path": "results/standard-account-native/copy-app.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/standard-account-native/copy-signature.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/standard-account-native/copy-validation.json",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "results/standard-account-native/copy-validation.log",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "results/standard-account-native/generated-summaries/cs-controls/summary.json",
+      "bytes": 6730,
+      "sha256": "f184ec1dee03c6a419737233f207a146bdbe22588f523a6bec5ae5a5656259a5"
+    },
+    {
+      "path": "results/standard-account-native/generated-summaries/cs-repeat/summary.json",
+      "bytes": 11058,
+      "sha256": "e297f7e731dbab1089d69bc65e779b7498c4260284dc35dff28200d3099bd2ef"
+    },
+    {
+      "path": "results/standard-account-native/generated-summaries/me-import/oms/summary.json",
+      "bytes": 2991,
+      "sha256": "70665b587593add19b2130c0bb9541892ad9b2723a5f8651f4e695abdccf53c1"
+    },
+    {
+      "path": "results/standard-account-native/generated-summaries/me-import/summary.json",
+      "bytes": 11814,
+      "sha256": "c6b97b8e7904f6910c765b05f4b5edf4aab75e0c48996265257e8cdb1d8da02c"
+    },
+    {
+      "path": "results/standard-account-native/generated-summaries/models/summary.json",
+      "bytes": 22095,
+      "sha256": "529de13dd6dad80f6ab82f2faa46b70e40563147597cddd4d815706e62a4a0c4"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/cs-build.log",
+      "bytes": 5,
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/cs-repeat.log",
+      "bytes": 188,
+      "sha256": "c85f2656c43eb9ad5aeb9859004f5e3d21c35475059a169af6cb41927d116f0c"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/me-export.log",
+      "bytes": 1033,
+      "sha256": "e5fa17def9c57892831e538adbc0acfc2fa0889fabcaf4fb7940e52905f366ab"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/me-import-oms.log",
+      "bytes": 114,
+      "sha256": "4af2efae082824fb2613937ea3ffbf576ca17d9eba6240fcf9d4dba296a4e5c6"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/models.log",
+      "bytes": 143,
+      "sha256": "d25499c625ab545e3486d7f054c2f95273c1310e9c16560db48771a69b2a5956"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/native-reference.log",
+      "bytes": 1606,
+      "sha256": "0c2c51c0834863660185c886fdc4d75424ba250822bce6feba673b888c6e80df"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/signature.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/standard-account-native/native-logs/version.log",
+      "bytes": 14,
+      "sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa"
+    },
+    {
+      "path": "results/standard-account-native/run.log",
+      "bytes": 215,
+      "sha256": "aff02531c712994e8d2597af8b30399b1b4f403011b52a80b5bff1fd0c9b24ca"
+    },
+    {
+      "path": "results/standard-account-native/summary.json",
+      "bytes": 5836,
+      "sha256": "5b4870d925ac66485d0f3105d9c1964f1e46aa2431917cdbff58520c3d96e5b0"
+    },
+    {
+      "path": "gui/GuiDecay-before.mo",
+      "bytes": 730,
+      "sha256": "53570839c5ee9813fe4e7f773f9600e0f9a7998abc50bb738016542c79c9b81b"
+    },
+    {
+      "path": "gui/b-follow-up-prepared.json",
+      "bytes": 412,
+      "sha256": "8c7b5c00742c503421ece304f2d26e40cc46e5dbdf9fa39eb7443efcc18b082e"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/B-RECHECK.txt",
+      "bytes": 3424,
+      "sha256": "f33b56e54f1e847df53d94abdb8665d97f24338b71f4c73408520e241d95e47f"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/after-evidence.json",
+      "bytes": 1377,
+      "sha256": "e829d6aeb9f241121cf16a6b9ffbc9fb7d29f5a728c98d168a8b8273882079e3"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/after-inventory.json",
+      "bytes": 7414,
+      "sha256": "6a0eddfa1e44dd96bc0b469ad3d4d386c52311009b6a2280877e16b079c6d0d6"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/after-omeditcommands.mos",
+      "bytes": 671744,
+      "sha256": "e0204965716147b707a43ec163253fdb10d3b45a132e61bdfa4843971253b290"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/after-omeditcommunication.log",
+      "bytes": 4485120,
+      "sha256": "5dfb8035b3b48d01971234ddddacb3e7c0665e90f645af4e4afeacbd1505febf"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/before-evidence.json",
+      "bytes": 1380,
+      "sha256": "0d84d9e7cbbb48e6d4db4412557ef66c9bedf48b8cde5f93f717a40a4a868b5d"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/before-inventory.json",
+      "bytes": 7414,
+      "sha256": "6a0eddfa1e44dd96bc0b469ad3d4d386c52311009b6a2280877e16b079c6d0d6"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/before-omeditcommands.mos",
+      "bytes": 651264,
+      "sha256": "a7e42a89a4ba4724618e231276255340826a35bb0ef23437bcde136be8a9e342"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/before-omeditcommunication.log",
+      "bytes": 4423680,
+      "sha256": "10609462458675645736159f551f48332490f3dd743428b96e94046e0208fe37"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/delta-omeditcommands.mos",
+      "bytes": 20480,
+      "sha256": "9803adf388fab36237351b2e3694065c815ec3c9de2c031ea939aaf40bda044c"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/delta-omeditcommunication.log",
+      "bytes": 61440,
+      "sha256": "0b72af630d414181a723061e626cdb42027456d0c7685e79318cf9283b05763e"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/evidence-manifest.json",
+      "bytes": 1774,
+      "sha256": "30119f6c36ea229a5e35c811bd456850f5cc3ac2c4e43e9bacf2a1f9469e4747"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/live-log-excerpts.txt",
+      "bytes": 3567187,
+      "sha256": "afddf72233180c45c93d25fafbefe79a7f64b77535eec6de54f5361d33a4cc3c"
+    },
+    {
+      "path": "gui/b-recheck-reported-01/summary.json",
+      "bytes": 4269,
+      "sha256": "11187707438590d8a14650e4b1b79a65fea30d81254449dded8926ca5cde22e9"
+    },
+    {
+      "path": "gui/b-recheck-review-01.json",
+      "bytes": 1230,
+      "sha256": "39cbb5e7501ec85ba73b150e675ea792f0d3fe9d6880fe2e704b21e10a3bb37f"
+    },
+    {
+      "path": "gui/evidence-review-01.json",
+      "bytes": 2109,
+      "sha256": "79287829c1ed9951ed1f02b8c3c1294579090b1c9cd42b2f260bce823dfc6b2f"
+    },
+    {
+      "path": "gui/pre-gui-copy-audit.json",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "gui/pre-gui-copy-audit.log",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "gui/pre-gui-signature.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gui/reported-account-run-01/GUI-REPORT.txt",
+      "bytes": 7611,
+      "sha256": "27e418517143111cd2ebab59abdb1004df9b95b77cfdbbb9ba30a4e7615d6153"
+    },
+    {
+      "path": "gui/reported-account-run-01/GuiDecay.log",
+      "bytes": 1931,
+      "sha256": "d95b99c48f65ed88fec678c2173372c13f606f42787694fd103ed23588c86ff8"
+    },
+    {
+      "path": "gui/reported-account-run-01/GuiDecayMiniR2_20261108.csv",
+      "bytes": 4505,
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "path": "gui/reported-account-run-01/codesign-verification.txt",
+      "bytes": 153,
+      "sha256": "84fb91ec9c1012654dd760556712187baf758f67bf15b69cde2e349daec3a439"
+    },
+    {
+      "path": "gui/reported-account-run-01/communication-excerpts.txt",
+      "bytes": 4655,
+      "sha256": "6521657df86e80a609d1b56a6ea6aaebd4955f084eff9e3d20c3923e32759c2a"
+    },
+    {
+      "path": "gui/reported-account-run-01/evidence-manifest.json",
+      "bytes": 4120,
+      "sha256": "52c51cf4b69f22b62951c6c21fa8ea62a2fb1b320bd355843e8e3d70aa5e2af5"
+    },
+    {
+      "path": "gui/reported-account-run-01/numerical-check.json",
+      "bytes": 298,
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "gui/reported-account-run-01/package-access-audit.json",
+      "bytes": 343,
+      "sha256": "255e913c780db6035692b94f4e74217aea7e32f7af7f608d786d6d15f6f08a32"
+    },
+    {
+      "path": "gui/reported-account-run-01/package-access-audit.log",
+      "bytes": 359,
+      "sha256": "114c7125a95928904ee43aeaa6b3d8d46b9d28ab51023dbcd23adc0aea00d09b"
+    },
+    {
+      "path": "gui/reported-account-run-01/summary.json",
+      "bytes": 8364,
+      "sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244"
+    },
+    {
+      "path": "gui/reviewed-numerical-check.json",
+      "bytes": 298,
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593"
+    },
+    {
+      "path": "gui/session-handoff-initial.json",
+      "bytes": 1192,
+      "sha256": "0e3bb1835e07efafca61015ae90a0a84a088f1b8d126a221467298c3d014949d"
+    },
+    {
+      "path": "gui/session-handoff.json",
+      "bytes": 1771,
+      "sha256": "d03fd20f95527f0fe99e45444d487c4c21b3552529b37e41e6a2e96d795ba740"
+    }
+  ]
+}

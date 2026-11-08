@@ -1,0 +1,52 @@
+{
+  "status": "EVIDENCE_VERIFIED; ORIGINAL_GUI_CHECKLIST_FAIL_PRESERVED",
+  "source_summary_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244",
+  "source_owner_uid": 502,
+  "manifest_entries_verified": 17,
+  "manifest_mismatches": [],
+  "original_overall_status": "FAIL",
+  "check_statuses": {
+    "A": "PASS",
+    "B": "FAIL",
+    "C": "PASS",
+    "D": "PASS",
+    "E": "PASS",
+    "F": "PASS",
+    "G": "PASS"
+  },
+  "log_stats": {
+    "logs-first-launch": {
+      "install_calls": [
+        "installPackage(AES,\"main\",true); getErrorString();"
+      ],
+      "install_call_count": 1,
+      "catalog_version_lookups": 199,
+      "commands_sha256": "9291a7000c1a7ec3359aebcdb8d0fa8b878528e4a86792af3c2eef4bddffd9f9",
+      "communication_sha256": "6ec970758649d96d9d622f19c8384e3fde23bbc8b9e3a536183eb07a691c68dc"
+    },
+    "logs-cold-relaunch": {
+      "install_calls": [],
+      "install_call_count": 0,
+      "catalog_version_lookups": 179,
+      "commands_sha256": "8401678fe7f517e3e77a04a0c64eefc3d382bbd96aa40c8b01ad6a4520a4b0e8",
+      "communication_sha256": "9f46ea956e29a7f713f8dffc052982e0899dd52f57cfd159e934e08b3966b21a"
+    }
+  },
+  "only_fixture_description_changed": true,
+  "fixture_sha256_matches": true,
+  "gui_csv_sha256_matches": true,
+  "gui_numerical_recheck": {
+    "model": "decay",
+    "rows": 102,
+    "final_time": 1.0,
+    "final_value": 0.3678794523833791,
+    "expected_value": 0.36787944117144233,
+    "absolute_error": 1.1211936767896447e-08,
+    "maximum_trajectory_error": 2.7320617101977973e-08,
+    "acceptance_absolute_tolerance": 0.0001,
+    "status": "PASS"
+  },
+  "interpretation": "B violated cancel-only protocol by installing AES. Cold G has zero install calls and reports successful cancel; no catalog product defect inferred. Preserve original FAIL; targeted B-only repeat can close the strict criterion.",
+  "gui_provenance": "Observations recorded by the separate UID502 Work agent, not direct GUI observations of this UID501 collector",
+  "cleanup": "No AES removal, app modification, native rerun or new GUI acceptance claimed"
+}

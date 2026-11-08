@@ -1,0 +1,55 @@
+OMEdit Mini r2 — B-only catalog/cancel follow-up
+2026-11-08, America/New_York
+
+RESULT: PASS
+
+Identity: shell uid=502(omtest); /dev/console omtest 502.
+Activity Monitor GUI inspector: OpenModelica 1.27.2 Mini Preview r2 PID 54105,
+User omtest (502). Actual executable:
+/private/tmp/REDACTED/AppTranslocation/2C1BA826-9E87-4F1F-B361-C477B03F27C5/d/OpenModelica 1.27.2 Mini Preview r2.app/Contents/MacOS/OMEdit.bin
+
+The app was not running at initial inventory. Launched the exact original
+/Users/USER/Applications/OpenModelica 1.27.2 Mini Preview r2.app through
+Computer Use, then bound its observed App Translocation path.
+
+Observed OMEdit - Install Library: Name AES and Version main populated,
+confirmed by both AX state and visible screenshot. Did not change selection.
+Refreshed AX state and clicked explicit AX button 125 Cancel (om.click(125)).
+No Return, OK or installation action was used. The dialog closed and the
+main OMEdit - OpenModelica Connection Editor Welcome window was restored,
+confirmed by AX state and screenshot.
+
+BEFORE / AFTER INVENTORY
+Root: /Users/USER/.openmodelica/libraries
+Before directories: ['AES main']
+After directories: ['AES main']
+56 recursive package.mo checksums before; 56 afterward; all identical.
+No added/removed library directories or changed package.mo checksums.
+AES main remains installed. Raw before/after inventory JSONs are retained.
+
+LIVE LOG VERIFICATION
+
+/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommands.mos
+Bytes: 651264 -> 671744 (+20480).
+Actual installPackage calls: 0 -> 0; new calls: 0.
+Same inode; before bytes are exact prefix of after bytes.
+
+/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommunication.log
+Bytes: 4423680 -> 4485120 (+61440).
+Actual installPackage calls: 0 -> 0; new calls: 0.
+Same inode; before bytes are exact prefix of after bytes.
+
+Count only dispatched command lines matching ^\s*installPackage\s*\(. Excludes getAvailablePackageVersions and other metadata lookups, echoed #s# timing lines and API descriptions. Both before and after captured from current live log paths, not previous saved snapshots. After snapshots extend exact before bytes on same inodes.
+Before/after complete available log snapshots, byte deltas, sizes, hashes and timestamps accompany this report. Live-log excerpts identify current translocation session and catalog metadata lookups.
+
+ORIGINAL FAILED REPORT PRESERVED
+Original summary SHA256 before and after:
+6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244
+Matches the supplied initial hash. Original GUI-REPORT.txt and summary.json
+were not edited. This B-only PASS is separate from the original failed run.
+
+SCOPE / NOTES
+- Catalog refreshed index.json; this is not a package installation.
+- Snapshots preserve bytes available in live logs while application remains running; OMEdit may buffer a trailing portion. Positive GUI Cancel observation and unchanged installed inventory supplement zero-call evidence.
+- Screenshots visually inspected through Computer Use; no screenshot files exported or uploaded.
+Original failed report and all original evidence preserved; AES remains installed. This separate B result does not rewrite the original FAIL. No native/simulation/signature rerun, cleanup, security or dependency change, account change, or GitHub write.

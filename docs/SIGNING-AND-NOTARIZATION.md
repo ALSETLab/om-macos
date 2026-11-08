@@ -31,3 +31,7 @@ After signing/notarization, repeat GUI Documentation/catalog/simulation/plotting
 ## Mini r1 preflight, 2026-11-06
 
 The [r1 report](../results/mini-preview-r1-20261106/signing-preflight.json) finds zero Developer ID Application identities; the local CLT notarytool is available. No keychain change or upload was made. The source-paired DMG remains an ad-hoc local preview. Fresh-account execution, applicable component/terms review and the full replacement/relink route under future hardened signing remain separate prerequisites.
+
+## Account acceptance update, 2026-11-08
+
+The [r2 Standard-account native/baseline GUI result](../results/mini-standard-account-20261108/README.md) passes after a recorded B-only retry. This advances the ad-hoc account gate only. Complete component/source/terms review, full Qt replacement/relink and future hardened-signing validation, Developer ID/notarization and tests on the exact future signed artifact remain open. No identity, keychain, account agreement or Apple upload changed during this evidence integration.

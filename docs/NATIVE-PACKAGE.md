@@ -77,3 +77,7 @@ The [r1 preparation](../results/mini-preview-r1-20261106/README.md) creates a ve
 ## Cross-account metadata gate, 2026-11-07
 
 The real Mini account test exposed 317 owner-only entries despite matching payload hashes and valid signatures. The builder now normalizes only its fresh staged app before signing; source-kit, DMG and Shared-kit preparation audit non-owner modes/ACLs. Shared launchers verify copied payload/mode manifests and signatures before native tests. The [r2 evidence](../results/mini-preview-r2-20261107/README.md) preserves the actual failed r1 run and records a metadata-only r2 correction plus owner-account native/mounted passes. The updated builder itself was statically reviewed, not rebuilt in this phase. Actual r2 account/GUI results remain pending.
+
+## Mini Standard-account acceptance, 2026-11-08
+
+The same r2 app now passes actual Standard-account native isolation and the named baseline GUI checks, with B accepted from a distinct targeted retry. The original failed GUI attempt and installed AES remain documented. [Evidence and limits](../results/mini-standard-account-20261108/README.md) distinguish target-account GUI observation, independent collector verification and earlier broader numerical acceptance. No packaging/runtime code changed. This closes this profile’s account test; complete distribution/terms review, future hardened signing/notarization and current-package host/release tests remain separate.

@@ -1,0 +1,22 @@
+{
+  "status": "PASS_LOCAL_EVIDENCE_AND_DOCUMENTATION_REVIEW",
+  "reviewer": "Codex primary collector; no independent human review claimed",
+  "prior_result_log_files_unchanged": 556,
+  "normalized_import_files_verified": 36,
+  "raw_manifest_entries_verified": 30,
+  "b_retry_inventory_entries_unchanged": 56,
+  "b_retry_log_prefixes_and_deltas_verified": 2,
+  "b_retry_new_install_calls": [
+    0,
+    0
+  ],
+  "original_failed_gui_summary_preserved": true,
+  "gui_csv_analytical_recheck": "PASS; maximum trajectory error2.7320617101977973e-8 <=1e-4",
+  "static_repository": "PASS: 44 Python, 5 shell, 314 JSON and 453 local links before this receipt",
+  "runtime_or_recipe_changes": false,
+  "native_or_gui_rerun_by_collector": false,
+  "gui_observations": "Separate target UID502 Work agents; collector verifies saved evidence",
+  "acceptance": "PASS after separate B-only retry; first GUI report remains FAIL and AES remains installed",
+  "remaining": "Complete distribution/component/source/terms review; full Qt replacement/relink and hardened signing; Developer ID/notarization; exact future release artifact/host tests",
+  "privacy": "No compiled binaries, source/build caches, private screenshots, credentials or account settings imported"
+}

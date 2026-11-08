@@ -1,0 +1,31 @@
+{
+  "phase": "before",
+  "captured_at": "2026-11-08T19:13:49.776881+00:00",
+  "uid": 502,
+  "logs": [
+    {
+      "live_path": "/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommands.mos",
+      "snapshot": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/results/502/b-recheck-20261108-01/before-omeditcommands.mos",
+      "bytes": 651264,
+      "stat_size": 651264,
+      "mtime_ns": 1794165193346282881,
+      "inode": 10614295,
+      "sha256": "a7e42a89a4ba4724618e231276255340826a35bb0ef23437bcde136be8a9e342",
+      "installPackage_call_count": 0,
+      "installPackage_calls": []
+    },
+    {
+      "live_path": "/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommunication.log",
+      "snapshot": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/results/502/b-recheck-20261108-01/before-omeditcommunication.log",
+      "bytes": 4423680,
+      "stat_size": 4423680,
+      "mtime_ns": 1794165193348336044,
+      "inode": 10614294,
+      "sha256": "10609462458675645736159f551f48332490f3dd743428b96e94046e0208fe37",
+      "installPackage_call_count": 0,
+      "installPackage_calls": []
+    }
+  ],
+  "inventory_sha256": "6a0eddfa1e44dd96bc0b469ad3d4d386c52311009b6a2280877e16b079c6d0d6",
+  "original_summary_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244"
+}

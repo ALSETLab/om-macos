@@ -51,3 +51,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Mini permissions correction, 2026-11-07
 
 `results/mini-preview-r2-20261107/` separately preserves sanitized real Standard-account r1 failure logs, permission inventory, metadata-only r2 staging, source/archive binding, owner-account native/mounted tests and preparation gates. Its import manifest records raw/normalized hashes and the explicitly compacted duplicate staging lists; raw logs/artifacts remain outside Git. Old dated reports/logs are unchanged. Runtime payload bytes, symlinks and quarantine were retained; no source rebuild or r2 Standard-account/GUI acceptance is claimed.
+
+## Mini Standard-account evidence, 2026-11-08
+
+`results/mini-standard-account-20261108/` separately imports sanitized actual UID502 native reports and target-Work-agent GUI observations, the original B failure, its distinct successful retry, analytical GUI CSV and independent collector checks. Before/after inventories and exact log-prefix/delta checks complement the recorded explicit Cancel. Raw/normalized import hashes and surviving local-file receipts are included. The first failed GUI report remains FAIL, AES remains installed, and all earlier dated results/logs are unchanged. No binaries, private screenshots, credentials or account settings were imported.

@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "check": "B-only catalog/cancel follow-up",
+  "date": "2026-11-08",
+  "timezone": "America/New_York",
+  "report_directory": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/results/502/b-recheck-20261108-01",
+  "account": {
+    "shell_user": "omtest",
+    "shell_uid": 502,
+    "console_owner": "omtest",
+    "console_uid": 502,
+    "GUI_process_user": "omtest",
+    "GUI_process_uid": 502,
+    "PID": 54105,
+    "executable": "/private/tmp/REDACTED/AppTranslocation/2C1BA826-9E87-4F1F-B361-C477B03F27C5/d/OpenModelica 1.27.2 Mini Preview r2.app/Contents/MacOS/OMEdit.bin",
+    "evidence": "Activity Monitor native process inspector; shell id and stat /dev/console"
+  },
+  "launch": "App was not running in initial Computer Use inventory. Launched exact original r2 app path; initial getApp returned Running application not found because of App Translocation. Bound observed translocated path from Activity Monitor.",
+  "UI": {
+    "dialog": "OMEdit - Install Library",
+    "Name": "AES",
+    "Version": "main",
+    "evidence": "Computer Use AX controls 118 AES / 120 main and screenshot visibly confirmed both. Selection unchanged.",
+    "cancel_action": "Refreshed AX state, then clicked explicit button 125 Cancel with om.click(125). No Return or OK action used.",
+    "result": "Dialog closed; AX standard window OMEdit - OpenModelica Connection Editor and main Welcome screenshot restored."
+  },
+  "inventory": {
+    "root": "/Users/USER/.openmodelica/libraries",
+    "before_directories": [
+      "AES main"
+    ],
+    "after_directories": [
+      "AES main"
+    ],
+    "before_package_mo_count": 56,
+    "after_package_mo_count": 56,
+    "identical": true,
+    "added_packages": [],
+    "removed_packages": [],
+    "changed_package_mo_checksums": [],
+    "scope": "Top-level installed library directory names and recursive package.mo SHA256 inventory; raw inventories retained."
+  },
+  "live_logs": [
+    {
+      "live_path": "/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommands.mos",
+      "before_bytes": 651264,
+      "after_bytes": 671744,
+      "added_bytes": 20480,
+      "same_inode": true,
+      "before_is_prefix_of_after": true,
+      "before_installPackage_calls": 0,
+      "after_installPackage_calls": 0,
+      "new_installPackage_calls": 0
+    },
+    {
+      "live_path": "/private/tmp/REDACTED/OpenModelica_omtest/OMEdit/omeditcommunication.log",
+      "before_bytes": 4423680,
+      "after_bytes": 4485120,
+      "added_bytes": 61440,
+      "same_inode": true,
+      "before_is_prefix_of_after": true,
+      "before_installPackage_calls": 0,
+      "after_installPackage_calls": 0,
+      "new_installPackage_calls": 0
+    }
+  ],
+  "call_count_method": "Count only dispatched command lines matching ^\\s*installPackage\\s*\\(. Excludes getAvailablePackageVersions and other metadata lookups, echoed #s# timing lines and API descriptions. Both before and after captured from current live log paths, not previous saved snapshots. After snapshots extend exact before bytes on same inodes.",
+  "original_summary": {
+    "path": "/Users/Shared/om-macos-mini-r2-reviewed-20261107/results/502/gui-20261108-01/summary.json",
+    "expected_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244",
+    "before_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244",
+    "after_sha256": "6f6873f0c1dda8c2cd1f5803c046a3232933680daa8ccc743373516df47dc244",
+    "unchanged": true
+  },
+  "preservation": "Original failed report and all original evidence preserved; AES remains installed. This separate B result does not rewrite the original FAIL. No native/simulation/signature rerun, cleanup, security or dependency change, account change, or GitHub write.",
+  "notes": [
+    "Catalog refreshed index.json; this is not a package installation.",
+    "Snapshots preserve bytes available in live logs while application remains running; OMEdit may buffer a trailing portion. Positive GUI Cancel observation and unchanged installed inventory supplement zero-call evidence.",
+    "Screenshots visually inspected through Computer Use; no screenshot files exported or uploaded."
+  ]
+}
