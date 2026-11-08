@@ -22,7 +22,7 @@ def sha(path):
 
 
 def relocate(path, frameworks):
-    for old in re.findall(r'^\s*(/opt/homebrew/[^\s]+\.framework/Versions/A/\w+) ',
+    for old in re.findall(r'^\s*((?:/opt/homebrew/|@loader_path/)[^\s]+\.framework/Versions/A/\w+) ',
                           output('/usr/bin/otool', '-L', path), re.M):
         name = old.rsplit('/', 1)[1]
         output('/usr/bin/install_name_tool', '-change', old,

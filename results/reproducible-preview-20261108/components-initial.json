@@ -1,0 +1,40 @@
+{
+  "status": "INCOMPLETE_MAPPING",
+  "images": 100,
+  "static_archives": 54,
+  "unmapped": [
+    "Contents/Frameworks/libOpenThreads.21.dylib",
+    "Contents/Frameworks/libbrotlicommon.1.dylib",
+    "Contents/Frameworks/libbrotlidec.1.dylib",
+    "Contents/Frameworks/libdouble-conversion.3.dylib",
+    "Contents/Frameworks/libgraphite2.3.dylib",
+    "Contents/Frameworks/libicudata.79.dylib",
+    "Contents/Frameworks/libicui18n.79.dylib",
+    "Contents/Frameworks/libicuuc.79.dylib",
+    "Contents/Frameworks/libjpeg.8.dylib",
+    "Contents/Frameworks/libmd4c.0.dylib",
+    "Contents/Frameworks/libosg.161.dylib",
+    "Contents/Frameworks/libosgDB.161.dylib",
+    "Contents/Frameworks/libosgGA.161.dylib",
+    "Contents/Frameworks/libosgText.161.dylib",
+    "Contents/Frameworks/libosgUtil.161.dylib",
+    "Contents/Frameworks/libosgViewer.161.dylib",
+    "Contents/Frameworks/libzstd.1.dylib",
+    "Contents/Resources/omc/bin/make"
+  ],
+  "qt_provider_packages": 376,
+  "provider_incomplete_sboms": [
+    "provider-sboms/qtwebengine/qtpdf-6.11.2.spdx",
+    "provider-sboms/qtwebengine/qtwebengine-6.11.2.spdx"
+  ],
+  "source_inputs": 33,
+  "collected_notices": 3583,
+  "compiler_link_records": 112,
+  "remaining": [
+    "Provider Qt WebEngine SBOM explicitly omits third-party dependencies: conservative Chromium notices/source retained; exact GN link coverage not established",
+    "Installed Qt WebEngine formula also references Patches/node/icu4c-79.patch outside recorded Homebrew SBOM",
+    "License alternatives, static-link combined-work obligations, codecs and release terms require explicit resolution",
+    "Full Qt-from-source reconstruction and hardened Developer ID replacement are not established by binary inventory"
+  ],
+  "scope": "Map every deployed image/archive to recorded sources and notices.\n\nPreserve provider SBOM limitations; a source-tree notice superset does not prove\nChromium link coverage or determine combined-work licensing.\n"
+}

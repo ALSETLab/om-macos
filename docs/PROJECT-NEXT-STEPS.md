@@ -14,7 +14,7 @@ Original 2026-11-05 overview: The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0
 | Recover sources/notices for binary review | 33 Homebrew archive/patch inputs and 195 locked crate archives verified; 3,583 notice/attribution files integrated into a separate copy; complete coverage/terms review remains | [License review](PACKAGE-LICENSE-REVIEW.md) and [dated evidence](../results/release-readiness-20261105/README.md) |
 | Test without removing working tools | Mini actual Standard-account native isolation and baseline GUI pass after a separate B retry; original failure/AES side effect retained | [Standard-account evidence](../results/mini-standard-account-20261108/README.md); no pristine-machine/account claim |
 | Set up Developer ID/notarization | Xcode/notarytool available, zero valid Developer ID Application identities; owner confirms no membership; enrollment/team decision pending | [Signing guide](SIGNING-AND-NOTARIZATION.md); no certificate creation, keychain changes or Apple upload performed |
-| New scientific FMU stress research | Paused at the user's instruction | Resume only when requested; existing validation does not establish the proposed new cases |
+| New scientific FMU stress research | Resumed by the user, 2026-11-08 | Isolated single-FMU input-discontinuity and initialization cases first; preserve the accepted package |
 
 For the team handoff, technical review can start with the recorded v1.27.2 patch groups. Porting to current upstream, submitting PRs, contacting maintainers, granting access or making the repository public are separate actions. This preparation does not claim that any team has accepted the patches or committed to macOS maintenance.
 
@@ -29,3 +29,7 @@ The selected next route is a [local Mini session with one artifact transfer](MIN
 ## Mini numerical continuation, 2026-11-05
 
 [Mini evidence](../results/mini-relocated-20261105/README.md) now records all documented numerical routes passing with the relocated notice-integrated app under CLT/SDK 27.2. Its starting inventory already includes CLT/Homebrew. Direct OMEdit functional checks were exercised after an approval-mode change, but a confirmed result-tree Qt Cocoa accessibility exception blocks full GUI acceptance. High effort diagnosis would help; preserve the candidate and use a separate copy for any repair. The source transfer passes its outer hashes; one AppleDouble sidecar differs from the internal manifest. Complete distribution review and Developer ID/notarization remain open. No source rebuild, pristine-machine or blanket GUI acceptance is claimed.
+
+## Current continuation, 2026-11-08
+
+The user resumed steps 1–2 and scientific stress testing. Fresh package reconstruction and both numerical suites pass; all 24 Qt frameworks were replaced and tested separately. The per-image/static-archive source/notice inventory is now recorded, while compiled Chromium provenance, applicable distribution terms and hardened signing remain release gates. See [reconstruction](../results/reproducible-preview-20261108/README.md), [replacement](QT-REPLACEMENT.md) and [resumed science](SCIENTIFIC-STRESS-TESTS.md). Preserve the prior Mini Standard-account acceptance as evidence for its exact r2 bytes; this new artifact has not repeated that login/GUI test.

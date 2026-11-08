@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "exit": 3,
+  "single_bundled_qt_runtime": true,
+  "renderer_sandbox_override": false,
+  "engine_sha256": "7a6f4eb8e60f5fed8d522992d240cea225f569dbf108db937ec14218befe8a20",
+  "credits_sha256": null,
+  "scope": "Attribution resource supplied by the deployed engine; not independent GN link graph reconstruction"
+}

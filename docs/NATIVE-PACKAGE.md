@@ -4,10 +4,15 @@ This work stages a separate Apple Silicon developer-preview app from the accepte
 
 ## Build a fresh candidate
 
+Set `RELEASE` to a fresh, unsynced output parent. The builder now requires a verified Cocoa build manifest containing both accepted fixes and installs that plugin after macdeployqt, before relocation/signing.
+
 ```bash
+python3 scripts/build-cocoa-plugin.py --root "$RELEASE/qt" \
+  --downloads "$BASE/qt-cocoa-6.12.0-fix01/downloads"
 python3 scripts/build-native-package.py --base "$BASE" \
+  --cocoa-manifest "$RELEASE/qt/summary.json" \
   --libraries /absolute/path/to/verified-library-directory \
-  --openipsl-version 3.1.0 --root "$BASE/package-NEW"
+  --openipsl-version 3.1.0 --root "$RELEASE/package-NEW"
 ```
 
 The builder copies the accepted compiler/app and app-local Cocoa fix. In the copied compiler prefix only, it selects the already validated isolated ME Boolean/FMIL-zlib/OMSimulator repairs. It includes the repaired Modelica-FMI package, selected pinned Modelica source libraries, GNU Make, CMake and Ninja. Xcode/CLT and an SDK are still required to compile generated simulations. Source and dependency pins retain the same tested macOS/SDK profile; this is not an older-macOS or universal-binary claim.
@@ -81,3 +86,7 @@ The real Mini account test exposed 317 owner-only entries despite matching paylo
 ## Mini Standard-account acceptance, 2026-11-08
 
 The same r2 app now passes actual Standard-account native isolation and the named baseline GUI checks, with B accepted from a distinct targeted retry. The original failed GUI attempt and installed AES remain documented. [Evidence and limits](../results/mini-standard-account-20261108/README.md) distinguish target-account GUI observation, independent collector verification and earlier broader numerical acceptance. No packaging/runtime code changed. This closes this profile’s account test; complete distribution/terms review, future hardened signing/notarization and current-package host/release tests remain separate.
+
+## Recipe reconstruction, 2026-11-08
+
+The current builder and permission gates now ran on the original M2 Pro using preserved Nov2 compiler inputs, with a fresh two-patch Cocoa build and OpenIPSL 3.1.0 source profile. Native isolation, independent FMI routes, five accessibility probes and all-framework replacement tests pass. The notice-integrated copy preserves existing runtime bytes except enclosing signature metadata; access checks cover20,987 entries with zero ACL entries. See [execution evidence](../results/reproducible-preview-20261108/README.md) and [Qt replacement procedure](QT-REPLACEMENT.md). This is package reconstruction, not another compiler rebuild, new-account GUI result or notarized release.

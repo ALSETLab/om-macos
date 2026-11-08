@@ -1,0 +1,1150 @@
+{
+  "input_sha256": "b9a132eaf82067d51870f126ddbebf543650ccb7127d97c3f43a3014714722cc",
+  "links": [
+    {
+      "target": "OMCompiler/3rdParty/ryu/libryu.a",
+      "archive_inputs": [],
+      "object_count": 6
+    },
+    {
+      "target": "OMCompiler/3rdParty/zlib/libzlib.a",
+      "archive_inputs": [],
+      "object_count": 15
+    },
+    {
+      "target": "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+      "archive_inputs": [],
+      "object_count": 25
+    },
+    {
+      "target": "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+      "archive_inputs": [],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/CMinpack/libcminpacks.a",
+      "archive_inputs": [],
+      "object_count": 49
+    },
+    {
+      "target": "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+      "archive_inputs": [],
+      "object_count": 49
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libjmutils.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a"
+      ],
+      "object_count": 8
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libfmixml.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+        "OMCompiler/3rdParty/FMIL/libjmutils.a"
+      ],
+      "object_count": 20
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libfmicapi.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+        "OMCompiler/3rdParty/FMIL/libjmutils.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libfmizip.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/Config.cmake/Minizip/libminizip.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+        "OMCompiler/3rdParty/FMIL/libjmutils.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libfmiimport.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/Config.cmake/Minizip/libminizip.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+        "OMCompiler/3rdParty/FMIL/libfmicapi.a",
+        "OMCompiler/3rdParty/FMIL/libfmixml.a",
+        "OMCompiler/3rdParty/FMIL/libfmizip.a",
+        "OMCompiler/3rdParty/FMIL/libjmutils.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 19
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/libfmilib.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/Config.cmake/Minizip/libminizip.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+        "OMCompiler/3rdParty/FMIL/libfmicapi.a",
+        "OMCompiler/3rdParty/FMIL/libfmiimport.a",
+        "OMCompiler/3rdParty/FMIL/libfmixml.a",
+        "OMCompiler/3rdParty/FMIL/libfmizip.a",
+        "OMCompiler/3rdParty/FMIL/libjmutils.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/ThirdParty/c99_snprintf/libc99snprintf.a",
+      "archive_inputs": [],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/FMIL/Config.cmake/Minizip/libminizip.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/gc/libomcgc.dylib",
+      "archive_inputs": [],
+      "object_count": 26
+    },
+    {
+      "target": "OMCompiler/3rdParty/libffi/libffi.a",
+      "archive_inputs": [],
+      "object_count": 7
+    },
+    {
+      "target": "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+      "archive_inputs": [],
+      "object_count": 87
+    },
+    {
+      "target": "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+      "archive_inputs": [],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+      "archive_inputs": [],
+      "object_count": 82
+    },
+    {
+      "target": "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+      "archive_inputs": [],
+      "object_count": 61
+    },
+    {
+      "target": "OMCompiler/3rdParty/open62541/libopcua.a",
+      "archive_inputs": [],
+      "object_count": 1
+    },
+    {
+      "target": "appleclang_21.0_cxx17_64_release/libtbb.a",
+      "archive_inputs": [],
+      "object_count": 32
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+      "archive_inputs": [],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+      "archive_inputs": [],
+      "object_count": 25
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+      "archive_inputs": [],
+      "object_count": 6
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+      "archive_inputs": [],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a"
+      ],
+      "object_count": 46
+    },
+    {
+      "target": "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a"
+      ],
+      "object_count": 317
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/nvector/serial/libsundials_nvecserial.a",
+      "archive_inputs": [],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/nvector/manyvector/libsundials_nvecmanyvector.a",
+      "archive_inputs": [],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/band/libsundials_sunmatrixband.a",
+      "archive_inputs": [],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+      "archive_inputs": [],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a",
+      "archive_inputs": [],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/band/libsundials_sunlinsolband.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/band/libsundials_sunmatrixband.a"
+      ],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/dense/libsundials_sunlinsoldense.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a"
+      ],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/pcg/libsundials_sunlinsolpcg.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/spbcgs/libsundials_sunlinsolspbcgs.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/spfgmr/libsundials_sunlinsolspfgmr.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/spgmr/libsundials_sunlinsolspgmr.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/sptfqmr/libsundials_sunlinsolsptfqmr.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 3
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackband/libsundials_sunlinsollapackband.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/band/libsundials_sunmatrixband.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunnonlinsol/newton/libsundials_sunnonlinsolnewton.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/sunnonlinsol/fixedpoint/libsundials_sunnonlinsolfixedpoint.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/arkode/libsundials_arkode.a",
+      "archive_inputs": [],
+      "object_count": 45
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+      "archive_inputs": [],
+      "object_count": 35
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/cvodes/libsundials_cvodes.a",
+      "archive_inputs": [],
+      "object_count": 39
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/ida/libsundials_ida.a",
+      "archive_inputs": [],
+      "object_count": 33
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+      "archive_inputs": [],
+      "object_count": 37
+    },
+    {
+      "target": "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+      "archive_inputs": [],
+      "object_count": 28
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/c/libOpenModelicaRuntimeC.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 43
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/c/libSimulationRuntimeC.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 69
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/c/libSimulationRuntimeFMI.a",
+      "archive_inputs": [],
+      "object_count": 62
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/c/libOpenModelicaFMIRuntimeC.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/libfmilib.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_array_length_scalar",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_array_length_vector",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_array_length_matrix",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_compute_var_index",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_calc_index_matrix",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/arrayIndex/unit/test_calc_index_tensor",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/inputXML/read_input_xml/test_read_array_input_xml",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/inputXML/read_input_xml/test_read_matrix_input_xml",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/inputXML/read_input_xml/test_read_tensor_input_xml",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/inputXML/unit/test_read_array_var_real",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/simulation/solver/model_help/test_set_vars_to_start",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/util/real_array/test_real_vector_to_string",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "testsuite/CTest/SimulationRuntime/c/util/real_array/test_real_vector_to_string_overflow",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/CMinpack/libcminpack.a",
+        "OMCompiler/3rdParty/Cdaskr/libcdaskr.a",
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libumfpack.a",
+        "OMCompiler/3rdParty/lis-1.4.12/src/liblis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/idas/libsundials_idas.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaExternalC.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaExternalC.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaMatIO.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaMatIO.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaIO.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaMatIO.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaIO.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaStandardTables.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaIO.a",
+        "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaMatIO.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ModelicaExternalC/libModelicaStandardTables.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/OMSI/solver/libOMSISolver_static.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a"
+      ],
+      "object_count": 4
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/OMSI/base/libOMSIBase_static.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a",
+        "OMCompiler/SimulationRuntime/OMSI/solver/libOMSISolver_static.a"
+      ],
+      "object_count": 11
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/OMSIC/libOMSIC_static.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libbtf.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libcolamd.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libklu.a",
+        "OMCompiler/3rdParty/SuiteSparse-5.8.1/libsuitesparseconfig.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/klu/libsundials_sunlinsolklu.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunlinsol/lapackdense/libsundials_sunlinsollapackdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/dense/libsundials_sunmatrixdense.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/sunmatrix/sparse/libsundials_sunmatrixsparse.a",
+        "OMCompiler/SimulationRuntime/OMSI/base/libOMSIBase_static.a",
+        "OMCompiler/SimulationRuntime/OMSI/solver/libOMSISolver_static.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "OMCompiler/SimulationRuntime/ParModelica/auto/libParModelicaAuto.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "appleclang_21.0_cxx17_64_release/libtbb.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "OMCompiler/Parser/libomparse.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a"
+      ],
+      "object_count": 8
+    },
+    {
+      "target": "OMCompiler/Compiler/dep_scanner",
+      "archive_inputs": [],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/Compiler/lib/libOpenModelicaCompiler.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a"
+      ],
+      "object_count": 927
+    },
+    {
+      "target": "OMCompiler/Compiler/omc",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMCompiler/Compiler/runtime/libomcruntime.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 22
+    },
+    {
+      "target": "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "object_count": 9
+    },
+    {
+      "target": "OMCompiler/Compiler/boot/bootstrapped/bin/bomc",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/Config.cmake/Minizip/libminizip.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a"
+      ],
+      "object_count": 895
+    },
+    {
+      "target": "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+      "archive_inputs": [
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a"
+      ],
+      "object_count": 24
+    },
+    {
+      "target": "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 28
+    },
+    {
+      "target": "OMParser/libOMParser.a",
+      "archive_inputs": [
+        "OMParser/3rdParty/antlr4/runtime/Cpp/runtime/libantlr4-runtime.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "OMParser/3rdParty/antlr4/runtime/Cpp/runtime/libantlr4-runtime.a",
+      "archive_inputs": [],
+      "object_count": 148
+    },
+    {
+      "target": "OMPlot/qwt/src/libomqwt.6.1.5.dylib",
+      "archive_inputs": [],
+      "object_count": 102
+    },
+    {
+      "target": "OMPlot/OMPlot/OMPlotGUI/libOMPlotLib.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 16
+    },
+    {
+      "target": "OMPlot/OMPlot/OMPlotGUI/OMPlot.app/Contents/MacOS/OMPlot",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/ryu/libryu.a"
+      ],
+      "object_count": 2
+    },
+    {
+      "target": "OMShell/OMShell/OMShellGUI/OMShell.app/Contents/MacOS/OMShell",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a"
+      ],
+      "object_count": 6
+    },
+    {
+      "target": "OMNotebook/OMNotebook/OMNotebookGUI/OMNotebook.app/Contents/MacOS/OMNotebook",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a"
+      ],
+      "object_count": 33
+    },
+    {
+      "target": "OMSimulator/3rdParty/zlib/libz.a",
+      "archive_inputs": [],
+      "object_count": 15
+    },
+    {
+      "target": "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+      "archive_inputs": [],
+      "object_count": 5
+    },
+    {
+      "target": "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+      "archive_inputs": [
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a"
+      ],
+      "object_count": 3
+    },
+    {
+      "target": "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+      "archive_inputs": [],
+      "object_count": 32
+    },
+    {
+      "target": "OMSimulator/3rdParty/Lua/luac",
+      "archive_inputs": [
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.aOMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+      "archive_inputs": [],
+      "object_count": 301
+    },
+    {
+      "target": "OMSimulator/src/OMSimulatorLib/libOMSimulator.dylib",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a",
+        "OMSimulator/3rdParty/zlib/libz.aOMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a"
+      ],
+      "object_count": 45
+    },
+    {
+      "target": "OMSimulator/src/OMSimulatorLib/libOMSimulator.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a"
+      ],
+      "object_count": 45
+    },
+    {
+      "target": "OMSimulator/src/OMSimulator/OMSimulator",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a",
+        "OMSimulator/src/OMSimulatorLib/libOMSimulator.a",
+        "OMSimulator/src/OMSimulatorLib/libOMSimulator.aOMSimulator/src/OMSimulatorLib/libOMSimulator.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMSimulator/src/OMSimulatorLua/libOMSimulatorLua.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMEdit/OMEditLIB/libOMEditLib.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/open62541/libopcua.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a",
+        "OMEdit/OMEditLIB/Debugger/Parser/liblibGDBMIParser.a",
+        "OMParser/3rdParty/antlr4/runtime/Cpp/runtime/libantlr4-runtime.a",
+        "OMParser/libOMParser.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a"
+      ],
+      "object_count": 134
+    },
+    {
+      "target": "OMEdit/OMEditLIB/Debugger/Parser/liblibGDBMIParser.a",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a"
+      ],
+      "object_count": 3
+    },
+    {
+      "target": "OMEdit/OMEditGUI/OMEdit.app/Contents/MacOS/OMEdit",
+      "archive_inputs": [
+        "OMCompiler/3rdParty/FMIL/ThirdParty/Expat/expat-2.1.0/libexpat.a",
+        "OMCompiler/3rdParty/FMIL/libfmilib.a",
+        "OMCompiler/3rdParty/antlr/3.2/libantlr3c-3.2/libomantlr3.a",
+        "OMCompiler/3rdParty/libffi/libffi.a",
+        "OMCompiler/3rdParty/libzmq/lib/libzmq.a",
+        "OMCompiler/3rdParty/metis-5.1.0/libmetis/libmetis.a",
+        "OMCompiler/3rdParty/open62541/libopcua.a",
+        "OMCompiler/3rdParty/ryu/libryu.a",
+        "OMCompiler/3rdParty/simdjson/libsimdjson.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/cvode/libsundials_cvode.a",
+        "OMCompiler/3rdParty/sundials-5.4.0/src/kinsol/libsundials_kinsol.a",
+        "OMCompiler/3rdParty/zlib/libzlib.a",
+        "OMCompiler/Compiler/FrontEndCpp/Absyn/libomcfrontendcppabsyn.a",
+        "OMCompiler/Compiler/FrontEndCpp/libomcfrontendcpp.a",
+        "OMCompiler/Compiler/runtime/libomcbackendruntime.a",
+        "OMCompiler/Compiler/runtime/libomcruntime.a",
+        "OMCompiler/Parser/libomparse.a",
+        "OMEdit/OMEditLIB/Debugger/Parser/liblibGDBMIParser.a",
+        "OMEdit/OMEditLIB/libOMEditLib.a",
+        "OMParser/3rdParty/antlr4/runtime/Cpp/runtime/libantlr4-runtime.a",
+        "OMParser/libOMParser.a",
+        "OMSimulator/3rdParty/Lua/lua-5.4.6/liblua_static.a",
+        "OMSimulator/3rdParty/fmi4c/libfmi4c.a",
+        "OMSimulator/3rdParty/minizip/src/liboms_minizip.a",
+        "OMSimulator/3rdParty/xerces/src/libxerces-c.a",
+        "OMSimulator/3rdParty/zlib/libz.a"
+      ],
+      "object_count": 1
+    },
+    {
+      "target": "OMSens_Qt/libomsensplugin.dylib",
+      "archive_inputs": [],
+      "object_count": 30
+    },
+    {
+      "target": "testsuite/difftool/omc-diff",
+      "archive_inputs": [],
+      "object_count": 1
+    }
+  ]
+}

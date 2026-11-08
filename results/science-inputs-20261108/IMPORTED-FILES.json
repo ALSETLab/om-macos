@@ -1,0 +1,110 @@
+[
+  {
+    "origin": "science-inputs/summary.json",
+    "file": "initial-summary.json",
+    "original_sha256": "1751013960955680afd2273585f7b3288dce94f4626130424cacc4b4d6156f34",
+    "normalized_sha256": "eb4575007bd0982037ad94d011da05d727f49c9ef0e5f8419e7567d5df530d8d"
+  },
+  {
+    "origin": "science-inputs/control/cases.json",
+    "file": "initial-control.json",
+    "original_sha256": "b8edc429b5fda61596d33375f50924b90cb856dfcfbc7a74615d2fcfd8faae5b",
+    "normalized_sha256": "b8edc429b5fda61596d33375f50924b90cb856dfcfbc7a74615d2fcfd8faae5b"
+  },
+  {
+    "origin": "science-inputs/input-restart/cases.json",
+    "file": "initial-input-restart.json",
+    "original_sha256": "9a55d46e342c80addf850cbb866d0729e0fd3daea2d659fa147e761ca51f8283",
+    "normalized_sha256": "9a55d46e342c80addf850cbb866d0729e0fd3daea2d659fa147e761ca51f8283"
+  },
+  {
+    "origin": "science-inputs-expanded/summary.json",
+    "file": "expanded-summary.json",
+    "original_sha256": "259c2e6cb5eb70d1a9d283a0c15a850386840920cd8585a3ab355c138b1f8069",
+    "normalized_sha256": "8ec831e6ff7ff30e718d39158a61b0daa72d7b3e0db531d59054a7ca620c2de4"
+  },
+  {
+    "origin": "science-inputs-expanded/control/cases.json",
+    "file": "expanded-control.json",
+    "original_sha256": "816e2daa9ca79738c045c36a9491624f3af1cf1e71b9846c42f124c9a192d923",
+    "normalized_sha256": "816e2daa9ca79738c045c36a9491624f3af1cf1e71b9846c42f124c9a192d923"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-054.csv",
+    "file": "control-constant.csv",
+    "original_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842",
+    "normalized_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-055.csv",
+    "file": "control-aligned-steps.csv",
+    "original_sha256": "394b79de5ff57afbff888580670567740fdf5ca50c4e3b752c17aa754d71e0b3",
+    "normalized_sha256": "394b79de5ff57afbff888580670567740fdf5ca50c4e3b752c17aa754d71e0b3"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-056.csv",
+    "file": "control-off-grid-held.csv",
+    "original_sha256": "8bb9b6195ebe906eb3ea661a7b7d43cf57340cb09d6e720cdcdab5a1df2acf54",
+    "normalized_sha256": "8bb9b6195ebe906eb3ea661a7b7d43cf57340cb09d6e720cdcdab5a1df2acf54"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-057.csv",
+    "file": "control-event-aligned.csv",
+    "original_sha256": "74ce4fc7d6b53915e8a8fcea648bc7bada43985c39e0194bf75df43d103183ae",
+    "normalized_sha256": "74ce4fc7d6b53915e8a8fcea648bc7bada43985c39e0194bf75df43d103183ae"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-058.csv",
+    "file": "control-alternating.csv",
+    "original_sha256": "90f5d27c739441a828ad494ed5681e950d53908baeb4297c7c4ba60e1bcb24b1",
+    "normalized_sha256": "90f5d27c739441a828ad494ed5681e950d53908baeb4297c7c4ba60e1bcb24b1"
+  },
+  {
+    "origin": "science-inputs-expanded/control/case-059.csv",
+    "file": "control-sampled-sine.csv",
+    "original_sha256": "e6d4399bf13a897d07274bd8053e1f426a4eec81fc21f6e31aa3fcecfc1dcb28",
+    "normalized_sha256": "e6d4399bf13a897d07274bd8053e1f426a4eec81fc21f6e31aa3fcecfc1dcb28"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/cases.json",
+    "file": "expanded-input-restart.json",
+    "original_sha256": "b0a4d2be82c6808582dbb34fe7bb9e31aed52a96ba2997f36eac6bb196ed5f8d",
+    "normalized_sha256": "b0a4d2be82c6808582dbb34fe7bb9e31aed52a96ba2997f36eac6bb196ed5f8d"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-054.csv",
+    "file": "input-restart-constant.csv",
+    "original_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842",
+    "normalized_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-055.csv",
+    "file": "input-restart-aligned-steps.csv",
+    "original_sha256": "b5d303fad9535581694369449539498b2e171efb90d431937de6cb3e7050f082",
+    "normalized_sha256": "b5d303fad9535581694369449539498b2e171efb90d431937de6cb3e7050f082"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-056.csv",
+    "file": "input-restart-off-grid-held.csv",
+    "original_sha256": "2a6fce25f75dcd152f35ea876e17c6dd63643ac04165b85a6173d16f4582d579",
+    "normalized_sha256": "2a6fce25f75dcd152f35ea876e17c6dd63643ac04165b85a6173d16f4582d579"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-057.csv",
+    "file": "input-restart-event-aligned.csv",
+    "original_sha256": "8b068e227addfd5357d9a8f58c0930d9c8bd7d29d80fdcebd568ecbfa2ae21db",
+    "normalized_sha256": "8b068e227addfd5357d9a8f58c0930d9c8bd7d29d80fdcebd568ecbfa2ae21db"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-058.csv",
+    "file": "input-restart-alternating.csv",
+    "original_sha256": "f90bd2aa11d89abacc2e1bd8cdbf7813e4774bb75b8f08de1f9d086f33c37945",
+    "normalized_sha256": "f90bd2aa11d89abacc2e1bd8cdbf7813e4774bb75b8f08de1f9d086f33c37945"
+  },
+  {
+    "origin": "science-inputs-expanded/input-restart/case-059.csv",
+    "file": "input-restart-sampled-sine.csv",
+    "original_sha256": "4f378b109e367cf26c5b4dc3f85cea1827cdbc0fc736a947883d6d21edbb78f5",
+    "normalized_sha256": "4f378b109e367cf26c5b4dc3f85cea1827cdbc0fc736a947883d6d21edbb78f5"
+  }
+]

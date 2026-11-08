@@ -34,9 +34,24 @@ def main():
     parser.add_argument("--root", type=Path, required=True, help="Fresh staging/output directory")
     parser.add_argument("--libraries", type=Path, required=True)
     parser.add_argument("--openipsl-version", choices=OPENIPSL_PINS, default="3.2.0-dev")
+    parser.add_argument("--cocoa-manifest", type=Path, required=True,
+                        help="PASS manifest from build-cocoa-plugin.py with both accepted repairs")
+    parser.add_argument("--developer-dir", type=Path, default=Path("/Applications/Xcode.app/Contents/Developer"))
     args = parser.parse_args()
     base, root, libraries = args.base.resolve(), args.root.resolve(), args.libraries.resolve()
     pins = validate_libraries(libraries, args.openipsl_version)
+    cocoa = json.loads(args.cocoa_manifest.read_text())
+    cocoa_plugin = Path(cocoa['plugin']).resolve()
+    if cocoa.get('status') != 'PASS' or hashlib.sha256(cocoa_plugin.read_bytes()).hexdigest() != cocoa['plugin_sha256']:
+        parser.error('Cocoa build manifest/payload does not verify')
+    for name in ['qtbase', 'molten-vk', 'vulkan-headers']:
+        if (Path('/opt/homebrew/opt')/name).resolve().name != cocoa['installed_build_dependencies'][name]:
+            parser.error('Cocoa private ABI/build dependencies changed: '+name)
+    for name in ['qt-6.12.0-accessibility-destroy-event.patch']:
+        if hashlib.sha256((Path(__file__).resolve().parents[1]/'patches'/name).read_bytes()).hexdigest() != cocoa['inputs'][name]:
+            parser.error('Cocoa patch provenance differs: '+name)
+    if root.is_relative_to(base/'install-gui-v1.27.2-apple-04') or root.is_relative_to(base/'fmi-repair-rebuild-01') or root.is_relative_to(base/'cs-repair-20261101-01') or root.is_relative_to(libraries) or root.is_relative_to(Path(__file__).resolve().parents[1]):
+        parser.error('Use a fresh output directory outside the inputs/repository')
     root.mkdir(parents=True, exist_ok=False)
     shutil.copy2(Path(__file__), root/"executed-builder.py.txt")
     project = Path(__file__).resolve().parents[1]
@@ -47,7 +62,7 @@ def main():
     prefix = app/"Contents/Resources/omc"
     report = {"status": "RUNNING", "app": str(app), "library_metadata": pins, "commands": [],
               "scope": "Developer preview; ad-hoc signing only; Xcode/CLT required; GUI, relocation and numerical acceptance are separate"}
-    env = dict(os.environ, DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer",
+    env = dict(os.environ, DEVELOPER_DIR=str(args.developer_dir.resolve()),
                HOMEBREW_NO_AUTO_UPDATE="1", HOMEBREW_NO_ANALYTICS="1")
 
     def run(command, name):
@@ -99,6 +114,10 @@ def main():
              "-executable="+str(prefix/"bin/cmake"),
              "-executable="+str(app/"Contents/MacOS/configure-profile"),
              "-qmldir="+str(base/"source-gui-v1.27.2/OMEdit/OMEditLIB/Resources")], "macdeployqt")
+        # macdeployqt may refresh platform plugins. Install the verified repaired
+        # plugin afterwards, before dependency relocation and signing.
+        shutil.copy2(cocoa_plugin, app/'Contents/PlugIns/platforms/libqcocoa.dylib')
+        report['cocoa_build'] = cocoa
         frameworks = app/"Contents/Frameworks"
         # Resolve residual installed-prefix paths, including dlopen-only FFI images.
         def mapped(path):
@@ -178,6 +197,7 @@ def main():
                 target = notices/'homebrew-sbom'/formula['name']/'sbom.spdx.json'
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+        shutil.copyfile(args.cocoa_manifest, notices/'cocoa-build.json')
         report["permission_changes"] = normalize(app)
         # Sign leaves before enclosing frameworks/helper apps and the outer app.
         for image in images(app):

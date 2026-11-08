@@ -1,0 +1,21 @@
+{
+  "status": "MAPPED_WITH_DECLARED_GAPS",
+  "images": 100,
+  "static_archives": 54,
+  "unmapped": [],
+  "qt_provider_packages": 376,
+  "provider_incomplete_sboms": [
+    "provider-sboms/qtwebengine/qtpdf-6.11.2.spdx",
+    "provider-sboms/qtwebengine/qtwebengine-6.11.2.spdx"
+  ],
+  "source_inputs": 33,
+  "collected_notices": 3583,
+  "compiler_link_records": 112,
+  "remaining": [
+    "Provider Qt WebEngine SBOM explicitly omits third-party dependencies: conservative Chromium notices/source retained; exact GN link coverage not established",
+    "Installed Qt WebEngine formula also references Patches/node/icu4c-79.patch outside recorded Homebrew SBOM",
+    "License alternatives, static-link combined-work obligations, codecs and release terms require explicit resolution",
+    "Full Qt-from-source reconstruction and hardened Developer ID replacement are not established by binary inventory"
+  ],
+  "scope": "Map every deployed image/archive to recorded sources and notices.\n\nPreserve provider SBOM limitations; a source-tree notice superset does not prove\nChromium link coverage or determine combined-work licensing.\n"
+}

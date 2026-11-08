@@ -1,0 +1,18 @@
+# Resumed single-FMU tests
+
+The user resumed this work on 2026-11-08. The [first evidence](../results/science-inputs-20261108/README.md) is separate from the accepted package and historical coupled results.
+
+`InputDiscontinuityCS` obeys `der(x) = -x + u` and `y = x + 0.25*u`. For each held-input interval of duration h, the independent reference is `x_next = u + (x-u)*exp(-h)`. Output comparisons occur after `doStep`; the harness does not demand an immediate Step Mode output update after a setter. FMI2 disallows that set/get sequence without an intervening step ([specification §4.2.3](https://fmi-standard.org/assets/releases/FMI_for_ModelExchange_and_CoSimulation_v2.0.pdf)).
+
+The expanded matrix covers three initial states (0, 1, -2), input assignment before/during initialization or at the first Step Mode communication point, two step sizes (0.1, 0.025), and six schedules: constant, aligned jumps, off-grid jumps held until the next communication point, event-aligned variable steps, alternating input and sampled sine. Off-grid tests compare the actual held signal; they do not pretend the FMU received information between communication points. No input derivatives/interpolation are requested.
+
+Each exported variant runs 108 cases. The control keeps the exported runtime unchanged; the comparison applies only the existing changed-input CVODE restart experiment to a newly unpacked FMU. Neither compiler nor installed runtime is modified. The exporter sets tolerance 1e-12 in the model, retaining the earlier documented initialization timing constraint.
+
+```bash
+"$FMPY_PYTHON" scripts/run-input-discontinuity.py \
+  --install "$APP/Contents/Resources/omc" \
+  --libraries "$APP/Contents/Resources/libraries" \
+  --root "$RELEASE/science-inputs-NEW"
+```
+
+All 216 expanded cases pass, with worst absolute error below 2.34e-10 against the unchanged 2e-7 criterion; initialized output error is zero. The initial 144-case subset is preserved. Since the control also passes, this fixture does **not** demonstrate that the restart patch is needed or unnecessary in general. Next reduce the earlier coupled failing sequence to a discriminating single-FMU case, then compare generated Modelica-FMI wrapper behavior. Broad FMI compliance, reset/state rollback, discontinuous internal events and nonlinear/algebraic-loop coupling remain untested by this suite.

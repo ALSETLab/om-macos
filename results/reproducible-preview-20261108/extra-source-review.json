@@ -1,0 +1,9 @@
+{
+  "status": "CHECKSUM_MATCH_CURRENT_API",
+  "url": "https://raw.githubusercontent.com/Homebrew/homebrew-core/HEAD/Patches/node/icu4c-79.patch",
+  "expected_sha256": "7e6c50808fe8b9406fd2464b66814a9bf2c8d892268374ac9bcb7ec8039a65e9",
+  "sha256": "7e6c50808fe8b9406fd2464b66814a9bf2c8d892268374ac9bcb7ec8039a65e9",
+  "exit": 0,
+  "stderr": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n100  8987  100  8987    0     0  28325      0 --:--:-- --:--:-- --:--:-- 28261\n",
+  "scope": "Current cached API checksum; installed receipt lacks tap commit. Historical bottle-build inclusion not independently established."
+}

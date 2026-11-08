@@ -1,0 +1,165 @@
+{
+  "status": "STAGED; RUNTIME_VALIDATION_PENDING",
+  "scope": "Replace every Qt framework in a fresh app copy, relocate and sign it ad-hoc.\n\nSupply a compatible private-ABI Qt installation (one prefix or split modules).\nThis tests the replacement mechanism; it does not build Qt or validate a hardened\nDeveloper ID signature. Existing platform plugins and application code stay fixed.\n",
+  "app": "/Users/USER/Developer/om-macos-release-build-20261108-01/qt-replacement/OpenModelica 1.27.2 Preview.app",
+  "frameworks": [
+    {
+      "framework": "QtConcurrent.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtConcurrent.framework",
+      "input_code_sha256": "abfea1eb634745c5d52ef333c7c7163aa5fd0864ff868639acfc00d88edb19dc"
+    },
+    {
+      "framework": "QtCore.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtCore.framework",
+      "input_code_sha256": "1e8509b6e012a0f3202037e12e636d9986a55a3736fa64f90b60e52ca37355ce"
+    },
+    {
+      "framework": "QtCore5Compat.framework",
+      "input": "/opt/homebrew/Cellar/qt5compat/6.12.0_2/lib/QtCore5Compat.framework",
+      "input_code_sha256": "e4eee2c701fdb843f96098b8ff585d69ed4e4ff363c1651bee12923a2c39c7db"
+    },
+    {
+      "framework": "QtDBus.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtDBus.framework",
+      "input_code_sha256": "fb76a16e0bb156cd87d1b86b2e271efa162362807daecf1bb43386d02d34d899"
+    },
+    {
+      "framework": "QtGui.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtGui.framework",
+      "input_code_sha256": "ca506b26086f8ad0e12139fb87365f722a236abdda4b335e2565030998b42bb4"
+    },
+    {
+      "framework": "QtNetwork.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtNetwork.framework",
+      "input_code_sha256": "984c1cc93a56a367cfceca9c05258b997d7c11a890b84133b3a4f7b14b046d26"
+    },
+    {
+      "framework": "QtOpenGL.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtOpenGL.framework",
+      "input_code_sha256": "5e909416897f0b69cd8a23b2f78dd228d47355abbf7d016ce11b785c8f2522c4"
+    },
+    {
+      "framework": "QtOpenGLWidgets.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtOpenGLWidgets.framework",
+      "input_code_sha256": "2c26e8584d07bb2498f0fbd82eb617687b39909ced397bbcf7add8c953e9ab5d"
+    },
+    {
+      "framework": "QtPdf.framework",
+      "input": "/opt/homebrew/Cellar/qtwebengine/6.11.2_1/lib/QtPdf.framework",
+      "input_code_sha256": "e10a04dfc57968bb5405298e5eb0520fcf33571a275d117d8c8ae6225594baab"
+    },
+    {
+      "framework": "QtPositioning.framework",
+      "input": "/opt/homebrew/Cellar/qtpositioning/6.12.0_1/lib/QtPositioning.framework",
+      "input_code_sha256": "079eec1ce7eb738449f4e8415b9337221abe3e5335b8fc52c481a2b029834349"
+    },
+    {
+      "framework": "QtPrintSupport.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtPrintSupport.framework",
+      "input_code_sha256": "a4435dd4c3bbbfa7e3586611b0b5f7b33215623c965ca66730d5d756b99f5ca1"
+    },
+    {
+      "framework": "QtQml.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQml.framework",
+      "input_code_sha256": "7fb3125483a86cab909e189868d5b379f4a1e6065656689ffebc8bdfae79219a"
+    },
+    {
+      "framework": "QtQmlMeta.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQmlMeta.framework",
+      "input_code_sha256": "c95aef035c547e56cbf320dc05296bc1c24a384d11dd097e8de86f29d42ba0d6"
+    },
+    {
+      "framework": "QtQmlModels.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQmlModels.framework",
+      "input_code_sha256": "8d0589956c586bfd8ce027ce85cafe53a5084b393db0d1dd2968e7f0ebe699a2"
+    },
+    {
+      "framework": "QtQmlWorkerScript.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQmlWorkerScript.framework",
+      "input_code_sha256": "29d856a92197ac0b10d29d8f80da1979cd9aba4e8e3e60c67220ab9fd105d2d6"
+    },
+    {
+      "framework": "QtQuick.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQuick.framework",
+      "input_code_sha256": "4dd215d2e6d49157e67c0ad424ffdb2fbacaf65cebe675e4979e0a50f12442ad"
+    },
+    {
+      "framework": "QtQuickWidgets.framework",
+      "input": "/opt/homebrew/Cellar/qtdeclarative/6.12.0_1/lib/QtQuickWidgets.framework",
+      "input_code_sha256": "e0ec3ba0741f66a8b7294b228a629bd5f5704ff188ac513d86b08d1ca21f75fb"
+    },
+    {
+      "framework": "QtSerialPort.framework",
+      "input": "/opt/homebrew/Cellar/qtserialport/6.12.0_1/lib/QtSerialPort.framework",
+      "input_code_sha256": "1a97ffc5601748022302f80b17c142c07aa4467ae2ebb23c09b304cf5cc7cb96"
+    },
+    {
+      "framework": "QtSvg.framework",
+      "input": "/opt/homebrew/Cellar/qtsvg/6.12.0_1/lib/QtSvg.framework",
+      "input_code_sha256": "29b9691aba5de073aeb9bf01a3e0c01cac0364e985ca843c524bd6cf988029ad"
+    },
+    {
+      "framework": "QtWebChannel.framework",
+      "input": "/opt/homebrew/Cellar/qtwebchannel/6.12.0_1/lib/QtWebChannel.framework",
+      "input_code_sha256": "60d9694341cc3052ee3e6a17d9f3e03d199a964a851400e721a39752c711fd9e"
+    },
+    {
+      "framework": "QtWebEngineCore.framework",
+      "input": "/opt/homebrew/Cellar/qtwebengine/6.11.2_1/lib/QtWebEngineCore.framework",
+      "input_code_sha256": "03d405b44bddc0ff5a3b9cb8927d64b944f4c2d7df428cf467a5c6c5f7a6b1b8"
+    },
+    {
+      "framework": "QtWebEngineWidgets.framework",
+      "input": "/opt/homebrew/Cellar/qtwebengine/6.11.2_1/lib/QtWebEngineWidgets.framework",
+      "input_code_sha256": "27fd2f0207b188c0a1bf96e5b1631fb85e87c6e5386ca03812b7d65356dfc14c"
+    },
+    {
+      "framework": "QtWidgets.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtWidgets.framework",
+      "input_code_sha256": "8a4821921909881aa4f386d61d67eeabd2f458a443ac5ef017693a2c6dafdf73"
+    },
+    {
+      "framework": "QtXml.framework",
+      "input": "/opt/homebrew/Cellar/qtbase/6.12.0_2/lib/QtXml.framework",
+      "input_code_sha256": "aec670e8faa454448ca0c5597d7b497d6feac1013d794c939935d54ef07a0b73"
+    }
+  ],
+  "replaced_images": [
+    "Contents/Frameworks/QtConcurrent.framework/Versions/A/QtConcurrent",
+    "Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+    "Contents/Frameworks/QtCore5Compat.framework/Versions/A/QtCore5Compat",
+    "Contents/Frameworks/QtDBus.framework/Versions/A/QtDBus",
+    "Contents/Frameworks/QtGui.framework/Versions/A/QtGui",
+    "Contents/Frameworks/QtNetwork.framework/Versions/A/QtNetwork",
+    "Contents/Frameworks/QtOpenGL.framework/Versions/A/QtOpenGL",
+    "Contents/Frameworks/QtOpenGLWidgets.framework/Versions/A/QtOpenGLWidgets",
+    "Contents/Frameworks/QtPdf.framework/Versions/A/QtPdf",
+    "Contents/Frameworks/QtPositioning.framework/Versions/A/QtPositioning",
+    "Contents/Frameworks/QtPrintSupport.framework/Versions/A/QtPrintSupport",
+    "Contents/Frameworks/QtQml.framework/Versions/A/QtQml",
+    "Contents/Frameworks/QtQmlMeta.framework/Versions/A/QtQmlMeta",
+    "Contents/Frameworks/QtQmlModels.framework/Versions/A/QtQmlModels",
+    "Contents/Frameworks/QtQmlWorkerScript.framework/Versions/A/QtQmlWorkerScript",
+    "Contents/Frameworks/QtQuick.framework/Versions/A/QtQuick",
+    "Contents/Frameworks/QtQuickWidgets.framework/Versions/A/QtQuickWidgets",
+    "Contents/Frameworks/QtSerialPort.framework/Versions/A/QtSerialPort",
+    "Contents/Frameworks/QtSvg.framework/Versions/A/QtSvg",
+    "Contents/Frameworks/QtWebChannel.framework/Versions/A/QtWebChannel",
+    "Contents/Frameworks/QtWebEngineCore.framework/Versions/A/Helpers/QtWebEngineProcess.app/Contents/MacOS/QtWebEngineProcess",
+    "Contents/Frameworks/QtWebEngineCore.framework/Versions/A/QtWebEngineCore",
+    "Contents/Frameworks/QtWebEngineWidgets.framework/Versions/A/QtWebEngineWidgets",
+    "Contents/Frameworks/QtWidgets.framework/Versions/A/QtWidgets",
+    "Contents/Frameworks/QtXml.framework/Versions/A/QtXml"
+  ],
+  "non_qt_machine_code_unchanged": true,
+  "original_app_payload_unchanged": true,
+  "access": {
+    "status": "PASS",
+    "entries_checked": 14021,
+    "mode_manifest_sha256": "df0a73c3a9f7b40ba368f50137daa443b0ffabfde08d5c6717f799a263fa4e31",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "signature": "ad-hoc; deep strict verified"
+}

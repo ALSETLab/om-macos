@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+from modelica_profiles import OPENIPSL_PINS
 
 
 def main():
@@ -16,9 +17,14 @@ def main():
     parser.add_argument('--msl-source', type=Path, required=True)
     parser.add_argument('--openipsl-source', type=Path, required=True)
     parser.add_argument('--destination', type=Path, required=True)
+    parser.add_argument('--openipsl-version', choices=OPENIPSL_PINS, default='3.2.0-dev')
     args = parser.parse_args()
     repo = Path(__file__).resolve().parents[1]
     metadata = json.loads((repo/'locks/modelica-library-metadata.json').read_text())
+    if args.openipsl_version == '3.1.0':
+        metadata.pop('OpenIPSL 3.2.0-dev')
+        evidence = json.loads((repo/'results/openipsl-3.1.0-20261104/cases.json').read_text())
+        metadata['OpenIPSL 3.1.0'] = evidence['library']
     sources = {name: (args.openipsl_source if name.startswith('OpenIPSL ') else args.msl_source).resolve()
                for name in metadata}
     destination = args.destination.expanduser().resolve()
