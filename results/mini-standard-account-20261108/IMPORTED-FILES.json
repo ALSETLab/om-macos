@@ -159,8 +159,8 @@
       "origin": "SHARED_GUI_RUN/communication-excerpts.txt",
       "destination": "gui-first-communication-excerpts.txt",
       "original_sha256": "6521657df86e80a609d1b56a6ea6aaebd4955f084eff9e3d20c3923e32759c2a",
-      "normalized_sha256": "60198ef462e2a43beb9833bcab6d15d63c52a9a0b889d1e4953f9bbd0295e99b",
-      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only"
+      "normalized_sha256": "abe5448f5aec3e6168cb763fbb9878caaef847f24f237abfc0524ce2be55637b",
+      "normalization": "Personal home/repository paths and per-user macOS temporary prefix only; trailing whitespace trimmed in numbered excerpts"
     },
     {
       "origin": "TEST_ACCOUNT_GUI/GuiDecay/GuiDecayMiniR2_20261108.csv",
