@@ -42,7 +42,7 @@ The [patch applicability report](../results/maintainer-review-20261104/patch-app
 | FMI2 CS | Modelica-FMI owner tests, repeated decay/SMIB, genuine CS-only execution in two hosts and derivative checks | Model-specific state selection and ARM64 packaging adaptation |
 | Coupled CS | Two linear dependency cases, four communication steps, repeated host runs and analytical recurrence; GUI/CLI agreement | Export-local solver restart and initialization edits; no general nonlinear/event-rich coupling claim |
 
-Detailed fixture, command and result links are in the [technical handoff](UPSTREAM-HANDOFF.md), [patch index](PATCH-REVIEW-INDEX.md) and dated reports. Single-FMU input-discontinuity and initialization stress research remains paused. FMI3, broad FMI compliance, input interpolation and algebraic loops are not established by this work.
+Detailed fixture, command and result links are in the [technical handoff](UPSTREAM-HANDOFF.md), [patch index](PATCH-REVIEW-INDEX.md) and dated reports. Single-FMU input-discontinuity and initialization stress research resumed on 2026-11-08; see [the scoped results](SCIENTIFIC-STRESS-TESTS.md). FMI3, broad FMI compliance, input interpolation and algebraic loops are not established by this work.
 
 ## Work needed for supported macOS releases
 

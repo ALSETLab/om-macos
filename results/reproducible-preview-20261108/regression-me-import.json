@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "install": "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+  "fmu": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+  "fmu_sha256": "fdc43c85fb2a0d1508cd8ca81b69ef8d367e77c67127741feabc64f09865becc",
+  "native": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-export/native/result.csv",
+  "commands": [
+    {
+      "name": "build",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "import.mos"
+      ],
+      "exit_code": 0,
+      "seconds": 1.417
+    },
+    {
+      "name": "me-0",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/SMIB_imported",
+        "-lv=LOG_STATS,LOG_EVENTS",
+        "-r=/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result0.csv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.85
+    },
+    {
+      "name": "me-1",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/SMIB_imported",
+        "-lv=LOG_STATS,LOG_EVENTS",
+        "-r=/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result1.csv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.637
+    },
+    {
+      "name": "me-2",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/SMIB_imported",
+        "-lv=LOG_STATS,LOG_EVENTS",
+        "-r=/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result2.csv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.639
+    },
+    {
+      "name": "me-3",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/SMIB_imported",
+        "-lv=LOG_STATS,LOG_EVENTS",
+        "-r=/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result3.csv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.644
+    },
+    {
+      "name": "me-4",
+      "command": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/SMIB_imported",
+        "-lv=LOG_STATS,LOG_EVENTS",
+        "-r=/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result4.csv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.641
+    },
+    {
+      "name": "oms",
+      "command": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-release-20261108/scripts/run-fmi-host.py",
+        "--install",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+        "--fmu",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-export/export/OpenIPSL_SMIB_FMU.fmu",
+        "--output-directory",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/oms"
+      ],
+      "exit_code": 0,
+      "seconds": 0.534
+    }
+  ],
+  "results": [
+    {
+      "name": "me-0",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result0.csv",
+      "rows": 10008,
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "name": "me-1",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result1.csv",
+      "rows": 10008,
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "name": "me-2",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result2.csv",
+      "rows": 10008,
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "name": "me-3",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result3.csv",
+      "rows": 10008,
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "name": "me-4",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/model-exchange/result4.csv",
+      "rows": 10008,
+      "sha256": "6e81295fe706e5e1179c6e3dcc195c172bb696059ff893ae44355f8a4a60e579",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000000088,
+          0.5000000000015028,
+          0.5700000000000063,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 6.32567289660102e-08,
+            "rms_error": 1.2989663470684366e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.580695059872795e-07,
+            "rms_error": 6.336776605732755e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 3.5572952361562216e-09,
+            "rms_error": 1.029074809966729e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    },
+    {
+      "name": "oms",
+      "file": "/Users/USER/Developer/om-macos-release-build-20261108-01/regression/me-import/oms/result.csv",
+      "rows": 10001,
+      "sha256": "501ba00a1da7b535bbc18498397a8882f8676c06edfcea3de55006f87d2d9124",
+      "comparison": {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 2.990469754049485e-07,
+            "rms_error": 8.692761488527622e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 1.4387009477090373e-06,
+            "rms_error": 5.03423920397943e-07,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 2.3277820559997053e-08,
+            "rms_error": 8.518334711445913e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        }
+      }
+    }
+  ]
+}

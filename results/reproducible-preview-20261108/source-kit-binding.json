@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "files_verified": 14290,
+  "archive_sha256": "b661e98a58dd27ce74470c043c4f184dc325dd9804d1fa693360b59cf1a5fd5b",
+  "app_payload_match": true,
+  "app_access": {
+    "status": "PASS",
+    "entries_checked": 20987,
+    "mode_manifest_sha256": "bcebe5f5288cc2dadf82b7f99c4787eae44467cb39b725ce6871568713137e65",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "scope": "Archive integrity, declared app binding and static access audit; not a login/runtime or license clearance"
+}

@@ -10,6 +10,7 @@ from pathlib import Path
 import plistlib
 import shutil
 import subprocess
+from package_access import normalize, require_access
 
 
 def sha(path):
@@ -55,6 +56,7 @@ This remains an ad-hoc local developer preview. Developer ID/notarization,
 component/source-coverage review and fresh-account/second-host acceptance are
 recorded separately in ALSETLab/om-macos. No official release is implied.
 ''')
+    permission_changes = normalize(candidate)
     subprocess.run(['/usr/bin/codesign', '--force', '--sign', '-', candidate], check=True)
     subprocess.run(['/usr/bin/codesign', '--verify', '--deep', '--strict', candidate], check=True)
     # Signing the enclosing app changes its entry executable's signature and
@@ -78,6 +80,7 @@ recorded separately in ALSETLab/om-macos. No official release is implied.
         raise ValueError('Entry executable machine code changed')
     report = {'status': 'STAGED; RELEASE_REVIEW_PENDING', 'app': str(candidate),
               'scope': __doc__, 'notice_count': len(index), 'changed_existing_files': changed,
+              'permission_changes': permission_changes, 'package_access': require_access(candidate),
               'entry_text_unchanged': True, 'other_existing_payload_unchanged': True,
               'signature': 'ad-hoc; deep strict verification passes',
               'source_app': str(app), 'source_notices': str(review),

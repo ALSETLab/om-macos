@@ -1,0 +1,97 @@
+{
+  "status": "PASS_REPAIRED_MATRIX",
+  "scope": "Isolated single-FMU science: exact held inputs, initialization, and restart control.\n\nNo accepted installation changes. The exported-runtime experiment is applied only\nin the fresh result tree. This is not a general FMI compliance certificate.\n",
+  "criteria": {
+    "max_abs": 2e-07
+  },
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/runtime-InputDiscontinuityCS/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/runtime-InputDiscontinuityCS/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/runtime-InputDiscontinuityCS/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-release-20261108/scripts/run-input-discontinuity.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/control/InputDiscontinuityCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/control/cases.json"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-release-20261108/scripts/run-input-discontinuity.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/input-restart/InputDiscontinuityCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/input-restart/cases.json"
+      ],
+      "exit": 0
+    }
+  ],
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/package/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499"
+  },
+  "model_sha256": "519f0d9a925bf02ae29be1deac578520c936b35f20bbbd7d5b993b146bfa5b31",
+  "export_local_repair": {
+    "original_sha256": "837f4e525939f1ea46c4ed590330e92bb9787f1eaca1fe7367162b8c9097800a",
+    "rebuilt_sha256": "6fedbc078adb1aaed4b9652b03e148f8f19559ba53d8ca99ed8a8e9caf560a26",
+    "patch": "/Users/USER/Developer/om-macos-release-build-20261108-01/science-inputs/runtime-InputDiscontinuityCS/input-restart.patch",
+    "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+    "before_sha256": "995ddb4e476f0e71db9e469191785b8e12ef49810d29af447bb7d04887bd6d79",
+    "after_sha256": "1c182595cbcabc6341630c38c6a6d1c2da5500ab982d5df76234aec320bc8920",
+    "scope": "Real input changes in these two CS FMUs only"
+  },
+  "variants": {
+    "control": {
+      "cases": 72,
+      "passed": 72,
+      "trajectory_passed": 72,
+      "initialization_passed": 72,
+      "worst_trajectory": 6.329781143676882e-11,
+      "worst_initial": 0.0
+    },
+    "input-restart": {
+      "cases": 72,
+      "passed": 72,
+      "trajectory_passed": 72,
+      "initialization_passed": 72,
+      "worst_trajectory": 6.329781143676882e-11,
+      "worst_initial": 0.0
+    }
+  },
+  "protected_unchanged": true
+}

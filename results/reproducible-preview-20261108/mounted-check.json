@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "dmg_sha256": "7e2dd7d3d7f9232486810466044ff5be2d2080d85f727f6f5f0c317d8e2d7ed2",
+  "mount_requested_readonly": true,
+  "version": "v1.27.2-cmake",
+  "rows": 202,
+  "max_abs": 2.7320617101977973e-08,
+  "limit": 1e-06,
+  "app_payload_match": true,
+  "app_access": {
+    "status": "PASS",
+    "entries_checked": 20987,
+    "mode_manifest_sha256": "bcebe5f5288cc2dadf82b7f99c4787eae44467cb39b725ce6871568713137e65",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "source_archive_match": true,
+  "signature": "PASS",
+  "scope": "Read-only mounted exact app/source pair, CLI, fresh Decay; no mounted full GUI or fresh-account claim",
+  "detach_exit": 0
+}

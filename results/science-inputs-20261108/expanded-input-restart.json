@@ -1,0 +1,2166 @@
+{
+  "cases": [
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.401612407889388e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-000.csv",
+      "csv_sha256": "bc6adf2bb8a9540cba43a2ddb1bf15e7780a36732b7c4216e2b834e4c56d4884"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.00537650321786e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-001.csv",
+      "csv_sha256": "721eea867fac7e3809455d674f30e3f83b4a1b6c86eb019168c583bfb4c067f2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.2164049201810485e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-002.csv",
+      "csv_sha256": "53255d46c961d88ed23316d894fee99637438c6483c104711bd693eeec1db5aa"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.3665070731103697e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-003.csv",
+      "csv_sha256": "902fd6c3e665d2f3e0ec4b46f65b7db02e3793aa8464dfb31e8955535f989a06"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.275530012838203e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-004.csv",
+      "csv_sha256": "054446cfbaa43e28962ede34f2e8b25836172a5f4d9f3d5b28ebbe5d08e838d0"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.07118791404082e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-005.csv",
+      "csv_sha256": "68deec28ada3db667310613e4eb2961669d9c9e941212d4277fd17333ec05ca2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.806821524676707e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-006.csv",
+      "csv_sha256": "1b6136801049ee6e760279d09e6797d00503176a7b14b3d423e8fe9708a12563"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.8973656807096404e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-007.csv",
+      "csv_sha256": "6719cf59528b39b395a4d05e1efe98d68ad064231176a3ca7f3b33011bf983a3"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.5990654073382302e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-008.csv",
+      "csv_sha256": "57d4294cbd1fe99149253fa124b72dee53ed6d9c2bb89a5a701f00b7f8bb5ecb"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.2570861846205048e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-009.csv",
+      "csv_sha256": "5fee1b7876bd8b26728a2e25ac49ac6124a5efca5a953fe37d0f127c36cebad7"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.3262863857453908e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-010.csv",
+      "csv_sha256": "09c2997b4913439d954be9dd843a60143ea0cf0384be3a5b47fb6c87b4629d7c"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.5673640163527125e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-011.csv",
+      "csv_sha256": "4d52c1b7cd30eb28c98234ee68f950aff9c90a2e71a7d76f6b34b72836b8d669"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.401612407889388e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-012.csv",
+      "csv_sha256": "bc6adf2bb8a9540cba43a2ddb1bf15e7780a36732b7c4216e2b834e4c56d4884"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.00537650321786e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-013.csv",
+      "csv_sha256": "721eea867fac7e3809455d674f30e3f83b4a1b6c86eb019168c583bfb4c067f2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.2164049201810485e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-014.csv",
+      "csv_sha256": "53255d46c961d88ed23316d894fee99637438c6483c104711bd693eeec1db5aa"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.3665070731103697e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-015.csv",
+      "csv_sha256": "902fd6c3e665d2f3e0ec4b46f65b7db02e3793aa8464dfb31e8955535f989a06"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.275530012838203e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-016.csv",
+      "csv_sha256": "054446cfbaa43e28962ede34f2e8b25836172a5f4d9f3d5b28ebbe5d08e838d0"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.07118791404082e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-017.csv",
+      "csv_sha256": "68deec28ada3db667310613e4eb2961669d9c9e941212d4277fd17333ec05ca2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.806821524676707e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-018.csv",
+      "csv_sha256": "1b6136801049ee6e760279d09e6797d00503176a7b14b3d423e8fe9708a12563"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.8973656807096404e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-019.csv",
+      "csv_sha256": "6719cf59528b39b395a4d05e1efe98d68ad064231176a3ca7f3b33011bf983a3"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.5990654073382302e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-020.csv",
+      "csv_sha256": "57d4294cbd1fe99149253fa124b72dee53ed6d9c2bb89a5a701f00b7f8bb5ecb"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.2570861846205048e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-021.csv",
+      "csv_sha256": "5fee1b7876bd8b26728a2e25ac49ac6124a5efca5a953fe37d0f127c36cebad7"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.3262863857453908e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-022.csv",
+      "csv_sha256": "09c2997b4913439d954be9dd843a60143ea0cf0384be3a5b47fb6c87b4629d7c"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.5,
+        "expected_x": 0.0,
+        "expected_y": 0.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.5673640163527125e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-023.csv",
+      "csv_sha256": "4d52c1b7cd30eb28c98234ee68f950aff9c90a2e71a7d76f6b34b72836b8d669"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.401612407889388e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-024.csv",
+      "csv_sha256": "bc6adf2bb8a9540cba43a2ddb1bf15e7780a36732b7c4216e2b834e4c56d4884"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.00537650321786e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-025.csv",
+      "csv_sha256": "721eea867fac7e3809455d674f30e3f83b4a1b6c86eb019168c583bfb4c067f2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.2164049201810485e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-026.csv",
+      "csv_sha256": "53255d46c961d88ed23316d894fee99637438c6483c104711bd693eeec1db5aa"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.3665070731103697e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-027.csv",
+      "csv_sha256": "902fd6c3e665d2f3e0ec4b46f65b7db02e3793aa8464dfb31e8955535f989a06"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.275530012838203e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-028.csv",
+      "csv_sha256": "054446cfbaa43e28962ede34f2e8b25836172a5f4d9f3d5b28ebbe5d08e838d0"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.07118791404082e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-029.csv",
+      "csv_sha256": "68deec28ada3db667310613e4eb2961669d9c9e941212d4277fd17333ec05ca2"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.806821524676707e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-030.csv",
+      "csv_sha256": "1b6136801049ee6e760279d09e6797d00503176a7b14b3d423e8fe9708a12563"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.8973656807096404e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-031.csv",
+      "csv_sha256": "6719cf59528b39b395a4d05e1efe98d68ad064231176a3ca7f3b33011bf983a3"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.5990654073382302e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-032.csv",
+      "csv_sha256": "57d4294cbd1fe99149253fa124b72dee53ed6d9c2bb89a5a701f00b7f8bb5ecb"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.2570861846205048e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-033.csv",
+      "csv_sha256": "5fee1b7876bd8b26728a2e25ac49ac6124a5efca5a953fe37d0f127c36cebad7"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.3262863857453908e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-034.csv",
+      "csv_sha256": "09c2997b4913439d954be9dd843a60143ea0cf0384be3a5b47fb6c87b4629d7c"
+    },
+    {
+      "x0": 0.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 0.0,
+        "y": 0.125,
+        "expected_x": 0.0,
+        "expected_y": 0.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.5673640163527125e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-035.csv",
+      "csv_sha256": "4d52c1b7cd30eb28c98234ee68f950aff9c90a2e71a7d76f6b34b72836b8d669"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-036.csv",
+      "csv_sha256": "9796385c045a1a380958f25b17e99cb4605c10a913c18819ce24f49147a25d71"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-037.csv",
+      "csv_sha256": "0ad132194e8530660be99321d9d7a1da49655d068e862cf33298603af82bad42"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-038.csv",
+      "csv_sha256": "56dd848a2fd02aa45b5fffb7b068bda3ba07d4f5e6e85929892bf922f6a4658f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-039.csv",
+      "csv_sha256": "8bf68d48420e351329f2acf8738371aa90d436d64c2b00c766de7ac298291e81"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.868616455486972e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-040.csv",
+      "csv_sha256": "ad72b3569421b7b6547ddb4bfe27839e664961ba44601e49690e58b6d8aa7c2f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.443490020378249e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-041.csv",
+      "csv_sha256": "8e54682b9902633d4caf6f280ad4c00c24b4c45bb57fe20cbeeec46b99b882a3"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.329781143676882e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-042.csv",
+      "csv_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.44203562821599e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-043.csv",
+      "csv_sha256": "b5d303fad9535581694369449539498b2e171efb90d431937de6cb3e7050f082"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.004419018599492e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-044.csv",
+      "csv_sha256": "2a6fce25f75dcd152f35ea876e17c6dd63643ac04165b85a6173d16f4582d579"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.463535097087856e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-045.csv",
+      "csv_sha256": "8b068e227addfd5357d9a8f58c0930d9c8bd7d29d80fdcebd568ecbfa2ae21db"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.2991174802579053e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-046.csv",
+      "csv_sha256": "f90bd2aa11d89abacc2e1bd8cdbf7813e4774bb75b8f08de1f9d086f33c37945"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.90721216597467e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-047.csv",
+      "csv_sha256": "4f378b109e367cf26c5b4dc3f85cea1827cdbc0fc736a947883d6d21edbb78f5"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-048.csv",
+      "csv_sha256": "9796385c045a1a380958f25b17e99cb4605c10a913c18819ce24f49147a25d71"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-049.csv",
+      "csv_sha256": "0ad132194e8530660be99321d9d7a1da49655d068e862cf33298603af82bad42"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-050.csv",
+      "csv_sha256": "56dd848a2fd02aa45b5fffb7b068bda3ba07d4f5e6e85929892bf922f6a4658f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-051.csv",
+      "csv_sha256": "8bf68d48420e351329f2acf8738371aa90d436d64c2b00c766de7ac298291e81"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.868616455486972e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-052.csv",
+      "csv_sha256": "ad72b3569421b7b6547ddb4bfe27839e664961ba44601e49690e58b6d8aa7c2f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.443490020378249e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-053.csv",
+      "csv_sha256": "8e54682b9902633d4caf6f280ad4c00c24b4c45bb57fe20cbeeec46b99b882a3"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.329781143676882e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-054.csv",
+      "csv_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.44203562821599e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-055.csv",
+      "csv_sha256": "b5d303fad9535581694369449539498b2e171efb90d431937de6cb3e7050f082"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.004419018599492e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-056.csv",
+      "csv_sha256": "2a6fce25f75dcd152f35ea876e17c6dd63643ac04165b85a6173d16f4582d579"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.463535097087856e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-057.csv",
+      "csv_sha256": "8b068e227addfd5357d9a8f58c0930d9c8bd7d29d80fdcebd568ecbfa2ae21db"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.2991174802579053e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-058.csv",
+      "csv_sha256": "f90bd2aa11d89abacc2e1bd8cdbf7813e4774bb75b8f08de1f9d086f33c37945"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.5,
+        "expected_x": 1.0,
+        "expected_y": 1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.90721216597467e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-059.csv",
+      "csv_sha256": "4f378b109e367cf26c5b4dc3f85cea1827cdbc0fc736a947883d6d21edbb78f5"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-060.csv",
+      "csv_sha256": "9796385c045a1a380958f25b17e99cb4605c10a913c18819ce24f49147a25d71"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-061.csv",
+      "csv_sha256": "0ad132194e8530660be99321d9d7a1da49655d068e862cf33298603af82bad42"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-062.csv",
+      "csv_sha256": "56dd848a2fd02aa45b5fffb7b068bda3ba07d4f5e6e85929892bf922f6a4658f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.172062695317891e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-063.csv",
+      "csv_sha256": "8bf68d48420e351329f2acf8738371aa90d436d64c2b00c766de7ac298291e81"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.868616455486972e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-064.csv",
+      "csv_sha256": "ad72b3569421b7b6547ddb4bfe27839e664961ba44601e49690e58b6d8aa7c2f"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.443490020378249e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-065.csv",
+      "csv_sha256": "8e54682b9902633d4caf6f280ad4c00c24b4c45bb57fe20cbeeec46b99b882a3"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.329781143676882e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-066.csv",
+      "csv_sha256": "46a19d2e8739d30d5576aacbc079873b23a9c8cf1e9f917e3b80dca6a7a46842"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.44203562821599e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-067.csv",
+      "csv_sha256": "b5d303fad9535581694369449539498b2e171efb90d431937de6cb3e7050f082"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.004419018599492e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-068.csv",
+      "csv_sha256": "2a6fce25f75dcd152f35ea876e17c6dd63643ac04165b85a6173d16f4582d579"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.463535097087856e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-069.csv",
+      "csv_sha256": "8b068e227addfd5357d9a8f58c0930d9c8bd7d29d80fdcebd568ecbfa2ae21db"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.2991174802579053e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-070.csv",
+      "csv_sha256": "f90bd2aa11d89abacc2e1bd8cdbf7813e4774bb75b8f08de1f9d086f33c37945"
+    },
+    {
+      "x0": 1.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": 1.0,
+        "y": 1.125,
+        "expected_x": 1.0,
+        "expected_y": 1.125
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.90721216597467e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-071.csv",
+      "csv_sha256": "4f378b109e367cf26c5b4dc3f85cea1827cdbc0fc736a947883d6d21edbb78f5"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.996514396144903e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-072.csv",
+      "csv_sha256": "03b13e21487a0aec056a0af4d8c09076e186224ac8e2ef2fb085910070abba2f"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-073.csv",
+      "csv_sha256": "5fb4f865ce21e20fa2b4d923193607abca041c87e1851955e19d013a9e3488ec"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-074.csv",
+      "csv_sha256": "5203f2936221354606134e86ff8e6f73e4447c074efef63df8de672bbd20dce2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-075.csv",
+      "csv_sha256": "27aa89baf518fa77c1a8584dc38ffc5df574552950eec2525a5231deac771637"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.145245175417699e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-076.csv",
+      "csv_sha256": "b2f66a223082d4a7a03bf857d3fcccd53e3bd5dccdf1cc0e7c1dcba0ff5a62ee"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.5879522403424744e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-077.csv",
+      "csv_sha256": "948969d5b0cdb93426fd8c3c9df8afe4d25383f4dd9d9c309232df69aab357f2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.195532975539209e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-078.csv",
+      "csv_sha256": "a91094902cabdedcc7824c4aa8fb37c08b843a29b368461e37d61ccf623cef7b"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.741063014928159e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-079.csv",
+      "csv_sha256": "44ef9cccfee916f5bdec19ccaa577159fce4986fe139b1379e14c602e3631141"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.005251685867961e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-080.csv",
+      "csv_sha256": "32c74fbbad271016d051b3bad445a9ab6dbaa0f10c0e7f3fc1a1c560dc337faa"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.0553558854885523e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-081.csv",
+      "csv_sha256": "d8690694ae06b5a63644ae2c39262dd9993f31e63ab0cf21bde6fe1164a13849"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.858326825754375e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-082.csv",
+      "csv_sha256": "148b5cd92c9d3c8bffd2126de64895a74c0a9bc6245d1fde227abf1e247c4e39"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "before-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.1851453979593316e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-083.csv",
+      "csv_sha256": "43e21fbf3e0b37fc829bc6f5c16f287265e147ae9f8cd5d8a224be887a8f0ab6"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.996514396144903e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-084.csv",
+      "csv_sha256": "03b13e21487a0aec056a0af4d8c09076e186224ac8e2ef2fb085910070abba2f"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-085.csv",
+      "csv_sha256": "5fb4f865ce21e20fa2b4d923193607abca041c87e1851955e19d013a9e3488ec"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-086.csv",
+      "csv_sha256": "5203f2936221354606134e86ff8e6f73e4447c074efef63df8de672bbd20dce2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-087.csv",
+      "csv_sha256": "27aa89baf518fa77c1a8584dc38ffc5df574552950eec2525a5231deac771637"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.145245175417699e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-088.csv",
+      "csv_sha256": "b2f66a223082d4a7a03bf857d3fcccd53e3bd5dccdf1cc0e7c1dcba0ff5a62ee"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.5879522403424744e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-089.csv",
+      "csv_sha256": "948969d5b0cdb93426fd8c3c9df8afe4d25383f4dd9d9c309232df69aab357f2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.195532975539209e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-090.csv",
+      "csv_sha256": "a91094902cabdedcc7824c4aa8fb37c08b843a29b368461e37d61ccf623cef7b"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.741063014928159e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-091.csv",
+      "csv_sha256": "44ef9cccfee916f5bdec19ccaa577159fce4986fe139b1379e14c602e3631141"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.005251685867961e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-092.csv",
+      "csv_sha256": "32c74fbbad271016d051b3bad445a9ab6dbaa0f10c0e7f3fc1a1c560dc337faa"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.0553558854885523e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-093.csv",
+      "csv_sha256": "d8690694ae06b5a63644ae2c39262dd9993f31e63ab0cf21bde6fe1164a13849"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.858326825754375e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-094.csv",
+      "csv_sha256": "148b5cd92c9d3c8bffd2126de64895a74c0a9bc6245d1fde227abf1e247c4e39"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "during-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.5,
+        "expected_x": -2.0,
+        "expected_y": -1.5
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.1851453979593316e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-095.csv",
+      "csv_sha256": "43e21fbf3e0b37fc829bc6f5c16f287265e147ae9f8cd5d8a224be887a8f0ab6"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 5.996514396144903e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-096.csv",
+      "csv_sha256": "03b13e21487a0aec056a0af4d8c09076e186224ac8e2ef2fb085910070abba2f"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-097.csv",
+      "csv_sha256": "5fb4f865ce21e20fa2b4d923193607abca041c87e1851955e19d013a9e3488ec"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-098.csv",
+      "csv_sha256": "5203f2936221354606134e86ff8e6f73e4447c074efef63df8de672bbd20dce2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.7902569971492994e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-099.csv",
+      "csv_sha256": "27aa89baf518fa77c1a8584dc38ffc5df574552950eec2525a5231deac771637"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.145245175417699e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-100.csv",
+      "csv_sha256": "b2f66a223082d4a7a03bf857d3fcccd53e3bd5dccdf1cc0e7c1dcba0ff5a62ee"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.1,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.5879522403424744e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-101.csv",
+      "csv_sha256": "948969d5b0cdb93426fd8c3c9df8afe4d25383f4dd9d9c309232df69aab357f2"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "constant",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 6.195532975539209e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-102.csv",
+      "csv_sha256": "a91094902cabdedcc7824c4aa8fb37c08b843a29b368461e37d61ccf623cef7b"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "aligned-steps",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 3.741063014928159e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-103.csv",
+      "csv_sha256": "44ef9cccfee916f5bdec19ccaa577159fce4986fe139b1379e14c602e3631141"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "off-grid-held",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 4.005251685867961e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-104.csv",
+      "csv_sha256": "32c74fbbad271016d051b3bad445a9ab6dbaa0f10c0e7f3fc1a1c560dc337faa"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "event-aligned",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.0553558854885523e-11,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-105.csv",
+      "csv_sha256": "d8690694ae06b5a63644ae2c39262dd9993f31e63ab0cf21bde6fe1164a13849"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "alternating",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 1.858326825754375e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-106.csv",
+      "csv_sha256": "148b5cd92c9d3c8bffd2126de64895a74c0a9bc6245d1fde227abf1e247c4e39"
+    },
+    {
+      "x0": -2.0,
+      "input_phase": "after-initialization",
+      "step": 0.025,
+      "schedule": "sampled-sine",
+      "initial_observation": {
+        "x": -2.0,
+        "y": -1.875,
+        "expected_x": -2.0,
+        "expected_y": -1.875
+      },
+      "initial_max_abs": 0.0,
+      "trajectory_max_abs": 2.1851453979593316e-10,
+      "finite": true,
+      "trajectory_pass": true,
+      "initial_pass": true,
+      "pass": true,
+      "csv": "case-107.csv",
+      "csv_sha256": "43e21fbf3e0b37fc829bc6f5c16f287265e147ae9f8cd5d8a224be887a8f0ab6"
+    }
+  ],
+  "fmu_sha256": "993643accb6204b86c68a3a631bd5bae4c5e395a41cdfe34a57fa7b5a4e9fe02",
+  "limit": 2e-07
+}

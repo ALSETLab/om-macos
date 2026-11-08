@@ -55,7 +55,7 @@ The generated `models/*FMI_CS*.mo` and `models/SMIB_FMI_ME.mo` files are **refer
 
 A **fresh checkout/source/build/cache rebuild passed on the original M2 Pro on 2026-11-02**, including CLI, OMEdit/Qt, OpenIPSL and the documented FMI acceptance routes. See [the dated report](results/FRESH-REBUILD-2026-11-02.txt) and [machine-readable results](results/FRESH-REBUILD-2026-11-02.json). The subsequent M2 Max laptop result is recorded above; [the handoff](docs/M2-LAPTOP-HANDOFF.md) records the required starting-state checks.
 
-The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks passed on2026-11-04. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
+The fresh rebuild used existing macOS/Xcode/Homebrew dependencies and GUI preferences. Modelica libraries, Python/Rust environments and generated inputs were recovered separately. **A pristine clean-machine test remains unclaimed.** The M2 Max laptop CLI/numerical continuation is recorded separately above; its interactive GUI checks passed on 2026-11-04. This is a tested recipe/evidence checkpoint, not a bit-for-bit or offline build guarantee.
 
 Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs, Cargo caches and Python environments are not vendored. Exact observed versions and source pins are recorded. Historical Homebrew bottles may need separate recovery if the upstream package set changes. The Qt Cocoa override uses private ABI and must be rebuilt or removed before changing Qt.
 
@@ -70,3 +70,7 @@ The actual Standard-account r1 run failed on owner-only packaged resources. A se
 ## Mini Standard-account acceptance, 2026-11-08
 
 The r2 preview passes actual Standard-account native isolation and baseline GUI checks after a separate catalog/cancel B retry. The initial agent installation error and retained AES side effect remain documented. See [acceptance and limits](results/mini-standard-account-20261108/README.md) and [account workflow](docs/MINI-STANDARD-ACCOUNT.md). This adds account/GUI evidence, not a compiler rebuild or release clearance.
+
+## Current recipe and resumed science, 2026-11-08
+
+A fresh preview now reproduces both Cocoa repairs and the permission fix from current recipes, using preserved compiler inputs on the original M2 Pro. [Package/source evidence](results/reproducible-preview-20261108/README.md) records numerical isolation, independent FMI routes, component mapping and the executed 24-framework replacement test. [Single-FMU stress testing](docs/SCIENTIFIC-STRESS-TESTS.md) has resumed:216 expanded analytical cases pass in both control/repaired variants. No new compiler rebuild, pristine account, complete distribution clearance or notarization is claimed.

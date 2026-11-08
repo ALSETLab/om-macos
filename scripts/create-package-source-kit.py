@@ -68,7 +68,7 @@ def main():
                                                  'modelica-fmi', '__pycache__', '*.pyc'))
     # Exact installed Homebrew recipes/receipts complement archives and patches.
     formulae = sources/'homebrew-recipes'; formulae.mkdir()
-    recorded = json.loads((args.app/'Contents/Resources/Notices/bundled-homebrew-formulae.json').read_text())
+    recorded = json.loads((args.app/'Contents/Resources/Notices/homebrew-inventory.json').read_text())
     recorded = {x['name']: x for x in recorded}
     for name in sorted({x['formula'] for x in recovery['inputs']}):
         cellar = (Path('/opt/homebrew/opt')/name).resolve()
@@ -85,7 +85,7 @@ def main():
     subprocess.run(['git', '-C', str(project), 'archive', '--format=tar.gz',
                     '--output='+str(recipe/'committed-recipe.tar.gz'), 'HEAD'], check=True)
     (recipe/'working-changes.patch').write_bytes(subprocess.check_output(['git', 'diff', 'HEAD'], cwd=project))
-    for name in ['scripts', 'native', 'patches', 'locks', 'plans', 'research', 'docs', 'LICENSES']:
+    for name in ['scripts', 'native', 'patches', 'locks', 'plans', 'research', 'docs', 'LICENSES', 'models', 'tests']:
         shutil.copytree(project/name, recipe/name, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
     for name in ['LICENSE', 'LICENSE-SCOPE.md', 'REBUILD.md', 'THIRD_PARTY_NOTICES.md']:
         shutil.copy2(project/name, recipe/name)

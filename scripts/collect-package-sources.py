@@ -24,6 +24,7 @@ def main():
     parser.add_argument('--app', type=Path, required=True)
     parser.add_argument('--root', type=Path, required=True)
     parser.add_argument('--cache', type=Path, action='append', default=[])
+    parser.add_argument('--build-formula', action='append', default=[], help='Also retain an installed build-only formula source (not a shipped-component claim)')
     args = parser.parse_args()
     project = Path(__file__).resolve().parents[1]
     app, root = args.app.resolve(), args.root.resolve()
@@ -31,7 +32,12 @@ def main():
         parser.error('Use a new output directory outside the repository and app')
     sboms = app/'Contents/Resources/Notices/homebrew-sbom'
     requests = []
-    for sbom in sorted(sboms.glob('*/sbom.spdx.json')):
+    entries = [(s.parent.name, s, 'bundled') for s in sorted(sboms.glob('*/sbom.spdx.json'))]
+    for formula in args.build_formula:
+        if not formula or '/' in formula or formula in ['.', '..']:
+            parser.error('Use a single Homebrew formula name')
+        entries.append((formula, Path('/opt/homebrew/opt')/formula/'sbom.spdx.json', 'build-only'))
+    for formula, sbom, role in entries:
         data = json.loads(sbom.read_text())
         # Homebrew Archive/Patch entries identify inputs, unlike build dependencies.
         for package in data.get('packages', []):
@@ -41,7 +47,7 @@ def main():
             url = package.get('downloadLocation', '')
             if not url.startswith('https://') or len(hashes) != 1:
                 raise ValueError('Missing source URL/hash: '+package['name'])
-            requests.append({'formula': sbom.parent.name, 'name': package['name'],
+            requests.append({'formula': formula, 'role': role, 'name': package['name'],
                              'url': url, 'sha256': hashes[0], 'spdx_id': package['SPDXID']})
     if not requests:
         parser.error('No recorded source inputs found')

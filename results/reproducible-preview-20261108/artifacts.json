@@ -1,0 +1,19 @@
+{
+  "source_kit": {
+    "filename": "OpenModelica-1.27.2-Reconstructed-20261108-SourceKit.tar.gz",
+    "sha256": "b661e98a58dd27ce74470c043c4f184dc325dd9804d1fa693360b59cf1a5fd5b",
+    "bytes": 1390188547,
+    "files_verified": 14290,
+    "recipe_checkpoint": "f4b5806415e5d1440381346bf47c7ab6231a7c4d"
+  },
+  "app_relative_to_output_root": "final-preview/OpenModelica 1.27.2 Preview.app",
+  "output_root": "~/Developer/om-macos-release-build-20261108-01",
+  "distribution": "Local only; review gaps remain",
+  "dmg": {
+    "filename": "OpenModelica-1.27.2-Reconstructed-20261108.dmg",
+    "sha256": "7e2dd7d3d7f9232486810466044ff5be2d2080d85f727f6f5f0c317d8e2d7ed2",
+    "bytes": 1630535740,
+    "mounted_checks": "PASS",
+    "relative_to_output_root": "dmg/OpenModelica-1.27.2-Reconstructed-20261108.dmg"
+  }
+}

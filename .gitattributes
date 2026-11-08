@@ -6,3 +6,6 @@
 results/** -text
 logs/** -text
 *.csv -text
+
+# Preserve scientific CSV bytes while recognizing their recorded CRLF endings.
+results/science-inputs-20261108/*.csv whitespace=cr-at-eol

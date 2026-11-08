@@ -1,0 +1,208 @@
+[
+  {
+    "origin": "qt/summary.json",
+    "file": "qt.json",
+    "original_sha256": "0d6d0e7f4ca1abe8819432c415c39c7117b1156b02b226efd163695b4401007e",
+    "normalized_sha256": "3749a38e9fe5897ff8f98c23beca12a661b1b9d6b368a521719b383bfd196c81"
+  },
+  {
+    "origin": "package/summary.json",
+    "file": "package.json",
+    "original_sha256": "7cdee76ac61e065dfefe4e99dc57e1e02af863c897491b1abb1f98ca64bd051c",
+    "normalized_sha256": "75be46d336ff39916ddb20840c90df25c9e6a7c564235bc9de8e2c00e8d551d8"
+  },
+  {
+    "origin": "isolation/summary.json",
+    "file": "isolation.json",
+    "original_sha256": "9b8225eb9d7f98f38b8bf80ef26b9152d3e236de56ee0fe1f9521aac54a2b70e",
+    "normalized_sha256": "d1e5c7d0b54b78ff6ccd82b77441dc343364e164d9052146c24f6cb9dc8da68b"
+  },
+  {
+    "origin": "regression/summary.json",
+    "file": "regression.json",
+    "original_sha256": "dedabb52faa748a77defd80b00d505e9f6c4fef4880c8f9c2d03c23f3a919912",
+    "normalized_sha256": "d3524c71f98c287514780c9e440a2fde16637606332a72bd08e69b39b6b0a201"
+  },
+  {
+    "origin": "qt-probe/summary.json",
+    "file": "qt-probe.json",
+    "original_sha256": "cbf673eac65bd1654ed3c6d861e48a047b21cab0ee6fbc202604952e091f6d7c",
+    "normalized_sha256": "cbf673eac65bd1654ed3c6d861e48a047b21cab0ee6fbc202604952e091f6d7c"
+  },
+  {
+    "origin": "qt-probe-retry/summary.json",
+    "file": "qt-probe-retry.json",
+    "original_sha256": "b3aa3f6b36f2631edd0d53cabc8f70e9185a2cad380489781866b5db282cc5f2",
+    "normalized_sha256": "b3aa3f6b36f2631edd0d53cabc8f70e9185a2cad380489781866b5db282cc5f2"
+  },
+  {
+    "origin": "qt-replacement/summary.json",
+    "file": "qt-replacement.json",
+    "original_sha256": "8e878d9cbd23f6033175af6b787e4630134a05ac543c1fa0e97294773e0fda39",
+    "normalized_sha256": "afa9fe4018551e72c960f4b1393951151621df2c9e513e0f41db5da22a604d54"
+  },
+  {
+    "origin": "qt-replacement-probe/summary.json",
+    "file": "qt-replacement-probe.json",
+    "original_sha256": "b3aa3f6b36f2631edd0d53cabc8f70e9185a2cad380489781866b5db282cc5f2",
+    "normalized_sha256": "b3aa3f6b36f2631edd0d53cabc8f70e9185a2cad380489781866b5db282cc5f2"
+  },
+  {
+    "origin": "qt-replacement-isolation/summary.json",
+    "file": "qt-replacement-isolation.json",
+    "original_sha256": "81b1f8abd0dbb59ba6fadc7806e7cd86b77c7961ecbbe5d93c327d4d79d2c025",
+    "normalized_sha256": "7ee797ba7cd93ec759ff579da977b1c1198bdb0c91cefb92f12fc3556584a139"
+  },
+  {
+    "origin": "components/summary.json",
+    "file": "components-initial.json",
+    "original_sha256": "0df020ea60f1abb7328287cfbecd065e7cbdaf10ef8344b8997d6be19e95fc61",
+    "normalized_sha256": "0df020ea60f1abb7328287cfbecd065e7cbdaf10ef8344b8997d6be19e95fc61"
+  },
+  {
+    "origin": "components-retry/summary.json",
+    "file": "components-retry.json",
+    "original_sha256": "baf0f38973c613267835d36d5c447e6fb38d4bf3388ad89897d48ec43132aa7a",
+    "normalized_sha256": "baf0f38973c613267835d36d5c447e6fb38d4bf3388ad89897d48ec43132aa7a"
+  },
+  {
+    "origin": "extra-source-review/summary.json",
+    "file": "extra-source-review.json",
+    "original_sha256": "7516970e9377fb2f2f6f57868a34a4772ce0e9df5e746d0fcd59ae20d6116ad4",
+    "normalized_sha256": "7516970e9377fb2f2f6f57868a34a4772ce0e9df5e746d0fcd59ae20d6116ad4"
+  },
+  {
+    "origin": "final-preview/summary.json",
+    "file": "final-preview.json",
+    "original_sha256": "6f1c0a523b9269d50ecc94b0222a50c475aa0c0957d104fe8a10ce6fa428386d",
+    "normalized_sha256": "01db6156edcaba13d18c9d915ea01bdc90513db20aa10a449dff832433fe0ada"
+  },
+  {
+    "origin": "sources-with-build/summary.json",
+    "file": "sources-with-build.json",
+    "original_sha256": "24971af904200f1b0350e3382c15a506ae8d77b0850f5ccf1240d230ca38b4fb",
+    "normalized_sha256": "ef203d6e895bacb9fef94721b75fe60cfebac997aa116bc4b34f55fd58e49ff1"
+  },
+  {
+    "origin": "webengine-credits/summary.json",
+    "file": "webengine-credits.json",
+    "original_sha256": "f7c49f1c02eecbe15fc5597109ef58b8feffe6e45537343e7bb76c809a2fac9f",
+    "normalized_sha256": "f7c49f1c02eecbe15fc5597109ef58b8feffe6e45537343e7bb76c809a2fac9f"
+  },
+  {
+    "origin": "webengine-credits-resource-retry/summary.json",
+    "file": "webengine-credits-resource-retry.json",
+    "original_sha256": "f7c49f1c02eecbe15fc5597109ef58b8feffe6e45537343e7bb76c809a2fac9f",
+    "normalized_sha256": "f7c49f1c02eecbe15fc5597109ef58b8feffe6e45537343e7bb76c809a2fac9f"
+  },
+  {
+    "origin": "components-retry/compiler-link-graph.json",
+    "file": "compiler-link-graph.json",
+    "original_sha256": "51d851878d401c314b5832f799a1377b7dbaef64a58ab292d86d7113b7f3eacb",
+    "normalized_sha256": "51d851878d401c314b5832f799a1377b7dbaef64a58ab292d86d7113b7f3eacb"
+  },
+  {
+    "origin": "components-retry/components.json",
+    "file": "components.json",
+    "original_sha256": "dc6fd025ccdc2521a6e4288067a5c64bc2271172c6dfff65bdd0a39dbb3394f9",
+    "normalized_sha256": "dc6fd025ccdc2521a6e4288067a5c64bc2271172c6dfff65bdd0a39dbb3394f9"
+  },
+  {
+    "origin": "components-retry/qt-provider-packages.json",
+    "file": "qt-provider-packages.json",
+    "original_sha256": "74f3de5a4977b8eacfabd987ef4634cd0e2e93d01469e1889d6822e98a1278bf",
+    "normalized_sha256": "74f3de5a4977b8eacfabd987ef4634cd0e2e93d01469e1889d6822e98a1278bf"
+  },
+  {
+    "origin": "rust-target-inventory/normal.txt",
+    "file": "rust-normal.txt",
+    "original_sha256": "7441e8aed3663dd1056746ff35cabac5dc7f1793238b3c4f09cb79e1f812c42b",
+    "normalized_sha256": "02cfeed99d0f7ea9f29b21c3713c3408ff5847b75a08737d463f62f4e0add5a3",
+    "normalization": "Personal paths replaced; Cargo tree trailing spaces trimmed"
+  },
+  {
+    "origin": "rust-target-inventory/normal-build.txt",
+    "file": "rust-normal-build.txt",
+    "original_sha256": "54e3cf8ef4baf3929b5fb03c1eb2b494d13ce2df3bbcbb8a2a6bfe6d3c09aca0",
+    "normalized_sha256": "fdbbf1b5b80c4b02f7bc2d5ae7cb0d341c0c63f8cbc0f56f629d6c7e044e7d56",
+    "normalization": "Personal paths replaced; Cargo tree trailing spaces trimmed"
+  },
+  {
+    "origin": "isolation/models/summary.json",
+    "file": "native-models.json",
+    "original_sha256": "29f2b099af991350030afa5601440c35a9278338a50f19dbbbb93980177e21c9",
+    "normalized_sha256": "ffa14c08d8d56d6e34ee99c8b278a1bc7404b5df1c00d7677a2ec03679ff3d24"
+  },
+  {
+    "origin": "isolation/me-import/summary.json",
+    "file": "native-me-import.json",
+    "original_sha256": "c7fe64369981457ae1b95bb56846db21b829b13a3360722e3bb3f13decf6143f",
+    "normalized_sha256": "769ef2158927e946e3f5ed3363d21d4a6b6d0db31b2c605c8ae49a8a11f55539"
+  },
+  {
+    "origin": "isolation/cs-repeat/summary.json",
+    "file": "native-cs-repeat.json",
+    "original_sha256": "c9c0b26cc4230b7bdcf5e0b132b4febe8164be6774e2ed3d7f48b128b82e9202",
+    "normalized_sha256": "457c0397c191054996e1daa7d7f4720451afc2335b622ec6a907d98fd462a91b"
+  },
+  {
+    "origin": "regression/me-export/summary.json",
+    "file": "regression-me-export.json",
+    "original_sha256": "551702884c9a6ab0b34a7c73d44a63061fc090379fe68612efcfbbb6173a342d",
+    "normalized_sha256": "a80b88dc729c97c86527fc5c468f5bd3edcd896bdf2c59ff55735f67978ae3f3"
+  },
+  {
+    "origin": "regression/me-import/summary.json",
+    "file": "regression-me-import.json",
+    "original_sha256": "643e33b079f46cda1b8c5dbb562ba8c19fc8a3cd107cfc7dce9b0d1fa1c294aa",
+    "normalized_sha256": "54cce03d0b096035fff30fb9c7689b7fcdc0a3b2c02af0c9ae07c84421177011"
+  },
+  {
+    "origin": "regression/cs-repeat/summary.json",
+    "file": "regression-cs-repeat.json",
+    "original_sha256": "1ba8f2b5284fac4bfd783e684ee034697a78a638a79422989b87a748ef938d52",
+    "normalized_sha256": "1a0b9253310fbeb826ae7c8014c7716a3a708c3d5cd8bb920d5d10493ebdebe8"
+  },
+  {
+    "origin": "regression/cs-only/summary.json",
+    "file": "regression-cs-only.json",
+    "original_sha256": "5d6cfa9cb84acd6acfe5a6736042b66ff5156fb36f872356b2f0c30fbfb9b993",
+    "normalized_sha256": "7665e895ec0d265e5696837a0a06a775e59fd7725b2349ddf315afdae6d0d3b5"
+  },
+  {
+    "origin": "regression/coupled/summary.json",
+    "file": "regression-coupled.json",
+    "original_sha256": "e2614140307c1d526b2f75275b235d5918a7c3a99a108bf8ec9d743f5566f531",
+    "normalized_sha256": "9ca3bbff78b84f0eeb91f23247f506b5438d1c6822f0ed69ed85cf26e32b2d73"
+  },
+  {
+    "origin": "package/executed-builder.py.txt",
+    "file": "executed-builder.py.txt",
+    "original_sha256": "a0120f3f15e37d2a5a4b63f2c18a337d08e9f6d700ef23354bc5abfeefb7f498",
+    "normalized_sha256": "a0120f3f15e37d2a5a4b63f2c18a337d08e9f6d700ef23354bc5abfeefb7f498"
+  },
+  {
+    "origin": "final-smoke/summary.json",
+    "file": "final-smoke.json",
+    "original_sha256": "bab52c38fdbf963f2b7812d96da407483fe2e904225669cbe0ac75a85ae80c4f",
+    "normalized_sha256": "56620e4f822e36335d6d55fc64f15c92ecaff5d6c7eab62456290d8858b115cf"
+  },
+  {
+    "origin": "OpenModelica-1.27.2-Reconstructed-20261108-SourceKit.tar.gz.summary.json",
+    "file": "source-kit-binding.json",
+    "original_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef",
+    "normalized_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef"
+  },
+  {
+    "origin": "dmg/summary.json",
+    "file": "dmg.json",
+    "original_sha256": "3981972f44e20bbadd5f28895e76dfec21657507f8226b01bac0ff1415c01138",
+    "normalized_sha256": "c1a174c6c1aff006987ae4b99cf7d37799920a9cbbde3bcb34cb3fbca574798d"
+  },
+  {
+    "origin": "mounted-check/summary.json",
+    "file": "mounted-check.json",
+    "original_sha256": "35f3f1f7603bcbff93645f10aa23bb3eb511340a1bbf26c3d476930be4909c05",
+    "normalized_sha256": "35f3f1f7603bcbff93645f10aa23bb3eb511340a1bbf26c3d476930be4909c05"
+  }
+]
