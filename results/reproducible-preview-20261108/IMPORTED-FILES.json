@@ -117,13 +117,15 @@
     "origin": "rust-target-inventory/normal.txt",
     "file": "rust-normal.txt",
     "original_sha256": "7441e8aed3663dd1056746ff35cabac5dc7f1793238b3c4f09cb79e1f812c42b",
-    "normalized_sha256": "946a74e2f5ee502c1a613aca04836a8b704518fcd825e8c19da64d25c810cd26"
+    "normalized_sha256": "02cfeed99d0f7ea9f29b21c3713c3408ff5847b75a08737d463f62f4e0add5a3",
+    "normalization": "Personal paths replaced; Cargo tree trailing spaces trimmed"
   },
   {
     "origin": "rust-target-inventory/normal-build.txt",
     "file": "rust-normal-build.txt",
     "original_sha256": "54e3cf8ef4baf3929b5fb03c1eb2b494d13ce2df3bbcbb8a2a6bfe6d3c09aca0",
-    "normalized_sha256": "c01b2670d7e477e7d190b0bca960c043e34e475162b87c9386ae0d48ccb28f58"
+    "normalized_sha256": "fdbbf1b5b80c4b02f7bc2d5ae7cb0d341c0c63f8cbc0f56f629d6c7e044e7d56",
+    "normalization": "Personal paths replaced; Cargo tree trailing spaces trimmed"
   },
   {
     "origin": "isolation/models/summary.json",

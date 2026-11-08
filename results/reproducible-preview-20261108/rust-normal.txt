@@ -1,4 +1,4 @@
-ModelicaFMI v0.0.11 (/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/source-modelica-fmi/ModelicaFMI) 
+ModelicaFMI v0.0.11 (/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/source-modelica-fmi/ModelicaFMI)
 ├── fmi-rs v0.2.0 BSD-2-Clause
 │   ├── approx v0.5.1 Apache-2.0
 │   │   └── num-traits v0.2.19 MIT OR Apache-2.0
@@ -227,7 +227,7 @@ ModelicaFMI v0.0.11 (/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repai
 │               └── zstd-sys v2.1.0+zstd.1.5.7 BSD-3-Clause
 └── url v2.5.8 MIT OR Apache-2.0 (*)
 
-modelica-fmi v0.0.11 (/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/source-modelica-fmi/modelica-fmi) 
+modelica-fmi v0.0.11 (/Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/source-modelica-fmi/modelica-fmi)
 ├── anyhow v1.0.104 MIT OR Apache-2.0
 ├── askama v0.16.1 MIT OR Apache-2.0 (*)
 ├── clap v4.6.7 MIT OR Apache-2.0
