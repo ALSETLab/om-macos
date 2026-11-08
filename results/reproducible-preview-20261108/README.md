@@ -26,3 +26,5 @@ All binary/source trees, full logs and CSVs stay under a fresh external `om-maco
 The exact final notice-integrated copy also passes a fresh native-launcher Decay compile/simulation (202 rows, maximum analytical error2.7321e-8, limit1e-6) and deep strict signature verification; [smoke result](final-smoke.json).
 
 The paired source archive verifies **14,290 files**, exact final app payload and its mode manifest: [binding](source-kit-binding.json), [artifact hash/location](artifacts.json). The recipe snapshot is commit`f4b5806`; later commits add artifact evidence only. No compiled apps/source caches are stored in Git.
+
+The local read-only [DMG](dmg.json) includes this exact app/source pair. [Mounted checks](mounted-check.json) pass payload/source hashes, access modes, version, a fresh Decay compile/simulation and signature verification; the volume detached normally. Artifact SHA256 is in [artifacts.json](artifacts.json). No artifact was uploaded.

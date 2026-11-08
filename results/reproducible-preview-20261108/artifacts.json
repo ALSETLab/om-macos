@@ -8,5 +8,12 @@
   },
   "app_relative_to_output_root": "final-preview/OpenModelica 1.27.2 Preview.app",
   "output_root": "~/Developer/om-macos-release-build-20261108-01",
-  "distribution": "Local only; review gaps remain"
+  "distribution": "Local only; review gaps remain",
+  "dmg": {
+    "filename": "OpenModelica-1.27.2-Reconstructed-20261108.dmg",
+    "sha256": "7e2dd7d3d7f9232486810466044ff5be2d2080d85f727f6f5f0c317d8e2d7ed2",
+    "bytes": 1630535740,
+    "mounted_checks": "PASS",
+    "relative_to_output_root": "dmg/OpenModelica-1.27.2-Reconstructed-20261108.dmg"
+  }
 }

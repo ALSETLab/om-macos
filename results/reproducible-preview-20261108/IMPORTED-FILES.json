@@ -192,5 +192,17 @@
     "file": "source-kit-binding.json",
     "original_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef",
     "normalized_sha256": "86b2177495c0e8c2be58724b9acebc289e57fd389f617fafbc9234fffc9f40ef"
+  },
+  {
+    "origin": "dmg/summary.json",
+    "file": "dmg.json",
+    "original_sha256": "3981972f44e20bbadd5f28895e76dfec21657507f8226b01bac0ff1415c01138",
+    "normalized_sha256": "c1a174c6c1aff006987ae4b99cf7d37799920a9cbbde3bcb34cb3fbca574798d"
+  },
+  {
+    "origin": "mounted-check/summary.json",
+    "file": "mounted-check.json",
+    "original_sha256": "35f3f1f7603bcbff93645f10aa23bb3eb511340a1bbf26c3d476930be4909c05",
+    "normalized_sha256": "35f3f1f7603bcbff93645f10aa23bb3eb511340a1bbf26c3d476930be4909c05"
   }
 ]
