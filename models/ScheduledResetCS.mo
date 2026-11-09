@@ -3,7 +3,7 @@ model ScheduledResetCS
   "One scheduled sample event resets a scalar state and records its held input"
   parameter Real eventTime = 1;
   input Real u(start=1);
-  output Real x(start=0.5, fixed=true);
+  output Real x(start=0.5, fixed=true, stateSelect=StateSelect.always);
   output Real y;
   discrete output Integer eventCount(start=0, fixed=true);
   discrete output Real eventStamp(start=-1, fixed=true);
