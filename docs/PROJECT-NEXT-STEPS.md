@@ -33,3 +33,9 @@ The selected next route is a [local Mini session with one artifact transfer](MIN
 ## Current continuation, 2026-11-08
 
 The user resumed steps 1–2 and scientific stress testing. Fresh package reconstruction and both numerical suites pass; all 24 Qt frameworks were replaced and tested separately. The per-image/static-archive source/notice inventory is now recorded, while compiled Chromium provenance, applicable distribution terms and hardened signing remain release gates. See [reconstruction](../results/reproducible-preview-20261108/README.md), [replacement](QT-REPLACEMENT.md) and [resumed science](SCIENTIFIC-STRESS-TESTS.md). Preserve the prior Mini Standard-account acceptance as evidence for its exact r2 bytes; this new artifact has not repeated that login/GUI test.
+
+## Exact-preview GUI and reduced science, 2026-11-09
+
+The reconstructed Nov8 app now passes owner-account baseline GUI acceptance on the original M2 Pro: visible Documentation, four numerical CSV runs, plotting, repeated result-tree operations and a cold relaunch. Payload/source binding and signature remain intact. Qt table-cache warnings persist, and this does not repeat the Mini Standard-account test on these exact bytes.
+
+The [single-FMU reproducer](HELD-INPUT-REPRODUCER.md) distinguishes unmodified and locally repaired runtimes and explains the observed cross-host difference by communication-clock arithmetic. Read [the evidence](../results/gui-science-20261109/README.md). Next inspect that runtime sensitivity and seek a shorter synthetic failing sequence. Full Qt/Chromium provenance, distribution terms and signing remain separate release gates; upstream contact remains on hold.

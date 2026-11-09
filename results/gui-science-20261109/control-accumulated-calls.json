@@ -1,0 +1,695 @@
+[
+  {
+    "step": 0,
+    "communication_point": 0.0,
+    "communication_point_hex": "0x0.0p+0",
+    "input": 1.0,
+    "input_hex": "0x1.0000000000000p+0"
+  },
+  {
+    "step": 1,
+    "communication_point": 0.05,
+    "communication_point_hex": "0x1.999999999999ap-5",
+    "input": 0.975614712261447,
+    "input_hex": "0x1.f383c58551985p-1"
+  },
+  {
+    "step": 2,
+    "communication_point": 0.10000000000000002,
+    "communication_point_hex": "0x1.999999999999bp-4",
+    "input": 0.9524187090184568,
+    "input_hex": "0x1.e7a36cceaa666p-1"
+  },
+  {
+    "step": 3,
+    "communication_point": 0.15000000000000002,
+    "communication_point_hex": "0x1.3333333333334p-3",
+    "input": 0.9302974005278271,
+    "input_hex": "0x1.dc4ff0dda443ep-1"
+  },
+  {
+    "step": 4,
+    "communication_point": 0.2,
+    "communication_point_hex": "0x1.999999999999ap-3",
+    "input": 0.9091499304428338,
+    "input_hex": "0x1.d17c1984d3465p-1"
+  },
+  {
+    "step": 5,
+    "communication_point": 0.25,
+    "communication_point_hex": "0x1.0000000000000p-2",
+    "input": 0.8888874651048213,
+    "input_hex": "0x1.c71c4200e62b4p-1"
+  },
+  {
+    "step": 6,
+    "communication_point": 0.3,
+    "communication_point_hex": "0x1.3333333333333p-2",
+    "input": 0.8694316971263211,
+    "input_hex": "0x1.bd2626c286d2bp-1"
+  },
+  {
+    "step": 7,
+    "communication_point": 0.35,
+    "communication_point_hex": "0x1.6666666666666p-2",
+    "input": 0.8507135363906432,
+    "input_hex": "0x1.b390b9821fe83p-1"
+  },
+  {
+    "step": 8,
+    "communication_point": 0.39999999999999997,
+    "communication_point_hex": "0x1.9999999999999p-2",
+    "input": 0.8326719651736881,
+    "input_hex": "0x1.aa53fad56f201p-1"
+  },
+  {
+    "step": 9,
+    "communication_point": 0.44999999999999996,
+    "communication_point_hex": "0x1.cccccccccccccp-2",
+    "input": 0.8152530365534216,
+    "input_hex": "0x1.a168d893ec5bep-1"
+  },
+  {
+    "step": 10,
+    "communication_point": 0.49999999999999994,
+    "communication_point_hex": "0x1.fffffffffffffp-2",
+    "input": 0.7984089982876313,
+    "input_hex": "0x1.98c91070f47a7p-1"
+  },
+  {
+    "step": 11,
+    "communication_point": 0.5499999999999999,
+    "communication_point_hex": "0x1.1999999999999p-1",
+    "input": 0.7820975263856949,
+    "input_hex": "0x1.906f164437d64p-1"
+  },
+  {
+    "step": 12,
+    "communication_point": 0.6,
+    "communication_point_hex": "0x1.3333333333333p-1",
+    "input": 0.7662810546072929,
+    "input_hex": "0x1.8855fd8a2a596p-1"
+  },
+  {
+    "step": 13,
+    "communication_point": 0.65,
+    "communication_point_hex": "0x1.4cccccccccccdp-1",
+    "input": 0.7509261878823257,
+    "input_hex": "0x1.807965b5543eap-1"
+  },
+  {
+    "step": 14,
+    "communication_point": 0.7000000000000001,
+    "communication_point_hex": "0x1.6666666666667p-1",
+    "input": 0.7360031891328712,
+    "input_hex": "0x1.78d568f6279efp-1"
+  },
+  {
+    "step": 15,
+    "communication_point": 0.7500000000000001,
+    "communication_point_hex": "0x1.8000000000001p-1",
+    "input": 0.7214855302127224,
+    "input_hex": "0x1.71668d299a0abp-1"
+  },
+  {
+    "step": 16,
+    "communication_point": 0.8000000000000002,
+    "communication_point_hex": "0x1.999999999999bp-1",
+    "input": 0.7073494991086852,
+    "input_hex": "0x1.6a29b6ab070ebp-1"
+  },
+  {
+    "step": 17,
+    "communication_point": 0.8500000000000002,
+    "communication_point_hex": "0x1.b333333333335p-1",
+    "input": 0.6935738561235394,
+    "input_hex": "0x1.631c1ccad28a4p-1"
+  },
+  {
+    "step": 18,
+    "communication_point": 0.9000000000000002,
+    "communication_point_hex": "0x1.ccccccccccccfp-1",
+    "input": 0.6801395330639116,
+    "input_hex": "0x1.5c3b3fb673d1fp-1"
+  },
+  {
+    "step": 19,
+    "communication_point": 0.9500000000000002,
+    "communication_point_hex": "0x1.e666666666668p-1",
+    "input": 0.6670293699768355,
+    "input_hex": "0x1.5584dfa30b42ap-1"
+  },
+  {
+    "step": 20,
+    "communication_point": 1.0000000000000002,
+    "communication_point_hex": "0x1.0000000000001p+0",
+    "input": 0.6542278847399536,
+    "input_hex": "0x1.4ef6f5122dc06p-1"
+  },
+  {
+    "step": 21,
+    "communication_point": 1.0500000000000003,
+    "communication_point_hex": "0x1.0cccccccccccep+0",
+    "input": 0.6417210713867342,
+    "input_hex": "0x1.488faa0d852c7p-1"
+  },
+  {
+    "step": 22,
+    "communication_point": 1.1000000000000003,
+    "communication_point_hex": "0x1.199999999999bp+0",
+    "input": 0.6294962235660171,
+    "input_hex": "0x1.424d543a57d52p-1"
+  },
+  {
+    "step": 23,
+    "communication_point": 1.1500000000000004,
+    "communication_point_hex": "0x1.2666666666668p+0",
+    "input": 0.6175417799860504,
+    "input_hex": "0x1.3c2e6fa9e84d3p-1"
+  },
+  {
+    "step": 24,
+    "communication_point": 1.2000000000000004,
+    "communication_point_hex": "0x1.3333333333335p+0",
+    "input": 0.6058471890884135,
+    "input_hex": "0x1.36319a4f043b3p-1"
+  },
+  {
+    "step": 25,
+    "communication_point": 1.2500000000000004,
+    "communication_point_hex": "0x1.4000000000002p+0",
+    "input": 0.5944027905426605,
+    "input_hex": "0x1.305590041050ap-1"
+  },
+  {
+    "step": 26,
+    "communication_point": 1.3000000000000005,
+    "communication_point_hex": "0x1.4cccccccccccfp+0",
+    "input": 0.5831997114547931,
+    "input_hex": "0x1.2a99270f784e6p-1"
+  },
+  {
+    "step": 27,
+    "communication_point": 1.3500000000000005,
+    "communication_point_hex": "0x1.599999999999cp+0",
+    "input": 0.5722297754462352,
+    "input_hex": "0x1.24fb4d16ad91fp-1"
+  },
+  {
+    "step": 28,
+    "communication_point": 1.4000000000000006,
+    "communication_point_hex": "0x1.6666666666669p+0",
+    "input": 0.561485422992514,
+    "input_hex": "0x1.1f7b0471ddfd7p-1"
+  },
+  {
+    "step": 29,
+    "communication_point": 1.4500000000000006,
+    "communication_point_hex": "0x1.7333333333336p+0",
+    "input": 0.5509596416107518,
+    "input_hex": "0x1.1a1761d444a38p-1"
+  },
+  {
+    "step": 30,
+    "communication_point": 1.5000000000000007,
+    "communication_point_hex": "0x1.8000000000003p+0",
+    "input": 0.5406459046656762,
+    "input_hex": "0x1.14cf8a3e82c58p-1"
+  },
+  {
+    "step": 31,
+    "communication_point": 1.5500000000000007,
+    "communication_point_hex": "0x1.8ccccccccccd0p+0",
+    "input": 0.5305381177121357,
+    "input_hex": "0x1.0fa2b131b5c55p-1"
+  },
+  {
+    "step": 32,
+    "communication_point": 1.6000000000000008,
+    "communication_point_hex": "0x1.999999999999dp+0",
+    "input": 0.5206305714347698,
+    "input_hex": "0x1.0a90171b3862bp-1"
+  },
+  {
+    "step": 33,
+    "communication_point": 1.6500000000000008,
+    "communication_point_hex": "0x1.a66666666666ap+0",
+    "input": 0.5109179003570585,
+    "input_hex": "0x1.059707f1f2f8ap-1"
+  },
+  {
+    "step": 34,
+    "communication_point": 1.7000000000000008,
+    "communication_point_hex": "0x1.b333333333337p+0",
+    "input": 0.5013950465924327,
+    "input_hex": "0x1.00b6d9fefb569p-1"
+  },
+  {
+    "step": 35,
+    "communication_point": 1.7500000000000009,
+    "communication_point_hex": "0x1.c000000000004p+0",
+    "input": 0.49205722804433655,
+    "input_hex": "0x1.f7ddd998d7e65p-2"
+  },
+  {
+    "step": 36,
+    "communication_point": 1.800000000000001,
+    "communication_point_hex": "0x1.cccccccccccd1p+0",
+    "input": 0.48289991043278013,
+    "input_hex": "0x1.ee7d506a3352ap-2"
+  },
+  {
+    "step": 37,
+    "communication_point": 1.850000000000001,
+    "communication_point_hex": "0x1.d99999999999ep+0",
+    "input": 0.4739187827263212,
+    "input_hex": "0x1.e54af7231426dp-2"
+  },
+  {
+    "step": 38,
+    "communication_point": 1.900000000000001,
+    "communication_point_hex": "0x1.e66666666666bp+0",
+    "input": 0.465109735522325,
+    "input_hex": "0x1.dc45b9fc7a773p-2"
+  },
+  {
+    "step": 39,
+    "communication_point": 1.9500000000000008,
+    "communication_point_hex": "0x1.f333333333337p+0",
+    "input": 0.45646884202667437,
+    "input_hex": "0x1.d36c917097192p-2"
+  },
+  {
+    "step": 40,
+    "communication_point": 2.000000000000001,
+    "communication_point_hex": "0x1.0000000000002p+1",
+    "input": 0.4479923413376628,
+    "input_hex": "0x1.cabe811b9d6b9p-2"
+  },
+  {
+    "step": 41,
+    "communication_point": 2.0500000000000007,
+    "communication_point_hex": "0x1.0666666666668p+1",
+    "input": 0.43967662365078153,
+    "input_hex": "0x1.c23a96bd954e6p-2"
+  },
+  {
+    "step": 42,
+    "communication_point": 2.1000000000000005,
+    "communication_point_hex": "0x1.0cccccccccccep+1",
+    "input": 0.43151821725577133,
+    "input_hex": "0x1.b9dfe95af7902p-2"
+  },
+  {
+    "step": 43,
+    "communication_point": 2.1500000000000004,
+    "communication_point_hex": "0x1.1333333333334p+1",
+    "input": 0.42351377701642917,
+    "input_hex": "0x1.b1ad9876c3957p-2"
+  },
+  {
+    "step": 44,
+    "communication_point": 2.2,
+    "communication_point_hex": "0x1.199999999999ap+1",
+    "input": 0.41566007422373563,
+    "input_hex": "0x1.a9a2cb642cee2p-2"
+  },
+  {
+    "step": 45,
+    "communication_point": 2.25,
+    "communication_point_hex": "0x1.2000000000000p+1",
+    "input": 0.4079539876004205,
+    "input_hex": "0x1.a1beb0ac10fe7p-2"
+  },
+  {
+    "step": 46,
+    "communication_point": 2.3,
+    "communication_point_hex": "0x1.2666666666666p+1",
+    "input": 0.4003924953282649,
+    "input_hex": "0x1.9a007d83feb33p-2"
+  },
+  {
+    "step": 47,
+    "communication_point": 2.3499999999999996,
+    "communication_point_hex": "0x1.2ccccccccccccp+1",
+    "input": 0.3929726679686516,
+    "input_hex": "0x1.92676d5496c24p-2"
+  },
+  {
+    "step": 48,
+    "communication_point": 2.3999999999999995,
+    "communication_point_hex": "0x1.3333333333332p+1",
+    "input": 0.38569166219847323,
+    "input_hex": "0x1.8af2c14dede5dp-2"
+  },
+  {
+    "step": 49,
+    "communication_point": 2.4499999999999993,
+    "communication_point_hex": "0x1.3999999999998p+1",
+    "input": 0.3785467151941272,
+    "input_hex": "0x1.83a1c00711692p-2"
+  },
+  {
+    "step": 50,
+    "communication_point": 2.499999999999999,
+    "communication_point_hex": "0x1.3fffffffffffep+1",
+    "input": 0.3715351396498468,
+    "input_hex": "0x1.7c73b528718bdp-2"
+  },
+  {
+    "step": 51,
+    "communication_point": 2.549999999999999,
+    "communication_point_hex": "0x1.4666666666664p+1",
+    "input": 0.36465431931804654,
+    "input_hex": "0x1.7567f11f43bd1p-2"
+  },
+  {
+    "step": 52,
+    "communication_point": 2.5999999999999988,
+    "communication_point_hex": "0x1.4cccccccccccap+1",
+    "input": 0.3579017050177891,
+    "input_hex": "0x1.6e7dc8d8efa91p-2"
+  },
+  {
+    "step": 53,
+    "communication_point": 2.6499999999999986,
+    "communication_point_hex": "0x1.5333333333330p+1",
+    "input": 0.3512748110611599,
+    "input_hex": "0x1.67b49585aa404p-2"
+  },
+  {
+    "step": 54,
+    "communication_point": 2.6999999999999984,
+    "communication_point_hex": "0x1.5999999999996p+1",
+    "input": 0.34477121200974903,
+    "input_hex": "0x1.610bb460bc930p-2"
+  },
+  {
+    "step": 55,
+    "communication_point": 2.7499999999999982,
+    "communication_point_hex": "0x1.5fffffffffffcp+1",
+    "input": 0.33838853978955,
+    "input_hex": "0x1.5a82867ef301fp-2"
+  },
+  {
+    "step": 56,
+    "communication_point": 2.799999999999998,
+    "communication_point_hex": "0x1.6666666666662p+1",
+    "input": 0.33212448105534165,
+    "input_hex": "0x1.541870a155ac0p-2"
+  },
+  {
+    "step": 57,
+    "communication_point": 2.849999999999998,
+    "communication_point_hex": "0x1.6ccccccccccc8p+1",
+    "input": 0.325976774811954,
+    "input_hex": "0x1.4dccdb0c4aa60p-2"
+  },
+  {
+    "step": 58,
+    "communication_point": 2.8999999999999977,
+    "communication_point_hex": "0x1.733333333332ep+1",
+    "input": 0.3199432102445633,
+    "input_hex": "0x1.479f31624f83ep-2"
+  },
+  {
+    "step": 59,
+    "communication_point": 2.9499999999999975,
+    "communication_point_hex": "0x1.7999999999994p+1",
+    "input": 0.3140216247435012,
+    "input_hex": "0x1.418ee2820a5d7p-2"
+  },
+  {
+    "step": 60,
+    "communication_point": 2.9999999999999973,
+    "communication_point_hex": "0x1.7fffffffffffap+1",
+    "input": 0.30820990210681865,
+    "input_hex": "0x1.3b9b606768996p-2"
+  },
+  {
+    "step": 61,
+    "communication_point": 3.049999999999997,
+    "communication_point_hex": "0x1.8666666666660p+1",
+    "input": 0.3025059708568043,
+    "input_hex": "0x1.35c4200eb2e58p-2"
+  },
+  {
+    "step": 62,
+    "communication_point": 3.099999999999997,
+    "communication_point_hex": "0x1.8ccccccccccc6p+1",
+    "input": 0.29690780273031236,
+    "input_hex": "0x1.3008995a9d9aep-2"
+  },
+  {
+    "step": 63,
+    "communication_point": 3.149999999999997,
+    "communication_point_hex": "0x1.933333333332cp+1",
+    "input": 0.29141341126019193,
+    "input_hex": "0x1.2a6846fbe9cd6p-2"
+  },
+  {
+    "step": 64,
+    "communication_point": 3.1999999999999966,
+    "communication_point_hex": "0x1.9999999999992p+1",
+    "input": 0.2860208504750503,
+    "input_hex": "0x1.24e2a65b0ecb4p-2"
+  },
+  {
+    "step": 65,
+    "communication_point": 3.2499999999999964,
+    "communication_point_hex": "0x1.9fffffffffff8p+1",
+    "input": 0.280728213666973,
+    "input_hex": "0x1.1f7737830e7d2p-2"
+  },
+  {
+    "step": 66,
+    "communication_point": 3.2999999999999963,
+    "communication_point_hex": "0x1.a66666666665ep+1",
+    "input": 0.27553363225466526,
+    "input_hex": "0x1.1a257d0ded717p-2"
+  },
+  {
+    "step": 67,
+    "communication_point": 3.349999999999996,
+    "communication_point_hex": "0x1.accccccccccc4p+1",
+    "input": 0.2704352747350532,
+    "input_hex": "0x1.14ecfc12aff3dp-2"
+  },
+  {
+    "step": 68,
+    "communication_point": 3.399999999999996,
+    "communication_point_hex": "0x1.b33333333332ap+1",
+    "input": 0.2654313457795126,
+    "input_hex": "0x1.0fcd3c15d3399p-2"
+  },
+  {
+    "step": 69,
+    "communication_point": 3.4499999999999957,
+    "communication_point_hex": "0x1.b999999999990p+1",
+    "input": 0.2605200849612792,
+    "input_hex": "0x1.0ac5c6f37078cp-2"
+  },
+  {
+    "step": 70,
+    "communication_point": 3.4999999999999956,
+    "communication_point_hex": "0x1.bfffffffffff6p+1",
+    "input": 0.2556997662122192,
+    "input_hex": "0x1.05d628d5e7c25p-2"
+  },
+  {
+    "step": 71,
+    "communication_point": 3.5499999999999954,
+    "communication_point_hex": "0x1.c66666666665cp+1",
+    "input": 0.25096869685977147,
+    "input_hex": "0x1.00fdf025546f7p-2"
+  },
+  {
+    "step": 72,
+    "communication_point": 3.599999999999995,
+    "communication_point_hex": "0x1.cccccccccccc2p+1",
+    "input": 0.24632521683456066,
+    "input_hex": "0x1.f8795af3e05a0p-3"
+  },
+  {
+    "step": 73,
+    "communication_point": 3.649999999999995,
+    "communication_point_hex": "0x1.d333333333328p+1",
+    "input": 0.24176769788737354,
+    "input_hex": "0x1.ef23e71d3e6b1p-3"
+  },
+  {
+    "step": 74,
+    "communication_point": 3.699999999999995,
+    "communication_point_hex": "0x1.d99999999998ep+1",
+    "input": 0.23729454288685387,
+    "input_hex": "0x1.e5faae69bf17ap-3"
+  },
+  {
+    "step": 75,
+    "communication_point": 3.7499999999999947,
+    "communication_point_hex": "0x1.dfffffffffff4p+1",
+    "input": 0.23290418508513466,
+    "input_hex": "0x1.dcfcde905664cp-3"
+  },
+  {
+    "step": 76,
+    "communication_point": 3.7999999999999945,
+    "communication_point_hex": "0x1.e66666666665ap+1",
+    "input": 0.22859508746729718,
+    "input_hex": "0x1.d429a945961ecp-3"
+  },
+  {
+    "step": 77,
+    "communication_point": 3.8499999999999943,
+    "communication_point_hex": "0x1.eccccccccccc0p+1",
+    "input": 0.22436574211890745,
+    "input_hex": "0x1.cb804425f2a43p-3"
+  },
+  {
+    "step": 78,
+    "communication_point": 3.899999999999994,
+    "communication_point_hex": "0x1.f333333333326p+1",
+    "input": 0.22021466959989103,
+    "input_hex": "0x1.c2ffe8a03f711p-3"
+  },
+  {
+    "step": 79,
+    "communication_point": 3.949999999999994,
+    "communication_point_hex": "0x1.f99999999998cp+1",
+    "input": 0.2161404183337709,
+    "input_hex": "0x1.baa7d3e0b2ccep-3"
+  },
+  {
+    "step": 80,
+    "communication_point": 3.999999999999994,
+    "communication_point_hex": "0x1.ffffffffffff2p+1",
+    "input": 0.21214156402932938,
+    "input_hex": "0x1.b27746bd06ad0p-3"
+  },
+  {
+    "step": 81,
+    "communication_point": 4.049999999999994,
+    "communication_point_hex": "0x1.033333333332cp+2",
+    "input": 0.20821670914783993,
+    "input_hex": "0x1.aa6d85a22a6d7p-3"
+  },
+  {
+    "step": 82,
+    "communication_point": 4.099999999999993,
+    "communication_point_hex": "0x1.066666666665fp+2",
+    "input": 0.20436448231823218,
+    "input_hex": "0x1.a289d8802a8d6p-3"
+  },
+  {
+    "step": 83,
+    "communication_point": 4.149999999999993,
+    "communication_point_hex": "0x1.0999999999992p+2",
+    "input": 0.20058353784594288,
+    "input_hex": "0x1.9acb8ab9507e1p-3"
+  },
+  {
+    "step": 84,
+    "communication_point": 4.199999999999993,
+    "communication_point_hex": "0x1.0ccccccccccc5p+2",
+    "input": 0.1968725551911222,
+    "input_hex": "0x1.9331eb1034e3bp-3"
+  },
+  {
+    "step": 85,
+    "communication_point": 4.249999999999993,
+    "communication_point_hex": "0x1.0fffffffffff8p+2",
+    "input": 0.19323023845939827,
+    "input_hex": "0x1.8bbc4b96404d1p-3"
+  },
+  {
+    "step": 86,
+    "communication_point": 4.299999999999993,
+    "communication_point_hex": "0x1.133333333332bp+2",
+    "input": 0.18965531592873813,
+    "input_hex": "0x1.846a019b696d6p-3"
+  },
+  {
+    "step": 87,
+    "communication_point": 4.3499999999999925,
+    "communication_point_hex": "0x1.166666666665ep+2",
+    "input": 0.18614653958145402,
+    "input_hex": "0x1.7d3a659e2097dp-3"
+  },
+  {
+    "step": 88,
+    "communication_point": 4.399999999999992,
+    "communication_point_hex": "0x1.1999999999991p+2",
+    "input": 0.18270268463655798,
+    "input_hex": "0x1.762cd33b3e4bep-3"
+  },
+  {
+    "step": 89,
+    "communication_point": 4.449999999999992,
+    "communication_point_hex": "0x1.1ccccccccccc4p+2",
+    "input": 0.17932254910496073,
+    "input_hex": "0x1.6f40a91ebab25p-3"
+  },
+  {
+    "step": 90,
+    "communication_point": 4.499999999999992,
+    "communication_point_hex": "0x1.1fffffffffff7p+2",
+    "input": 0.17600495334064356,
+    "input_hex": "0x1.687548f441adfp-3"
+  },
+  {
+    "step": 91,
+    "communication_point": 4.549999999999992,
+    "communication_point_hex": "0x1.233333333332ap+2",
+    "input": 0.17274873963538454,
+    "input_hex": "0x1.61ca175946085p-3"
+  },
+  {
+    "step": 92,
+    "communication_point": 4.599999999999992,
+    "communication_point_hex": "0x1.266666666665dp+2",
+    "input": 0.1695527717692459,
+    "input_hex": "0x1.5b3e7bcd8f7d5p-3"
+  },
+  {
+    "step": 93,
+    "communication_point": 4.6499999999999915,
+    "communication_point_hex": "0x1.2999999999990p+2",
+    "input": 0.16641593463744653,
+    "input_hex": "0x1.54d1e0a668aa8p-3"
+  },
+  {
+    "step": 94,
+    "communication_point": 4.699999999999991,
+    "communication_point_hex": "0x1.2ccccccccccc3p+2",
+    "input": 0.16333713381793502,
+    "input_hex": "0x1.4e83b2ffc3648p-3"
+  },
+  {
+    "step": 95,
+    "communication_point": 4.749999999999991,
+    "communication_point_hex": "0x1.2fffffffffff6p+2",
+    "input": 0.16031529520551066,
+    "input_hex": "0x1.485362afa6687p-3"
+  },
+  {
+    "step": 96,
+    "communication_point": 4.799999999999991,
+    "communication_point_hex": "0x1.3333333333329p+2",
+    "input": 0.1573493646140226,
+    "input_hex": "0x1.4240623882444p-3"
+  },
+  {
+    "step": 97,
+    "communication_point": 4.849999999999991,
+    "communication_point_hex": "0x1.366666666665cp+2",
+    "input": 0.15443830740276906,
+    "input_hex": "0x1.3c4a26bc5b1c7p-3"
+  },
+  {
+    "step": 98,
+    "communication_point": 4.899999999999991,
+    "communication_point_hex": "0x1.399999999998fp+2",
+    "input": 0.15158110811096404,
+    "input_hex": "0x1.367027f039684p-3"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "source_files_compared": 268,
+  "source_set_identical": true,
+  "source_paths_changed": [
+    "binaries/darwin64/StageB.dylib",
+    "sources/fmi-export/fmu2_model_interface.c"
+  ],
+  "input_values_bit_identical": true,
+  "max_communication_point_delta": 9.769962616701378e-15,
+  "machine": "arm64",
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123\n",
+  "checked_at": "2026-11-09T12:22:09Z"
+}

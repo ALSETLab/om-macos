@@ -1,0 +1,350 @@
+{
+  "status": "FAIL",
+  "root": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/StageA_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/ImportedStageA.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/StageA-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/ImportedStageB.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/StageB-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export/CoupledCSReference.Monolithic",
+        "-override=directGain=0.0",
+        "-r=/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/native-0.0.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/native-0.0.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control",
+        "0.1",
+        "0.0",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import/CoupledFMU",
+        "-override=communicationStep=0.1,directGain=0.0",
+        "-stepSize=0.1",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/modelica-fmi-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/modelica-fmi-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control",
+        "0.05",
+        "0.0",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/import",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.05.log",
+      "exit": 0
+    }
+  ],
+  "cases": [
+    {
+      "directGain": 0.0,
+      "step": 0.1,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.1.csv",
+          "csv_sha256": "85f3c4bed893f6d27b30f45751e9d77a46e12edb6c0e02fe4156538f775627fe",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963350914786,
+            "z": 0.010607834572986113,
+            "y": 0.014122963350914786
+          },
+          "recurrence_errors": {
+            "x": 9.23612852865574e-11,
+            "z": 7.267303425706473e-11,
+            "y": 9.23612852865574e-11
+          },
+          "native_errors": {
+            "x": 0.014122963208191786,
+            "z": 0.010607834752298623,
+            "y": 0.014122963208191786
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/modelica-fmi-d0.0-h0.1.csv",
+          "csv_sha256": "5f791eb881a48082deaa70b0c98937999688fe1bf78d003de5b3d902efb98d23",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963350884865,
+            "z": 0.0106078345729812,
+            "y": 0.014122963350884865
+          },
+          "recurrence_errors": {
+            "x": 9.239409237693508e-11,
+            "z": 7.270287150085153e-11,
+            "y": 9.239409237693508e-11
+          },
+          "native_errors": {
+            "x": 0.014122963208161587,
+            "z": 0.010607834752293599,
+            "y": 0.014122963208161587
+          }
+        }
+      },
+      "host_errors": {
+        "x": 3.341771304121721e-14,
+        "z": 8.776313009661862e-14,
+        "y": 3.341771304121721e-14
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.05,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/fmpy-d0.0-h0.05.csv",
+          "csv_sha256": "0955487bc4834f7f170255f06df5cbdf917c69823048327aa1b1e704457bbebb",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.007035986543900974,
+            "z": 0.005286368680408604,
+            "y": 0.007035986543900974
+          },
+          "recurrence_errors": {
+            "x": 2.173432103735884e-08,
+            "z": 4.330992933176958e-07,
+            "y": 2.173432103735884e-08
+          },
+          "native_errors": {
+            "x": 0.0070359864073640255,
+            "z": 0.005286368875992181,
+            "y": 0.0070359864073640255
+          }
+        }
+      }
+    }
+  ],
+  "native": [
+    {
+      "directGain": 0.0,
+      "errors": {
+        "x": 3.733634512670392e-10,
+        "z": 5.730578234164341e-10,
+        "y": 3.733634512670392e-10
+      },
+      "csv_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77"
+    }
+  ],
+  "comparison_stop": 5.0,
+  "modelica_simulation_stop": 5.00625,
+  "stop_note": "Run half the smallest communication step past t=5 so accumulated sample-clock rounding cannot omit its final event. Compare only 0..5.",
+  "criteria": {
+    "host_and_recurrence_max_abs": 2e-07,
+    "native_max_abs": 1e-07,
+    "convergence_ratio_range": [
+      1.7,
+      2.3
+    ],
+    "finest_continuous_max_abs": 0.005
+  },
+  "initialization_fix": "Generated wrappers only: set u_start during Initialization Mode; skip t=0 Step Mode setter.",
+  "prior_examples_absent": [
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/user-models/SMIB_FMI_CS_Only.mo",
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/user-models/SMIB_FMI_CS.mo"
+  ],
+  "protected_hashes_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "cmake": "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+  "fmus": {
+    "StageA": {
+      "source": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export/StageA.fmu",
+      "destination": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/StageA_ARM64.fmu",
+      "source_sha256": "4fccfdc0ce81521d42f0afb0cd04c83f885232389629d65860375f0e9c8e1bd4",
+      "destination_sha256": "b26506b1f41c47df07f95a113b96051b7f28457b8d72ad29e355c34897e6e342",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageA",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6 9\" dependenciesKind=\"dependent dependent dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_x",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "1.0"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_x)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_y)",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "_D_x_der",
+          "valueReference": "4",
+          "type": {}
+        },
+        {
+          "name": "_D_y_der",
+          "valueReference": "5",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "6",
+          "causality": "input",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "x",
+          "valueReference": "7",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "y",
+          "valueReference": "8",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "directGain",
+          "valueReference": "9",
+          "variability": "fixed",
+          "causality": "parameter",
+          "type": {
+            "start": "0.25"
+          }
+        }
+      ]
+    },
+    "StageB": {
+      "source": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/StageB_ARM64.fmu",
+      "source_sha256": "da4b5c82c740c0b02488529698aae2a7bff658cef834fa18925806c8d6eac415",
+      "destination_sha256": "89f03b7863fb21fb5cbc3b26e9eeb69b798cf16c3601e2ea3e1e2a554765170b",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageB",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_z",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_z)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "_D_z_der",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "3",
+          "causality": "input",
+          "type": {
+            "start": "1.125"
+          }
+        },
+        {
+          "name": "z",
+          "valueReference": "4",
+          "causality": "output",
+          "type": {}
+        }
+      ]
+    }
+  },
+  "runtime_repairs": {},
+  "error": "fmpy-d0.0-h0.05: sampled recurrence mismatch {'x': 2.173432103735884e-08, 'z': 4.330992933176958e-07, 'y': 2.173432103735884e-08}"
+}

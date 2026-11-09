@@ -1,0 +1,13 @@
+--- a/fmu2_model_interface.c
++++ b/fmu2_model_interface.c
+@@ -1230,6 +1230,10 @@
+     if (vrOutOfRange(comp, "fmi2SetReal", vr[i], NUMBER_OF_REALS+NUMBER_OF_STATES))
+       return fmi2Error;
+     FILTERED_LOG(comp, fmi2OK, LOG_FMI2_CALL, "fmi2SetReal: #r%d# = %.16g", vr[i], value[i])
++    /* Local coupled-CS repair: a changed held input invalidates CVODE history. */
++    if (comp->type == fmi2CoSimulation && comp->state == model_state_cs_step_complete &&
++        mapInputReference2InputNumber(vr[i]) >= 0 && getReal(comp, vr[i]) != value[i])
++      comp->solverInfo->didEventStep = 1;
+     if (setReal(comp, vr[i], value[i]) != fmi2OK) // to be implemented by the includer of this file
+       return fmi2Error;
+   }
