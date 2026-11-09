@@ -1,0 +1,24 @@
+{
+  "app": "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app",
+  "payload_matches_final_source_kit": true,
+  "access": {
+    "status": "PASS",
+    "entries_checked": 20987,
+    "mode_manifest_sha256": "bcebe5f5288cc2dadf82b7f99c4787eae44467cb39b725ce6871568713137e65",
+    "acl_entries": 0,
+    "issues": [],
+    "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+  },
+  "signature_exit": 0,
+  "protected_files_unchanged": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": true,
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": true,
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": true
+  },
+  "cold_process": "63227 /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+  "initial_process_id": 62253,
+  "loaded_qt": [
+    "OMEdit.bi 63227 USER  txt       REG               1,17   6825200            91507917 /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore",
+    "OMEdit.bi 63227 USER  txt       REG               1,17   1330032            91494061 /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib"
+  ]
+}

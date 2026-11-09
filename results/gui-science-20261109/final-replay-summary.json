@@ -1,0 +1,606 @@
+{
+  "status": "PASS",
+  "fixture_sha256": "1fcb39cdf98d1e738af2c177cf0c0c46bf12743e8236d4fa6c914bc8d383e1f0",
+  "fixture": {
+    "description": "Frozen StageB input trace from unmodified coupled FMPy d=0, h=0.05; shortest failing prefix of this recorded sequence, not a globally minimal sequence.",
+    "source_sha256": "0955487bc4834f7f170255f06df5cbdf917c69823048327aa1b1e704457bbebb",
+    "step": 0.05,
+    "stop_time": 5.0,
+    "initial_state": 0.5,
+    "tolerance": 1e-12,
+    "acceptance_max_abs": 2e-07,
+    "inputs": [
+      1.0,
+      0.975614712261447,
+      0.9524187090184568,
+      0.9302974005278271,
+      0.9091499304428338,
+      0.8888874651048213,
+      0.8694316971263211,
+      0.8507135363906432,
+      0.8326719651736881,
+      0.8152530365534216,
+      0.7984089982876313,
+      0.7820975263856949,
+      0.7662810546072929,
+      0.7509261878823257,
+      0.7360031891328712,
+      0.7214855302127224,
+      0.7073494991086852,
+      0.6935738561235394,
+      0.6801395330639116,
+      0.6670293699768355,
+      0.6542278847399536,
+      0.6417210713867342,
+      0.6294962235660171,
+      0.6175417799860504,
+      0.6058471890884135,
+      0.5944027905426605,
+      0.5831997114547931,
+      0.5722297754462352,
+      0.561485422992514,
+      0.5509596416107518,
+      0.5406459046656762,
+      0.5305381177121357,
+      0.5206305714347698,
+      0.5109179003570585,
+      0.5013950465924327,
+      0.49205722804433655,
+      0.48289991043278013,
+      0.4739187827263212,
+      0.465109735522325,
+      0.45646884202667437,
+      0.4479923413376628,
+      0.43967662365078153,
+      0.43151821725577133,
+      0.42351377701642917,
+      0.41566007422373563,
+      0.4079539876004205,
+      0.4003924953282649,
+      0.3929726679686516,
+      0.38569166219847323,
+      0.3785467151941272,
+      0.3715351396498468,
+      0.36465431931804654,
+      0.3579017050177891,
+      0.3512748110611599,
+      0.34477121200974903,
+      0.33838853978955,
+      0.33212448105534165,
+      0.325976774811954,
+      0.3199432102445633,
+      0.3140216247435012,
+      0.30820990210681865,
+      0.3025059708568043,
+      0.29690780273031236,
+      0.29141341126019193,
+      0.2860208504750503,
+      0.280728213666973,
+      0.27553363225466526,
+      0.2704352747350532,
+      0.2654313457795126,
+      0.2605200849612792,
+      0.2556997662122192,
+      0.25096869685977147,
+      0.24632521683456066,
+      0.24176769788737354,
+      0.23729454288685387,
+      0.23290418508513466,
+      0.22859508746729718,
+      0.22436574211890745,
+      0.22021466959989103,
+      0.2161404183337709,
+      0.21214156402932938,
+      0.20821670914783993,
+      0.20436448231823218,
+      0.20058353784594288,
+      0.1968725551911222,
+      0.19323023845939827,
+      0.18965531592873813,
+      0.18614653958145402,
+      0.18270268463655798,
+      0.17932254910496073,
+      0.17600495334064356,
+      0.17274873963538454,
+      0.1695527717692459,
+      0.16641593463744653,
+      0.16333713381793502,
+      0.16031529520551066,
+      0.1573493646140226,
+      0.15443830740276906,
+      0.15158110811096404
+    ]
+  },
+  "cases": [
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 1,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a"
+    },
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 2,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a"
+    },
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 3,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a"
+    },
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 1,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f"
+    },
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 2,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f"
+    },
+    {
+      "variant": "control",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 3,
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f"
+    },
+    {
+      "variant": "control",
+      "host": "modelica-fmi",
+      "fmu_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "clock": "accumulated",
+      "cross_host_same_clock_max_abs": 5.551115123125783e-17,
+      "cross_host_indexed_clock_max_abs": 4.3266810893782814e-07,
+      "points": 100,
+      "max_abs_error": 2.303737950404283e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "0fa7e51a7f9f2d69687fa52226a880f2ce96fa829a28a1a15f33984a4b8d9ca2"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 1,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382244567224802e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "49d96b2dffcc11b1512fed08f79ee0c84444456b5e21620e796ad7882504f4e4"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 2,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382244567224802e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "49d96b2dffcc11b1512fed08f79ee0c84444456b5e21620e796ad7882504f4e4"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "indexed",
+      "repeat": 3,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382244567224802e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "49d96b2dffcc11b1512fed08f79ee0c84444456b5e21620e796ad7882504f4e4"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 1,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382202933861379e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "bc519d3d2ca720983e5a2b9198438be074c760ee0c58ad534838c5632a98553c"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 2,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382202933861379e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "bc519d3d2ca720983e5a2b9198438be074c760ee0c58ad534838c5632a98553c"
+    },
+    {
+      "variant": "repaired",
+      "host": "fmpy",
+      "clock": "accumulated",
+      "repeat": 3,
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "points": 100,
+      "max_abs_error": 4.382202933861379e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "bc519d3d2ca720983e5a2b9198438be074c760ee0c58ad534838c5632a98553c"
+    },
+    {
+      "variant": "repaired",
+      "host": "modelica-fmi",
+      "fmu_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "clock": "accumulated",
+      "cross_host_same_clock_max_abs": 5.551115123125783e-17,
+      "cross_host_indexed_clock_max_abs": 1.8318679906315083e-15,
+      "points": 100,
+      "max_abs_error": 4.382197382746256e-11,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "f0d2c556e9ccfdb57d99109658d89a535f8e8f4f0d8ad9dabe991fab04199f89"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-1.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-2.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-3.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-indexed-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-1.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-2.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-3.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/fmpy-accumulated-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/ImportedStageB.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/HeldReplay",
+        "-stepSize=0.05",
+        "-r=/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/modelica-fmi.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control/modelica-fmi.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-1.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-2.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-3.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-indexed-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-1.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-2.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-20261108/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-3.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/fmpy-accumulated-3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/ImportedStageB.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/HeldReplay",
+        "-stepSize=0.05",
+        "-r=/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/modelica-fmi.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired",
+      "log": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired/modelica-fmi.log",
+      "exit": 0
+    }
+  ],
+  "build": {
+    "original_sha256": "da4b5c82c740c0b02488529698aae2a7bff658cef834fa18925806c8d6eac415",
+    "rebuilt_sha256": "79df63eb3ac6680602b8c937b101ef53ff165b542453bab300b6a7fdfde81578",
+    "patch": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/input-restart.patch",
+    "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+    "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+    "after_sha256": "b607cff810dd699cd6fe24cce7a4454156f67d05d00739787c80af9eb294bc46",
+    "scope": "Real input changes in these two CS FMUs only",
+    "source_files_compared": 264,
+    "changed_sources": [
+      "fmi-export/fmu2_model_interface.c"
+    ],
+    "control": {
+      "source": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control-build/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/control_ARM64.fmu",
+      "source_sha256": "d2988185ed611ca5501b3674c6b13f59f0e86fd5e71c2ebaf78981c7e5f674c6",
+      "destination_sha256": "62bbb1380ab35196cbad9e5d7817cdfff059591ed49c798f1c5e1c66708d544c",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+    },
+    "repaired": {
+      "source": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/runtime-StageB/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/replay-acceptance-03/repaired_ARM64.fmu",
+      "source_sha256": "79df63eb3ac6680602b8c937b101ef53ff165b542453bab300b6a7fdfde81578",
+      "destination_sha256": "28042543464c85a5231c465eab54f89e859f9f1fb4620f1d8f446e7c10e32b71",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+    }
+  },
+  "meaning": "Differential reproduction passed; unmodified indexed-clock numerical controls failed as expected; accumulated-clock controls passed."
+}

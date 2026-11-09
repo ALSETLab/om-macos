@@ -16,3 +16,7 @@ Each exported variant runs 108 cases. The control keeps the exported runtime unc
 ```
 
 All 216 expanded cases pass, with worst absolute error below 2.34e-10 against the unchanged 2e-7 criterion; initialized output error is zero. The initial 144-case subset is preserved. Since the control also passes, this fixture does **not** demonstrate that the restart patch is needed or unnecessary in general. Next reduce the earlier coupled failing sequence to a discriminating single-FMU case, then compare generated Modelica-FMI wrapper behavior. Broad FMI compliance, reset/state rollback, discontinuous internal events and nonlinear/algebraic-loop coupling remain untested by this suite.
+
+## Single-FMU reduction, 2026-11-09
+
+The earlier coupled control fails again at h=0.05. A [one-FMU replay](HELD-INPUT-REPRODUCER.md) now preserves that failure with 99 held inputs: unmodified indexed-clock error 4.33e-7; repaired error below 4.39e-11. Accumulated-clock controls pass, and Modelica-FMI agrees with FMPy when the clock arithmetic is matched. The original cross-host expectation failure is preserved. This supersedes the reduction as an unexecuted next step above; inspect the runtime's sensitivity to tiny communication-time differences next, before expanding coupling complexity.

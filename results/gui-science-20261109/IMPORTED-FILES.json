@@ -1,0 +1,128 @@
+[
+  {
+    "origin": "baseline.json",
+    "file": "app-before.json",
+    "original_sha256": "1d2c0cb8cf8daa4ea94df75b4319be8f71b1010798b55bc540b3ffc2f97b19bd",
+    "normalized_sha256": "d40b50af586f97f2748cd035fbeb316252e25401315d1d740c6c40d3b3d24095"
+  },
+  {
+    "origin": "integrity-after.json",
+    "file": "app-after.json",
+    "original_sha256": "ea12c5ecadf55e0bf613881eb0d3a3e7cab14e344528bf2aa8e7a3afa1c14fa7",
+    "normalized_sha256": "c7d40b992754219dee4bfbca21a54628cce34a4ff8b622c82684af9a144e5509"
+  },
+  {
+    "origin": "signature-after.log",
+    "file": "signature-after.log",
+    "original_sha256": "ad2da2d03b8475f95137edaec9c2f1b6b708e47dcdbce609b5ca17fcdb72b7ac",
+    "normalized_sha256": "1d2f10cae2f4ccb265dacfcb64e2de893778959836f8d1a826295e92765955d7"
+  },
+  {
+    "origin": "gui/summary.json",
+    "file": "gui-summary.json",
+    "original_sha256": "add5db678002aa4618841528aeaae1a45866ff058ac2348ed263172c6ad8414a",
+    "normalized_sha256": "add5db678002aa4618841528aeaae1a45866ff058ac2348ed263172c6ad8414a"
+  },
+  {
+    "origin": "gui/GuiAcceptance20261109_cold.csv",
+    "file": "gui-cold.csv",
+    "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "normalized_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+  },
+  {
+    "origin": "gui/GuiAcceptance20261109_run2.csv",
+    "file": "gui-run2.csv",
+    "original_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "normalized_sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+  },
+  {
+    "origin": "coupled-control/summary.json",
+    "file": "coupled-control-fail.json",
+    "original_sha256": "5344ee75bb01c1126f9609627294545a856ebede1f374b08899a9f0fb8f09176",
+    "normalized_sha256": "00bbef601f6f15ffc4f025ed5aad4e22cf2ca6dda3e4fac2ca3e28d5b55eefc3"
+  },
+  {
+    "origin": "coupled-control/fmpy-d0.0-h0.05.csv",
+    "file": "coupled-control-failing.csv",
+    "original_sha256": "0955487bc4834f7f170255f06df5cbdf917c69823048327aa1b1e704457bbebb",
+    "normalized_sha256": "0955487bc4834f7f170255f06df5cbdf917c69823048327aa1b1e704457bbebb"
+  },
+  {
+    "origin": "replay-acceptance-01/summary.json",
+    "file": "initial-host-expectation-fail.json",
+    "original_sha256": "0378c0df6cf6e2e527deb32163822d8a801287d7ec41b0566b526961f65259b8",
+    "normalized_sha256": "ddea4e4b7155d113dcf510db8de2f6cdf63b46d06757cc6c6bd960ffb92f593b"
+  },
+  {
+    "origin": "replay-acceptance-02/summary.json",
+    "file": "clock-comparison-summary.json",
+    "original_sha256": "7d1ca304f29d79a5c02ecfab6125137bb4c21ca0e82656f5659a67d04043a382",
+    "normalized_sha256": "3bca9f47b009c143b35e3cb51c4fac3f8982eea11dd9b2d361e257aff5391061"
+  },
+  {
+    "origin": "replay-acceptance-03/summary.json",
+    "file": "final-replay-summary.json",
+    "original_sha256": "92419d17c60455f2ed9315f995f5f37c5337ce8a92208f1602aeba9c8be19182",
+    "normalized_sha256": "e105d703de757575edb5e10cfda6112debd35276b1485b9f70866783bcf7cdef"
+  },
+  {
+    "origin": "replay-comparison.json",
+    "file": "clock-diagnostic.json",
+    "original_sha256": "566defbc3385c86ca803949db92fe9610bbbc756f4d0daaedef39b9b4a7e125c",
+    "normalized_sha256": "566defbc3385c86ca803949db92fe9610bbbc756f4d0daaedef39b9b4a7e125c"
+  },
+  {
+    "origin": "replay-acceptance-03/control/fmpy-indexed-1.csv",
+    "file": "control-fmpy-indexed.csv",
+    "original_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a",
+    "normalized_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a"
+  },
+  {
+    "origin": "replay-acceptance-03/control/fmpy-indexed-1.calls.json",
+    "file": "control-indexed-calls.json",
+    "original_sha256": "6f58e74fa4f94ac749de1de4f41d91aeab8d43adb409bd562dc202912866ed48",
+    "normalized_sha256": "6f58e74fa4f94ac749de1de4f41d91aeab8d43adb409bd562dc202912866ed48"
+  },
+  {
+    "origin": "replay-acceptance-03/control/fmpy-accumulated-1.csv",
+    "file": "control-fmpy-accumulated.csv",
+    "original_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f",
+    "normalized_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f"
+  },
+  {
+    "origin": "replay-acceptance-03/control/fmpy-accumulated-1.calls.json",
+    "file": "control-accumulated-calls.json",
+    "original_sha256": "385de9eae7b62a92797f11eef121c6ad0beaa9e4d1a530afd4ebac8a6ce25d15",
+    "normalized_sha256": "385de9eae7b62a92797f11eef121c6ad0beaa9e4d1a530afd4ebac8a6ce25d15"
+  },
+  {
+    "origin": "replay-acceptance-03/control/modelica-fmi.csv",
+    "file": "control-modelica-fmi.csv",
+    "original_sha256": "0fa7e51a7f9f2d69687fa52226a880f2ce96fa829a28a1a15f33984a4b8d9ca2",
+    "normalized_sha256": "0fa7e51a7f9f2d69687fa52226a880f2ce96fa829a28a1a15f33984a4b8d9ca2"
+  },
+  {
+    "origin": "replay-acceptance-03/repaired/fmpy-indexed-1.csv",
+    "file": "repaired-fmpy-indexed.csv",
+    "original_sha256": "49d96b2dffcc11b1512fed08f79ee0c84444456b5e21620e796ad7882504f4e4",
+    "normalized_sha256": "49d96b2dffcc11b1512fed08f79ee0c84444456b5e21620e796ad7882504f4e4"
+  },
+  {
+    "origin": "replay-acceptance-03/repaired/fmpy-accumulated-1.csv",
+    "file": "repaired-fmpy-accumulated.csv",
+    "original_sha256": "bc519d3d2ca720983e5a2b9198438be074c760ee0c58ad534838c5632a98553c",
+    "normalized_sha256": "bc519d3d2ca720983e5a2b9198438be074c760ee0c58ad534838c5632a98553c"
+  },
+  {
+    "origin": "replay-acceptance-03/repaired/modelica-fmi.csv",
+    "file": "repaired-modelica-fmi.csv",
+    "original_sha256": "f0d2c556e9ccfdb57d99109658d89a535f8e8f4f0d8ad9dabe991fab04199f89",
+    "normalized_sha256": "f0d2c556e9ccfdb57d99109658d89a535f8e8f4f0d8ad9dabe991fab04199f89"
+  },
+  {
+    "origin": "replay-acceptance-03/runtime-StageB/input-restart.patch",
+    "file": "applied-input-restart.patch",
+    "original_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+    "normalized_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604"
+  }
+]

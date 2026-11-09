@@ -74,3 +74,7 @@ The r2 preview passes actual Standard-account native isolation and baseline GUI 
 ## Current recipe and resumed science, 2026-11-08
 
 A fresh preview now reproduces both Cocoa repairs and the permission fix from current recipes, using preserved compiler inputs on the original M2 Pro. [Package/source evidence](results/reproducible-preview-20261108/README.md) records numerical isolation, independent FMI routes, component mapping and the executed 24-framework replacement test. [Single-FMU stress testing](docs/SCIENTIFIC-STRESS-TESTS.md) has resumed:216 expanded analytical cases pass in both control/repaired variants. No new compiler rebuild, pristine account, complete distribution clearance or notarization is claimed.
+
+## Exact-preview GUI and reduced FMU case, 2026-11-09
+
+The reconstructed preview passes owner-account Documentation/simulation/plotting/result-tree and cold-relaunch checks, with unchanged payload/signature. A one-FMU replay now reproduces the earlier coupled error and identifies sensitivity to communication-time arithmetic; the local restart experiment passes both tested clocks. See [GUI/science evidence](results/gui-science-20261109/README.md) and the [portable reproducer](docs/HELD-INPUT-REPRODUCER.md). Table-cache warnings, exact-new-artifact Standard-account coverage and the existing release gates remain open.

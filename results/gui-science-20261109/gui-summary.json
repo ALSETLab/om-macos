@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-09",
+  "status": "PASS",
+  "scope": "Exact reconstructed app, owner-account baseline GUI acceptance on original M2 Pro; no new Standard-account or full accessibility-suite claim.",
+  "documentation_visible_before_and_after_cold_launch": true,
+  "simulation_runs": 4,
+  "plot_visible_before_and_after_cold_launch": true,
+  "three_results_expanded_and_collapsed": true,
+  "filter_x_and_clear_verified": true,
+  "cold_relaunch": true,
+  "initial_process_id": 62253,
+  "cold_process_id": 63227,
+  "csv_runs": [
+    {
+      "file": "GuiAcceptance20261109_run1.csv",
+      "sha256": "399fdf5ec285424e7b2c4d4c57b659e39dc8e89934a8c754414dca4f5b5628ae",
+      "note": "First automation selection did not change MAT format; file mislabeled CSV. Preserved; excluded from numerical CSV acceptance."
+    },
+    {
+      "file": "GuiAcceptance20261109_run2.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "rows": 102,
+      "max_abs_error": 2.7320617101977973e-08,
+      "final_x": 0.3678794523833791,
+      "final_time": 1.0
+    },
+    {
+      "file": "GuiAcceptance20261109_run3.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "rows": 102,
+      "max_abs_error": 2.7320617101977973e-08,
+      "final_x": 0.3678794523833791,
+      "final_time": 1.0
+    },
+    {
+      "file": "GuiAcceptance20261109_run4.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "rows": 102,
+      "max_abs_error": 2.7320617101977973e-08,
+      "final_x": 0.3678794523833791,
+      "final_time": 1.0
+    }
+  ],
+  "cold_result": {
+    "file": "GuiAcceptance20261109_cold.csv",
+    "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+    "rows": 102,
+    "max_abs_error": 2.7320617101977973e-08,
+    "final_x": 0.3678794523833791
+  },
+  "limitations": [
+    "Qt table-cache out-of-bounds/resizing warnings remain; AX tree can omit rows that screenshots show correctly.",
+    "English Qt/OMEdit translation and font-family fallback warnings remain."
+  ],
+  "automation_corrections": [
+    "First output-format AX click left MAT selected; mislabeled run1 file preserved and excluded. Keyboard selection was verified before four successful CSV runs.",
+    "Re-simulate Setup once showed no active simulation output window; selecting its output tab resolved it. No app restart was required."
+  ]
+}
