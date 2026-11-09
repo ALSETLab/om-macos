@@ -1,0 +1,6 @@
+{
+  "status": "FAIL",
+  "exit": 1,
+  "reason": "Verifier assumed a package-resource rpath; actual executable uses bundled omc runtime rpaths. Numerical/source/wrapper checks completed before this gate.",
+  "verifier_sha256": "515c76079ae2eca3861e8ebcb0e282eff84758c43c110d7cbe3076a42ee982e6"
+}

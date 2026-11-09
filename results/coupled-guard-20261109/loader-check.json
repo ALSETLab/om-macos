@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "argv": [
+    "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/CoupledFMU",
+    "-override=communicationStep=0.0125,directGain=0.25",
+    "-stepSize=0.0125",
+    "-stopTime=5.00625",
+    "-r=/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/loader-check/modelica-fmi.csv"
+  ],
+  "exit": 0,
+  "loaded_library_lines": [
+    "dyld[83917]: <964252E2-4B44-32E1-9F3D-15967160DB56> /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libModelicaFMI.dylib",
+    "dyld[83917]: <FC8AF891-FC10-36F6-9F20-A808FE540EC7> /Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/Resources/FMUs/c1e747f/binaries/aarch64-darwin/StageB.dylib",
+    "dyld[83917]: <C0B6C577-0A5B-3866-83D3-FA1CC48186BE> /Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/Resources/FMUs/5386515/binaries/aarch64-darwin/StageA.dylib"
+  ],
+  "csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+  "baseline_csv_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+  "identical": true,
+  "log_sha256": "044bbf76ffe27fd16b975b9d012826a4dfc9b2f527abe92f3fd7f8071c13f3af"
+}

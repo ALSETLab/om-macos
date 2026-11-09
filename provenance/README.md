@@ -63,3 +63,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Input scope and lifecycle continuation, 2026-11-09
 
 `results/input-lifecycle-20261109/` records the unsigned mapper predicate probe, pinned source excerpts, corrected generated patch, all 384 focused case records, a fresh 720-case rerun, independent verification and 21 selected CSVs. The import manifest binds 31 original/imported artifacts; 64 command-log hashes retain raw-run provenance. Personal home paths are normalized. The new specification was committed before execution. All prior result/patch artifacts are unchanged, including the legacy unsigned predicate; new patch generation uses the corrected helper. Raw sources/builds/binaries and full CSV/log collections remain outside Git.
+
+## Corrected-guard coupled regression, 2026-11-09
+
+`results/coupled-guard-20261109/` imports 43 hash-bound artifacts: preflight/profile, coupled and independent summaries, actual loader evidence, the preserved verifier-layout failure/correction, 26 main CSVs plus one loader repeat, generated patches and wrapper snapshots. All CSV bytes/line endings are preserved. The raw-log receipt covers 34 main commands; full builds, binaries and logs remain outside Git. Historical evidence and runtime patches are unchanged. The existing runner/model/criteria were not modified for this acceptance; only the independent verifier and documentation were added.

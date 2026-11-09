@@ -53,3 +53,9 @@ The next scientific scope is to review multiple real inputs, non-input real para
 The [next review](INPUT-LIFECYCLE.md) is complete for multiple inputs, fixed-parameter initialization and functional reset paths. It found an unsigned input-map guard bug, now corrected in the generated-FMU helper. All 384 focused trajectories pass, including 48 reset/fresh identities, and every CSV from the rerun 720-case matrix matches PR13. [Evidence](../results/input-lifecycle-20261109/README.md) preserves the legacy predicate and the distinction between functional success and leak/general-compliance claims.
 
 Next rerun the established two-FMU acceptance with FMPy and regenerated Modelica-FMI wrappers using the corrected helper. This is existing-route regression before larger or event-rich coupling design. Live tunable parameters, rollback, allocation balance and concurrent instances remain untested. No installed-runtime promotion, release/signing clearance or upstream contact is implied.
+
+## Established coupled-route regression, 2026-11-09
+
+The [corrected-guard rerun](COUPLED-GUARD-REGRESSION.md) now passes FMPy and regenerated Modelica-FMI wrappers across the existing two gains/four steps, native references, repeats and reversed FMPy order. Independent numerical and actual-loader/resource checks pass; [evidence](../results/coupled-guard-20261109/README.md) preserves the verifier-layout assumption failure separately. The installed app remains unchanged under the recorded selective hashes; no new GUI or release result is claimed.
+
+Next define one analytically checkable scalar FMU with a scheduled internal event and test event/input-change interaction at and between communication points. Keep this isolated before increasing coupling complexity. Live tuning, rollback, allocation balance and general compliance remain open; installed-runtime promotion and existing release/signing/contact gates remain separate.
