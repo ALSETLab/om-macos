@@ -1,0 +1,1509 @@
+{
+  "status": "VERIFIED_FINDINGS",
+  "scope": "Evidence verification; numerical suite retains its failures",
+  "cases": [
+    {
+      "folder": "control/h0.1-indexed-e1.0-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.2430665386423505907862715603739459493888125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "1.7729478279279615151137518024903678551505E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "1cf5876e6a8a4d6afd440fd101538c268445e61e33515203a7889d7c9da0aad2"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.3265360078254134930215884865750589148220625E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.53903944931245174136080307994770458634125E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.427862980260510722360829271638256810844375E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.427862980260510722360829271638256810844375E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f"
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "1.5977741669728584643398176372395748517115E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "86a2dbd2f77aa2cdb33b95e7520473484104c0cf7b191d2caa27e5e43a706523"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.94831267612053789748899579899856945069575E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.0699646412391673319191634067469333610845E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "121fa691fbe4bac5302d2abf06a27808e89c1043edca267618d08c3b8118c4d8"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.0699646412391673319191634067469333610845E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.0699646412391673319191634067469333610845E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "1.62635981728962541026762366767625692160225E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.69374036417158536251961256879306372508065625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.075807981877061845838860497589620389777E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.426520079172160009547980040265280257113625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.426520079172160009547980040265280257113625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d"
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "1.7513626427165603467496409496249024124705E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "b12f1ace2c78be4da90789af8df71a4a9971fd4bf1632981440375a87be1a7bb"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.1210311976742361799727296040010403157491484375E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.054906297177306866013619422413139267658125E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "b48d644851c93cbf799e8f4c416a0496b8ea02c5cf26693e60f5d41521fc1d53"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.306951222412086850793105383232023618116875E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.125142778196248770335251990469663051561125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.019972415241182224956738197769777419328125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.019972415241182224956738197769777419328125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57"
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "1.671196658674446939459765717159588398014625E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "f467934a13d427681ed21f9dfa5cab84248ee32c79b0506e83dc2d595212240d"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-constant",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.32170498628361454519827234651668664130925E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-last-before",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.22407468050971262938721038984097761311275E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.94241797038198540317373288767371310373975E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.94241797038198540317373288767371310373975E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298"
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "control",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "9.09728025510589665718831030331787074245375E-12",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "43814f77a6a24872c5ce25a50afc51466bc1aa097c2e433e982a5f2871e09804"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.2430665386423505907862715603739459493888125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "4.0705943982113482044521780462007243432125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.364799338395837239608041905415374658496125E-11",
+      "event": {
+        "n": 9,
+        "point": 0.9,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "11b9acde4b30410924107268826a58eae7a9d05b2a61b7301846e30673447fe2"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.3265360078254134930215884865750589148220625E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.53903944931245174136080307994770458634125E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.427862980260510722360829271638256810844375E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.427862980260510722360829271638256810844375E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f"
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.26881516751679558050266909006702846499275E-11",
+      "event": {
+        "n": 10,
+        "point": 1.0,
+        "end": 1.1,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "a515ae5311d1af71c0c3981f43ded54b3be05d35c5ac7f6f1a428fe6415605d5"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.94831267612053789748899579899856945069575E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.0699646412391673319191634067469333610845E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "45e15605b30640e1b6278ead51e2994f8bd6d5905aafdfef0d65ace94f507616"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 11,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 10,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 11,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 10,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "1.62635981728962541026762366767625692160225E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.69374036417158536251961256879306372508065625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.075807981877061845838860497589620389777E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.426520079172160009547980040265280257113625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "2.426520079172160009547980040265280257113625E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d"
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 21,
+      "observed_max_abs": "3.528961843307017382946364650822987343331E-11",
+      "event": {
+        "n": 10,
+        "point": 0.9999999999999999,
+        "end": 1.0999999999999999,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "b22812d7400b9fa29b673190cf3ace5adebe4c663e276c04bb941f62fd651177"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.1210311976742361799727296040010403157491484375E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "3.43125705915996083527235692654316673657075E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.193166215989869881178878560545952082417875E-11",
+      "event": {
+        "n": 19,
+        "point": 0.9500000000000001,
+        "end": 1.0,
+        "stamp": 1.0,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "bf547a086514d36ff6b6a5f96a72f5f0afb6707f6ab1fc099d64776a61d3c9cc"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.306951222412086850793105383232023618116875E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.125142778196248770335251990469663051561125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.019972415241182224956738197769777419328125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.019972415241182224956738197769777419328125E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57"
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.1370844678809359728584759014485900627965E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0,
+        "end": 1.05,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "d82fb5e5aace50d30026b2ca28924838c4c530df2b5da8a237f220f6f67be9ca"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": false,
+      "observed_points": 20,
+      "observed_max_abs": "0",
+      "event": null,
+      "failure": {
+        "next_step": 19,
+        "exception": "FMICallException('fmi2DoStep failed with status 4 (fatal).')"
+      },
+      "csv_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-constant",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.32170498628361454519827234651668664130925E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-last-before",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.22407468050971262938721038984097761311275E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": -1.25
+      },
+      "failure": null,
+      "csv_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-first-at-or-after",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.94241797038198540317373288767371310373975E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-first-at-or-after-repeat",
+      "repeat": true,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.94241797038198540317373288767371310373975E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298"
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-next-boundary",
+      "repeat": false,
+      "variant": "corrected",
+      "complete": true,
+      "observed_points": 41,
+      "observed_max_abs": "2.646431136814716654533406210636594332267875E-11",
+      "event": {
+        "n": 20,
+        "point": 1.0000000000000002,
+        "end": 1.0500000000000003,
+        "stamp": 1.0375,
+        "held_input": 1.0
+      },
+      "failure": null,
+      "csv_sha256": "6e63b2e22aa02c368dbdcf6ab3e1761d9e7bfb684426b27d98f254a61cd1c589"
+    }
+  ],
+  "checks": {
+    "input_binding": true,
+    "matrix_grid": true,
+    "all_available_observations_within_bound": true,
+    "partial_failures_retained": true,
+    "repeat_full_and_partial_identity": true,
+    "source_and_archive_binding": true,
+    "observational_trace_only": true,
+    "protected_hashes": true
+  },
+  "script_sha256": "7e8eb4dfb2518ff4ddb567e0ec81c726ac27fcc8bf6413dd62f78861826cf4fa",
+  "repeat_comparisons": [
+    {
+      "folder": "control/h0.1-indexed-e1.0-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.1-indexed-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.1-accumulated-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.05-indexed-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0-first-at-or-after-repeat",
+      "complete": false,
+      "identical": true
+    },
+    {
+      "folder": "control/h0.05-accumulated-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.1-indexed-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0-first-at-or-after-repeat",
+      "complete": false,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.1-accumulated-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.05-indexed-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0-first-at-or-after-repeat",
+      "complete": false,
+      "identical": true
+    },
+    {
+      "folder": "corrected/h0.05-accumulated-e1.0375-first-at-or-after-repeat",
+      "complete": true,
+      "identical": true
+    }
+  ],
+  "observations": {
+    "points": 2250,
+    "planned_points": 2480,
+    "missing_after_fatal": 230,
+    "trajectories_with_observed_event": 68,
+    "max_abs_error": "4.0705943982113482044521780462007243432125E-11",
+    "max_double_reference_difference": 2.524559410005108e-16,
+    "max_adjacent_call_gap": 2.220446049250313e-16
+  },
+  "source_pair": {
+    "files": 264,
+    "changed": [
+      "fmi-export/fmu2_model_interface.c"
+    ],
+    "original_matches_control": true,
+    "generated_event_code_checked": true
+  },
+  "command_counts": {
+    "total": 85,
+    "zero_exit": 73,
+    "nonzero_exit": 12
+  },
+  "traces": [
+    {
+      "variant": "control",
+      "case": "h0.05-accumulated-e1.0-constant",
+      "exit": 1,
+      "csv_identical": true,
+      "failures": [
+        {
+          "start": 1.0,
+          "target": 1.0000000000000002,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 1.0,
+          "duration": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "variant": "control",
+      "case": "h0.1-accumulated-e1.0-first-at-or-after",
+      "exit": 0,
+      "csv_identical": true,
+      "failures": []
+    },
+    {
+      "variant": "corrected",
+      "case": "h0.05-accumulated-e1.0-constant",
+      "exit": 1,
+      "csv_identical": true,
+      "failures": [
+        {
+          "start": 1.0,
+          "target": 1.0000000000000002,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 1.0,
+          "duration": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "variant": "corrected",
+      "case": "h0.1-accumulated-e1.0-first-at-or-after",
+      "exit": 1,
+      "csv_identical": true,
+      "failures": [
+        {
+          "start": 0.9999999999999999,
+          "target": 1.0,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 0.9999999999999999,
+          "duration": 1.1102230246251565e-16
+        }
+      ]
+    }
+  ],
+  "matrix_status": "COMPLETED_WITH_FINDINGS",
+  "protected_files_unchanged": 6,
+  "completed": 68,
+  "fatal": 12
+}

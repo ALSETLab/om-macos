@@ -1,0 +1,3 @@
+loadFile("ScheduledResetCS.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode"); getErrorString();
+buildModelFMU(ScheduledResetCS,version="2.0",fmuType="cs",fileNamePrefix="ScheduledResetCS",platforms={"static"}); getErrorString();

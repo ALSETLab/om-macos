@@ -1,0 +1,871 @@
+{
+  "status": "OBSERVATIONS_COMPLETE",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "log": "control/configure.log",
+      "exit": 0,
+      "log_sha256": "01e968987b1227a9e2d9ad5e208a46cc599874dd8335f1d8b60a5c1abc2314f4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "log": "control/build.log",
+      "exit": 0,
+      "log_sha256": "eb7ebe9b2cf17b9fcb36c9f5f53ed0ea024d0b3a47dbf707e1e402d9227e60eb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/ScheduledResetCS_traced.fmu",
+        "/Users/USER/Developer/om-macos-scheduled-event-20261109/research/SCHEDULED-EVENT-MATRIX.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-constant/case.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/h0.05-accumulated-e1.0-constant"
+      ],
+      "log": "control/h0.05-accumulated-e1.0-constant/worker.log",
+      "exit": 1,
+      "log_sha256": "66ee8e0c70a3f280567eac642a23a063dcaf840e024c9f45e1e1095783697720"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/ScheduledResetCS_traced.fmu",
+        "/Users/USER/Developer/om-macos-scheduled-event-20261109/research/SCHEDULED-EVENT-MATRIX.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-first-at-or-after/case.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/h0.1-accumulated-e1.0-first-at-or-after"
+      ],
+      "log": "control/h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "exit": 0,
+      "log_sha256": "fc79b3fe96dd2169a1209c4d6a5abad597aeb9c0a0edbf85f0535a3752781284"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "log": "corrected/configure.log",
+      "exit": 0,
+      "log_sha256": "5044a89135e3921c41db53428922571c3081cfde6937910c820f5b1f8e57e88d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "log": "corrected/build.log",
+      "exit": 0,
+      "log_sha256": "dff68155998ee3330b70f25995ce4c8f0ec45af0c3cb62ca4ed67d15d7b1bbcf"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/ScheduledResetCS_traced.fmu",
+        "/Users/USER/Developer/om-macos-scheduled-event-20261109/research/SCHEDULED-EVENT-MATRIX.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-constant/case.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.05-accumulated-e1.0-constant"
+      ],
+      "log": "corrected/h0.05-accumulated-e1.0-constant/worker.log",
+      "exit": 1,
+      "log_sha256": "3c491e2b5adf2de3d4bade2ba6c293549afcb7e2ffd7d457737d0c1c38f2aceb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/ScheduledResetCS_traced.fmu",
+        "/Users/USER/Developer/om-macos-scheduled-event-20261109/research/SCHEDULED-EVENT-MATRIX.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-first-at-or-after/case.json",
+        "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.1-accumulated-e1.0-first-at-or-after"
+      ],
+      "log": "corrected/h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "exit": 1,
+      "log_sha256": "3ba7094d447b6321a5b04ec7c05356d43f445b4d01bb853989acf32c4e4f3e3d"
+    }
+  ],
+  "builds": {
+    "control": {
+      "original_sha256": "87e94a277262b923dc582484cef071aba5a7031e089d5b0ff5e026dab9e811a8",
+      "trace_source_before": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "trace_source_after": "259e3bd4ce99cf8a8232e8d5f33349e9cd9197eb7981d1f65362216e066e5d36",
+      "patch_sha256": "914e1ac0a4225e35b899958c22540310c379567ee0008e95020fe1e15a35399f",
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/ScheduledResetCS_traced.fmu",
+        "source_sha256": "7b0266e4de43f9c18814b545ac6ed78cadaedaea949fbab3d6b03da54bfb12b2",
+        "destination_sha256": "13adf1d81ba5e00d24f3a7e4d60cda5314552a9ce6a30b55f2520f2546e3e8e5",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    },
+    "corrected": {
+      "original_sha256": "85a6eb1b1884a2a1faa2af98298fe44cd68b4bbd1995eb7e4f943181c95a039c",
+      "trace_source_before": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "trace_source_after": "259e3bd4ce99cf8a8232e8d5f33349e9cd9197eb7981d1f65362216e066e5d36",
+      "patch_sha256": "914e1ac0a4225e35b899958c22540310c379567ee0008e95020fe1e15a35399f",
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/ScheduledResetCS_traced.fmu",
+        "source_sha256": "f7a0d38812aaa3a58c91a6c53b26dcfc32554f0243d60cff59098b6c01b7e52e",
+        "destination_sha256": "9afea541f156f550db01d17d7e4bba44aa6e705df7dddbb70a17d805c14f222f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    }
+  },
+  "cases": [
+    {
+      "variant": "control",
+      "name": "h0.05-accumulated-e1.0-constant",
+      "exit": 1,
+      "records": [
+        {
+          "start": 0.0,
+          "target": 0.05,
+          "restart": 0,
+          "initialized": 0,
+          "flag": 1,
+          "returned": 0.05,
+          "duration": 0.05
+        },
+        {
+          "start": 0.05,
+          "target": 0.1,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.1,
+          "duration": 0.05
+        },
+        {
+          "start": 0.10000000000000002,
+          "target": 0.15000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.15000000000000002,
+          "duration": 0.05
+        },
+        {
+          "start": 0.15000000000000002,
+          "target": 0.2,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.2,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.2,
+          "target": 0.25,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.25,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.25,
+          "target": 0.3,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.3,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.3,
+          "target": 0.35,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.35,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.35,
+          "target": 0.39999999999999997,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.39999999999999997,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.39999999999999997,
+          "target": 0.44999999999999996,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.44999999999999996,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.44999999999999996,
+          "target": 0.49999999999999994,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.49999999999999994,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.49999999999999994,
+          "target": 0.5499999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.5499999999999999,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.5499999999999999,
+          "target": 0.6,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.6,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.6,
+          "target": 0.65,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.65,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.65,
+          "target": 0.7000000000000001,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.7000000000000001,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.7000000000000001,
+          "target": 0.7500000000000001,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.7500000000000001,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.7500000000000001,
+          "target": 0.8000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.8000000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.8000000000000002,
+          "target": 0.8500000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.8500000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.8500000000000002,
+          "target": 0.9000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.9000000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.9000000000000002,
+          "target": 0.9500000000000003,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.9500000000000003,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.9500000000000002,
+          "target": 1.0,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.0,
+          "duration": 0.04999999999999982
+        },
+        {
+          "start": 1.0,
+          "target": 1.0000000000000002,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 1.0,
+          "duration": 2.220446049250313e-16
+        }
+      ],
+      "csv_identical": true
+    },
+    {
+      "variant": "control",
+      "name": "h0.1-accumulated-e1.0-first-at-or-after",
+      "exit": 0,
+      "records": [
+        {
+          "start": 0.0,
+          "target": 0.1,
+          "restart": 0,
+          "initialized": 0,
+          "flag": 1,
+          "returned": 0.1,
+          "duration": 0.1
+        },
+        {
+          "start": 0.1,
+          "target": 0.2,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.2,
+          "duration": 0.1
+        },
+        {
+          "start": 0.20000000000000004,
+          "target": 0.30000000000000004,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.30000000000000004,
+          "duration": 0.1
+        },
+        {
+          "start": 0.30000000000000004,
+          "target": 0.4,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.4,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.4,
+          "target": 0.5,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.5,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.5,
+          "target": 0.6,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.6,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.6,
+          "target": 0.7,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.7,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.7,
+          "target": 0.7999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.7999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.7999999999999999,
+          "target": 0.8999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.8999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.8999999999999999,
+          "target": 0.9999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.9999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.9999999999999999,
+          "target": 1.0,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 1.0,
+          "duration": 1.1102230246251565e-16
+        },
+        {
+          "start": 1.0,
+          "target": 1.0999999999999999,
+          "restart": 1,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.0999999999999999,
+          "duration": 0.09999999999999987
+        },
+        {
+          "start": 1.0999999999999999,
+          "target": 1.2,
+          "restart": 1,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.2,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.2,
+          "target": 1.3,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.3,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.3,
+          "target": 1.4000000000000001,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.4000000000000001,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.4000000000000001,
+          "target": 1.5000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.5000000000000002,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.5000000000000002,
+          "target": 1.6000000000000003,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.6000000000000003,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.6000000000000003,
+          "target": 1.7000000000000004,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.7000000000000004,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.7000000000000004,
+          "target": 1.8000000000000005,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.8000000000000005,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.8000000000000005,
+          "target": 1.9000000000000006,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.9000000000000006,
+          "duration": 0.10000000000000009
+        },
+        {
+          "start": 1.9000000000000004,
+          "target": 2.0000000000000004,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 2.0000000000000004,
+          "duration": 0.10000000000000009
+        }
+      ],
+      "csv_identical": true
+    },
+    {
+      "variant": "corrected",
+      "name": "h0.05-accumulated-e1.0-constant",
+      "exit": 1,
+      "records": [
+        {
+          "start": 0.0,
+          "target": 0.05,
+          "restart": 0,
+          "initialized": 0,
+          "flag": 1,
+          "returned": 0.05,
+          "duration": 0.05
+        },
+        {
+          "start": 0.05,
+          "target": 0.1,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.1,
+          "duration": 0.05
+        },
+        {
+          "start": 0.10000000000000002,
+          "target": 0.15000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.15000000000000002,
+          "duration": 0.05
+        },
+        {
+          "start": 0.15000000000000002,
+          "target": 0.2,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.2,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.2,
+          "target": 0.25,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.25,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.25,
+          "target": 0.3,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.3,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.3,
+          "target": 0.35,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.35,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.35,
+          "target": 0.39999999999999997,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.39999999999999997,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.39999999999999997,
+          "target": 0.44999999999999996,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.44999999999999996,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.44999999999999996,
+          "target": 0.49999999999999994,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.49999999999999994,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.49999999999999994,
+          "target": 0.5499999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.5499999999999999,
+          "duration": 0.04999999999999999
+        },
+        {
+          "start": 0.5499999999999999,
+          "target": 0.6,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.6,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.6,
+          "target": 0.65,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.65,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.65,
+          "target": 0.7000000000000001,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.7000000000000001,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.7000000000000001,
+          "target": 0.7500000000000001,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.7500000000000001,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.7500000000000001,
+          "target": 0.8000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.8000000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.8000000000000002,
+          "target": 0.8500000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.8500000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.8500000000000002,
+          "target": 0.9000000000000002,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.9000000000000002,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.9000000000000002,
+          "target": 0.9500000000000003,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 0.9500000000000003,
+          "duration": 0.050000000000000044
+        },
+        {
+          "start": 0.9500000000000002,
+          "target": 1.0,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 0,
+          "returned": 1.0,
+          "duration": 0.04999999999999982
+        },
+        {
+          "start": 1.0,
+          "target": 1.0000000000000002,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 1.0,
+          "duration": 2.220446049250313e-16
+        }
+      ],
+      "csv_identical": true
+    },
+    {
+      "variant": "corrected",
+      "name": "h0.1-accumulated-e1.0-first-at-or-after",
+      "exit": 1,
+      "records": [
+        {
+          "start": 0.0,
+          "target": 0.1,
+          "restart": 0,
+          "initialized": 0,
+          "flag": 1,
+          "returned": 0.1,
+          "duration": 0.1
+        },
+        {
+          "start": 0.1,
+          "target": 0.2,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.2,
+          "duration": 0.1
+        },
+        {
+          "start": 0.20000000000000004,
+          "target": 0.30000000000000004,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.30000000000000004,
+          "duration": 0.1
+        },
+        {
+          "start": 0.30000000000000004,
+          "target": 0.4,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.4,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.4,
+          "target": 0.5,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.5,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.5,
+          "target": 0.6,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.6,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.6,
+          "target": 0.7,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.7,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.7,
+          "target": 0.7999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.7999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.7999999999999999,
+          "target": 0.8999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.8999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.8999999999999999,
+          "target": 0.9999999999999999,
+          "restart": 0,
+          "initialized": 1,
+          "flag": 1,
+          "returned": 0.9999999999999999,
+          "duration": 0.09999999999999998
+        },
+        {
+          "start": 0.9999999999999999,
+          "target": 1.0,
+          "restart": 1,
+          "initialized": 1,
+          "flag": -27,
+          "returned": 0.9999999999999999,
+          "duration": 1.1102230246251565e-16
+        }
+      ],
+      "csv_identical": true
+    }
+  ],
+  "script_sha256": "82c2958e2de88bb5e4feb439575870c82e57a3a2dabccfed728a98cef9cee9ac",
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "protected_after": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "protected_unchanged": true
+}

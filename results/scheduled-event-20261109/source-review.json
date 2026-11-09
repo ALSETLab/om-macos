@@ -1,0 +1,37 @@
+{
+  "pinned_source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "files": [
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo",
+      "sha256": "cd5ea4751cba9cb70144d7b2247e818bb6dd44d85de23ece16442af3f8b779e6",
+      "unchanged_from_pinned_head": true,
+      "start_line": 1840,
+      "end_line": 1875,
+      "excerpt": "public function introduceOutputRealDerivatives\n\"Find output variables of Real type and replace them with derivative equation\n (e.g) output Real y;\n  $y_der = der(y)\n \"\n  input BackendDAE.BackendDAE inDAE;\n  output BackendDAE.BackendDAE outDAE;\nprotected\n  BackendDAE.EqSystem currentSystem;\n  DAE.ComponentRef newCref;\n  DAE.Exp lhs, rhs;\n  list<BackendDAE.Equation> newEqnlst;\n  list<BackendDAE.Var> daeVarsLst;\nalgorithm\n  {currentSystem} := inDAE.eqs;\n  daeVarsLst := {};\n  newEqnlst := {};\n  for var in BackendVariable.varList(currentSystem.orderedVars) loop\n    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) then\n      newCref := ComponentReference.appendStringLastIdent(\"_der\", var.varName); // append _der\n      newCref := ComponentReference.prependStringCref(\"$\", newCref); // prepend $\n      daeVarsLst := BackendVariable.makeVar(newCref) :: daeVarsLst;\n      lhs := Expression.crefExp(newCref);\n      rhs := IndexReduction.makeder(BackendVariable.varExp(var));\n      newEqnlst := BackendEquation.generateEquation(lhs, rhs, DAE.emptyElementSource, BackendDAE.EQ_ATTR_DEFAULT_BINDING) :: newEqnlst;\n    end if;\n  end for;\n  //BackendDump.dumpEquationList(newEqnlst, \"first order derivative equation\");\n\n  currentSystem := BackendVariable.addVarsDAE(daeVarsLst, currentSystem);\n  currentSystem.orderedEqs := BackendEquation.merge(currentSystem.orderedEqs, BackendEquation.listEquation(newEqnlst));\n\n  outDAE := BackendDAE.DAE({currentSystem}, inDAE.shared);\n\n  //BackendDump.printBackendDAE(outDAE);\nend introduceOutputRealDerivatives;"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/SimCode/SimCodeMain.mo",
+      "sha256": "78ee3ce81216a9c4a4c61c7e4e3c6cf1d3fb4a3f05fad25627ad12eed68ae9fe",
+      "unchanged_from_pinned_head": true,
+      "start_line": 1423,
+      "end_line": 1442,
+      "excerpt": "        ExecStat.execStat(\"Serialize dlow\");\n      end if;\n\n      isFMI2 := match kind\n        case TranslateModelKind.FMU(fmuType) then FMI.isFMIVersion20();\n        else false;\n      end match;\n      // FMI 2.0: enable postOptModule to create alias variables for output states\n      strPreOptModules := if (isFMI2) then SOME(\"introduceOutputAliases\"::BackendDAEUtil.getPreOptModulesString()) else NONE();\n\n      // FMI 2.0: enable postOptModule \"introduceOutputRealDerivatives\" to set maxOutputDerivativeOrder = 1\n      if (isFMI2 and fmuType == \"cs\") then\n        strPreOptModules := SOME(\"introduceOutputRealDerivatives\":: Util.getOption(strPreOptModules));\n      end if;\n\n      //BackendDump.printBackendDAE(dlow);\n      (dlow, initDAE, initDAE_lambda0, inlineData, removedInitialEquationLst) := BackendDAEUtil.getSolvedSystem(dlow,inFileNamePrefix,strPreOptModules=strPreOptModules);\n\n      // generate derivatives\n      if (isFMI2) and not Flags.isSet(Flags.FMI20_DEPENDENCIES) then"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/3rdParty/sundials-5.4.0/src/cvode/cvode.c",
+      "sha256": "42dfd44e40bfcab81b656f0d2714c0ea0bbd84b58ce2a2b66fdd9fcf63d2e1cd",
+      "unchanged_from_pinned_head": true,
+      "start_line": 1906,
+      "end_line": 1924,
+      "excerpt": "static int cvHin(CVodeMem cv_mem, realtype tout)\n{\n  int retval, sign, count1, count2;\n  realtype tdiff, tdist, tround, hlb, hub;\n  realtype hg, hgs, hs, hnew, hrat, h0, yddnrm;\n  booleantype hgOK;\n\n  /* If tout is too close to tn, give up */\n\n  if ((tdiff = tout-cv_mem->cv_tn) == ZERO) return(CV_TOO_CLOSE);\n\n  sign = (tdiff > ZERO) ? 1 : -1;\n  tdist = SUNRabs(tdiff);\n  tround = cv_mem->cv_uround * SUNMAX(SUNRabs(cv_mem->cv_tn), SUNRabs(tout));\n\n  if (tdist < TWO*tround) return(CV_TOO_CLOSE);\n\n  /*\n     Set lower and upper bounds on h0, and take geometric mean"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/3rdParty/sundials-5.4.0/include/cvode/cvode.h",
+      "sha256": "fce5467557ff5713a027211cc46f70536824f8a440641dc3dcd54ec1c27eade3",
+      "unchanged_from_pinned_head": true,
+      "start_line": 70,
+      "end_line": 80,
+      "excerpt": "#define CV_MEM_FAIL             -20\n#define CV_MEM_NULL             -21\n#define CV_ILL_INPUT            -22\n#define CV_NO_MALLOC            -23\n#define CV_BAD_K                -24\n#define CV_BAD_T                -25\n#define CV_BAD_DKY              -26\n#define CV_TOO_CLOSE            -27\n#define CV_VECTOROP_ERR         -28\n\n#define CV_PROJ_MEM_NULL        -29"
+    }
+  ]
+}

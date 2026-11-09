@@ -1,0 +1,11 @@
+export/export.log
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/run-scheduled-event.py", line 231, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/run-scheduled-event.py", line 168, in main
+    require(original.is_file(), 'Export did not create an FMU; inspect export/export.log even if omc exits zero')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/run-scheduled-event.py", line 32, in require
+    raise ValueError(message)
+ValueError: Export did not create an FMU; inspect export/export.log even if omc exits zero

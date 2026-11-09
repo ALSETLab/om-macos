@@ -1,0 +1,19 @@
+--- a/run-scheduled-event.py
++++ b/logging-worker.py
+@@ -64,7 +64,7 @@
+         unpacked = directory/'unpacked'
+         fmpy.extract(str(fmu), unzipdir=str(unpacked))
+         slave = FMU2Slave(guid=md.guid, unzipDirectory=str(unpacked), modelIdentifier=md.coSimulation.modelIdentifier, instanceName='scheduled')
+-        slave.instantiate()
++        slave.instantiate(loggingOn=True)
+         slave.setupExperiment(startTime=0., stopTime=3., tolerance=spec['tolerance'])
+         slave.setReal([refs['eventTime']], [case['event_time']])
+         slave.enterInitializationMode()
+@@ -102,6 +102,7 @@
+                 else:
+                     exact = advance(exact, u, end-point)
+                 slave.setReal([refs['u']], [u])
++                print(f'HOST_STEP n={n} point={point!r} h={h!r} end={end!r} u={u!r}', flush=True)
+                 slave.doStep(currentCommunicationPoint=point, communicationStepSize=h)
+                 observe(n, point, end, u)
+             slave.terminate()

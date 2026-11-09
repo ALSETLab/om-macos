@@ -1,0 +1,21 @@
+--- a/trace-scheduled-event.py
++++ b/trace-scheduled-event.py
+@@ -59,7 +59,7 @@
+             folder=root/variant
+             unpacked=folder/'unpacked'
+             unpacked.mkdir(parents=True)
+-            original=matrix/variant/(NAME+'_ARM64.fmu')
++            original=Path(original_summary['fmus'][variant]['source'])
+             with zipfile.ZipFile(original) as archive:
+                 archive.extractall(unpacked)
+             source=unpacked/'sources/simulation/solver/cvode_solver.c'
+@@ -106,6 +106,9 @@
+                     csv_identical=(out/'trajectory.csv').read_bytes()==(matrix/variant/name/'trajectory.csv').read_bytes()))
+                 save()
+         report['status']='OBSERVATIONS_COMPLETE' if all(c['csv_identical'] for c in report['cases']) else 'FAIL'
++    except Exception as error:
++        report.update(status='FAIL',exception=repr(error))
++        raise
+     finally:
+         report['protected_after']={p:sha(Path(p)) for p in protected}
+         report['protected_unchanged']=protected==report['protected_after']

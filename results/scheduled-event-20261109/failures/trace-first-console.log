@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/trace-scheduled-event.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/trace-scheduled-event.py", line 85, in main
+    alias=prepare(folder/(NAME+'.fmu'),ready)
+  File "/Users/USER/Developer/om-macos-scheduled-event-20261109/scripts/prepare-arm64-fmu.py", line 21, in prepare
+    raise ValueError("Expected darwin64 dylibs and no pre-existing aarch64-darwin folder")
+ValueError: Expected darwin64 dylibs and no pre-existing aarch64-darwin folder

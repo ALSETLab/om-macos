@@ -1,0 +1,973 @@
+{
+  "transformation": "Personal home path normalized in text; CSV bytes unchanged. Complete source/build/cache/binary trees remain external.",
+  "artifacts": [
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/summary.json",
+      "destination": "matrix-summary.json",
+      "role": "primary evidence",
+      "raw_sha256": "8f11180db9bc8d30ff4c539f844dd418826f2832f6921598e79ebbea534e94aa",
+      "imported_sha256": "6ea95a996ea016e29f4e7b95b0108d337e05007a9f343eb68430b77630f9272f",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/independent-verification.json",
+      "destination": "independent-verification.json",
+      "role": "primary evidence",
+      "raw_sha256": "8ebf9d890c8598759bc6a66a5ca9bff2a2a0be8e543c09b496f1d451c2ff51d5",
+      "imported_sha256": "8ebf9d890c8598759bc6a66a5ca9bff2a2a0be8e543c09b496f1d451c2ff51d5",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/summary.json",
+      "destination": "runtime-trace-summary.json",
+      "role": "primary evidence",
+      "raw_sha256": "b1b3fdf8b341a0072fc1502acc70cf625ba02ffa05d11ed30f97a5aa4e29e4b2",
+      "imported_sha256": "795ad98c6637f1a9cb47b08875636a427ed90060715c92b0899085c37a66037c",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/logging-review/summary.json",
+      "destination": "logging-summary.json",
+      "role": "primary evidence",
+      "raw_sha256": "297ce2a233275fc68d1f5c656a79c31df2c93bba6a9ab67357b3506f1c62b8fd",
+      "imported_sha256": "297ce2a233275fc68d1f5c656a79c31df2c93bba6a9ab67357b3506f1c62b8fd",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/source-review.json",
+      "destination": "source-review.json",
+      "role": "primary evidence",
+      "raw_sha256": "82666804ff3f9864555d8dc25a2210976ad59a52fd71becdfd662e508aaa6f56",
+      "imported_sha256": "55c9e2e9aad8baf0ac73ab1c4906966fe9eb082a36c28a6a0c665210151c67ea",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/diagnostic-causality.patch",
+      "destination": "diagnostic-causality.patch",
+      "role": "primary evidence",
+      "raw_sha256": "af1fc4e2c11e6dc0fd179ecb0bf65a467c8b3712de70864c694ffa050a21942c",
+      "imported_sha256": "af1fc4e2c11e6dc0fd179ecb0bf65a467c8b3712de70864c694ffa050a21942c",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/runtime-ScheduledResetCS/input-restart.patch",
+      "destination": "input-restart.patch",
+      "role": "primary evidence",
+      "raw_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "imported_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/observational.patch",
+      "destination": "observational.patch",
+      "role": "primary evidence",
+      "raw_sha256": "914e1ac0a4225e35b899958c22540310c379567ee0008e95020fe1e15a35399f",
+      "imported_sha256": "914e1ac0a4225e35b899958c22540310c379567ee0008e95020fe1e15a35399f",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-only.patch",
+      "destination": "logging-only.patch",
+      "role": "primary evidence",
+      "raw_sha256": "aa85a22754846b06a606dc42edcb05f6d6dfbb13a08efa3d66bc17b7a5ba88ba",
+      "imported_sha256": "aa85a22754846b06a606dc42edcb05f6d6dfbb13a08efa3d66bc17b7a5ba88ba",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0-constant/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc",
+      "imported_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0-last-before/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93",
+      "imported_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "imported_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "imported_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "1cf5876e6a8a4d6afd440fd101538c268445e61e33515203a7889d7c9da0aad2",
+      "imported_sha256": "1cf5876e6a8a4d6afd440fd101538c268445e61e33515203a7889d7c9da0aad2",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0375-constant/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516",
+      "imported_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f",
+      "imported_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "imported_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "imported_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-indexed-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.1-indexed-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "86a2dbd2f77aa2cdb33b95e7520473484104c0cf7b191d2caa27e5e43a706523",
+      "imported_sha256": "86a2dbd2f77aa2cdb33b95e7520473484104c0cf7b191d2caa27e5e43a706523",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-constant/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68",
+      "imported_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-last-before/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "121fa691fbe4bac5302d2abf06a27808e89c1043edca267618d08c3b8118c4d8",
+      "imported_sha256": "121fa691fbe4bac5302d2abf06a27808e89c1043edca267618d08c3b8118c4d8",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a",
+      "imported_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a",
+      "imported_sha256": "97f6a8c6cae23a5d37495c7e921a59eeabef308b73418073370a07f22228565a",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e",
+      "imported_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0375-constant/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc",
+      "imported_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d",
+      "imported_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "imported_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "imported_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.1-accumulated-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.1-accumulated-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b12f1ace2c78be4da90789af8df71a4a9971fd4bf1632981440375a87be1a7bb",
+      "imported_sha256": "b12f1ace2c78be4da90789af8df71a4a9971fd4bf1632981440375a87be1a7bb",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0-constant/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c",
+      "imported_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0-last-before/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a",
+      "imported_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "imported_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "imported_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b48d644851c93cbf799e8f4c416a0496b8ea02c5cf26693e60f5d41521fc1d53",
+      "imported_sha256": "b48d644851c93cbf799e8f4c416a0496b8ea02c5cf26693e60f5d41521fc1d53",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0375-constant/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566",
+      "imported_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4",
+      "imported_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "imported_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "imported_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-indexed-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.05-indexed-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "f467934a13d427681ed21f9dfa5cab84248ee32c79b0506e83dc2d595212240d",
+      "imported_sha256": "f467934a13d427681ed21f9dfa5cab84248ee32c79b0506e83dc2d595212240d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-constant/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-last-before/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0375-constant/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270",
+      "imported_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8",
+      "imported_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "imported_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "imported_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control/h0.05-accumulated-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/control__h0.05-accumulated-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "43814f77a6a24872c5ce25a50afc51466bc1aa097c2e433e982a5f2871e09804",
+      "imported_sha256": "43814f77a6a24872c5ce25a50afc51466bc1aa097c2e433e982a5f2871e09804",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc",
+      "imported_sha256": "9e63916e62415f3c7b05f832ccad0f299faf793d82d82a74d48da0f080b211dc",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93",
+      "imported_sha256": "97b9fff22a2448a08546850f748da0c35a7904bdf6d483868d018fb3ec65be93",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "imported_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "imported_sha256": "c44ad28d5e40786974e2bda1b558fe7e76e9a65deb79975579d8581c17528f23",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "11b9acde4b30410924107268826a58eae7a9d05b2a61b7301846e30673447fe2",
+      "imported_sha256": "11b9acde4b30410924107268826a58eae7a9d05b2a61b7301846e30673447fe2",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0375-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516",
+      "imported_sha256": "ead2a58f364f8867cd9cdc572d6784fa913fb361da25db48cc5faca76ef5c516",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f",
+      "imported_sha256": "d3eea5b9edbe46b1bd3bc368639e43ff4ad5b4ec01571a45d02593c46451b50f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "imported_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "imported_sha256": "77b8dd443a6d9089c9438022a0ef0534d5e01f8762dbe81be51a720dd480d31f",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-indexed-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.1-indexed-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "a515ae5311d1af71c0c3981f43ded54b3be05d35c5ac7f6f1a428fe6415605d5",
+      "imported_sha256": "a515ae5311d1af71c0c3981f43ded54b3be05d35c5ac7f6f1a428fe6415605d5",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68",
+      "imported_sha256": "cbc8b4527bb1c2c22644b443459bbe5e8bf6900049da8c3279b2ecaef527fa68",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "45e15605b30640e1b6278ead51e2994f8bd6d5905aafdfef0d65ace94f507616",
+      "imported_sha256": "45e15605b30640e1b6278ead51e2994f8bd6d5905aafdfef0d65ace94f507616",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1",
+      "imported_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1",
+      "imported_sha256": "bcc64c8a8f014e396e0af493a2d80b43b5fb824a3082b2f0a474efd96361bcf1",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e",
+      "imported_sha256": "29dc0614360f064be6c321933f8d88c02f93e80b4acfc4fb0b193a012f1f722e",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0375-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc",
+      "imported_sha256": "03c24ae61b2ef72bc53d90ca7d9b05dae8dc74ce59961d5a318c81421f050fcc",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d",
+      "imported_sha256": "e6dd02b97b18dbe9f7c6dfdf9cc6a101d459290f4832ded36b724a33bc418b3d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "imported_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "imported_sha256": "0ef51df13912136c56e425525a909c51f9b50afbb7bcb4ecd31153b60240344d",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.1-accumulated-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.1-accumulated-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b22812d7400b9fa29b673190cf3ace5adebe4c663e276c04bb941f62fd651177",
+      "imported_sha256": "b22812d7400b9fa29b673190cf3ace5adebe4c663e276c04bb941f62fd651177",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c",
+      "imported_sha256": "0fb874d49ff5d7b9a636935ceeb7cb26db3347bb5b05443891c82224d43d5b5c",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a",
+      "imported_sha256": "0a33a8fe5d4081187a12928b3b6dd6faa83a2232e89ee077f5164c49f8c78b0a",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "imported_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "imported_sha256": "66b0edbbb6cbbeaba3590d90ffb4d0e6fa39cfa0de3831261af6169eaf209f95",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "bf547a086514d36ff6b6a5f96a72f5f0afb6707f6ab1fc099d64776a61d3c9cc",
+      "imported_sha256": "bf547a086514d36ff6b6a5f96a72f5f0afb6707f6ab1fc099d64776a61d3c9cc",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0375-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566",
+      "imported_sha256": "e853e13750c8b43d470b9d0211931f074e2aa43fb889f0774e2d356c3f51d566",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4",
+      "imported_sha256": "197af86c66495668ce47f2e22df8b5a11561b4d610c3adb9cca00c5bd46f71b4",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "imported_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "imported_sha256": "543ca19615ec4f09ce6bf16b7b568a9e0e5c65e92ac5b492e1c1f9c2d8f48b57",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-indexed-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.05-indexed-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "d82fb5e5aace50d30026b2ca28924838c4c530df2b5da8a237f220f6f67be9ca",
+      "imported_sha256": "d82fb5e5aace50d30026b2ca28924838c4c530df2b5da8a237f220f6f67be9ca",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "imported_sha256": "b27a31a40b72ade8dc2778c74bc1ec0eae818ccd05f0cf9947e5bb3fcd628526",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0375-constant/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0375-constant.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270",
+      "imported_sha256": "9b134fbf76d4a660b0240579125de4c89ae9f715580d1c96e11d3f6e8d880270",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0375-last-before/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0375-last-before.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8",
+      "imported_sha256": "4f1f5b969d53e9134d2b762c6c1f939cadce522a32f4b8115f88c2f7e4be1ff8",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0375-first-at-or-after/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0375-first-at-or-after.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "imported_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0375-first-at-or-after-repeat/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0375-first-at-or-after-repeat.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "imported_sha256": "9f15c258cc7e7dda1c42f2c1dcc1779dbcc379cad897e0e2df366deade798298",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/corrected/h0.05-accumulated-e1.0375-next-boundary/trajectory.csv",
+      "destination": "csv/corrected__h0.05-accumulated-e1.0375-next-boundary.csv",
+      "role": "complete or preserved partial numerical trajectory",
+      "raw_sha256": "6e63b2e22aa02c368dbdcf6ab3e1761d9e7bfb684426b27d98f254a61cd1c589",
+      "imported_sha256": "6e63b2e22aa02c368dbdcf6ab3e1761d9e7bfb684426b27d98f254a61cd1c589",
+      "csv_bytes_unchanged": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/logging-review/control-h0.05-accumulated-e1.0-constant/worker.log",
+      "destination": "logs/logging-review__control-h0.05-accumulated-e1.0-constant__worker.log",
+      "role": "observational log",
+      "raw_sha256": "5daccb133d50f7979367f2cb9feb1f961172a4158ec30faa75a387415702d277",
+      "imported_sha256": "dac285b9789d05c7163fe2d0692f8b9a5ae9b98f22f7d04a525dd8bea02c8fce",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/logging-review/control-h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "destination": "logs/logging-review__control-h0.1-accumulated-e1.0-first-at-or-after__worker.log",
+      "role": "observational log",
+      "raw_sha256": "f2d4dfe5d722bdc41c632b8cab522ef0e3879e6e037ca36d38f76728ba300c6e",
+      "imported_sha256": "3c3a5e4efe27153e5aca8b6ae58c3e17cb952a06e555dff7c573abf82bd0ab33",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/logging-review/corrected-h0.05-accumulated-e1.0-constant/worker.log",
+      "destination": "logs/logging-review__corrected-h0.05-accumulated-e1.0-constant__worker.log",
+      "role": "observational log",
+      "raw_sha256": "6beda87dee42c032287475ab4099a9931baba20f640628c232aa4f3537ff1ad9",
+      "imported_sha256": "0b874c7d1644632c993f90d72a8bbfdae2939b01d018d4d176636d9f921c1d94",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/logging-review/corrected-h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "destination": "logs/logging-review__corrected-h0.1-accumulated-e1.0-first-at-or-after__worker.log",
+      "role": "observational log",
+      "raw_sha256": "1c87748fe736589e5107ee9ec3bf8164470c3a372361ba783d06d6ff47067cbf",
+      "imported_sha256": "1806752919ec3b2d7bff919f9dc375e0c627f5a35330b3b1b2bf00e9c76a888f",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/h0.05-accumulated-e1.0-constant/worker.log",
+      "destination": "logs/runtime-trace-02__control__h0.05-accumulated-e1.0-constant__worker.log",
+      "role": "observational log",
+      "raw_sha256": "66ee8e0c70a3f280567eac642a23a063dcaf840e024c9f45e1e1095783697720",
+      "imported_sha256": "e6d6604b0c2c6f152564d5db15b137b4081b3eee77b472896788c7f5eada231d",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/control/h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "destination": "logs/runtime-trace-02__control__h0.1-accumulated-e1.0-first-at-or-after__worker.log",
+      "role": "observational log",
+      "raw_sha256": "fc79b3fe96dd2169a1209c4d6a5abad597aeb9c0a0edbf85f0535a3752781284",
+      "imported_sha256": "6aaf0fff9548c5abf51c3ed65f40d6aa696fbdea8522f4912f847e1586f77a89",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.05-accumulated-e1.0-constant/worker.log",
+      "destination": "logs/runtime-trace-02__corrected__h0.05-accumulated-e1.0-constant__worker.log",
+      "role": "observational log",
+      "raw_sha256": "3c491e2b5adf2de3d4bade2ba6c293549afcb7e2ffd7d457737d0c1c38f2aceb",
+      "imported_sha256": "558cff760e29c8d65d11a5571da7afda49263f13e524b2ef06743f378b145fd9",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.1-accumulated-e1.0-first-at-or-after/worker.log",
+      "destination": "logs/runtime-trace-02__corrected__h0.1-accumulated-e1.0-first-at-or-after__worker.log",
+      "role": "observational log",
+      "raw_sha256": "3ba7094d447b6321a5b04ec7c05356d43f445b4d01bb853989acf32c4e4f3e3d",
+      "imported_sha256": "506ce2b111c5357caf0cb1bfbe6ff9e3e3a5525353b4f728e4e2362acc3159a9",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix/summary.json",
+      "destination": "failures/matrix__summary.json",
+      "role": "pre-simulation failure",
+      "raw_sha256": "8c4d2fdbaf5d205825950042e34d0e0c6204d94c788f2bf5cab2efdf5a2cf780",
+      "imported_sha256": "cc59f6b71066df0130b94e330f2cf65ca6795566294f2ed5e6241aeac9de16f2",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix/export/export.log",
+      "destination": "failures/matrix__export__export.log",
+      "role": "pre-simulation failure",
+      "raw_sha256": "5c0784ea3e2254a1931a43975a7a8fe4c3c9b481b85df0430ad7220446fb3ef0",
+      "imported_sha256": "bf8d0f6775105ecdfa99779d0fcb7d81fb21e3c965a4971b7e44e634a4999c31",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix/export/export.mos",
+      "destination": "failures/matrix__export__export.mos",
+      "role": "pre-simulation failure",
+      "raw_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "imported_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix/export/ScheduledResetCS.mo",
+      "destination": "failures/matrix__export__ScheduledResetCS.mo",
+      "role": "pre-simulation failure",
+      "raw_sha256": "879dace78f16e6306f54ed7b7151531bdd60d151e470780ceb351d2f7684ccb4",
+      "imported_sha256": "879dace78f16e6306f54ed7b7151531bdd60d151e470780ceb351d2f7684ccb4",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-console.log",
+      "destination": "failures/matrix-console.log",
+      "role": "failed runner output",
+      "raw_sha256": "b6089575a81da28e595e67b2390c354e6ec123e93b0d7b9d2c37212949396eeb",
+      "imported_sha256": "0229fdafa3f569695fa03d32fa31677aac64624b07d46542b04877992c7e93d9",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-02/summary.json",
+      "destination": "failures/matrix-02__summary.json",
+      "role": "pre-simulation failure",
+      "raw_sha256": "ab949e494166e13337f9edae210b86b969db459620556f64a59266aacba4182c",
+      "imported_sha256": "a87e051dafb74e47c62312c85e62d9aada865f5129aa2a53ecfc433ea472c10c",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-02/export/export.log",
+      "destination": "failures/matrix-02__export__export.log",
+      "role": "pre-simulation failure",
+      "raw_sha256": "884e3c48e0c8fe01e67c6c4f54710c629b190a2f336a6753de74de93584b349d",
+      "imported_sha256": "884e3c48e0c8fe01e67c6c4f54710c629b190a2f336a6753de74de93584b349d",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-02/export/export.mos",
+      "destination": "failures/matrix-02__export__export.mos",
+      "role": "pre-simulation failure",
+      "raw_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "imported_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-02/export/ScheduledResetCS.mo",
+      "destination": "failures/matrix-02__export__ScheduledResetCS.mo",
+      "role": "pre-simulation failure",
+      "raw_sha256": "a572ba5b9c4c2a2e7399326ec80c35c5c4d626a9050890cf8b9625a4955341bf",
+      "imported_sha256": "a572ba5b9c4c2a2e7399326ec80c35c5c4d626a9050890cf8b9625a4955341bf",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-02-console.log",
+      "destination": "failures/matrix-02-console.log",
+      "role": "failed runner output",
+      "raw_sha256": "f7bc30e944cbf86269fca95367010d2e8dcab31b075efd16c1d3b5eabc574a37",
+      "imported_sha256": "e2de949d01c006ef6dc7a69fef85ed0872db52339f720934d1be1f9a3e63828e",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-03/summary.json",
+      "destination": "failures/matrix-03__summary.json",
+      "role": "pre-simulation failure",
+      "raw_sha256": "eb6439fcd391bb98cf2b3d4a79c180ec22c26e873bec225f73c7272c543c91a8",
+      "imported_sha256": "2f75033e997426424ebe22376051cfbc436f6dd157c3f99df30d23caf5e29b7b",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-03/export/export.log",
+      "destination": "failures/matrix-03__export__export.log",
+      "role": "pre-simulation failure",
+      "raw_sha256": "884e3c48e0c8fe01e67c6c4f54710c629b190a2f336a6753de74de93584b349d",
+      "imported_sha256": "884e3c48e0c8fe01e67c6c4f54710c629b190a2f336a6753de74de93584b349d",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-03/export/export.mos",
+      "destination": "failures/matrix-03__export__export.mos",
+      "role": "pre-simulation failure",
+      "raw_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "imported_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-03/export/ScheduledResetCS.mo",
+      "destination": "failures/matrix-03__export__ScheduledResetCS.mo",
+      "role": "pre-simulation failure",
+      "raw_sha256": "3e00d945d92129dd76d342b5eaa129d79f92da803ba111a4f2d774c5aadba64f",
+      "imported_sha256": "3e00d945d92129dd76d342b5eaa129d79f92da803ba111a4f2d774c5aadba64f",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-03-console.log",
+      "destination": "failures/matrix-03-console.log",
+      "role": "failed runner output",
+      "raw_sha256": "f7bc30e944cbf86269fca95367010d2e8dcab31b075efd16c1d3b5eabc574a37",
+      "imported_sha256": "e2de949d01c006ef6dc7a69fef85ed0872db52339f720934d1be1f9a3e63828e",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/export-review/review.log",
+      "destination": "failures/export-review.log",
+      "role": "native translate and CS backend diagnostic",
+      "raw_sha256": "2d7a0e715ca42558229c5868f54cd3fcce44e6bbed54c6add1326c68ef0a712b",
+      "imported_sha256": "2d7a0e715ca42558229c5868f54cd3fcce44e6bbed54c6add1326c68ef0a712b",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/export-review/review.mos",
+      "destination": "failures/export-review.mos",
+      "role": "diagnostic invocation",
+      "raw_sha256": "db60c5a9c125e2ef0ed87c9efebd8feb123dc28464e5c4d17774f29b67f7b42b",
+      "imported_sha256": "db60c5a9c125e2ef0ed87c9efebd8feb123dc28464e5c4d17774f29b67f7b42b",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace/summary.json",
+      "destination": "failures/trace-first-summary.json",
+      "role": "incomplete trace attempt; wrapper exception is authoritative",
+      "raw_sha256": "4a3ebbe4ca6ab38d1ff382c5cc074ec435e745820e1fdc9caf5d1e087b2bfc5b",
+      "imported_sha256": "2d2f6e93e238b6891595cece4b61781e5bc77aa540bcb9af2dec7074e23b0bc0",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-console.log",
+      "destination": "failures/trace-first-console.log",
+      "role": "rejected pre-existing platform alias, before simulation",
+      "raw_sha256": "c45a074826d04b146f56cbe5d918ec809489556ca704671432c9fddc3ed71973",
+      "imported_sha256": "092a3f940fa0be16bbc66738652b3b4ca0f8fbd1ed832ff035f9cce75d35d3be",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/trace-harness-correction.patch",
+      "destination": "trace-harness-correction.patch",
+      "role": "trace harness correction; no solver change",
+      "raw_sha256": "25f75380cd6610576fe68492bd0568ff2cb32c595c0f260eb724de4aa7e0f301",
+      "imported_sha256": "25f75380cd6610576fe68492bd0568ff2cb32c595c0f260eb724de4aa7e0f301",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control-build/unpacked/sources/ScheduledResetCS.c",
+      "destination": "generated/ScheduledResetCS.c",
+      "role": "generated event equations and scheduling",
+      "raw_sha256": "a9dafa3b7d5f551fbde02607f77746c888665e49eeb64da1359eededd9d895d6",
+      "imported_sha256": "3827692efe48e5b33c2913f75305fc538b082c2788d5aba3e3ef3335d1b1ede1",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control-build/unpacked/sources/ScheduledResetCS_05evt.c",
+      "destination": "generated/ScheduledResetCS_05evt.c",
+      "role": "generated event equations and scheduling",
+      "raw_sha256": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+      "imported_sha256": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/export/export.mos",
+      "destination": "export.mos",
+      "role": "successful export recipe",
+      "raw_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "imported_sha256": "acc9bf5e005b768df908a237b8d2e67538202df8616d330dd03a2a32193d8761",
+      "csv_bytes_unchanged": false
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix-04/control-build/unpacked/modelDescription.xml",
+      "destination": "modelDescription.xml",
+      "role": "CS-only metadata, fixed parameter and local diagnostic causality",
+      "raw_sha256": "50f5e0e61fcb4ab269dbc8f78ffc254b8a8d93ecbb71dea552e0ebec5c2b49ab",
+      "imported_sha256": "50f5e0e61fcb4ab269dbc8f78ffc254b8a8d93ecbb71dea552e0ebec5c2b49ab",
+      "csv_bytes_unchanged": false
+    }
+  ]
+}

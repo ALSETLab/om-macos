@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Import/provenance and code review; event matrix remains unaccepted",
+  "imported_artifacts": 121,
+  "raw_log_receipts": 112,
+  "checks": {
+    "raw_and_normalized_hashes": true,
+    "all_csv_bytes_preserved": true,
+    "trace_script_matches_executed": true,
+    "verifier_matches_executed": true,
+    "predeclared_spec_unchanged": true
+  },
+  "outcomes": {
+    "main_pass": 55,
+    "main_total": 64,
+    "repeat_complete": 13,
+    "repeat_total": 16,
+    "all_available_points": 2250,
+    "missing_planned_points": 230
+  },
+  "review_notes": [
+    "No accepted compiler/runtime/helper change; new fixture/runners and evidence only.",
+    "The corrected input guard is unchanged from PR14.",
+    "Two observational trace print statements are the only solver-source changes; four traced CSVs match originals.",
+    "Prior dated result and patch files must remain unchanged; private repository only.",
+    "No GitHub Actions workflows are configured; local static/provenance checks are reported separately from numerical findings."
+  ]
+}

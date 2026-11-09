@@ -1,0 +1,9 @@
+false
+"[/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/matrix/export/ScheduledResetCS.mo:8:10-8:18:writable] Error: No viable alternative near token: discrete
+"
+true
+""
+""
+"Error: Failed to load package ScheduledResetCS (default) using MODELICAPATH /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries.
+Error: Class ScheduledResetCS not found in scope <top>.
+"
