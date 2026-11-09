@@ -48,3 +48,7 @@ The unmodified FMU fails at t=4.95 when its communication point is computed as `
 This establishes sensitivity to floating-point communication-time arithmetic for this fixture. It does not establish the exact internal CVODE mechanism or general correctness of the restart experiment. Direct simple-step, constant, alternating, exponential and ramp exploratory inputs passed; replacing recorded inputs with analytically computed coupled inputs also passed. Those exploratory runs are distinct from the repeatable differential acceptance matrix.
 
 Next inspect the unmodified runtime at the first divergent interval, including its communication-time comparisons and CVODE history/restart paths. Preserve the frozen failing trace while seeking a shorter synthetic fixture and testing nearby step/tolerance choices. Keep the local repair experimental until that scope is understood. Broader nonlinear/event-rich coupling, reset/rollback and FMI3 remain separate work.
+
+## Subsequent diagnosis
+
+The [runtime trace and single-boundary intervention](CVODE-CLOCK-DIAGNOSIS.md) now support missing history invalidation at the changed input as this fixture's failure mechanism. Both observational traces preserve the baseline CSV bytes; restarting only at t=4.9 preserves earlier outputs and removes the threshold failure. The broader scope and production suitability of the general repair remain open.

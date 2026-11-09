@@ -20,3 +20,5 @@ All 216 expanded cases pass, with worst absolute error below 2.34e-10 against th
 ## Single-FMU reduction, 2026-11-09
 
 The earlier coupled control fails again at h=0.05. A [one-FMU replay](HELD-INPUT-REPRODUCER.md) now preserves that failure with 99 held inputs: unmodified indexed-clock error 4.33e-7; repaired error below 4.39e-11. Accumulated-clock controls pass, and Modelica-FMI agrees with FMPy when the clock arithmetic is matched. The original cross-host expectation failure is preserved. This supersedes the reduction as an unexecuted next step above; inspect the runtime's sensitivity to tiny communication-time differences next, before expanding coupling complexity.
+
+The subsequent [CVODE diagnosis](CVODE-CLOCK-DIAGNOSIS.md) isolates the final input boundary: old multistep history allows an inaccurate fifth-order step, while the passing clock falls to first order after more rejections. A restart only at that boundary fixes the final error without changing earlier outputs. Next run a bounded changed-input/unchanged-input, clock and step/tolerance regression matrix; the diagnostic time-window intervention is not a deployable repair.
