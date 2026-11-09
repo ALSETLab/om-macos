@@ -41,3 +41,9 @@ The reconstructed Nov8 app now passes owner-account baseline GUI acceptance on t
 The [single-FMU reproducer](HELD-INPUT-REPRODUCER.md) distinguishes unmodified and locally repaired runtimes and explains the observed cross-host difference by communication-clock arithmetic. Read [the evidence](../results/gui-science-20261109/README.md). Next inspect that runtime sensitivity and seek a shorter synthetic failing sequence. Full Qt/Chromium provenance, distribution terms and signing remain separate release gates; upstream contact remains on hold.
 
 The [CVODE runtime diagnosis](CVODE-CLOCK-DIAGNOSIS.md) is now complete for the frozen failing case. Read-only traces preserve its CSVs, and one restart at the final changed-input boundary removes the failure while preserving earlier values. Before promoting any general restart policy, test its scope across both clocks, nearby step/tolerance choices, unchanged inputs and initialization. No installed-runtime change or broader coupling expansion was made.
+
+## Bounded restart regression, 2026-11-09
+
+The [predeclared matrix](INPUT-RESTART-MATRIX.md) is complete:360/360 repaired runs pass; six of 360 unmodified controls reproduce the frozen failure. Both clocks, three exported tolerances/steps, initialization, duplicate setters and unchanged/temporarily restored inputs are covered. All 324 byte-identity checks and the independent 50-digit check of 72,000 points pass. See [results](../results/input-restart-matrix-20261109/README.md).
+
+The next scientific scope is to review multiple real inputs, non-input real parameters and reset/reinitialization/state transitions for the general policy, then define focused regression cases where supported. Wider coupling and any installed-runtime promotion remain deferred. The matrix does not clear release/provenance/signing gates or authorize upstream contact.

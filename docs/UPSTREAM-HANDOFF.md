@@ -41,3 +41,5 @@ The [M2 Max second-machine rebuild](../results/M2MAX-LAPTOP-2026-11-03.txt) subs
 ## Scoped runtime diagnosis, 2026-11-09
 
 The [one-FMU history diagnosis](CVODE-CLOCK-DIAGNOSIS.md) now adds direct solver traces and a final-boundary-only intervention to the earlier coupled input-restart evidence. It supports stale multistep history at a changed input as the failure mechanism for this fixture and explains the clock-dependent adaptive path. The intervention is diagnostic only; the general restart policy still needs bounded regression coverage. Scientific tests have resumed, superseding the historical pause above. No upstream submission or contact has occurred.
+
+The subsequent [bounded input-restart matrix](INPUT-RESTART-MATRIX.md) adds720 runs with both clocks, nearby exported steps/tolerances and initialization/unchanged-input checks. All 360 repaired cases pass; six unmodified replay failures remain. The general policy is still confined to freshly built FMUs. Multiple-input/parameter and lifecycle coverage, general FMI compliance and installed-runtime promotion remain open; no upstream submission or contact has occurred.

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py", line 306, in <module>
+    worker(Path(sys.argv[2]), Path(sys.argv[3]), Path(sys.argv[4]), sys.argv[5], float(sys.argv[6]), Path(sys.argv[7]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py", line 67, in worker
+    raise ValueError('Exported tolerance differs from matrix')
+ValueError: Exported tolerance differs from matrix

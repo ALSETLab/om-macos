@@ -1,0 +1,2663 @@
+{
+  "status": "PASS",
+  "spec_sha256": "f9d163f5a98806536553dbdea18f6638d5539ee560d1c89e6583c01ad1e1312e",
+  "fixture_sha256": "1fcb39cdf98d1e738af2c177cf0c0c46bf12743e8236d4fa6c914bc8d383e1f0",
+  "runner_sha256": "cd8e83713b42c5c823ea76f3d4b413fbc5aff2126d7b42cfd84acc72dfcac0a4",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/export",
+      "log": "stage-b-t1e-10/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB",
+      "log": "stage-b-t1e-10/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB",
+      "log": "stage-b-t1e-10/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build",
+      "log": "stage-b-t1e-10/control-build/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build",
+      "log": "stage-b-t1e-10/control-build/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-10",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control",
+      "log": "stage-b-t1e-10/control/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/repaired/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-10",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/repaired/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/repaired",
+      "log": "stage-b-t1e-10/repaired/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/export",
+      "log": "stage-b-t1e-11/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB",
+      "log": "stage-b-t1e-11/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB",
+      "log": "stage-b-t1e-11/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build",
+      "log": "stage-b-t1e-11/control-build/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build",
+      "log": "stage-b-t1e-11/control-build/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-11",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control",
+      "log": "stage-b-t1e-11/control/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/repaired/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-11",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/repaired/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/repaired",
+      "log": "stage-b-t1e-11/repaired/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/export",
+      "log": "stage-b-t1e-12/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB",
+      "log": "stage-b-t1e-12/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB",
+      "log": "stage-b-t1e-12/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build",
+      "log": "stage-b-t1e-12/control-build/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build",
+      "log": "stage-b-t1e-12/control-build/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-12",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control",
+      "log": "stage-b-t1e-12/control/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "stage-b",
+        "1e-12",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired",
+      "log": "stage-b-t1e-12/repaired/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/export",
+      "log": "probe-t1e-12/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS",
+      "log": "probe-t1e-12/runtime-InputDiscontinuityCS/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS",
+      "log": "probe-t1e-12/runtime-InputDiscontinuityCS/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build",
+      "log": "probe-t1e-12/control-build/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build",
+      "log": "probe-t1e-12/control-build/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control/InputDiscontinuityCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "probe",
+        "1e-12",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control",
+      "log": "probe-t1e-12/control/worker.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/scripts/run-input-restart-matrix.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired/InputDiscontinuityCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/research/INPUT-RESTART-MATRIX.json",
+        "/Users/USER/Developer/om-macos-input-matrix-20261109/models/held-input-replay.json",
+        "probe",
+        "1e-12",
+        "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired/cases.json"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired",
+      "log": "probe-t1e-12/repaired/worker.log",
+      "exit": 0
+    }
+  ],
+  "builds": [
+    {
+      "original_sha256": "712a51e23b05ef0586b0bcd9573b8c81f838a7bd62fe5047e9ae3ce3a9c0bb28",
+      "rebuilt_sha256": "c672d533d74b12d2119cdd0bac9b5183ab9a0612328c17dfe624cfd72d10d898",
+      "patch": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+      "after_sha256": "b607cff810dd699cd6fe24cce7a4454156f67d05d00739787c80af9eb294bc46",
+      "scope": "Only this freshly exported FMU; no installed runtime change.",
+      "family": "stage-b",
+      "tolerance": 1e-10,
+      "model_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+      "generated_model_sha256": "d83d9463006eb5b2f8289d02f0c6edbead09ce13bd1c81bf4c7dcc0a6fb6dddc",
+      "source_files_compared": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c"
+      ],
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control-build/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control/StageB_ARM64.fmu",
+        "source_sha256": "5f5a8f208c7b2b696c7b44830368d8d69ee9462803a78f81051613167b76cd0f",
+        "destination_sha256": "bb4a3fc6e58949eec6234941c3bdc99f4b836fd097fb35a45e1be73f14192ec4",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repaired": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/runtime-StageB/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/repaired/StageB_ARM64.fmu",
+        "source_sha256": "c672d533d74b12d2119cdd0bac9b5183ab9a0612328c17dfe624cfd72d10d898",
+        "destination_sha256": "fb39ab4033d4b70315f6d5c48b6d13b315c92cda8f93a7ea3f1c705ad228919a",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    },
+    {
+      "original_sha256": "a2d1777bd4ba3711bee14665be9282ef73d64641aad302313b543b6f234e7145",
+      "rebuilt_sha256": "78476c5aed013bd12dfa81fb1b2f99c907175046ca9643d5083686c099718aa1",
+      "patch": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+      "after_sha256": "b607cff810dd699cd6fe24cce7a4454156f67d05d00739787c80af9eb294bc46",
+      "scope": "Only this freshly exported FMU; no installed runtime change.",
+      "family": "stage-b",
+      "tolerance": 1e-11,
+      "model_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+      "generated_model_sha256": "14831f5baaa7d526a2b557181bc6205c9bef23d4dd13441460be319f1b474b2f",
+      "source_files_compared": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c"
+      ],
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control-build/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control/StageB_ARM64.fmu",
+        "source_sha256": "43c9a4828d262dff7285246bc5b09843f0bbdaa21b3678c7f6d0e62251876be4",
+        "destination_sha256": "343d3e8a08699eaf87d2f069d84210464de7be7f63b3b5d6b6865af5881992b7",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repaired": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/runtime-StageB/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/repaired/StageB_ARM64.fmu",
+        "source_sha256": "78476c5aed013bd12dfa81fb1b2f99c907175046ca9643d5083686c099718aa1",
+        "destination_sha256": "33a6d546a9767c4d1c34ac8f9f18073b0b01e6f7e1feafa37c78437536daa6c7",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    },
+    {
+      "original_sha256": "84e171c67723bdf885a7fe3c607ae7d26180ab75c0036521c5d88b23d04d5b8f",
+      "rebuilt_sha256": "558cd8095c74100950cd26718f491f63d7f598773452dd196a79376a2ea5aa7b",
+      "patch": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+      "after_sha256": "b607cff810dd699cd6fe24cce7a4454156f67d05d00739787c80af9eb294bc46",
+      "scope": "Only this freshly exported FMU; no installed runtime change.",
+      "family": "stage-b",
+      "tolerance": 1e-12,
+      "model_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+      "generated_model_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+      "source_files_compared": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c"
+      ],
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control-build/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/StageB_ARM64.fmu",
+        "source_sha256": "585d717d1f563372be9d74f2e4ca2aac8aa5c6e4055cb6053fa7a9dd4eb7a004",
+        "destination_sha256": "ed929793acfc4305aeeff7cd11b0be63f1f0b9384d28d1dd1b10d4c55133fb9e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repaired": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/StageB.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/StageB_ARM64.fmu",
+        "source_sha256": "558cd8095c74100950cd26718f491f63d7f598773452dd196a79376a2ea5aa7b",
+        "destination_sha256": "0789a1c1a904d5ea27decb58dec5659265c8864e02247a364f7ddbc101cdb4ea",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    },
+    {
+      "original_sha256": "789246551ea78ee07825816e4cae29222f499a6ecfa87df4cc5f16355aa07d2a",
+      "rebuilt_sha256": "c70a912b4af564c40bd0ec96fd6c100dc54e1089142722e9764cf9582f7be548",
+      "patch": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS/input-restart.patch",
+      "patch_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "before_sha256": "995ddb4e476f0e71db9e469191785b8e12ef49810d29af447bb7d04887bd6d79",
+      "after_sha256": "1c182595cbcabc6341630c38c6a6d1c2da5500ab982d5df76234aec320bc8920",
+      "scope": "Only this freshly exported FMU; no installed runtime change.",
+      "family": "probe",
+      "tolerance": 1e-12,
+      "model_sha256": "519f0d9a925bf02ae29be1deac578520c936b35f20bbbd7d5b993b146bfa5b31",
+      "generated_model_sha256": "519f0d9a925bf02ae29be1deac578520c936b35f20bbbd7d5b993b146bfa5b31",
+      "source_files_compared": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c"
+      ],
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control-build/InputDiscontinuityCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control/InputDiscontinuityCS_ARM64.fmu",
+        "source_sha256": "f6be8b5ce1f7b4723c6f5167f4357b3ae7dfe849a4b0293cc81d1173038c0c97",
+        "destination_sha256": "44660d2a88effd6372b032ebf3010ec1c2cf112cbc8554aead0040d6fe285089",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repaired": {
+        "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/runtime-InputDiscontinuityCS/InputDiscontinuityCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired/InputDiscontinuityCS_ARM64.fmu",
+        "source_sha256": "c70a912b4af564c40bd0ec96fd6c100dc54e1089142722e9764cf9582f7be548",
+        "destination_sha256": "92d7fed776b0242e5f7e375ecac649b26352dd7462cbb3d0a8c423241527692b",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    }
+  ],
+  "groups": [
+    {
+      "family": "stage-b",
+      "tolerance": 1e-10,
+      "variant": "control",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-10": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-10
+    },
+    {
+      "family": "stage-b",
+      "tolerance": 1e-10,
+      "variant": "repaired",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-10": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-10
+    },
+    {
+      "family": "stage-b",
+      "tolerance": 1e-11,
+      "variant": "control",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-11": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-11
+    },
+    {
+      "family": "stage-b",
+      "tolerance": 1e-11,
+      "variant": "repaired",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-11": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-11
+    },
+    {
+      "family": "stage-b",
+      "tolerance": 1e-12,
+      "variant": "control",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-12": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-12
+    },
+    {
+      "family": "stage-b",
+      "tolerance": 1e-12,
+      "variant": "repaired",
+      "cases": 108,
+      "effective_tolerance_counts": {
+        "1e-12": 108
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-12
+    },
+    {
+      "family": "probe",
+      "tolerance": 1e-12,
+      "variant": "control",
+      "cases": 36,
+      "effective_tolerance_counts": {
+        "1e-12": 36
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-12
+    },
+    {
+      "family": "probe",
+      "tolerance": 1e-12,
+      "variant": "repaired",
+      "cases": 36,
+      "effective_tolerance_counts": {
+        "1e-12": 36
+      },
+      "fmpy_version": "0.3.32",
+      "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "machine": "arm64",
+      "instance_policy": "Fresh FMU instance per case, one extraction and process per variant/export.",
+      "exported_tolerance": 1e-12
+    }
+  ],
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499"
+  },
+  "checks": {
+    "expected_case_count": true,
+    "unique_cases": true,
+    "all_repaired_pass": true,
+    "all_initializations_pass": true,
+    "all_grids_complete": true,
+    "pinned_control_fails": true,
+    "pinned_repair_passes": true,
+    "frozen_control_byte_identical": true,
+    "redundant_and_unchanged_inputs_identical": true
+  },
+  "variants": {
+    "control": {
+      "cases": 360,
+      "passed": 354,
+      "failed_ids": [
+        "stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-before-replay-duplicate-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-during-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-first-step-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-first-step-replay-duplicate-x0.5"
+      ],
+      "worst_max_abs": 4.3278496081322615e-07,
+      "worst_case": "stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+      "worst_initial": 0.0
+    },
+    "repaired": {
+      "cases": 360,
+      "passed": 360,
+      "failed_ids": [],
+      "worst_max_abs": 5.666833391426707e-09,
+      "worst_case": "stage-b-t1e-10-h0.025-indexed-before-restore-constant-x0.5",
+      "worst_initial": 0.0
+    }
+  },
+  "identity_comparisons": [
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-10-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-10-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-10-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-11-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-11-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-11-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-before-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-before-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-before-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-during-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-during-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-during-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "control/stage-b-t1e-12-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-constant-once-x0.5",
+      "identical": true
+    },
+    {
+      "check": "unchanged-input-control-vs-repair",
+      "first": "control/stage-b-t1e-12-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.025-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.05-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-indexed-first-step-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-before-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-before-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-before-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-before-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-during-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-during-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-during-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-during-constant-repeat-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-replay-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-replay-duplicate-x0.5",
+      "identical": true
+    },
+    {
+      "check": "redundant-setter",
+      "first": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-constant-once-x0.5",
+      "second": "repaired/stage-b-t1e-12-h0.1-accumulated-first-step-constant-repeat-x0.5",
+      "identical": true
+    }
+  ],
+  "historical_control_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a",
+  "projected_control_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a",
+  "protected_after": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499"
+  },
+  "protected_unchanged": true,
+  "spec_unchanged": true,
+  "fixture_unchanged": true
+}
