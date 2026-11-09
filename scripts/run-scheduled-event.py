@@ -165,6 +165,7 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
 ''')
         execute([prefix/'bin/omc','export.mos'],export,export/'export.log')
         original = export/(NAME+'.fmu')
+        require(original.is_file(), 'Export did not create an FMU; inspect export/export.log even if omc exits zero')
         cmake = prefix/'bin/cmake'
         corrected, repair = runpy.run_path(str(helper_path))['rebuild_with_input_restart'](original,root,execute,cmake)
         folder = root/'control-build'

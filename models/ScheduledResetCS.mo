@@ -5,9 +5,9 @@ model ScheduledResetCS
   input Real u(start=1);
   output Real x(start=0.5, fixed=true);
   output Real y;
-  output discrete Integer eventCount(start=0, fixed=true);
-  output discrete Real eventStamp(start=-1, fixed=true);
-  output discrete Real eventInput(start=0, fixed=true);
+  discrete output Integer eventCount(start=0, fixed=true);
+  discrete output Real eventStamp(start=-1, fixed=true);
+  discrete output Real eventInput(start=0, fixed=true);
 equation
   der(x) = -2*x + u;
   y = x + 0.25*u;
