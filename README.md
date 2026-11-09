@@ -82,3 +82,7 @@ The reconstructed preview passes owner-account Documentation/simulation/plotting
 ## CVODE history diagnosis, 2026-11-09
 
 [Solver traces and a controlled restart](docs/CVODE-CLOCK-DIAGNOSIS.md) now isolate the reduced FMU failure to retained multistep history at the final input change. Observational tracing leaves outputs byte-identical; restarting only at that boundary preserves earlier values and removes the failure. This adds diagnostic evidence and a reusable runner, without changing installed runtimes or promoting the experimental repair.
+
+## Bounded input-restart regression, 2026-11-09
+
+The [720-run matrix](docs/INPUT-RESTART-MATRIX.md) passes all 360 repaired cases while preserving six unmodified replay failures. Both clocks, nearby exported tolerances/steps, initialization and unchanged-input behavior are covered;324 byte-identity checks and an independent 50-digit numerical verification pass. [Evidence and limits](results/input-restart-matrix-20261109/README.md) keep the repair confined to fresh FMUs. Multiple-input/parameter and lifecycle behavior remain the next scope review before broader coupling or promotion.

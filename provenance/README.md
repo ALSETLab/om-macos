@@ -55,3 +55,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Mini Standard-account evidence, 2026-11-08
 
 `results/mini-standard-account-20261108/` separately imports sanitized actual UID502 native reports and target-Work-agent GUI observations, the original B failure, its distinct successful retry, analytical GUI CSV and independent collector checks. Before/after inventories and exact log-prefix/delta checks complement the recorded explicit Cancel. Raw/normalized import hashes and surviving local-file receipts are included. The first failed GUI report remains FAIL, AES remains installed, and all earlier dated results/logs are unchanged. No binaries, private screenshots, credentials or account settings were imported.
+
+## Bounded restart regression, 2026-11-09
+
+`results/input-restart-matrix-20261109/` preserves the pre-simulation harness type-check failure, a fresh 720-run completed matrix, all case metadata/CSV hashes, 20 selected CSVs, the local generated patch, independent 50-digit verification and 36 surviving-log hashes. Personal home paths are normalized; the import manifest binds original/imported bytes. The fixed specification was committed before execution and remains unchanged. Eight worker processes use fresh FMU instances per case. Source/build trees, binaries and complete logs/CSV collections remain outside Git. Earlier evidence and installed runtimes are preserved; no broader coupling, cross-host/GUI rerun or repair promotion is claimed.

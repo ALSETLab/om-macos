@@ -1,0 +1,220 @@
+{
+  "normalization": "Personal home paths normalized; no compiled binaries, screenshots, caches or account settings imported.",
+  "imports": [
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/summary.json",
+      "destination": "summary.json",
+      "role": "Completed bounded matrix and paired-source/toolchain checks",
+      "raw_sha256": "2405a325b4d5620fa1c9df47c7583e94cefc2ef5400f2c6b764cb9898bced019",
+      "imported_sha256": "490d7f89020b8702ac7344b4516ea712f3afa37aa044f3f6a8bb1a017d4ceaf4",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/cases.json",
+      "destination": "cases.json",
+      "role": "All 720 case records and original CSV hashes",
+      "raw_sha256": "61da599072987a968c92e5d13fa903df089c68edf811701483ff58fe5d4c5555",
+      "imported_sha256": "61da599072987a968c92e5d13fa903df089c68edf811701483ff58fe5d4c5555",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/independent-verification-final.json",
+      "destination": "independent-verification.json",
+      "role": "Independent high-precision numerical and identity verification",
+      "raw_sha256": "cba5e0ef4b560bf7f526db41c04da8d1115249e8361736fb59996372f7f4258a",
+      "imported_sha256": "cba5e0ef4b560bf7f526db41c04da8d1115249e8361736fb59996372f7f4258a",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix/summary.json",
+      "destination": "attempt01-summary.json",
+      "role": "Preserved failed pre-simulation harness check",
+      "raw_sha256": "ce1cb03a81da1bb9c7bbe05ffd9dbd6c7c8eb6baf5a23f8b543796cf81eb3245",
+      "imported_sha256": "666c6e5f0f727964792e318d8ac6ae48c5848abd1842a3323d64d8563fcbb15b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix/stage-b-t1e-10/control/worker.log",
+      "destination": "attempt01-worker.log",
+      "role": "String/numeric tolerance-check failure; no simulated cases",
+      "raw_sha256": "a3fdfef1d2efe8efde86da2b6bc619a8fdffcc9160d28977f382a55b1e6d22a7",
+      "imported_sha256": "ef26353e2e13fefbb126000835d699733d448b554e7db75a59bea85cd41e82e2",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/runtime-StageB/input-restart.patch",
+      "destination": "input-restart.patch",
+      "role": "General changed-input experiment, generated locally; not accepted runtime patchset",
+      "raw_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "imported_sha256": "afcc69b354102aa0e8444d8eb6ece83da42dd7eef4f92141179dd19e500b0604",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control/probe-t1e-12-h0.05-accumulated-before-steps-x1.csv",
+      "destination": "csv/control-probe-t1e-12-h0.05-accumulated-before-steps-x1.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "2190221b75aa08b263784dc74e51a4daf30ef0b04e99057176c11d39ba7ae29d",
+      "imported_sha256": "2190221b75aa08b263784dc74e51a4daf30ef0b04e99057176c11d39ba7ae29d",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/control/probe-t1e-12-h0.05-indexed-first-step-steps-x-2.csv",
+      "destination": "csv/control-probe-t1e-12-h0.05-indexed-first-step-steps-x-2.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "544c1c4e063f6a9b6aa5c9724602343840d32197a856939575f87694d4db141c",
+      "imported_sha256": "544c1c4e063f6a9b6aa5c9724602343840d32197a856939575f87694d4db141c",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired/probe-t1e-12-h0.05-indexed-before-steps-x0.csv",
+      "destination": "csv/repaired-probe-t1e-12-h0.05-indexed-before-steps-x0.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "3db38c2e025ca4e936324de794c2dd448854dad625ab0c2ab7bb25b60dffaa37",
+      "imported_sha256": "3db38c2e025ca4e936324de794c2dd448854dad625ab0c2ab7bb25b60dffaa37",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/probe-t1e-12/repaired/probe-t1e-12-h0.05-indexed-first-step-steps-x-2.csv",
+      "destination": "csv/repaired-probe-t1e-12-h0.05-indexed-first-step-steps-x-2.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "b3d7442c2189ea5fb7d163f291654ef1838739260505ad9d8f89f92c989d5560",
+      "imported_sha256": "b3d7442c2189ea5fb7d163f291654ef1838739260505ad9d8f89f92c989d5560",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/control/stage-b-t1e-10-h0.025-accumulated-before-replay-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-10-h0.025-accumulated-before-replay-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1a876d9b217abeda3f53843b5628da9f63574d3cf357071d9434fa024e5c712e",
+      "imported_sha256": "1a876d9b217abeda3f53843b5628da9f63574d3cf357071d9434fa024e5c712e",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-10/repaired/stage-b-t1e-10-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-10-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "7e826faadc6b0c9bb7e7fa81dc380885e0675f5df79efd6b52ea5159dd9b6750",
+      "imported_sha256": "7e826faadc6b0c9bb7e7fa81dc380885e0675f5df79efd6b52ea5159dd9b6750",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/control/stage-b-t1e-11-h0.025-accumulated-before-replay-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-11-h0.025-accumulated-before-replay-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "14eee60fe821c8f1a59185b175c56a630028b1f9e14d8bc7dd35532eacc382e2",
+      "imported_sha256": "14eee60fe821c8f1a59185b175c56a630028b1f9e14d8bc7dd35532eacc382e2",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-11/repaired/stage-b-t1e-11-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-11-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "3f5c7ea8b7437aba333dae65a7f4f313c2f22d6686116ccec7c8afc433f0febf",
+      "imported_sha256": "3f5c7ea8b7437aba333dae65a7f4f313c2f22d6686116ccec7c8afc433f0febf",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-before-replay-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-before-replay-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "imported_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "imported_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "imported_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "imported_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-during-replay-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-during-replay-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "imported_sha256": "5540caf3fa3ce1192c605c807b859b6c9de237ce0891820a5c9499e85d6598a7",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/control/stage-b-t1e-12-h0.05-indexed-during-restore-constant-x0.5.csv",
+      "destination": "csv/control-stage-b-t1e-12-h0.05-indexed-during-restore-constant-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "imported_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.025-indexed-before-restore-constant-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "50bdd779d5a0c54f84b9320722cba39ea1a269d642db592cfa646bf936c938d4",
+      "imported_sha256": "50bdd779d5a0c54f84b9320722cba39ea1a269d642db592cfa646bf936c938d4",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.05-indexed-during-constant-once-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "imported_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.05-indexed-during-constant-repeat-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "imported_sha256": "1df413dc3ca109975e65ae0bf6d8d5a2ad772bb84e549f82738ccd652b869d4b",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "94b4800f1558e8376345192dac12c05cfc5d5a22ddca83a90c06c1cb5fa9b56f",
+      "imported_sha256": "94b4800f1558e8376345192dac12c05cfc5d5a22ddca83a90c06c1cb5fa9b56f",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.05-indexed-during-replay-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.05-indexed-during-replay-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "94b4800f1558e8376345192dac12c05cfc5d5a22ddca83a90c06c1cb5fa9b56f",
+      "imported_sha256": "94b4800f1558e8376345192dac12c05cfc5d5a22ddca83a90c06c1cb5fa9b56f",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02/stage-b-t1e-12/repaired/stage-b-t1e-12-h0.05-indexed-during-restore-constant-x0.5.csv",
+      "destination": "csv/repaired-stage-b-t1e-12-h0.05-indexed-during-restore-constant-x0.5.csv",
+      "role": "Selected raw numerical trajectory, unchanged bytes",
+      "raw_sha256": "387965bb4c966b42d01bdd624cda71a84853d587cfce669bb96162934e1af352",
+      "imported_sha256": "387965bb4c966b42d01bdd624cda71a84853d587cfce669bb96162934e1af352",
+      "normalization": "Personal home path to /Users/USER; otherwise unchanged."
+    }
+  ],
+  "derived_files": [
+    "worker-log-excerpts.txt",
+    "raw-log-receipt.json"
+  ],
+  "selected_csv_count": 20,
+  "raw_output": "/Users/USER/Developer/om-macos-input-matrix-build-20261109-01/matrix-02",
+  "predeclared_spec_commit": "5be6330"
+}

@@ -63,7 +63,7 @@ def worker(fmu, spec_path, fixture_path, family, tolerance, output):
     md = fmpy.read_model_description(str(fmu))
     if md.coSimulation is None or md.modelExchange is not None:
         raise ValueError('Expected CS-only FMU')
-    if md.defaultExperiment.tolerance != tolerance:
+    if float(md.defaultExperiment.tolerance) != tolerance:
         raise ValueError('Exported tolerance differs from matrix')
     refs = {v.name: v.valueReference for v in md.modelVariables}
     configuration = spec['families'][family]
@@ -72,7 +72,7 @@ def worker(fmu, spec_path, fixture_path, family, tolerance, output):
     signals = [state] + (['y'] if gain else [])
     count, limit = spec['intervals'], spec['acceptance_max_abs']
     report = dict(fmu_sha256=sha(fmu), fmpy_version=fmpy.__version__, python=sys.version,
-                  machine=platform.machine(), exported_tolerance=md.defaultExperiment.tolerance,
+                  machine=platform.machine(), exported_tolerance=float(md.defaultExperiment.tolerance),
                   instance_policy='Fresh FMU instance per case, one extraction and process per variant/export.', cases=[])
     with tempfile.TemporaryDirectory(prefix='input-restart-matrix-') as td:
         fmpy.extract(str(fmu), unzipdir=td)
