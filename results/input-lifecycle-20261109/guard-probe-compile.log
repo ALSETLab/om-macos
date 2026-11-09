@@ -1,0 +1,37 @@
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:13:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   13 |   printf("%u %u %d %d\n", 0u, mapInputReference2InputNumber(0u), mapInputReference2InputNumber(0u)>=0, mapInputReference2InputNumber(0u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:14:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   14 |   printf("%u %u %d %d\n", 1u, mapInputReference2InputNumber(1u), mapInputReference2InputNumber(1u)>=0, mapInputReference2InputNumber(1u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:15:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   15 |   printf("%u %u %d %d\n", 2u, mapInputReference2InputNumber(2u), mapInputReference2InputNumber(2u)>=0, mapInputReference2InputNumber(2u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:16:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   16 |   printf("%u %u %d %d\n", 4u, mapInputReference2InputNumber(4u), mapInputReference2InputNumber(4u)>=0, mapInputReference2InputNumber(4u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:17:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   17 |   printf("%u %u %d %d\n", 5u, mapInputReference2InputNumber(5u), mapInputReference2InputNumber(5u)>=0, mapInputReference2InputNumber(5u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:18:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   18 |   printf("%u %u %d %d\n", 6u, mapInputReference2InputNumber(6u), mapInputReference2InputNumber(6u)>=0, mapInputReference2InputNumber(6u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:19:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   19 |   printf("%u %u %d %d\n", 7u, mapInputReference2InputNumber(7u), mapInputReference2InputNumber(7u)>=0, mapInputReference2InputNumber(7u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:20:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   20 |   printf("%u %u %d %d\n", 8u, mapInputReference2InputNumber(8u), mapInputReference2InputNumber(8u)>=0, mapInputReference2InputNumber(8u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:21:99: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   21 |   printf("%u %u %d %d\n", 9u, mapInputReference2InputNumber(9u), mapInputReference2InputNumber(9u)>=0, mapInputReference2InputNumber(9u)!=(fmi2ValueReference)-1);
+      |                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:22:102: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   22 |   printf("%u %u %d %d\n", 10u, mapInputReference2InputNumber(10u), mapInputReference2InputNumber(10u)>=0, mapInputReference2InputNumber(10u)!=(fmi2ValueReference)-1);
+      |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:23:102: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   23 |   printf("%u %u %d %d\n", 11u, mapInputReference2InputNumber(11u), mapInputReference2InputNumber(11u)>=0, mapInputReference2InputNumber(11u)!=(fmi2ValueReference)-1);
+      |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c:24:102: warning: result of comparison of unsigned expression >= 0 is always true [-Wtautological-unsigned-zero-compare]
+   24 |   printf("%u %u %d %d\n", 12u, mapInputReference2InputNumber(12u), mapInputReference2InputNumber(12u)>=0, mapInputReference2InputNumber(12u)!=(fmi2ValueReference)-1);
+      |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^ ~
+12 warnings generated.

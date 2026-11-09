@@ -1,0 +1,45 @@
+{
+  "status": "SOURCE_REVIEW_AND_EXECUTED_PROBES",
+  "pinned_openmodelica_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "fixed_parameter_export": {
+    "path": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/SimCode/SimCodeUtil.mo",
+    "file_sha256": "006f7f4068c488091151c6dc518782c2b19ff72cee4d54d8fa67a54bc1583af5",
+    "first_line": 10255,
+    "excerpt": "protected function getVariabilityAttribute\n  \"function which sets the Variabilty attribute for FMI2.0 export\"\n  input BackendDAE.Var var;\n  output SimCodeVar.Variability variability;\nalgorithm\n  if BackendVariable.isParam(var) then\n    variability := SimCodeVar.FIXED();\n  elseif BackendVariable.isConst(var) then\n    variability := SimCodeVar.CONSTANT();\n  elseif BackendVariable.isVarDiscrete(var) or BackendVariable.isClockedStateVar(var) then\n    variability := SimCodeVar.DISCRETE();\n  // TODO SimCodeVar.TUNABLE()\n  else\n    variability := SimCodeVar.CONTINUOUS();\n  end if;\nend getVariabilityAttribute;\n\n"
+  },
+  "unsigned_type": {
+    "path": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control-build/unpacked/sources/fmi/fmi2TypesPlatform.h",
+    "file_sha256": "02d091e9a2ef06b0dc20c97ec7cc2a411276e4694ba4658c21badbf17282d33e",
+    "first_line": 95,
+    "excerpt": "   typedef unsigned int    fmi2ValueReference;\n"
+  },
+  "input_mapping": {
+    "path": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control-build/unpacked/sources/MultiInputLifecycleCS_FMU.c",
+    "file_sha256": "4ded69452f803e395b1c51e9ac049ae2946505fe39f140e7b0edb378b2c14751",
+    "first_line": 145,
+    "excerpt": "fmi2ValueReference mapInputReference2InputNumber(const fmi2ValueReference vr) {\n    switch (vr) {\n      case 6: return 0; break;\n      case 7: return 1; break;\n      default:\n        return -1;\n    }\n}\n"
+  },
+  "reset_reconstruction": {
+    "path": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control-build/unpacked/sources/fmi-export/fmu2_model_interface.c",
+    "file_sha256": "1e9886e6ee4c8c77c7567b34c1b49a0f901f001c537a9b2804910db0b9875694",
+    "first_line": 1047,
+    "excerpt": "  /* Initialize solverInfo */\n  if (fmi2CoSimulation == comp->type) {\n    FMI2CS_initializeSolverData(comp);\n  } else {\n    comp->solverInfo = NULL;\n  }\n\n  comp->_need_update = 1;\n  comp->state = model_state_instantiated;\n  resetThreadData(comp);\n  return fmi2OK;\n}\n"
+  },
+  "references": [
+    {
+      "url": "https://fmi-standard.org/assets/releases/FMI_for_ModelExchange_and_CoSimulation_v2.0.pdf",
+      "sections": [
+        "2.1.6",
+        "2.2.7",
+        "4.2.4"
+      ],
+      "purpose": "Legal initialization/reset and tunable-parameter call scope; fixed parameters are not changed in Step Mode."
+    }
+  ],
+  "limits": [
+    "The compiler source shown is the preserved pinned backend; the new FMU XML independently confirms fixed metadata for all three tested parameters.",
+    "No tunable-parameter export or post-initialization parameter-change acceptance is claimed.",
+    "Native guard probe executes only a value-reference mapping predicate, not invalid FMI setters.",
+    "Reset/terminate/free tests do not measure memory leaks or prove general lifecycle compliance."
+  ]
+}

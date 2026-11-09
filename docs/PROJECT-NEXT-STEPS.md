@@ -47,3 +47,9 @@ The [CVODE runtime diagnosis](CVODE-CLOCK-DIAGNOSIS.md) is now complete for the 
 The [predeclared matrix](INPUT-RESTART-MATRIX.md) is complete:360/360 repaired runs pass; six of 360 unmodified controls reproduce the frozen failure. Both clocks, three exported tolerances/steps, initialization, duplicate setters and unchanged/temporarily restored inputs are covered. All 324 byte-identity checks and the independent 50-digit check of 72,000 points pass. See [results](../results/input-restart-matrix-20261109/README.md).
 
 The next scientific scope is to review multiple real inputs, non-input real parameters and reset/reinitialization/state transitions for the general policy, then define focused regression cases where supported. Wider coupling and any installed-runtime promotion remain deferred. The matrix does not clear release/provenance/signing gates or authorize upstream contact.
+
+## Input scope and reset review, 2026-11-09
+
+The [next review](INPUT-LIFECYCLE.md) is complete for multiple inputs, fixed-parameter initialization and functional reset paths. It found an unsigned input-map guard bug, now corrected in the generated-FMU helper. All 384 focused trajectories pass, including 48 reset/fresh identities, and every CSV from the rerun 720-case matrix matches PR13. [Evidence](../results/input-lifecycle-20261109/README.md) preserves the legacy predicate and the distinction between functional success and leak/general-compliance claims.
+
+Next rerun the established two-FMU acceptance with FMPy and regenerated Modelica-FMI wrappers using the corrected helper. This is existing-route regression before larger or event-rich coupling design. Live tunable parameters, rollback, allocation balance and concurrent instances remain untested. No installed-runtime promotion, release/signing clearance or upstream contact is implied.

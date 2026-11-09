@@ -59,3 +59,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Bounded restart regression, 2026-11-09
 
 `results/input-restart-matrix-20261109/` preserves the pre-simulation harness type-check failure, a fresh 720-run completed matrix, all case metadata/CSV hashes, 20 selected CSVs, the local generated patch, independent 50-digit verification and 36 surviving-log hashes. Personal home paths are normalized; the import manifest binds original/imported bytes. The fixed specification was committed before execution and remains unchanged. Eight worker processes use fresh FMU instances per case. Source/build trees, binaries and complete logs/CSV collections remain outside Git. Earlier evidence and installed runtimes are preserved; no broader coupling, cross-host/GUI rerun or repair promotion is claimed.
+
+## Input scope and lifecycle continuation, 2026-11-09
+
+`results/input-lifecycle-20261109/` records the unsigned mapper predicate probe, pinned source excerpts, corrected generated patch, all 384 focused case records, a fresh 720-case rerun, independent verification and 21 selected CSVs. The import manifest binds 31 original/imported artifacts; 64 command-log hashes retain raw-run provenance. Personal home paths are normalized. The new specification was committed before execution. All prior result/patch artifacts are unchanged, including the legacy unsigned predicate; new patch generation uses the corrected helper. Raw sources/builds/binaries and full CSV/log collections remain outside Git.

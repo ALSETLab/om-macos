@@ -1,0 +1,79 @@
+{
+  "description": "Predeclared multiple-input and lifecycle scope after unsigned input-map sentinel review.",
+  "acceptance_max_abs": 2e-07,
+  "tolerance": 1e-12,
+  "step": 0.05,
+  "intervals": 99,
+  "variants": [
+    "control",
+    "legacy",
+    "corrected"
+  ],
+  "clocks": [
+    "indexed",
+    "accumulated"
+  ],
+  "schedules": [
+    "u-only",
+    "v-only",
+    "both",
+    "compensated"
+  ],
+  "dispatch": [
+    "batch-uv",
+    "batch-vu",
+    "separate-uv",
+    "separate-vu"
+  ],
+  "profiles": {
+    "default": {
+      "x0": 0.5,
+      "rate": 2.0,
+      "gain": 0.25,
+      "phase": "default"
+    },
+    "before": {
+      "x0": 0.0,
+      "rate": 1.5,
+      "gain": -0.25,
+      "phase": "before"
+    },
+    "during": {
+      "x0": -2.0,
+      "rate": 3.0,
+      "gain": 0.75,
+      "phase": "during"
+    }
+  },
+  "reset_origins": [
+    "instantiated",
+    "initialization",
+    "step-complete",
+    "terminated"
+  ],
+  "expected": {
+    "multiple_input_cases": 288,
+    "reset_sequences": 24,
+    "post_reset_trajectories": 48,
+    "fresh_reference_trajectories": 48,
+    "multiple_input_order_comparisons": 216,
+    "legacy_corrected_comparisons": 96,
+    "reset_fresh_comparisons": 48
+  },
+  "checks": [
+    "Every corrected multiple-input and lifecycle trajectory and every initialization observation must satisfy 2e-7; keep control and legacy numerical outcomes explicit.",
+    "Batch and separate setters, in both orders, must give byte-identical numerical CSVs within each variant.",
+    "Legacy and corrected variants must give byte-identical multiple-input CSVs for the legal initialization/input sequences.",
+    "Each reset origin returns default state/parameters/inputs, and a second reset accepts a changed parameter profile and start time; each post-reset trajectory matches a fresh instance byte-for-byte.",
+    "Reset workers are isolated processes and failures do not prevent collecting other reset-origin results.",
+    "Compile the actual generated input-map function with its FMI type header; corrected predicate must accept only XML real inputs, while legacy unsigned >=0 demonstrates overmatching.",
+    "Validate XML fixed-parameter metadata; no fixed parameter is changed in Step Mode. No synthetic tunable XML edits.",
+    "Rerun the unchanged 720-case matrix with the corrected helper and compare all case CSV hashes with PR13.",
+    "Source-paired control/legacy/corrected FMUs differ only in the FMI interface source; accepted compiler/runtime hashes stay fixed."
+  ],
+  "limits": [
+    "No live tunable-parameter, state rollback, internal-event, nonlinear, multiple-concurrent-instance, memory-leak, performance, Modelica-FMI or GUI acceptance.",
+    "Reset/terminate/free behavior is checked functionally, not for allocation balance.",
+    "The installed app is not modified; no wider coupling or upstream contact."
+  ]
+}

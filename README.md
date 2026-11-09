@@ -86,3 +86,7 @@ The reconstructed preview passes owner-account Documentation/simulation/plotting
 ## Bounded input-restart regression, 2026-11-09
 
 The [720-run matrix](docs/INPUT-RESTART-MATRIX.md) passes all 360 repaired cases while preserving six unmodified replay failures. Both clocks, nearby exported tolerances/steps, initialization and unchanged-input behavior are covered;324 byte-identity checks and an independent 50-digit numerical verification pass. [Evidence and limits](results/input-restart-matrix-20261109/README.md) keep the repair confined to fresh FMUs. Multiple-input/parameter and lifecycle behavior remain the next scope review before broader coupling or promotion.
+
+## Input guard and lifecycle review, 2026-11-09
+
+The [scope review](docs/INPUT-LIFECYCLE.md) found an unsigned comparison that treated non-input references as inputs in the experimental restart guard. The generator now rejects the unsigned invalid sentinel. All 384 focused multiple-input/reset trajectories pass, and all 720 earlier numerical CSVs remain byte-identical after regeneration. [Evidence](results/input-lifecycle-20261109/README.md) keeps fixed-parameter initialization distinct from untested live tuning and preserves the legacy patch artifacts. The repair remains FMU-local.
