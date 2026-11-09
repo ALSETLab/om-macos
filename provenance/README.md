@@ -67,3 +67,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Corrected-guard coupled regression, 2026-11-09
 
 `results/coupled-guard-20261109/` imports 43 hash-bound artifacts: preflight/profile, coupled and independent summaries, actual loader evidence, the preserved verifier-layout failure/correction, 26 main CSVs plus one loader repeat, generated patches and wrapper snapshots. All CSV bytes/line endings are preserved. The raw-log receipt covers 34 main commands; full builds, binaries and logs remain outside Git. Historical evidence and runtime patches are unchanged. The existing runner/model/criteria were not modified for this acceptance; only the independent verifier and documentation were added.
+
+## Scheduled-event failure evidence, 2026-11-09
+
+`results/scheduled-event-20261109/` preserves the predeclared 80-case matrix, all 80 full/partial CSVs, independent 50-digit verification, observational-only traces and source excerpts. The 12 fatal workers and 230 missing observations remain failures; VERIFIED_FINDINGS describes the evidence audit only. Initial model/export/explicit-state-selection and trace-harness failures are retained. Import hashes bind raw/normalized bytes, with CSVs unchanged and source/build/binary trees external. The specification is unchanged from its pre-run commit, all earlier result/patch files remain intact, and six selected accepted-installation hashes are unchanged.

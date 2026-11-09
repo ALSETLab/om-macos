@@ -34,3 +34,7 @@ The [input/lifecycle review](INPUT-LIFECYCLE.md) corrected the experiment's unsi
 ## Corrected-guard coupled rerun, 2026-11-09
 
 The [existing two-FMU/cross-host regression](COUPLED-GUARD-REGRESSION.md) passes with fresh FMUs and Modelica-FMI wrappers: all eight gain/step cases, eight repeat identities, native references and the additional loader repeat. Largest host difference is 2.56e-14; step refinement remains first order. [Evidence](../results/coupled-guard-20261109/README.md) includes independent 50-digit checks and exact imported/loaded binary binding. The next bounded extension is a single scalar model with a scheduled internal event, before larger coupling or runtime promotion.
+
+## Scheduled-event investigation, 2026-11-09
+
+The [scalar sample/reset matrix](SCHEDULED-EVENT.md) does not pass: 55/64 main cases and 13/16 repeats complete, with 12 total fatal calls at nearly coincident host/sample boundaries. All 2,250 available observations satisfy the fixed limits; 230 planned observations are missing. Independent source/50-digit checks and observational traces identify CV_TOO_CLOSE after a restart over one floating-point increment, before or after the event. The input-restart experiment adds a failing pre-event case, so no promotion is justified. [Evidence](../results/scheduled-event-20261109/README.md) preserves all partial trajectories and the separate discrete-real-output export workaround. Next test narrow tiny-substep handling before wider event coupling.

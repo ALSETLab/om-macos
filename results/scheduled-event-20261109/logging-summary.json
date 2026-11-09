@@ -1,0 +1,30 @@
+[
+  {
+    "variant": "control",
+    "case": "h0.05-accumulated-e1.0-constant",
+    "exit": 1,
+    "partial_or_full_csv_identical": true,
+    "log_sha256": "5daccb133d50f7979367f2cb9feb1f961172a4158ec30faa75a387415702d277"
+  },
+  {
+    "variant": "corrected",
+    "case": "h0.05-accumulated-e1.0-constant",
+    "exit": 1,
+    "partial_or_full_csv_identical": true,
+    "log_sha256": "6beda87dee42c032287475ab4099a9931baba20f640628c232aa4f3537ff1ad9"
+  },
+  {
+    "variant": "corrected",
+    "case": "h0.1-accumulated-e1.0-first-at-or-after",
+    "exit": 1,
+    "partial_or_full_csv_identical": true,
+    "log_sha256": "1c87748fe736589e5107ee9ec3bf8164470c3a372361ba783d06d6ff47067cbf"
+  },
+  {
+    "variant": "control",
+    "case": "h0.1-accumulated-e1.0-first-at-or-after",
+    "exit": 0,
+    "partial_or_full_csv_identical": true,
+    "log_sha256": "f2d4dfe5d722bdc41c632b8cab522ef0e3879e6e037ca36d38f76728ba300c6e"
+  }
+]

@@ -1,0 +1,18 @@
+--- a/cvode_solver.c
++++ b/cvode_solver.c
+@@ -1016,6 +1016,7 @@
+   cvodeData = (CVODE_SOLVER*) solverInfo->solverData;
+   solverInfo->currentTime = data->localData[0]->timeValue;
+ 
++  fprintf(stderr, "EVENT_CVODE before current=%.17g target=%.17g restart=%d initialized=%d\n", solverInfo->currentTime, tNext, solverInfo->didEventStep, cvodeData->isInitialized);
+   N_VSetArrayPointer(states, cvodeData->y);
+   if (solverInfo->didEventStep || !cvodeData->isInitialized)    // TODO Save if we have had an event
+   {
+@@ -1032,6 +1033,7 @@
+                cvodeData->y,
+                &(solverInfo->currentTime),
+                CV_NORMAL);
++  fprintf(stderr, "EVENT_CVODE after flag=%d returned=%.17g target=%.17g\n", flag, solverInfo->currentTime, tNext);
+   /* Error handling */
+   if ((flag == CV_SUCCESS || flag == CV_TSTOP_RETURN) && solverInfo->currentTime >= tNext)
+   {

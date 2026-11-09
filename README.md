@@ -94,3 +94,7 @@ The [scope review](docs/INPUT-LIFECYCLE.md) found an unsigned comparison that tr
 ## Corrected-guard cross-host regression, 2026-11-09
 
 The [established two-FMU route](docs/COUPLED-GUARD-REGRESSION.md) now passes through FMPy and fresh Modelica-FMI wrappers with the corrected guard. All eight gain/step combinations and eight repeats pass; largest host difference is 2.56e-14. [Independent numerical/resource/loader evidence](results/coupled-guard-20261109/README.md) preserves the verifier-layout correction and confirms unchanged installed files. This adds numerical regression coverage, not GUI or installed-runtime promotion.
+
+## Scheduled internal-event boundary, 2026-11-09
+
+The [next bounded matrix](docs/SCHEDULED-EVENT.md) finds a new failure: 55/64 main cases and 13/16 repeats complete;12 total runs return FMI fatal when CVODE restarts across a one-increment interval near the sample event. All 2,250 returned observations meet the fixed limits, but 230 planned observations are missing. [Preserved evidence](results/scheduled-event-20261109/README.md) includes exact interval traces, partial CSVs and a separate discrete-real-output export limitation. No runtime fix or promotion is claimed. Next validate narrowly scoped tiny-substep handling before broader coupling.

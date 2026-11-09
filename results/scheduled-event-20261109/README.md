@@ -1,0 +1,16 @@
+# Scheduled-event findings, 2026-11-09
+
+**The scientific matrix is not accepted.** The original M2 Pro/macOS27.2/Xcode27.2 run completes 55/64 main cases and 13/16 repeats; 12 total workers return FMI fatal. All 2,250 available points satisfy the fixed limits, with independent maximum error 4.0705944e-11. The 230 missing points are not counted as passes. [Analysis and reproduction](../../docs/SCHEDULED-EVENT.md).
+
+- `matrix-summary.json` retains all 80 cases, partial observations/errors, 85 command receipts, source/FMUs and six before/after installation hashes. Control completes 35/40 including repeats; corrected completes 33/40.
+- `csv/` contains every main/repeat numerical CSV, including all 12 partial trajectories, with original bytes. All 16 corresponding repeat CSVs match, but only 13 are completed repeat runs.
+- `independent-verification.json` records 50-digit analytical checking, exact clock/input schedules, source/archive binding and trace verification. Its `VERIFIED_FINDINGS` status is not numerical acceptance.
+- `runtime-trace-summary.json`, `observational.patch` and `logs/` record the exact tiny intervals and `CV_TOO_CLOSE` (-27). Two observational FMU builds and four selected worker runs preserve all four full/partial CSVs. The separate `logging-summary.json` covers four earlier logging-only runs, also byte-identical.
+- `source-review.json`, `generated/`, `modelDescription.xml` and `diagnostic-causality.patch` bind the scheduled sample/reset equations and separate discrete-real-output exporter limitation. Upstream/generated source retains its existing license scope.
+- `failures/` preserves the first model syntax failure, the discrete-output compiler failure, its unsuccessful explicit-state-selection attempt, and native/CS diagnostic output. Changing only the diagnostic causality to local permits export; no numerical result preceded that adjustment. The original matrix specification and numerical bounds remain unchanged.
+- `failures/trace-first-*` preserves a later trace harness packaging error: rebuilding an already platform-aliased archive left an alias that the preparation helper correctly rejected. No worker ran. The old summary remained `RUNNING` when its wrapper raised; the console records failure. `trace-harness-correction.patch` changes the input to the original non-aliased archive and records exceptions explicitly. The fresh `runtime-trace-02` succeeds as an observational experiment.
+- `import-manifest.json` binds original and normalized bytes; `raw-log-receipts.json` records surviving local logs. Text home paths are normalized. Binaries, caches and complete source/build trees remain outside Git.
+
+The frozen model/spec first entered commit `67bd9b1`; the final executed runner/model are in `e73786f`. Earlier attempts are retained, and the specification SHA remains unchanged. Raw root: `/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01`, with matrix attempts1–4, logging review, trace attempts1–2 and independent verification. Accepted app bytes are unchanged under the six selected hashes; this is not a whole-app audit.
+
+Next isolate and validate safe tiny-substep handling before runtime promotion or broader event coupling. No historical runtime patch or earlier evidence is overwritten, and no upstream contact or release clearance is implied.

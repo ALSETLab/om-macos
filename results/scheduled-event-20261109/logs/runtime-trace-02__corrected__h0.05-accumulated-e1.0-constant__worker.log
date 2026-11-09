@@ -1,0 +1,429 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.05-accumulated-e1.0-constant/unpacked/resources/ScheduledResetCS_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/corrected/h0.05-accumulated-e1.0-constant/unpacked/resources/ScheduledResetCS_flags.json.
+[OK] Initializing CVODE ODE Solver
+[OK] fmi2Instantiate: GUID={26a9c22d-3766-44b1-af42-a362c658e774}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=3
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r11# = 1
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] fmi2ExitInitializationMode...
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 1
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=0 point=0.0 h=0.05 end=0.05 u=1.0
+EVENT_CVODE before current=0 target=0.050000000000000003 restart=0 initialized=0
+EVENT_CVODE after flag=1 returned=0.050000000000000003 target=0.050000000000000003
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.05.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=1 point=0.05 h=0.05 end=0.1 u=1.0
+EVENT_CVODE before current=0.050000000000000003 target=0.10000000000000001 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.10000000000000001 target=0.10000000000000001
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.1.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=2 point=0.10000000000000002 h=0.05 end=0.15000000000000002 u=1.0
+EVENT_CVODE before current=0.10000000000000002 target=0.15000000000000002 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.15000000000000002 target=0.15000000000000002
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.15.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=3 point=0.15000000000000002 h=0.05 end=0.2 u=1.0
+EVENT_CVODE before current=0.15000000000000002 target=0.20000000000000001 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.20000000000000001 target=0.20000000000000001
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.2.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=4 point=0.2 h=0.05 end=0.25 u=1.0
+EVENT_CVODE before current=0.20000000000000001 target=0.25 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.25 target=0.25
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.25.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=5 point=0.25 h=0.05 end=0.3 u=1.0
+EVENT_CVODE before current=0.25 target=0.29999999999999999 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.29999999999999999 target=0.29999999999999999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.3.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=6 point=0.3 h=0.05 end=0.35 u=1.0
+EVENT_CVODE before current=0.29999999999999999 target=0.34999999999999998 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.34999999999999998 target=0.34999999999999998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.35.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=7 point=0.35 h=0.05 end=0.39999999999999997 u=1.0
+EVENT_CVODE before current=0.34999999999999998 target=0.39999999999999997 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.39999999999999997 target=0.39999999999999997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.4.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=8 point=0.39999999999999997 h=0.05 end=0.44999999999999996 u=1.0
+EVENT_CVODE before current=0.39999999999999997 target=0.44999999999999996 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.44999999999999996 target=0.44999999999999996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.45.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=9 point=0.44999999999999996 h=0.05 end=0.49999999999999994 u=1.0
+EVENT_CVODE before current=0.44999999999999996 target=0.49999999999999994 restart=0 initialized=1
+EVENT_CVODE after flag=1 returned=0.49999999999999994 target=0.49999999999999994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.5.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=10 point=0.49999999999999994 h=0.05 end=0.5499999999999999 u=1.0
+EVENT_CVODE before current=0.49999999999999994 target=0.54999999999999993 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.54999999999999993 target=0.54999999999999993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.55.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=11 point=0.5499999999999999 h=0.05 end=0.6 u=1.0
+EVENT_CVODE before current=0.54999999999999993 target=0.59999999999999998 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.59999999999999998 target=0.59999999999999998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.6.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=12 point=0.6 h=0.05 end=0.65 u=1.0
+EVENT_CVODE before current=0.59999999999999998 target=0.65000000000000002 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.65000000000000002 target=0.65000000000000002
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.65.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=13 point=0.65 h=0.05 end=0.7000000000000001 u=1.0
+EVENT_CVODE before current=0.65000000000000002 target=0.70000000000000007 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.70000000000000007 target=0.70000000000000007
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.7.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=14 point=0.7000000000000001 h=0.05 end=0.7500000000000001 u=1.0
+EVENT_CVODE before current=0.70000000000000007 target=0.75000000000000011 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.75000000000000011 target=0.75000000000000011
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.75.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=15 point=0.7500000000000001 h=0.05 end=0.8000000000000002 u=1.0
+EVENT_CVODE before current=0.75000000000000011 target=0.80000000000000016 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.80000000000000016 target=0.80000000000000016
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.8.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=16 point=0.8000000000000002 h=0.05 end=0.8500000000000002 u=1.0
+EVENT_CVODE before current=0.80000000000000016 target=0.8500000000000002 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.8500000000000002 target=0.8500000000000002
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.85.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=17 point=0.8500000000000002 h=0.05 end=0.9000000000000002 u=1.0
+EVENT_CVODE before current=0.8500000000000002 target=0.90000000000000024 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.90000000000000024 target=0.90000000000000024
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.9.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=18 point=0.9000000000000002 h=0.05 end=0.9500000000000003 u=1.0
+EVENT_CVODE before current=0.90000000000000024 target=0.95000000000000029 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=0.95000000000000029 target=0.95000000000000029
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.95.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+HOST_STEP n=19 point=0.9500000000000002 h=0.05 end=1.0000000000000002 u=1.0
+EVENT_CVODE before current=0.95000000000000018 target=1 restart=0 initialized=1
+EVENT_CVODE after flag=0 returned=1 target=1
+EVENT_CVODE before current=1 target=1.0000000000000002 restart=1 initialized=1
+EVENT_CVODE after flag=-27 returned=1 target=1.0000000000000002
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 1.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 11
+[OK] fmi2GetContinuousStates: #r0# = -0.75
+[OK] fmi2GetDerivatives: #r1# = 2.5
+[OK] fmi2GetContinuousStates: #r0# = -0.75
+[FATAL] fmi2DoStep: ##CVODE## -27 error occurred at time = 1.
+[FATAL] fmi2DoStep: CVODE integrator step failed.
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py", line 230, in <module>
+    worker(*map(Path,sys.argv[2:]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-scheduled-event-build-20261109-01/runtime-trace-02/logging-worker.py", line 106, in worker
+    slave.doStep(currentCommunicationPoint=point, communicationStepSize=h)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi2.py", line 764, in doStep
+    self.fmi2DoStep(
+    ~~~~~~~~~~~~~~~^
+        self.component,
+        ^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        noSetFMUStatePriorToCurrentPoint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi2.py", line 705, in fmi2DoStep
+    return self._call(
+           ~~~~~~~~~~^
+        "fmi2DoStep",
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        noSetFMUStatePriorToCurrentPoint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi1.py", line 369, in _call
+    raise FMICallException(function=fname, status=res)
+fmpy.fmi1.FMICallException: fmi2DoStep failed with status 4 (fatal).
