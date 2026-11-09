@@ -1,0 +1,393 @@
+{
+  "status": "PASS",
+  "fixture_sha256": "1fcb39cdf98d1e738af2c177cf0c0c46bf12743e8236d4fa6c914bc8d383e1f0",
+  "source_fmu_sha256": "da4b5c82c740c0b02488529698aae2a7bff658cef834fa18925806c8d6eac415",
+  "python": "3.15.2",
+  "architecture": "arm64",
+  "boundary": 4.9,
+  "cases": [
+    {
+      "variant": "baseline",
+      "clock": "indexed",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a"
+    },
+    {
+      "variant": "baseline",
+      "clock": "accumulated",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f"
+    },
+    {
+      "variant": "boundary",
+      "clock": "indexed",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a",
+      "communication_intervals": 99,
+      "baseline_csv_byte_identical": true
+    },
+    {
+      "variant": "boundary",
+      "clock": "accumulated",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f",
+      "communication_intervals": 99,
+      "baseline_csv_byte_identical": true
+    },
+    {
+      "variant": "internal",
+      "clock": "indexed",
+      "points": 100,
+      "max_abs_error": 4.3278496081322615e-07,
+      "first_failing_time": 4.95,
+      "acceptance": "FAIL",
+      "csv_sha256": "f1eabeecde88cd913b9ac86b7e00319b5a6b693db2dd3be91e678316fcd3558a",
+      "communication_intervals": 99,
+      "baseline_csv_byte_identical": true,
+      "first_accepted_step": {
+        "phase": "internal",
+        "returned_time": 4.9002976814068395,
+        "target": 4.95,
+        "internal_time": 4.9002976814068395,
+        "last_step": 0.0002976814068395508,
+        "next_step": 0.0002976814068395508,
+        "steps": 4669.0,
+        "rhs_evaluations": 7905.0,
+        "error_test_failures": 1004.0,
+        "last_order": 5.0,
+        "next_order": 5.0,
+        "state": 0.09407008667862674,
+        "event_restart": 0.0,
+        "flag": 0.0,
+        "estimated_local_error": -8.374626470921151e-13,
+        "error_weight": 914009531143.6757,
+        "exact_from_boundary": 0.09406960879668573,
+        "actual_local_error": 4.77881941005065e-07,
+        "weighted_estimate": 0.7654488414190056,
+        "preceding_error_test_failures": 1.0
+      }
+    },
+    {
+      "variant": "internal",
+      "clock": "accumulated",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "5d1583a02aae2fc6c308e58bd2db20ca583dcb03708c345a99a35a19b7b21b1f",
+      "communication_intervals": 99,
+      "baseline_csv_byte_identical": true,
+      "first_accepted_step": {
+        "phase": "internal",
+        "returned_time": 4.900000000675159,
+        "target": 4.94999999999999,
+        "internal_time": 4.900000000675159,
+        "last_step": 6.75168597513552e-10,
+        "next_step": 6.75168597513552e-10,
+        "steps": 4669.0,
+        "rhs_evaluations": 7917.0,
+        "error_test_failures": 1010.0,
+        "last_order": 1.0,
+        "next_order": 1.0,
+        "state": 0.09408049468180196,
+        "event_restart": 0.0,
+        "flag": 0.0,
+        "estimated_local_error": -9.64545602657324e-13,
+        "error_weight": 914009531143.5583,
+        "exact_from_boundary": 0.09408049468180198,
+        "actual_local_error": -1.3877787807814457e-17,
+        "weighted_estimate": 0.8816038740514016,
+        "preceding_error_test_failures": 7.0
+      }
+    },
+    {
+      "variant": "restart-last",
+      "clock": "indexed",
+      "points": 100,
+      "max_abs_error": 2.3006252181101416e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "4ef4f54e186f7e34e6b20a4a7070707e071e4ded6be89d5529346af131ec26ef",
+      "communication_intervals": 99,
+      "earlier_grid_bit_identical": true,
+      "final_abs_error": 1.1825544710131197e-10
+    },
+    {
+      "variant": "restart-last",
+      "clock": "accumulated",
+      "points": 100,
+      "max_abs_error": 2.3037379226487076e-09,
+      "first_failing_time": null,
+      "acceptance": "PASS",
+      "csv_sha256": "8b567634d294dd6a02ab5f09615e60b44fb410af3ed6af94901772af943846e9",
+      "communication_intervals": 99,
+      "earlier_grid_bit_identical": true,
+      "final_abs_error": 1.1837705815587185e-10
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/indexed.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/indexed.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/accumulated.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/baseline/accumulated.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/indexed.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/indexed.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/accumulated.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/accumulated.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/indexed.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/indexed.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/accumulated.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/accumulated.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/indexed.csv",
+        "indexed"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/indexed.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/scripts/run-held-input-replay.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-cvode-clock-20261109/models/held-input-replay.json",
+        "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/accumulated.csv",
+        "accumulated"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last",
+      "log": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/accumulated.log",
+      "exit": 0
+    }
+  ],
+  "builds": [
+    {
+      "source": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/boundary/StageB_ARM64.fmu",
+      "source_sha256": "d89b0977a4a1518a5e4ff8aab9e1a3db912456bc30fded9e014c98ea4b66177c",
+      "destination_sha256": "b1d02b875d4710bda3926af50886b4a04187904c29d91285f54d08805b875547",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "variant": "boundary",
+      "original_runtime_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "instrumented_runtime_sha256": "e470aec3271bd753fef7efd19d71c034c8987fc152dafd49b5f7e1105efc5157",
+      "patch_sha256": "48462df05fcfce572637b6b61e032f05ce2e981f2eb21ed6b6c0367524454bd5"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/internal/StageB_ARM64.fmu",
+      "source_sha256": "7ecf004360a7da2f1852d45ce133d7b62a2ff03db4e58ab2472dec82e7cbe74f",
+      "destination_sha256": "506e69f47db1108c5f65326e3e13309d317bf2df485052a577283dace63edf71",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "variant": "internal",
+      "original_runtime_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "instrumented_runtime_sha256": "bde65a7f444d84c75087b0ef3e2a8b906d52dbbacb5cad012c31ced044bd4cc4",
+      "patch_sha256": "201461ab7884d7a7dbbab006948c9bb2142f529e2e9fc4d403efaeac8a48d6d5"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-cvode-clock-build-20261109-01/diagnosis-final/restart-last/StageB_ARM64.fmu",
+      "source_sha256": "39e6e8cc7672368d03bbe55774b969428f66a129c7dd42638d7de095bdd05e6f",
+      "destination_sha256": "c7d49cf139205d9630682767cda4c55a4de4e68b89da7ac18835d893c18aecf2",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "variant": "restart-last",
+      "original_runtime_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "instrumented_runtime_sha256": "faf0639101dc4f9e698c5b4b58231c0e663ac0a103c8afb24fb837ec5946d159",
+      "patch_sha256": "1144f709aa0f8cf5f49c2e32a459d37c4879779e7d2b217ab1b031712a0e27c0"
+    }
+  ],
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-gui-science-build-20261108-01/coupled-control/export/StageB.fmu": "da4b5c82c740c0b02488529698aae2a7bff658cef834fa18925806c8d6eac415",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53"
+  },
+  "meaning": "Diagnostic controls preserve the failing baseline; a final-boundary-only restart removes its threshold failure.",
+  "protected_unchanged": true
+}

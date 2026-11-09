@@ -11,3 +11,6 @@ logs/** -text
 results/science-inputs-20261108/*.csv whitespace=cr-at-eol
 
 results/gui-science-20261109/*.csv whitespace=cr-at-eol
+
+# Preserve the required space prefix on blank unified-diff context lines.
+results/cvode-clock-diagnosis-20261109/*.patch whitespace=-blank-at-eol

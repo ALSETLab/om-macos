@@ -1,0 +1,53 @@
+--- a/simulation/solver/cvode_solver.c
++++ b/simulation/solver/cvode_solver.c
+@@ -1002,6 +1002,34 @@
+  * @param states        States vector.
+  * @return int          Returns 0 on success and -1 else.
+  */
++/* Diagnostic only: public CVODE getters do not alter integration state. */
++static void held_trace(CVODE_SOLVER *cvodeData, SOLVER_INFO *solverInfo,
++                       double target, double state, const char *phase, int flag)
++{
++  double tn=0, hl=0, hc=0;
++  long int ns=0, nf=0, ne=0;
++  int ql=0, qc=0;
++  double local_error=0, error_weight=0;
++  CVodeGetCurrentTime(cvodeData->cvode_mem, &tn);
++  CVodeGetLastStep(cvodeData->cvode_mem, &hl);
++  CVodeGetCurrentStep(cvodeData->cvode_mem, &hc);
++  CVodeGetNumSteps(cvodeData->cvode_mem, &ns);
++  CVodeGetNumRhsEvals(cvodeData->cvode_mem, &nf);
++  CVodeGetNumErrTestFails(cvodeData->cvode_mem, &ne);
++  CVodeGetLastOrder(cvodeData->cvode_mem, &ql);
++  CVodeGetCurrentOrder(cvodeData->cvode_mem, &qc);
++  if (ns > 0) {
++    N_Vector diagnostic = N_VClone(cvodeData->y);
++    CVodeGetEstLocalErrors(cvodeData->cvode_mem, diagnostic);
++    local_error = NV_Ith_S(diagnostic, 0);
++    CVodeGetErrWeights(cvodeData->cvode_mem, diagnostic);
++    error_weight = NV_Ith_S(diagnostic, 0);
++    N_VDestroy(diagnostic);
++  }
++  fprintf(stderr, "HELD_TRACE,%s,%.17g,%.17g,%.17g,%.17g,%.17g,%ld,%ld,%ld,%d,%d,%.17g,%d,%d,%.17g,%.17g\n",
++          phase, solverInfo->currentTime, target, tn, hl, hc, ns, nf, ne, ql, qc, state, solverInfo->didEventStep, flag, local_error, error_weight);
++}
++
+ int cvode_solver_fmi_step(ModelInstance *comp, double tNext, double* states)
+ {
+   DATA* data = comp->fmuData;
+@@ -1016,6 +1044,7 @@
+   cvodeData = (CVODE_SOLVER*) solverInfo->solverData;
+   solverInfo->currentTime = data->localData[0]->timeValue;
+ 
++  held_trace(cvodeData, solverInfo, tNext, states[0], "before", 0);
+   N_VSetArrayPointer(states, cvodeData->y);
+   if (solverInfo->didEventStep || !cvodeData->isInitialized)    // TODO Save if we have had an event
+   {
+@@ -1032,6 +1061,7 @@
+                cvodeData->y,
+                &(solverInfo->currentTime),
+                CV_NORMAL);
++  held_trace(cvodeData, solverInfo, tNext, states[0], "after", flag);
+   /* Error handling */
+   if ((flag == CV_SUCCESS || flag == CV_TSTOP_RETURN) && solverInfo->currentTime >= tNext)
+   {

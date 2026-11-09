@@ -1,0 +1,13 @@
+{
+  "sundials_version": "5.4.0",
+  "source_files": {
+    "fmi-export/fmu2_model_interface.c": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+    "simulation/solver/cvode_solver.c": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+    "sundials/sundials/sundials_config.h": "67907627b0584d8e9ebc299151c45a5cb0dac0bde01ad780b4802a736230ca3c",
+    "upstream-sundials-5.4.0/src/cvode/cvode.c": "42dfd44e40bfcab81b656f0d2714c0ea0bbd84b58ce2a2b66fdd9fcf63d2e1cd"
+  },
+  "references": [
+    "https://computing.llnl.gov/projects/sundials/usage-notes"
+  ],
+  "note": "Runtime hashes identify the unmodified StageB export. SUNDIALS cvode.c was inspected in the preserved v1.27.2 third-party source tree. Official usage notes consulted 2026-11-09."
+}

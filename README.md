@@ -78,3 +78,7 @@ A fresh preview now reproduces both Cocoa repairs and the permission fix from cu
 ## Exact-preview GUI and reduced FMU case, 2026-11-09
 
 The reconstructed preview passes owner-account Documentation/simulation/plotting/result-tree and cold-relaunch checks, with unchanged payload/signature. A one-FMU replay now reproduces the earlier coupled error and identifies sensitivity to communication-time arithmetic; the local restart experiment passes both tested clocks. See [GUI/science evidence](results/gui-science-20261109/README.md) and the [portable reproducer](docs/HELD-INPUT-REPRODUCER.md). Table-cache warnings, exact-new-artifact Standard-account coverage and the existing release gates remain open.
+
+## CVODE history diagnosis, 2026-11-09
+
+[Solver traces and a controlled restart](docs/CVODE-CLOCK-DIAGNOSIS.md) now isolate the reduced FMU failure to retained multistep history at the final input change. Observational tracing leaves outputs byte-identical; restarting only at that boundary preserves earlier values and removes the failure. This adds diagnostic evidence and a reusable runner, without changing installed runtimes or promoting the experimental repair.

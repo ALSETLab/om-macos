@@ -37,3 +37,7 @@ Pending work: single-FMU discontinuous input and initialization cases; broader e
 The 2026-11-02 same-host rebuild reproduced the documented CLI/GUI, OpenIPSL and FMI acceptance routes from fresh source and generated inputs. See [the dated report](../results/FRESH-REBUILD-2026-11-02.txt) for recipe corrections and exact scope. Existing Xcode/Homebrew dependencies were reused.
 
 The [M2 Max second-machine rebuild](../results/M2MAX-LAPTOP-2026-11-03.txt) subsequently passed the documented build/numerical/interactive scope on 2026-11-03–04, including dependency restoration and fresh generated inputs. A separate [OpenIPSL 3.1.0 follow-up](../results/openipsl-3.1.0-20261104/README.md) passed the four cases, numerical FMI routes and Nordic44/CS-only GUI checks. Neither result establishes a pristine machine, portable distribution or full upstream regression/FMI compliance. Original evidence remains unchanged.
+
+## Scoped runtime diagnosis, 2026-11-09
+
+The [one-FMU history diagnosis](CVODE-CLOCK-DIAGNOSIS.md) now adds direct solver traces and a final-boundary-only intervention to the earlier coupled input-restart evidence. It supports stale multistep history at a changed input as the failure mechanism for this fixture and explains the clock-dependent adaptive path. The intervention is diagnostic only; the general restart policy still needs bounded regression coverage. Scientific tests have resumed, superseding the historical pause above. No upstream submission or contact has occurred.
