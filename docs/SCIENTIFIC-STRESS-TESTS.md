@@ -26,3 +26,7 @@ The subsequent [CVODE diagnosis](CVODE-CLOCK-DIAGNOSIS.md) isolates the final in
 ## General restart-policy matrix, 2026-11-09
 
 The [bounded matrix](INPUT-RESTART-MATRIX.md) now covers720 runs with both clock methods, three exported tolerances/steps, initialization phases, duplicate/unchanged/temporarily restored inputs and a direct-feedthrough probe. All 360 repaired runs pass;354/360 controls pass, with six replay cases retaining the frozen failure. All 324 trajectory-identity comparisons pass, and an independent 50-digit reference confirms all 72,000 points. [Results](../results/input-restart-matrix-20261109/README.md) preserve the first harness failure separately. The policy remains experimental and FMU-local. Multiple inputs, real-parameter setters and reset/state transitions are the next source/coverage review; broader coupling remains deferred.
+
+## Multiple inputs and lifecycle scope, 2026-11-09
+
+The [input/lifecycle review](INPUT-LIFECYCLE.md) corrected the experiment's unsigned input-map sentinel test. Its 384 focused main trajectories pass, with 216 setter-order, 96 legacy/corrected and 48 reset/fresh byte identities. All 720 prior numerical CSVs remain unchanged after rebuilding with the correction. The [evidence](../results/input-lifecycle-20261109/README.md) tests fixed parameters only during initialization, including after reset; it does not test live tunable parameters or establish leak freedom. Existing two-FMU/cross-host regression is next, with broader coupling and installed-runtime promotion still separate.

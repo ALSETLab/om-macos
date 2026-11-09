@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "method": "Independent 50-digit Decimal exact solution, original input schedule, grid, setter counts, CSV byte/hash checks and actual solver tolerance logs.",
+  "cases": 720,
+  "identity_comparisons": 324,
+  "csv_points": 72000,
+  "max_difference_from_float_report": 3.1476334004750027e-16,
+  "classifications": {
+    "control_PASS": 354,
+    "repaired_PASS": 360,
+    "control_FAIL": 6
+  },
+  "source_pairs": 4,
+  "source_files_per_pair": 264,
+  "commands": 28,
+  "effective_tolerance_instances": 720,
+  "spec_sha256": "f9d163f5a98806536553dbdea18f6638d5539ee560d1c89e6583c01ad1e1312e",
+  "cases_json_sha256": "a33b8e7047d57df08d8279cd23527c8d8601c77184f2a4ccdbebcef18a4cd6ba",
+  "summary_json_sha256": "5fd70745d2b7f847108418e8935f73a47292de7cd4b3e5a82ca07223a0d7bf07",
+  "verification_script_sha256": "a08f749984ea804d213c725c2a820ceb43afd57fbd9dee8956e9de59a02c872a"
+}

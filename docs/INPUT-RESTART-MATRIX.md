@@ -45,3 +45,7 @@ python3 scripts/verify-input-restart-matrix.py \
 ```
 
 The verifier rejects an existing report filename. The saved result checks all 72,000 output points with 50-digit Decimal scalar evolution. Next review multiple inputs, non-input parameters and reset/state-transition scope before wider coupling or any runtime promotion.
+
+## Subsequent guard correction
+
+The [input/lifecycle review](INPUT-LIFECYCLE.md) found that the original input-map `>= 0` predicate also accepted the unsigned non-input sentinel. The current helper rejects that sentinel explicitly. Rerunning this unchanged 720-case specification produces byte-identical CSVs for every case; the earlier legal-input numerical evidence remains valid. Historical evidence/patches retain the old predicate. See [the correction and parameter/reset limits](../results/input-lifecycle-20261109/README.md).

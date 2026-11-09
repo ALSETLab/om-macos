@@ -1,0 +1,228 @@
+{
+  "normalization": "Personal home path to /Users/USER; otherwise imported bytes unchanged. No binaries, caches, credentials or screenshots.",
+  "imports": [
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/summary.json",
+      "destination": "lifecycle-summary.json",
+      "role": "All focused case metadata, native guard results and source/build checks",
+      "raw_sha256": "b47a273aa2e87422d55b9b391f06ee2e92df420edffbb7ccd8d2b542ab5e28ad",
+      "imported_sha256": "f49f678124ba6a6a8f283ae761406f8195e757621d8f610df67e43d3abda32ef"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/guard-regression/summary.json",
+      "destination": "regression-summary.json",
+      "role": "Corrected guard rerun of the unchanged 720-case specification",
+      "raw_sha256": "5fd70745d2b7f847108418e8935f73a47292de7cd4b3e5a82ca07223a0d7bf07",
+      "imported_sha256": "7666667b64aa5f29891e4080147898a29121cbd3219f032cca86bfa86c174f01"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/guard-regression/cases.json",
+      "destination": "regression-cases.json",
+      "role": "720 rerun case records and CSV hashes",
+      "raw_sha256": "a33b8e7047d57df08d8279cd23527c8d8601c77184f2a4ccdbebcef18a4cd6ba",
+      "imported_sha256": "a33b8e7047d57df08d8279cd23527c8d8601c77184f2a4ccdbebcef18a4cd6ba"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/independent-verification.json",
+      "destination": "independent-verification.json",
+      "role": "50-digit new trajectory verification and exact prior-output preservation",
+      "raw_sha256": "0354dd1acfc7ec33fc9ca71971bf11fb43325e5bb3166069cd79a7a279bd569a",
+      "imported_sha256": "0354dd1acfc7ec33fc9ca71971bf11fb43325e5bb3166069cd79a7a279bd569a"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/guard-regression-verification.json",
+      "destination": "regression-verification.json",
+      "role": "Independent 50-digit verification of the rerun",
+      "raw_sha256": "e1da1749fd4a9f6140ec9714dc2e4b0617f3917d3711c443fc43fb88d2368ce6",
+      "imported_sha256": "e1da1749fd4a9f6140ec9714dc2e4b0617f3917d3711c443fc43fb88d2368ce6"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/source-review.json",
+      "destination": "source-review.json",
+      "role": "Pinned source findings and FMI call-scope references",
+      "raw_sha256": "aa63b2054d1a3b2894540fccecf9542c01d2eb717a7a7a54b0ed24a7679d248e",
+      "imported_sha256": "6836c3ef1159f51d175d4fdd1fa1d828d1fcb7073b11dccfae56eb8ef73bd630"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/probe.c",
+      "destination": "guard-probe.c",
+      "role": "Native probe using generated mapper and actual FMI header",
+      "raw_sha256": "6bda1feabde1911e37c624ed71da58a554d5a83840fe36e25840ba80f8f170d4",
+      "imported_sha256": "6bda1feabde1911e37c624ed71da58a554d5a83840fe36e25840ba80f8f170d4"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/compile.log",
+      "destination": "guard-probe-compile.log",
+      "role": "Compiler diagnosis of unsigned comparison",
+      "raw_sha256": "0cf1885bb72e3425aa4d7909e8537fcd08592564ca6fbbc32f04d0e26a1fb469",
+      "imported_sha256": "898e65d0b1ef0ec454fd147ee8e558bd5f1b04f3113c097f9ef61497dc5b1619"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/guard-probe/output.txt",
+      "destination": "guard-probe-output.txt",
+      "role": "Native predicate outcomes for all 12 unique real references",
+      "raw_sha256": "3119503acd0b53bc650ddace53d00511bf850687ab00405ee77188a72f78c418",
+      "imported_sha256": "3119503acd0b53bc650ddace53d00511bf850687ab00405ee77188a72f78c418"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/runtime-MultiInputLifecycleCS/input-restart.patch",
+      "destination": "corrected-input-restart.patch",
+      "role": "Corrected FMU-local input guard; outside accepted runtime patchsets",
+      "raw_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "imported_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/multi/before-v-only-batch-uv-indexed.csv",
+      "destination": "csv/control--multi--before-v-only-batch-uv-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "98470a564d1a3b86cc4130525d068938e1275e1225de8ecc94dfc71a1b2d960a",
+      "imported_sha256": "98470a564d1a3b86cc4130525d068938e1275e1225de8ecc94dfc71a1b2d960a"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/multi/during-both-batch-uv-indexed.csv",
+      "destination": "csv/control--multi--during-both-batch-uv-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "55161ce557d3ff90d1edc519bf5b5273a58a3c4cee887200401a13fd337d4dab",
+      "imported_sha256": "55161ce557d3ff90d1edc519bf5b5273a58a3c4cee887200401a13fd337d4dab"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/multi/during-both-separate-vu-indexed.csv",
+      "destination": "csv/control--multi--during-both-separate-vu-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "55161ce557d3ff90d1edc519bf5b5273a58a3c4cee887200401a13fd337d4dab",
+      "imported_sha256": "55161ce557d3ff90d1edc519bf5b5273a58a3c4cee887200401a13fd337d4dab"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/step-complete-indexed/fresh-defaults.csv",
+      "destination": "csv/control--step-complete-indexed--fresh-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "d6d8370754cb66e4dce3b864e99d41206b3c112f9be45a6a0a9dc2c3891a8699",
+      "imported_sha256": "d6d8370754cb66e4dce3b864e99d41206b3c112f9be45a6a0a9dc2c3891a8699"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/step-complete-indexed/fresh-shifted.csv",
+      "destination": "csv/control--step-complete-indexed--fresh-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "453f80258fdf8b2aae58d2068df16e1b195c296f24e1eeddcf29caf9cf7062e3",
+      "imported_sha256": "453f80258fdf8b2aae58d2068df16e1b195c296f24e1eeddcf29caf9cf7062e3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/step-complete-indexed/reset-defaults.csv",
+      "destination": "csv/control--step-complete-indexed--reset-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "d6d8370754cb66e4dce3b864e99d41206b3c112f9be45a6a0a9dc2c3891a8699",
+      "imported_sha256": "d6d8370754cb66e4dce3b864e99d41206b3c112f9be45a6a0a9dc2c3891a8699"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/control/step-complete-indexed/reset-shifted.csv",
+      "destination": "csv/control--step-complete-indexed--reset-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "453f80258fdf8b2aae58d2068df16e1b195c296f24e1eeddcf29caf9cf7062e3",
+      "imported_sha256": "453f80258fdf8b2aae58d2068df16e1b195c296f24e1eeddcf29caf9cf7062e3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/multi/before-v-only-batch-uv-accumulated.csv",
+      "destination": "csv/corrected--multi--before-v-only-batch-uv-accumulated.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "70bcccfe9c5bf81e41af4cb1471465c9a8d61b1c04816b94d7ca2d01caf49252",
+      "imported_sha256": "70bcccfe9c5bf81e41af4cb1471465c9a8d61b1c04816b94d7ca2d01caf49252"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/multi/during-both-batch-uv-indexed.csv",
+      "destination": "csv/corrected--multi--during-both-batch-uv-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3",
+      "imported_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/multi/during-both-separate-vu-indexed.csv",
+      "destination": "csv/corrected--multi--during-both-separate-vu-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3",
+      "imported_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/step-complete-indexed/fresh-defaults.csv",
+      "destination": "csv/corrected--step-complete-indexed--fresh-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89",
+      "imported_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/step-complete-indexed/fresh-shifted.csv",
+      "destination": "csv/corrected--step-complete-indexed--fresh-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d",
+      "imported_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/step-complete-indexed/reset-defaults.csv",
+      "destination": "csv/corrected--step-complete-indexed--reset-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89",
+      "imported_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/corrected/step-complete-indexed/reset-shifted.csv",
+      "destination": "csv/corrected--step-complete-indexed--reset-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d",
+      "imported_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/multi/before-v-only-batch-uv-accumulated.csv",
+      "destination": "csv/legacy--multi--before-v-only-batch-uv-accumulated.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "70bcccfe9c5bf81e41af4cb1471465c9a8d61b1c04816b94d7ca2d01caf49252",
+      "imported_sha256": "70bcccfe9c5bf81e41af4cb1471465c9a8d61b1c04816b94d7ca2d01caf49252"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/multi/during-both-batch-uv-indexed.csv",
+      "destination": "csv/legacy--multi--during-both-batch-uv-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3",
+      "imported_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/multi/during-both-separate-vu-indexed.csv",
+      "destination": "csv/legacy--multi--during-both-separate-vu-indexed.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3",
+      "imported_sha256": "7dea64602603d09c831261cb5e5a050bcf7e6b58427ccb5f803f3bc4090022c3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/step-complete-indexed/fresh-defaults.csv",
+      "destination": "csv/legacy--step-complete-indexed--fresh-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89",
+      "imported_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/step-complete-indexed/fresh-shifted.csv",
+      "destination": "csv/legacy--step-complete-indexed--fresh-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d",
+      "imported_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/step-complete-indexed/reset-defaults.csv",
+      "destination": "csv/legacy--step-complete-indexed--reset-defaults.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89",
+      "imported_sha256": "ff8e9930cc708864428686d4fd7eefdd841873d000cdaec37ee0990f52686d89"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01/lifecycle/legacy/step-complete-indexed/reset-shifted.csv",
+      "destination": "csv/legacy--step-complete-indexed--reset-shifted.csv",
+      "role": "Selected unchanged numerical trajectory",
+      "raw_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d",
+      "imported_sha256": "afc66827223ed51709c1306df1826ea3e70781facb5f295e30f3bd92294f356d"
+    }
+  ],
+  "derived_files": [
+    "raw-log-receipt.json"
+  ],
+  "selected_csv_count": 21,
+  "predeclared_spec_commit": "90e62aa",
+  "raw_output": "/Users/USER/Developer/om-macos-input-lifecycle-build-20261109-01"
+}

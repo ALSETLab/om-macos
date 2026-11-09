@@ -45,3 +45,7 @@ All six patches use paths relative to the OpenModelica root with `-p1`. The acce
 ## Source applicability check
 
 [The dated report](../results/maintainer-review-20261104/patch-applicability.json) records patch hashes and checks ten accepted source patches against pristine pinned source bytes in a fresh temporary directory. It covers the six OpenModelica patches, fmi4c, the Python binding, Qt and Modelica-FMI. It excludes the generated coupled snapshots and the rejected experiments. This check establishes source applicability at the recorded pins only; the dated machine reports establish the separate build/numerical results.
+
+## Generated input guard correction, 2026-11-09
+
+The historical `coupled-StageA-input-restart.patch` and `coupled-StageB-input-restart.patch` retain an unsigned `>= 0` input-map predicate that also accepts the non-input sentinel. Do not reuse those historical bytes for a new export. The [current runner](../scripts/run-coupled-cs.py) emits `!= (fmi2ValueReference)-1`; [source/probe/lifecycle evidence](../results/input-lifecycle-20261109/README.md) records the correction and unchanged earlier numerical outputs. The helper remains an FMU-local experiment; live tunable parameters and general runtime promotion are not covered.
