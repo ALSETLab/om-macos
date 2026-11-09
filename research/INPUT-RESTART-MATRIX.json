@@ -1,0 +1,86 @@
+{
+  "description": "Predeclared bounded general changed-real-input restart matrix. Do not relax criteria after execution.",
+  "intervals": 99,
+  "acceptance_max_abs": 2e-07,
+  "expected_cases": 720,
+  "fixture_sha256": "1fcb39cdf98d1e738af2c177cf0c0c46bf12743e8236d4fa6c914bc8d383e1f0",
+  "clocks": [
+    "indexed",
+    "accumulated"
+  ],
+  "phases": [
+    "before",
+    "during",
+    "first-step"
+  ],
+  "families": {
+    "stage-b": {
+      "model": "models/CoupledCSReference.mo",
+      "model_class": "CoupledCSReference.StageB",
+      "export_name": "StageB",
+      "state_variable": "z",
+      "rate": 2,
+      "direct_gain": 0,
+      "default_input": 1.125,
+      "initial_states": [
+        0.5
+      ],
+      "tolerances": [
+        1e-10,
+        1e-11,
+        1e-12
+      ],
+      "steps": [
+        0.025,
+        0.05,
+        0.1
+      ],
+      "schedules": [
+        "replay",
+        "replay-duplicate",
+        "constant-once",
+        "constant-repeat",
+        "steps",
+        "restore-constant"
+      ]
+    },
+    "probe": {
+      "model": "models/InputDiscontinuityCS.mo",
+      "model_class": "InputDiscontinuityCS",
+      "export_name": "InputDiscontinuityCS",
+      "state_variable": "x",
+      "rate": 1,
+      "direct_gain": 0.25,
+      "default_input": 0.5,
+      "initial_states": [
+        0,
+        1,
+        -2
+      ],
+      "tolerances": [
+        1e-12
+      ],
+      "steps": [
+        0.05
+      ],
+      "schedules": [
+        "constant-repeat",
+        "steps"
+      ]
+    }
+  },
+  "requirements": [
+    "All repaired trajectories and all initial observations pass the fixed absolute limit.",
+    "Frozen indexed/during-initialization replay control fails and exactly matches the historical output bytes after selecting time,z.",
+    "Identical duplicate input setters preserve trajectory bytes within each variant.",
+    "Constant-once and constant-repeat preserve trajectory bytes within each variant and between variants.",
+    "Temporary changed-then-restored input is a conservative sticky restart; numerical correctness is required, byte identity is not.",
+    "Each worker log proves actual CVODE tolerance equals its export, with one tolerance report per fresh instance.",
+    "Only the FMI interface source differs within each paired rebuild; installed compiler/runtime hashes remain unchanged."
+  ],
+  "limits": [
+    "Changing h retains the same ordered inputs, not the same continuous-time signal.",
+    "One worker process/extraction per variant/export; new FMU instance per case.",
+    "No installed-runtime promotion, larger coupling, Modelica-FMI rerun, reset/rollback, internal events or performance benchmark."
+  ]
+}
