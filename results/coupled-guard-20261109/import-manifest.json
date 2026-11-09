@@ -1,0 +1,312 @@
+{
+  "normalization": "Personal home paths to /Users/USER; numerical CSV bytes and line endings unchanged.",
+  "imports": [
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/preflight.json",
+      "destination": "preflight.json",
+      "role": "Before-run source/toolchain/criteria and six protected file hashes",
+      "raw_sha256": "4f082539d913b06c10b54ce9119a10ade6d80b4b034469349358217ced8751f1",
+      "imported_sha256": "55e618af1325904ed23a4362210bd2b52aa9a0a11118cfc63de628ff3396a329"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/execution-profile.json",
+      "destination": "execution-profile.json",
+      "role": "Explicit arguments and selected environment",
+      "raw_sha256": "ede11fd4073e7dd96647d052925c205f4af6f9b78295288b20e27a558e0ef82b",
+      "imported_sha256": "1bcd04491d405b6cb458c2fa996f7c3e21c96045afab5382b3bb690467881c1e"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/summary.json",
+      "destination": "summary.json",
+      "role": "Established coupled runner result",
+      "raw_sha256": "9852be80d62630d5f5f521309fa3274cf8f76122ef2b2430695df7e530bbe43e",
+      "imported_sha256": "ca4744531957300578effb3c1f7f62f79e04e3c4e95e0699a2111403888e0876"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/independent-verification.json",
+      "destination": "independent-verification.json",
+      "role": "Independent 50-digit numerics and exact artifact/loader binding",
+      "raw_sha256": "7409a4b9b65257aed5382dd0758fdfb1d6eaf049712953df7ccda4c02712971b",
+      "imported_sha256": "c05eb56c7f7e4238f55d1c7bb2041216fc17f6734bee6f5c2f85e69d10be9fd7"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/loader-check.json",
+      "destination": "loader-check.json",
+      "role": "Separate identical finest-step loader-traced repeat",
+      "raw_sha256": "f0d6de1a5afa79189ac0bf427fe48d2c757cda01dec3762efe6220cb9ee78ea9",
+      "imported_sha256": "20f914ddac0c33bbd9a483fa6f6f1c1cfa1dac78988180b829ab685f87a5f2e3"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/loader-check/worker.log",
+      "destination": "loader-trace.log",
+      "role": "Actual loaded shared libraries and fresh FMU binaries",
+      "raw_sha256": "044bbf76ffe27fd16b975b9d012826a4dfc9b2f527abe92f3fd7f8071c13f3af",
+      "imported_sha256": "3fd291d2c51818f526dcf76bc6715f105a64b4dd8f71b8fa988b7fbbc44e0093"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/verification-attempt01.log",
+      "destination": "verification-attempt01.log",
+      "role": "Preserved incorrect verifier rpath assumption",
+      "raw_sha256": "3ae0e28c8aefa448a0a168cddf31418f26227102adf96b7896ae430bd1205351",
+      "imported_sha256": "d05bf1c467333b2d78602d6ab590d6861dd2034f205a4855b635706a2b736681"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/verification-attempt01-status.json",
+      "destination": "verification-attempt01-status.json",
+      "role": "Original verifier failure and source hash",
+      "raw_sha256": "53a30b855b51e3b215bdd84062b7e01b93bf9cd5de6a5519e42371fe5dd7546d",
+      "imported_sha256": "53a30b855b51e3b215bdd84062b7e01b93bf9cd5de6a5519e42371fe5dd7546d"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/verifier-layout-correction.patch",
+      "destination": "verifier-layout-correction.patch",
+      "role": "Replace a layout assumption with actual loader/hash evidence",
+      "raw_sha256": "c5773c159742df7cbc980d1b31e6c30c8ff342c6dc3b30581f6f494132cf2ea4",
+      "imported_sha256": "c5773c159742df7cbc980d1b31e6c30c8ff342c6dc3b30581f6f494132cf2ea4"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.0125.csv",
+      "destination": "csv/fmpy-d0.0-h0.0125.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+      "imported_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.025.csv",
+      "destination": "csv/fmpy-d0.0-h0.025.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "27b5dd75329efb381ed65b2d2f8c594172c28ed6417373217d8905183f53d99c",
+      "imported_sha256": "27b5dd75329efb381ed65b2d2f8c594172c28ed6417373217d8905183f53d99c"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.05.csv",
+      "destination": "csv/fmpy-d0.0-h0.05.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "7ea410c0a6f515f7a4d53df10762db925fcb0f30bd7cf1a8c2d36ed84ec4838c",
+      "imported_sha256": "7ea410c0a6f515f7a4d53df10762db925fcb0f30bd7cf1a8c2d36ed84ec4838c"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.1.csv",
+      "destination": "csv/fmpy-d0.0-h0.1.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "aca4f1ea8d6577184f6a87cb19630af631551f28aedf6a392033bc49a7a1d0fa",
+      "imported_sha256": "aca4f1ea8d6577184f6a87cb19630af631551f28aedf6a392033bc49a7a1d0fa"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-repeat2.csv",
+      "destination": "csv/fmpy-d0.0-repeat2.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+      "imported_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-repeat3.csv",
+      "destination": "csv/fmpy-d0.0-repeat3.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7",
+      "imported_sha256": "ac1150c37689575971678ec18a8863d7911d90d3435a1559c04c17c659035dc7"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.0125.csv",
+      "destination": "csv/fmpy-d0.25-h0.0125.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "imported_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.025.csv",
+      "destination": "csv/fmpy-d0.25-h0.025.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ba0c7764d820ad7a6a9581c8df3ccaa81605df642dabe3fdd54b28414b2de783",
+      "imported_sha256": "ba0c7764d820ad7a6a9581c8df3ccaa81605df642dabe3fdd54b28414b2de783"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.05.csv",
+      "destination": "csv/fmpy-d0.25-h0.05.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "34c9ad9b0dfb6ded502218f721bab76c26f69542799e323be2ff0fd8e1560bad",
+      "imported_sha256": "34c9ad9b0dfb6ded502218f721bab76c26f69542799e323be2ff0fd8e1560bad"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.1.csv",
+      "destination": "csv/fmpy-d0.25-h0.1.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "c4798fb12650176ef2c2dbb4a8dd6acb03d1010844322888703f6e35ebe8ab5c",
+      "imported_sha256": "c4798fb12650176ef2c2dbb4a8dd6acb03d1010844322888703f6e35ebe8ab5c"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-repeat2.csv",
+      "destination": "csv/fmpy-d0.25-repeat2.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "imported_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-repeat3.csv",
+      "destination": "csv/fmpy-d0.25-repeat3.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433",
+      "imported_sha256": "ce7f8774718e54fa2d0d9fd6fb851293c572f14a3057d9e82187844899e7c433"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.0125.csv",
+      "destination": "csv/modelica-fmi-d0.0-h0.0125.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+      "imported_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.025.csv",
+      "destination": "csv/modelica-fmi-d0.0-h0.025.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "ee32dd204d7040acad6d773434d4cce3adaa8dd8d29948fd93dcb0fcec5ece4e",
+      "imported_sha256": "ee32dd204d7040acad6d773434d4cce3adaa8dd8d29948fd93dcb0fcec5ece4e"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.05.csv",
+      "destination": "csv/modelica-fmi-d0.0-h0.05.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "b3f351c84510c2e52e29cecec8ad74f39a0bb6825f2e162a53f239c30d22e17b",
+      "imported_sha256": "b3f351c84510c2e52e29cecec8ad74f39a0bb6825f2e162a53f239c30d22e17b"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.1.csv",
+      "destination": "csv/modelica-fmi-d0.0-h0.1.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "af6d5478ed908975b491d843f4c71804573a0eb396f8f600d263b2c18f523f48",
+      "imported_sha256": "af6d5478ed908975b491d843f4c71804573a0eb396f8f600d263b2c18f523f48"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-repeat2.csv",
+      "destination": "csv/modelica-fmi-d0.0-repeat2.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+      "imported_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-repeat3.csv",
+      "destination": "csv/modelica-fmi-d0.0-repeat3.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb",
+      "imported_sha256": "8c1eb62edd7ac69cef7e51ccd82a2ab99980df8c5c50ab0e6c3d9696845b22eb"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.0125.csv",
+      "destination": "csv/modelica-fmi-d0.25-h0.0125.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "imported_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.025.csv",
+      "destination": "csv/modelica-fmi-d0.25-h0.025.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "20c40d0695eab83f6003927777008a3b335d963908d0b4718812d62c54fa6cf5",
+      "imported_sha256": "20c40d0695eab83f6003927777008a3b335d963908d0b4718812d62c54fa6cf5"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.05.csv",
+      "destination": "csv/modelica-fmi-d0.25-h0.05.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "c1ecb684361c5289ca97ef325c60a758fbaca8543ebeb4a47779acba9f4f72b7",
+      "imported_sha256": "c1ecb684361c5289ca97ef325c60a758fbaca8543ebeb4a47779acba9f4f72b7"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.1.csv",
+      "destination": "csv/modelica-fmi-d0.25-h0.1.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "b64808cb585d3a089e5e6e8accf63295bbe3fab6c1e3855ff9ea4705034e4200",
+      "imported_sha256": "b64808cb585d3a089e5e6e8accf63295bbe3fab6c1e3855ff9ea4705034e4200"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-repeat2.csv",
+      "destination": "csv/modelica-fmi-d0.25-repeat2.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "imported_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-repeat3.csv",
+      "destination": "csv/modelica-fmi-d0.25-repeat3.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "imported_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/native-0.0.csv",
+      "destination": "csv/native-0.0.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77",
+      "imported_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/native-0.25.csv",
+      "destination": "csv/native-0.25.csv",
+      "role": "Unchanged raw numerical CSV",
+      "raw_sha256": "b76aec2dddaf7f8ebea1e56d9c03a1cfb0bc1b810f4cd4d122e1bd1abf015b34",
+      "imported_sha256": "b76aec2dddaf7f8ebea1e56d9c03a1cfb0bc1b810f4cd4d122e1bd1abf015b34"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/loader-check/modelica-fmi.csv",
+      "destination": "csv/loader-modelica-fmi.csv",
+      "role": "Extra loader repeat, identical to the d=0.25 finest-step baseline",
+      "raw_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0",
+      "imported_sha256": "71dc51dc9faa5871dbbdd9eccbe21533455b96652d06c3d7596237ea872d35d0"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageA/input-restart.patch",
+      "destination": "StageA-input-restart.patch",
+      "role": "Corrected guard in this FMU source copy only",
+      "raw_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "imported_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/ImportedStageA.mo",
+      "destination": "wrappers/ImportedStageA.mo",
+      "role": "Historical generated wrapper evidence; regenerate for new FMUs",
+      "raw_sha256": "6ec80b291e3f68b76591b7f7c3ab6c2d36280c90cb081ad87e5e5aa92b9a708b",
+      "imported_sha256": "6ec80b291e3f68b76591b7f7c3ab6c2d36280c90cb081ad87e5e5aa92b9a708b"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/ImportedStageA.mo.original",
+      "destination": "wrappers/ImportedStageA.mo.original",
+      "role": "Historical generated wrapper evidence; regenerate for new FMUs",
+      "raw_sha256": "0395cd17863c0e273f082aeb8c895524d5e5d1ab50888849edf9f06c873825a6",
+      "imported_sha256": "0395cd17863c0e273f082aeb8c895524d5e5d1ab50888849edf9f06c873825a6"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageB/input-restart.patch",
+      "destination": "StageB-input-restart.patch",
+      "role": "Corrected guard in this FMU source copy only",
+      "raw_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "imported_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/ImportedStageB.mo",
+      "destination": "wrappers/ImportedStageB.mo",
+      "role": "Historical generated wrapper evidence; regenerate for new FMUs",
+      "raw_sha256": "1031777b55c543060f6bb5f05e0ae4c1a1fcae3d20b15b71a659918528f2efcc",
+      "imported_sha256": "1031777b55c543060f6bb5f05e0ae4c1a1fcae3d20b15b71a659918528f2efcc"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/ImportedStageB.mo.original",
+      "destination": "wrappers/ImportedStageB.mo.original",
+      "role": "Historical generated wrapper evidence; regenerate for new FMUs",
+      "raw_sha256": "c8046932e23231a3bc0e26be13cd168c8bcf25a471b809562ebcd988035dcf10",
+      "imported_sha256": "c8046932e23231a3bc0e26be13cd168c8bcf25a471b809562ebcd988035dcf10"
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/CoupledFMU.mo",
+      "destination": "wrappers/CoupledFMU.mo",
+      "role": "Executed coupling wrapper model",
+      "raw_sha256": "e135a24419dc8c08cdda9e16b235f9602426a64f450d89c7950cdcaa0ef17af4",
+      "imported_sha256": "e135a24419dc8c08cdda9e16b235f9602426a64f450d89c7950cdcaa0ef17af4"
+    }
+  ],
+  "derived_files": [
+    "raw-log-receipt.json"
+  ],
+  "raw_output": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01",
+  "main_csvs": 26,
+  "loader_csvs": 1
+}

@@ -16,3 +16,5 @@ results/gui-science-20261109/*.csv whitespace=cr-at-eol
 results/cvode-clock-diagnosis-20261109/*.patch whitespace=-blank-at-eol
 results/input-restart-matrix-20261109/*.patch whitespace=-blank-at-eol
 results/input-lifecycle-20261109/*.patch whitespace=-blank-at-eol
+results/coupled-guard-20261109/*.patch whitespace=-blank-at-eol
+results/coupled-guard-20261109/csv/*.csv whitespace=cr-at-eol

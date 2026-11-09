@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-coupled-guard-20261109/scripts/verify-coupled-guard.py", line 211, in <module>
+    main()
+  File "/Users/USER/Developer/om-macos-coupled-guard-20261109/scripts/verify-coupled-guard.py", line 194, in main
+    require(any('/libraries/FMI/Resources/Library/darwin64' in p for p in rpaths),'Packaged Modelica-FMI rpath missing')
+  File "/Users/USER/Developer/om-macos-coupled-guard-20261109/scripts/verify-coupled-guard.py", line 26, in require
+    raise ValueError(message)
+ValueError: Packaged Modelica-FMI rpath missing

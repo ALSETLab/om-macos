@@ -30,3 +30,7 @@ The [bounded matrix](INPUT-RESTART-MATRIX.md) now covers720 runs with both clock
 ## Multiple inputs and lifecycle scope, 2026-11-09
 
 The [input/lifecycle review](INPUT-LIFECYCLE.md) corrected the experiment's unsigned input-map sentinel test. Its 384 focused main trajectories pass, with 216 setter-order, 96 legacy/corrected and 48 reset/fresh byte identities. All 720 prior numerical CSVs remain unchanged after rebuilding with the correction. The [evidence](../results/input-lifecycle-20261109/README.md) tests fixed parameters only during initialization, including after reset; it does not test live tunable parameters or establish leak freedom. Existing two-FMU/cross-host regression is next, with broader coupling and installed-runtime promotion still separate.
+
+## Corrected-guard coupled rerun, 2026-11-09
+
+The [existing two-FMU/cross-host regression](COUPLED-GUARD-REGRESSION.md) passes with fresh FMUs and Modelica-FMI wrappers: all eight gain/step cases, eight repeat identities, native references and the additional loader repeat. Largest host difference is 2.56e-14; step refinement remains first order. [Evidence](../results/coupled-guard-20261109/README.md) includes independent 50-digit checks and exact imported/loaded binary binding. The next bounded extension is a single scalar model with a scheduled internal event, before larger coupling or runtime promotion.

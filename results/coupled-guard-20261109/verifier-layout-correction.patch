@@ -1,0 +1,52 @@
+--- a/verify-coupled-guard.py
++++ b/verify-coupled-guard.py
+@@ -80,6 +80,7 @@
+     parser.add_argument('--root',type=Path,required=True)
+     parser.add_argument('--preflight',type=Path,required=True)
+     parser.add_argument('--output',type=Path,required=True)
++    parser.add_argument('--loader-log',type=Path,required=True,help='DYLD_PRINT_LIBRARIES log from a separate finest-step repeat')
+     args = parser.parse_args()
+     root = args.root.resolve()
+     require(not args.output.exists(),'Use a new verification report filename')
+@@ -191,7 +192,31 @@
+     require(len(tolerance_logs)==24,'Host log count mismatch')
+     linkage = subprocess.check_output(['otool','-l',str(root/'import/CoupledFMU')],text=True)
+     rpaths = re.findall(r'cmd LC_RPATH\n.*?path (.+?) \(offset',linkage,re.S)
+-    require(any('/libraries/FMI/Resources/Library/darwin64' in p for p in rpaths),'Packaged Modelica-FMI rpath missing')
++    runtime_candidates = [Path(p)/'libModelicaFMI.dylib' for p in rpaths if (Path(p)/'libModelicaFMI.dylib').is_file()]
++    require(runtime_candidates, 'No Modelica-FMI library found in executable rpaths')
++    package_library = next(Path(p) for p in before['protected_before']
++                           if '/libraries/FMI/' in p and p.endswith('/libModelicaFMI.dylib'))
++    loader_text = args.loader_log.read_text()
++    loaded = re.findall(r'^dyld\[\d+\]: <[^>]+> (.+/libModelicaFMI\.dylib)$', loader_text, re.M)
++    require(len(loaded)==1, 'Expected one loaded Modelica-FMI library')
++    loaded_path = Path(loaded[0])
++    require(loaded_path.resolve()==runtime_candidates[0].resolve(), 'Loaded library differs from rpath resolution')
++    require(sha(loaded_path)==sha(package_library)==before['protected_before'][str(package_library)],
++            'Loaded Modelica-FMI bytes differ from the protected package library')
++    loaded_fmus = []
++    for item in artifact_checks:
++        name = item['model']
++        paths = re.findall(r'^dyld\[\d+\]: <[^>]+> (.+/'+name+r'\.dylib)$', loader_text, re.M)
++        require(len(paths)==1 and Path(paths[0]).is_relative_to(root/'import/Resources/FMUs'), 'FMU loader path mismatch')
++        require(sha(Path(paths[0]))==item['binary_sha256'], 'Loaded FMU binary hash mismatch')
++        loaded_fmus.append(dict(model=name,path=paths[0],sha256=item['binary_sha256']))
++    loader_csv = args.loader_log.parent/'modelica-fmi.csv'
++    require(loader_csv.read_bytes()==(root/'modelica-fmi-d0.25-h0.0125.csv').read_bytes(), 'Loader repeat changed output')
++    require(len(re.findall(r'CVODE Using relative error tolerance 1.000000e-12', loader_text))==2,
++            'Loader repeat solver tolerance mismatch')
++    loader_check = dict(library=str(loaded_path),library_sha256=sha(loaded_path),
++        identical_to_protected_package_library=True,fmus=loaded_fmus,
++        repeat_identical=True,csv_sha256=sha(loader_csv),log_sha256=sha(args.loader_log),points=401)
+     require(points==7026,'Unexpected compared grid count')
+     output = dict(status='PASS',decimal_precision=50,primary_host_runs=16,repeat_host_runs=8,native_runs=2,
+         compared_grid_points=points,signals=SIGNALS,worst_sampled_error=max(max(r['sampled_errors'].values()) for r in results),
+@@ -199,7 +224,7 @@
+         worst_cross_host_error=max(max(c['host_errors'].values()) for c in summary['cases']),
+         worst_float_report_difference=worst_report_difference,results=results,native=native_results,convergence=convergence,
+         identical_repeats=8,reversed_fmpy_runs=2,artifact_checks=artifact_checks,
+-        effective_solver_tolerance_instances=sum(tolerance_logs.values()),executable_rpaths=rpaths,
++        effective_solver_tolerance_instances=sum(tolerance_logs.values()),executable_rpaths=rpaths,loader_check=loader_check,
+         protected_after=protected_after,protected_unchanged=True,summary_sha256=sha(root/'summary.json'),
+         preflight_sha256=sha(args.preflight),verifier_sha256=sha(Path(__file__)))
+     args.output.write_text(json.dumps(output,indent=2)+'\n')

@@ -1,0 +1,206 @@
+[
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/export/export.log",
+    "bytes": 399,
+    "sha256": "6b5ab8e82352696dba0000f9cd22d7160e59ff183d08d2ced50de76215870a58",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageA/configure.log",
+    "bytes": 4097,
+    "sha256": "fe4a95ee6bbc8997f6b97c66f4582cf635d64d3e505c6d65740d239888ab3f9e",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageA/build.log",
+    "bytes": 18004,
+    "sha256": "42aecea70aa6987b26458c9cfd02b572b8983e07e8f575788f22d38eb293d83c",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/StageA-import.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageB/configure.log",
+    "bytes": 4097,
+    "sha256": "274648cbb22722a1c9fe61712849a6b43f9bb05ef9d556e8bfda555328bf4061",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/runtime-StageB/build.log",
+    "bytes": 18004,
+    "sha256": "b2f69c9c72f9a287388e5d76a9fc6ee438b79e9c1b26aefcd92c14b36c55b6a2",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/StageB-import.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/import/build.log",
+    "bytes": 433,
+    "sha256": "dab744d64e9fdd6a57252da472ffe0a801823070fc184638d0236bea808adbfe",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/native-0.0.log",
+    "bytes": 387,
+    "sha256": "ccccb355b30259ec45293fd53c936845635324edf50deac322de934139bdc23d",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.1.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.1.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.05.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.05.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.025.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.025.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-h0.0125.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-h0.0125.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/native-0.25.log",
+    "bytes": 164,
+    "sha256": "5a85889a51668a4914b30b01757a9f0dd6aa37c67b5ee8ba869f384a5451b06a",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.1.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.1.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.05.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.05.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.025.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.025.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-h0.0125.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-h0.0125.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-repeat2.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.0-repeat3.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-repeat2.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.0-repeat3.log",
+    "bytes": 2243,
+    "sha256": "02da7b2bae980648d70c4617cad4e31cf9a9b97c66b2e8a021e04b38740a39dc",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-repeat2.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/fmpy-d0.25-repeat3.log",
+    "bytes": 1856,
+    "sha256": "edf18fb686ba9fa1f7d078cd0959a2060d9670d70ce70948fbbc3c72e4ce78ea",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-repeat2.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  },
+  {
+    "path": "/Users/USER/Developer/om-macos-coupled-guard-build-20261109-01/coupled/modelica-fmi-d0.25-repeat3.log",
+    "bytes": 2020,
+    "sha256": "81b168bd01b449e873826b14d414f0c1082cc0ba942757f85bc376f15c89d2bf",
+    "exit": 0
+  }
+]

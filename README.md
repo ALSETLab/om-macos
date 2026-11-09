@@ -90,3 +90,7 @@ The [720-run matrix](docs/INPUT-RESTART-MATRIX.md) passes all 360 repaired cases
 ## Input guard and lifecycle review, 2026-11-09
 
 The [scope review](docs/INPUT-LIFECYCLE.md) found an unsigned comparison that treated non-input references as inputs in the experimental restart guard. The generator now rejects the unsigned invalid sentinel. All 384 focused multiple-input/reset trajectories pass, and all 720 earlier numerical CSVs remain byte-identical after regeneration. [Evidence](results/input-lifecycle-20261109/README.md) keeps fixed-parameter initialization distinct from untested live tuning and preserves the legacy patch artifacts. The repair remains FMU-local.
+
+## Corrected-guard cross-host regression, 2026-11-09
+
+The [established two-FMU route](docs/COUPLED-GUARD-REGRESSION.md) now passes through FMPy and fresh Modelica-FMI wrappers with the corrected guard. All eight gain/step combinations and eight repeats pass; largest host difference is 2.56e-14. [Independent numerical/resource/loader evidence](results/coupled-guard-20261109/README.md) preserves the verifier-layout correction and confirms unchanged installed files. This adds numerical regression coverage, not GUI or installed-runtime promotion.
