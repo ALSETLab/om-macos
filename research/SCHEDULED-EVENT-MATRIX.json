@@ -1,0 +1,33 @@
+{
+  "description": "Predeclared single scheduled sample/reset event with held real input; never changes installed runtimes.",
+  "model": "ScheduledResetCS",
+  "tolerance": 1e-12,
+  "acceptance_max_abs": 2e-7,
+  "event_stamp_max_abs": 1e-14,
+  "stop": 2.0,
+  "steps": [0.1, 0.05],
+  "clocks": ["indexed", "accumulated"],
+  "event_times": [1.0, 1.0375],
+  "variants": ["control", "corrected"],
+  "schedules": ["constant", "last-before", "first-at-or-after", "next-boundary"],
+  "initial_input": 1.0,
+  "changed_input": -1.25,
+  "repeat_schedule": "first-at-or-after",
+  "expected": {"main_cases": 64, "repeat_cases": 16, "total_points": 2480},
+  "schedule_definition": "Let k=ceil(eventTime/h) using nominal decimal grid. Change u before step k-1, k, or k+1 respectively; constant never changes. A setter is followed by doStep before reading outputs.",
+  "clock_definition": "Indexed point=n*h. Accumulated event_time+=h then point=event_time-h, matching prior runners. End=point+h. Log exact double point/end; internal events are ordered by actual call endpoints, not rounded nominal labels.",
+  "reference": "Between events x(end)=u/2+(x(start)-u/2)*exp(-2*duration); reset x=-0.75 at eventTime, then propagate the remainder. y=x+u/4. A not-yet-fired event with eventTime<=end fires using this step's held input, at max(point,eventTime) if a representational gap crosses it. eventCount=1 thereafter. Initial outputs x=.5,y=.75,eventCount=0,eventStamp=-1,eventInput=0. Reference time intervals use actual double endpoints, with any ulp gap recorded and bounded, not an altered acceptance limit.",
+  "checks": [
+    "Validate CS-only XML, one continuous state, eventTime fixed, one real input and exported solver tolerance.",
+    "All 64 main and 16 repeat cases must complete with finite observations and exact event counts/input snapshots. Record control and corrected outcomes separately; preserve failures.",
+    "Compare x/y to an analytic reference at every observation, eventStamp within 1e-14; no tolerance relaxation.",
+    "Independently recompute references at 50 decimal digits from actual recorded double call endpoints and the predeclared schedule.",
+    "All 16 repeats must match corresponding main CSV bytes.",
+    "Fresh control and corrected FMUs use identical build flags and differ only in the changed-real-input guard in fmu2_model_interface.c. Verify generated sample, reinit and event output code.",
+    "Capture six selected installed-file hashes before and after, all command exits, runtime logs and executed input hashes. Worker processes are isolated and timeout-bounded."
+  ],
+  "limits": [
+    "One scalar sample-driven time event and one input switch only; no root-located state events, multiple events, event-rich coupling, Modelica-FMI, reset, rollback, live tuning, allocation or performance claim.",
+    "No accepted runtime promotion, compiler rebuild, GUI, release/signing clearance or upstream contact. Historical event-runtime patches remain excluded."
+  ]
+}
