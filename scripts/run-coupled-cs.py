@@ -189,7 +189,7 @@ def rebuild_with_input_restart(original, root, execute, cmake):
         raise ValueError('Unexpected fmi2SetReal source layout')
     insertion = '''    /* Local coupled-CS repair: a changed held input invalidates CVODE history. */
     if (comp->type == fmi2CoSimulation && comp->state == model_state_cs_step_complete &&
-        mapInputReference2InputNumber(vr[i]) >= 0 && getReal(comp, vr[i]) != value[i])
+        mapInputReference2InputNumber(vr[i]) != (fmi2ValueReference)-1 && getReal(comp, vr[i]) != value[i])
       comp->solverInfo->didEventStep = 1;
 '''
     after = before[:start]+block.replace(needle, insertion+needle)+before[end:]
@@ -208,7 +208,8 @@ def rebuild_with_input_restart(original, root, execute, cmake):
         raise ValueError('Rebuilt FMU is missing')
     return rebuilt, dict(original_sha256=sha(original), rebuilt_sha256=sha(rebuilt),
         patch=str(patch), patch_sha256=sha(patch), before_sha256=hashlib.sha256(before.encode()).hexdigest(),
-        after_sha256=sha(runtime), scope='Real input changes in these two CS FMUs only')
+        after_sha256=sha(runtime), scope='Changed real inputs in this freshly exported CS FMU only',
+        input_guard='unsigned-invalid-sentinel-v2')
 
 
 def gui_source(root):
