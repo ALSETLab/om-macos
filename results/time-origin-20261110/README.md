@@ -1,0 +1,15 @@
+# Time-origin diagnosis, 2026-11-10
+
+**Diagnosis verified; numerical suite remains unaccepted.** A one-step constant-input standalone CVODE case reproduces the large-time failure. Integrated h and rounded absolute-time advance differ; the measured discrepancy quantitatively explains the returned state error. [Detailed explanation and reproduction](../../docs/TIME-ORIGIN-DIAGNOSIS.md).
+
+`summary.json` records all 80 main/repeat workers, 12 trace workers, six standalone cases and 104 commands. `independent.json` recomputes all 252 main/repeat observations at 50 digits, preserves eight fatal controls and 28 completed numerical failures (20 main plus eight repeats), verifies 16 original PR17 CSV identities, eight repeat identities and all 12 trace CSV identities. All 36 origin0 main cases pass. Of 36 origin1024 main cases, eight pass, 20 fail numerically and eight stop fatally. The bound stays 2e-7.
+
+`csv/` preserves all 98 trajectory files byte-for-byte, including partial failures. `logs/` includes all 104 command logs, not only passing runs. The standalone program links only static SUNDIALS and libSystem; the largest native/FMU state difference is 4.44e-16, with exact numerical-double identity at origin1024. Both trace source/archive sets contain 264 files; only solver instrumentation changes, and both patches reverse exactly. Diagnostic patches are not accepted runtime patches.
+
+`source-review.json` binds pinned OpenModelica/third-party Git objects, source excerpts, exact original installed-archive hashes and all original build object-member hashes. `audit/` preserves its source-check helper and the failed archive-level assumption. Two audit corrections are explicit: resolve the third-party submodule's own Git object, and compare installed archives plus build object members instead of assuming identical ar container bytes. These are provenance-check corrections; no numerical rerun or relabeling occurred. The initial inline Git lookup error is transcribed from tool output, not represented as a captured raw log.
+
+The frozen specification was committed before execution (`7fbce7f`); numerical execution used the unchanged sources committed in `8c75ebe`. The independent verifier was subsequently strengthened to bind trace states/times to CSV observations; the final report is from that version. Six selected installation hashes are unchanged. No candidate policy, installed runtime or previous dated evidence was modified.
+
+`import-manifest.json` binds raw and imported artifact hashes. Personal home paths are normalized; CSV bytes are unchanged. `raw-log-receipts.json` preserves original log hashes. Raw root: `/Users/USER/Developer/om-macos-time-origin-build-20261110-01`. Source/build/binary/cache trees remain external. Full historical numerical suites were not rerun for this observational diagnosis; their PR17 compatibility evidence remains intact.
+
+Next predeclare a solver-local elapsed-clock experiment that preserves physical model time and event/restart semantics. No repair promotion, broad scientific acceptance, GUI/release clearance or upstream contact occurred.

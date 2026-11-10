@@ -102,3 +102,7 @@ The [next bounded matrix](docs/SCHEDULED-EVENT.md) finds a new failure: 55/64 ma
 ## Tiny event-boundary candidate, 2026-11-10
 
 An [opt-in initial-step hint](docs/TINY-STEP-CANDIDATE.md) removes the scheduled-event failures: all 160 candidate event/neighbor cases pass, including exactly contiguous clocks. Historical 720-input, 384-lifecycle and both-host coupled CSVs remain unchanged. The full focused gate still fails on large-derivative/large-absolute-time probes; [evidence](results/tiny-step-20261110/README.md) preserves those outcomes. The candidate remains FMU-local and experimental. Next isolate the remaining accuracy case before promotion.
+
+## Absolute-time accuracy diagnosis, 2026-11-10
+
+The [remaining failure](docs/TIME-ORIGIN-DIAGNOSIS.md) now reproduces in one constant-input step of standalone CVODE. A mismatch between integrated step length and rounded absolute-time advance quantitatively explains the returned state error. All 36 main controls starting at zero pass; the origin1024 failures remain preserved. [Evidence](results/time-origin-20261110/README.md) includes 80 main/repeat runs, 12 byte-preserving traces and six native comparisons. This completes the diagnosis without changing installed runtimes; next test a solver-local elapsed clock with physical model time and event semantics preserved.
