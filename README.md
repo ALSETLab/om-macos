@@ -98,3 +98,7 @@ The [established two-FMU route](docs/COUPLED-GUARD-REGRESSION.md) now passes thr
 ## Scheduled internal-event boundary, 2026-11-09
 
 The [next bounded matrix](docs/SCHEDULED-EVENT.md) finds a new failure: 55/64 main cases and 13/16 repeats complete;12 total runs return FMI fatal when CVODE restarts across a one-increment interval near the sample event. All 2,250 returned observations meet the fixed limits, but 230 planned observations are missing. [Preserved evidence](results/scheduled-event-20261109/README.md) includes exact interval traces, partial CSVs and a separate discrete-real-output export limitation. No runtime fix or promotion is claimed. Next validate narrowly scoped tiny-substep handling before broader coupling.
+
+## Tiny event-boundary candidate, 2026-11-10
+
+An [opt-in initial-step hint](docs/TINY-STEP-CANDIDATE.md) removes the scheduled-event failures: all 160 candidate event/neighbor cases pass, including exactly contiguous clocks. Historical 720-input, 384-lifecycle and both-host coupled CSVs remain unchanged. The full focused gate still fails on large-derivative/large-absolute-time probes; [evidence](results/tiny-step-20261110/README.md) preserves those outcomes. The candidate remains FMU-local and experimental. Next isolate the remaining accuracy case before promotion.

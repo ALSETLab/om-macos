@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "Repository/provenance review; full focused numerical gate remains failed",
+  "imported_artifacts": 521,
+  "raw_log_receipts": 610,
+  "csv_files": 491,
+  "checks": {
+    "raw_imported_hash_binding": true,
+    "csv_bytes_unchanged": true,
+    "executed_sources_bound": true,
+    "spec_unchanged_since_predeclaration": true,
+    "protected_installation_hashes": true
+  },
+  "code_review": [
+    "Candidate is opt-in and automatic-initial-step-only; configured nonzero initial-step hints are not replaced.",
+    "The predicate requires a finite positive interval below the pinned cvHin threshold; no endpoint rounding or skipped state evolution.",
+    "Initial-step setting is restored after the CVode return, and original success/fatal handling remains.",
+    "All seven regression candidate solver sources/archives match the focused candidate; source changes limited to guard and/or solver file.",
+    "Full focused acceptance remains failed; no candidate installation/promotion.",
+    "Top-level failure-exit correction is preserved separately from the exact executed runner; numerical results unchanged."
+  ]
+}

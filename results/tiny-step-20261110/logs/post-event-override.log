@@ -1,0 +1,125 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/neighbor/combined/post-1-change0/unpacked/resources/ScheduledResetCS_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/neighbor/combined/post-1-change0/unpacked/resources/ScheduledResetCS_flags.json.
+[OK] Initializing CVODE ODE Solver
+[OK] fmi2Instantiate: GUID={e9c6f0fc-1e74-4151-aad2-86a0901d2db6}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=2048
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r11# = 1
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] fmi2ExitInitializationMode...
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 1
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.5.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 0.95.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = 0.5
+[OK] fmi2GetReal: #r8# = 0.75
+[OK] fmi2GetReal: #r10# = -1
+[OK] fmi2GetReal: #r9# = 0
+[OK] fmi2GetInteger: #i1# = 0
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 1.
+[OK] fmi2SetContinuousStates: #r0# = 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 11
+[OK] fmi2GetContinuousStates: #r0# = -0.75
+[OK] fmi2GetDerivatives: #r1# = 2.5
+[OK] fmi2GetContinuousStates: #r0# = -0.75
+[OK] TINY_INIT start=1 target=1.0000000000000002 step=2.2204460492503131e-16
+[OK] TINY_RESTORE init=0 solver_flag=0
+[OK] fmi2DoStep:##CVODE## step done to time = 1.
+[OK] fmi2SetContinuousStates: #r0# = -0.7499999999999994
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 11
+[OK] fmi2GetContinuousStates: #r0# = -0.7499999999999994
+[OK] fmi2GetReal: #r7# = -0.7499999999999994
+[OK] fmi2GetReal: #r8# = -0.4999999999999994
+[OK] fmi2GetReal: #r10# = 1
+[OK] fmi2GetReal: #r9# = 1
+[OK] fmi2GetInteger: #i1# = 1
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 11
+[OK] fmi2GetDerivatives: #r1# = 2.499999999999999
+[OK] fmi2GetContinuousStates: #r0# = -0.7499999999999994
+[OK] fmi2DoStep:##CVODE## step done to time = 1.1.
+[OK] fmi2SetContinuousStates: #r0# = -0.5234134413497522
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = -0.5234134413497522
+[OK] fmi2GetReal: #r8# = -0.2734134413497522
+[OK] fmi2GetReal: #r10# = 1
+[OK] fmi2GetReal: #r9# = 1
+[OK] fmi2GetInteger: #i1# = 1
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r6# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 11
+[OK] fmi2GetDerivatives: #r1# = 2.046826882699504
+[OK] fmi2GetContinuousStates: #r0# = -0.5234134413497522
+[OK] fmi2DoStep:##CVODE## step done to time = 1.2.
+[OK] fmi2SetContinuousStates: #r0# = -0.3379000575556991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r7# = -0.3379000575556991
+[OK] fmi2GetReal: #r8# = -0.08790005755569913
+[OK] fmi2GetReal: #r10# = 1
+[OK] fmi2GetReal: #r9# = 1
+[OK] fmi2GetInteger: #i1# = 1
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.

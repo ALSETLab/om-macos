@@ -154,8 +154,9 @@ def main():
     finally:
         report['protected_after']={x:sha(Path(x)) for x in protected};report['protected_unchanged']=report['protected_before']==report['protected_after'];save(root/'summary.json',report)
     print(json.dumps(dict(status=report['status'],counts=report['counts']),indent=2))
+    return 0 if report['status']=='PASS_CANDIDATE' and report['protected_unchanged'] else 1
 
 
 if __name__=='__main__':
     if len(sys.argv)>1 and sys.argv[1]=='--probe':sys.exit(probe(*map(Path,sys.argv[2:])))
-    else:main()
+    else:sys.exit(main())

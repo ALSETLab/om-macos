@@ -1,0 +1,16 @@
+--- a/run-scheduled-event.py
++++ b/scheduled-worker.py
+@@ -91,10 +91,12 @@
+                     report['errors'].append(dict(n=n, row=row, expected_x=exact, expected_y=exact+.25*u, max_abs_error=error, event_pass=event_ok))
+                 save(directory/'result.json', report)
+             observe(-1, 0., 0., spec['initial_input'])
++            rows_end = 0.
+             for n in range(round(spec['stop']/h)):
+                 accumulated += h
+-                point = n*h if case['clock']=='indexed' else accumulated-h
++                point = (n*h if case['clock']=='indexed' else (rows_end if case['clock']=='contiguous' else accumulated-h))
+                 end = point+h
++                rows_end = end
+                 u = spec['changed_input'] if switch is not None and n>=switch else spec['initial_input']
+                 if count==0 and event<=end:
+                     stamp, snapshot, count = max(event,point), u, 1

@@ -1,0 +1,39 @@
+{
+  "source_pin": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "primary_api_reference": "https://sundials.readthedocs.io/en/v7.2.1/cvode/Usage/index.html",
+  "reference_scope": "Public API semantics only; actual implementation reviewed at pinned vendored5.4.0 above.",
+  "files": [
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/3rdParty/sundials-5.4.0/src/cvode/cvode.c",
+      "sha256": "42dfd44e40bfcab81b656f0d2714c0ea0bbd84b58ce2a2b66fdd9fcf63d2e1cd",
+      "first_line": 1095,
+      "last_line": 1144,
+      "excerpt": "    if (cv_mem->cv_tstopset) {\n      if ( (cv_mem->cv_tstop - cv_mem->cv_tn)*(tout - cv_mem->cv_tn) <= ZERO ) {\n        cvProcessError(cv_mem, CV_ILL_INPUT, \"CVODE\", \"CVode\",\n                       MSGCV_BAD_TSTOP, cv_mem->cv_tstop, cv_mem->cv_tn);\n        return(CV_ILL_INPUT);\n      }\n    }\n\n    /* Set initial h (from H0 or cvHin). */\n\n    cv_mem->cv_h = cv_mem->cv_hin;\n    if ( (cv_mem->cv_h != ZERO) && ((tout-cv_mem->cv_tn)*cv_mem->cv_h < ZERO) ) {\n      cvProcessError(cv_mem, CV_ILL_INPUT, \"CVODE\", \"CVode\", MSGCV_BAD_H0);\n      return(CV_ILL_INPUT);\n    }\n    if (cv_mem->cv_h == ZERO) {\n      tout_hin = tout;\n      if ( cv_mem->cv_tstopset &&\n           (tout-cv_mem->cv_tn)*(tout-cv_mem->cv_tstop) > ZERO )\n        tout_hin = cv_mem->cv_tstop;\n      hflag = cvHin(cv_mem, tout_hin);\n      if (hflag != CV_SUCCESS) {\n        istate = cvHandleFailure(cv_mem, hflag);\n        return(istate);\n      }\n    }\n    rh = SUNRabs(cv_mem->cv_h)*cv_mem->cv_hmax_inv;\n    if (rh > ONE) cv_mem->cv_h /= rh;\n    if (SUNRabs(cv_mem->cv_h) < cv_mem->cv_hmin)\n      cv_mem->cv_h *= cv_mem->cv_hmin/SUNRabs(cv_mem->cv_h);\n\n    /* Check for approach to tstop */\n\n    if (cv_mem->cv_tstopset) {\n      if ( (cv_mem->cv_tn + cv_mem->cv_h - cv_mem->cv_tstop)*cv_mem->cv_h > ZERO )\n        cv_mem->cv_h = (cv_mem->cv_tstop - cv_mem->cv_tn)*(ONE-FOUR*cv_mem->cv_uround);\n    }\n\n    /* Scale zn[1] by h.*/\n\n    cv_mem->cv_hscale = cv_mem->cv_h;\n    cv_mem->cv_h0u    = cv_mem->cv_h;\n    cv_mem->cv_hprime = cv_mem->cv_h;\n\n    N_VScale(cv_mem->cv_h, cv_mem->cv_zn[1], cv_mem->cv_zn[1]);\n\n    /* Check for zeros of root function g at and near t0. */\n\n    if (cv_mem->cv_nrtfn > 0) {\n",
+      "unchanged_from_pin": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/3rdParty/sundials-5.4.0/src/cvode/cvode.c",
+      "sha256": "42dfd44e40bfcab81b656f0d2714c0ea0bbd84b58ce2a2b66fdd9fcf63d2e1cd",
+      "first_line": 1906,
+      "last_line": 1922,
+      "excerpt": "static int cvHin(CVodeMem cv_mem, realtype tout)\n{\n  int retval, sign, count1, count2;\n  realtype tdiff, tdist, tround, hlb, hub;\n  realtype hg, hgs, hs, hnew, hrat, h0, yddnrm;\n  booleantype hgOK;\n\n  /* If tout is too close to tn, give up */\n\n  if ((tdiff = tout-cv_mem->cv_tn) == ZERO) return(CV_TOO_CLOSE);\n\n  sign = (tdiff > ZERO) ? 1 : -1;\n  tdist = SUNRabs(tdiff);\n  tround = cv_mem->cv_uround * SUNMAX(SUNRabs(cv_mem->cv_tn), SUNRabs(tout));\n\n  if (tdist < TWO*tround) return(CV_TOO_CLOSE);\n",
+      "unchanged_from_pin": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/3rdParty/sundials-5.4.0/src/cvode/cvode_io.c",
+      "sha256": "8875993a1e2af59a7050b77fdb5356da71dafe935a14dd77cfce7c5108f0f125",
+      "first_line": 274,
+      "last_line": 293,
+      "excerpt": " * CVodeSetInitStep\n *\n * Specifies the initial step size\n */\n\nint CVodeSetInitStep(void *cvode_mem, realtype hin)\n{\n  CVodeMem cv_mem;\n\n  if (cvode_mem==NULL) {\n    cvProcessError(NULL, CV_MEM_NULL, \"CVODE\", \"CVodeSetInitStep\", MSGCV_NO_MEM);\n    return(CV_MEM_NULL);\n  }\n\n  cv_mem = (CVodeMem) cvode_mem;\n\n  cv_mem->cv_hin = hin;\n\n  return(CV_SUCCESS);\n}",
+      "unchanged_from_pin": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/SimulationRuntime/c/simulation/solver/cvode_solver.c",
+      "sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+      "first_line": 662,
+      "last_line": 685,
+      "excerpt": "\n  /* ### Set optional settings ### */\n  /* Minimum absolute step size */\n  flag = CVodeSetMinStep(cvodeData->cvode_mem, cvodeData->config.minStepSize);\n  checkReturnFlag_SUNDIALS(flag, SUNDIALS_CV_FLAG, \"CVodeSetMinStep\");\n\n  /* Maximum absolute step size */\n  flag = CVodeSetMaxStep(cvodeData->cvode_mem, cvodeData->config.maxStepSize);\n  checkReturnFlag_SUNDIALS(flag, SUNDIALS_CV_FLAG, \"CVodeSetMaxStep\");\n  infoStreamPrint(OMC_LOG_SOLVER, 0, \"CVODE maximum absolut step size %g\", cvodeData->config.maxStepSize);\n\n  /* Initial step size */\n  flag = CVodeSetInitStep(cvodeData->cvode_mem, cvodeData->config.initStepSize);\n  checkReturnFlag_SUNDIALS(flag, SUNDIALS_CV_FLAG, \"CVodeSetInitStep\");\n  if (cvodeData->config.initStepSize == 0)\n  {\n    infoStreamPrint(OMC_LOG_SOLVER, 0, \"CVODE initial step size is set automatically\");\n  }\n  else\n  {\n    infoStreamPrint(OMC_LOG_SOLVER, 0, \"CVODE initial step size %g\", cvodeData->config.initStepSize);\n  }\n\n  /* Maximum integration order */",
+      "unchanged_from_pin": true
+    }
+  ]
+}
