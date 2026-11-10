@@ -194,6 +194,7 @@ def main():
     parser.add_argument('--spec', type=Path, default=PROJECT/'research/INPUT-RESTART-MATRIX.json')
     parser.add_argument('--fixture', type=Path, default=PROJECT/'models/held-input-replay.json')
     parser.add_argument('--baseline', type=Path, default=PROJECT/'results/gui-science-20261109/control-fmpy-indexed.csv')
+    parser.add_argument('--tiny-initial-step', action='store_true', help='Opt-in FMU-local tiny startup experiment')
     args = parser.parse_args()
     root, prefix = args.root.resolve(), args.install.resolve()
     if root.exists() or root.is_relative_to(PROJECT) or root.is_relative_to(prefix) or 'Dropbox' in root.parts:
@@ -245,7 +246,7 @@ buildModelFMU({configuration['model_class']},version="2.0",fmuType="cs",fileName
 ''')
                 execute([prefix/'bin/omc', 'export.mos'], export, export/'export.log')
                 original = export/(name+'.fmu')
-                repaired, metadata = helper(original, folder, execute, cmake)
+                repaired, metadata = helper(original, folder, execute, cmake, tiny_initial_step=args.tiny_initial_step)
                 metadata.update(family=family, tolerance=tolerance, model_sha256=sha(model),
                                 generated_model_sha256=sha(generated), scope='Only this freshly exported FMU; no installed runtime change.')
                 control = folder/'control-build'
@@ -262,7 +263,7 @@ buildModelFMU({configuration['model_class']},version="2.0",fmuType="cs",fileName
                 before = sources(unpacked/'sources')
                 after = sources(folder/('runtime-'+name)/'unpacked/sources')
                 changed = [key for key in sorted(before.keys() | after.keys()) if before.get(key) != after.get(key)]
-                if changed != ['fmi-export/fmu2_model_interface.c']:
+                if changed != ['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if args.tiny_initial_step else []):
                     raise ValueError('Unexpected paired source differences')
                 metadata.update(source_files_compared=len(before), changed_sources=changed)
                 report['builds'].append(metadata)

@@ -1,0 +1,42 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/scheduled-worker.py", line 231, in <module>
+    worker(*map(Path,sys.argv[2:]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/scheduled-worker.py", line 107, in worker
+    slave.doStep(currentCommunicationPoint=point, communicationStepSize=h)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi2.py", line 764, in doStep
+    self.fmi2DoStep(
+    ~~~~~~~~~~~~~~~^
+        self.component,
+        ^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        noSetFMUStatePriorToCurrentPoint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi2.py", line 705, in fmi2DoStep
+    return self._call(
+           ~~~~~~~~~~^
+        "fmi2DoStep",
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        noSetFMUStatePriorToCurrentPoint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/lib/python3.15/site-packages/fmpy/fmi1.py", line 369, in _call
+    raise FMICallException(function=fname, status=res)
+fmpy.fmi1.FMICallException: fmi2DoStep failed with status 4 (fatal).

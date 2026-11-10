@@ -71,3 +71,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Scheduled-event failure evidence, 2026-11-09
 
 `results/scheduled-event-20261109/` preserves the predeclared 80-case matrix, all 80 full/partial CSVs, independent 50-digit verification, observational-only traces and source excerpts. The 12 fatal workers and 230 missing observations remain failures; VERIFIED_FINDINGS describes the evidence audit only. Initial model/export/explicit-state-selection and trace-harness failures are retained. Import hashes bind raw/normalized bytes, with CSVs unchanged and source/build/binary trees external. The specification is unchanged from its pre-run commit, all earlier result/patch files remain intact, and six selected accepted-installation hashes are unchanged.
+
+## Tiny-step candidate evidence, 2026-11-10
+
+`results/tiny-step-20261110/` preserves the frozen 464-trial focused matrix, all 464 full/partial CSVs, independent 50-digit checks, branch-attribution logs and historical compatibility receipts. The full focused gate remains failed. Text paths are normalized, CSV bytes unchanged, and executed sources before CLI/reporting edits are retained. The top-level exit-only correction and wrong-directory loader failure are explicit. Prior result/patch artifacts and accepted installation hashes remain unchanged; source/build/binary trees are external.

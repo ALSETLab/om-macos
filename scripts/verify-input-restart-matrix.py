@@ -94,7 +94,7 @@ def main():
         first, second = (root/lookup[pair[key]]['csv'] for key in ['first', 'second'])
         require(first.read_bytes() == second.read_bytes(), 'Trajectory identity mismatch')
     require(len(summary['builds']) == 4 and all(
-        c['source_files_compared'] == 264 and c['changed_sources'] == ['fmi-export/fmu2_model_interface.c']
+        c['source_files_compared'] == 264 and c['changed_sources'] == ['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if c.get('tiny_initial_step') else [])
         for c in summary['builds']), 'Paired-source metadata mismatch')
     require(len(summary['commands']) == 28 and all(c['exit'] == 0 for c in summary['commands']),
             'Command count/status mismatch')

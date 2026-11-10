@@ -1,0 +1,54 @@
+--- a/cvode_solver.c
++++ b/cvode_solver.c
+@@ -1010,6 +1010,8 @@
+   /* Variables */
+   int flag;
+   int retVal = 0;
++  int restarted, tinyInitialStep = 0;
++  realtype startupSpan;
+ 
+   CVODE_SOLVER *cvodeData;
+ 
+@@ -1017,7 +1019,8 @@
+   solverInfo->currentTime = data->localData[0]->timeValue;
+ 
+   N_VSetArrayPointer(states, cvodeData->y);
+-  if (solverInfo->didEventStep || !cvodeData->isInitialized)    // TODO Save if we have had an event
++  restarted = solverInfo->didEventStep || !cvodeData->isInitialized;
++  if (restarted)
+   {
+     cvode_solver_reinit(data, threadData, solverInfo, cvodeData);
+     cvodeData->isInitialized = TRUE;
+@@ -1026,12 +1029,32 @@
+   if (flag < 0) {
+     FILTERED_LOG(comp, fmi2Fatal, LOG_STATUSFATAL, "fmi2DoStep: ##CVODE## CVodeSetStopTime failed with flag %i.", flag)
+     return -1;
++  }
++  /* Local experiment: bypass only cvHin's roundoff-distance estimate.
++   * CVODE still integrates the interval and performs its normal error tests. */
++  startupSpan = tNext - solverInfo->currentTime;
++  if (restarted && cvodeData->config.initStepSize == 0.0 &&
++      isfinite(startupSpan) && startupSpan > 0.0 &&
++      startupSpan < 2.0 * UNIT_ROUNDOFF * fmax(fabs(solverInfo->currentTime), fabs(tNext)))
++  {
++    flag = CVodeSetInitStep(cvodeData->cvode_mem, startupSpan);
++    if (flag < 0) return -1;
++    tinyInitialStep = 1;
++    FILTERED_LOG(comp, fmi2OK, LOG_ALL, "TINY_INIT start=%.17g target=%.17g step=%.17g", solverInfo->currentTime, tNext, startupSpan)
+   }
+   flag = CVode(cvodeData->cvode_mem,
+                tNext,
+                cvodeData->y,
+                &(solverInfo->currentTime),
+                CV_NORMAL);
++  /* Restore the configured choice even if integration failed.  ReInit keeps
++   * optional inputs, so leaving this tiny hint installed would affect later steps. */
++  if (tinyInitialStep)
++  {
++    int restoreFlag = CVodeSetInitStep(cvodeData->cvode_mem, cvodeData->config.initStepSize);
++    if (restoreFlag < 0) return -1;
++    FILTERED_LOG(comp, fmi2OK, LOG_ALL, "TINY_RESTORE init=%.17g solver_flag=%d", cvodeData->config.initStepSize, flag)
++  }
+   /* Error handling */
+   if ((flag == CV_SUCCESS || flag == CV_TSTOP_RETURN) && solverInfo->currentTime >= tNext)
+   {

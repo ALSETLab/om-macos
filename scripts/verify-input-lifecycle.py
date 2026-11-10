@@ -104,7 +104,8 @@ def main():
     for comparison in summary['source_pairs']:
         a, b = (source_sets[comparison[k]] for k in ['first', 'second'])
         differences = [p for p in sorted(a.keys() | b.keys()) if a.get(p)!=b.get(p)]
-        require(differences==['fmi-export/fmu2_model_interface.c'] and len(a)==264, 'Paired source mismatch')
+        expected=['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if summary['repair'].get('tiny_initial_step') and 'corrected' in [comparison['first'],comparison['second']] else [])
+        require(differences==expected and len(a)==264, 'Paired source mismatch')
     xml = ET.parse(root/'control-build/unpacked/modelDescription.xml').getroot()
     real = [v for v in xml.find('ModelVariables') if v.find('Real') is not None]
     input_refs = {int(v.get('valueReference')) for v in real if v.get('causality')=='input'}

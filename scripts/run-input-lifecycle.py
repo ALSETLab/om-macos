@@ -233,6 +233,7 @@ def main():
         parser.add_argument('--'+name, type=Path, required=True)
     parser.add_argument('--spec', type=Path, default=PROJECT/'research/INPUT-LIFECYCLE-MATRIX.json')
     parser.add_argument('--fixture', type=Path, default=PROJECT/'models/held-input-replay.json')
+    parser.add_argument('--tiny-initial-step', action='store_true', help='Opt-in FMU-local tiny startup experiment')
     args = parser.parse_args()
     root, prefix = args.root.resolve(), args.install.resolve()
     require(not root.exists() and not root.is_relative_to(PROJECT) and not root.is_relative_to(prefix)
@@ -274,7 +275,7 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
         original = export/(NAME+'.fmu')
         cmake = prefix/'bin/cmake'
         helper = runpy.run_path(str(helper_path))['rebuild_with_input_restart']
-        corrected, repair = helper(original, root, execute, cmake)
+        corrected, repair = helper(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step)
         corrected_sources = root/('runtime-'+NAME)/'unpacked/sources'
         interface = corrected_sources/'fmi-export/fmu2_model_interface.c'
         require(interface.read_text().count(NEW) == 1 and OLD not in interface.read_text(), 'Unexpected corrected guard')
@@ -298,7 +299,8 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
         pairs = []
         for first, second in [('control', 'legacy'), ('control', 'corrected'), ('legacy', 'corrected')]:
             changed = [p for p in sorted(hashes[first].keys() | hashes[second].keys()) if hashes[first].get(p)!=hashes[second].get(p)]
-            require(changed == ['fmi-export/fmu2_model_interface.c'], 'Unexpected paired source changes')
+            expected = ['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if args.tiny_initial_step and 'corrected' in [first, second] else [])
+            require(changed == expected, 'Unexpected paired source changes')
             pairs.append(dict(first=first, second=second, files=len(hashes[first]), changed=changed))
         report.update(repair=repair, source_pairs=pairs)
         # Compile the real generated mapper and FMI typedef, without invalid FMI setter calls.
