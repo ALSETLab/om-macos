@@ -1,0 +1,21 @@
+{
+  "description": "Predeclared explicit initial-step candidate for CVODE restart intervals below its automatic-estimation roundoff threshold.",
+  "candidate": "Only after CVODE restart/initialization, with automatic initial-step configuration, finite positive dt < 2*UNIT_ROUNDOFF*max(abs(start),abs(target)), request CVodeSetInitStep(dt). Restore configured initial-step choice immediately after CVode, including on numerical failure. Retain normal solver integration/error/return checks and exact event/host times.",
+  "acceptance_max_abs": 2e-7,
+  "event_stamp_max_abs": 1e-14,
+  "variants": ["control", "input", "tiny", "combined"],
+  "event_matrix": {"steps":[0.1,0.05],"clocks":["indexed","accumulated","contiguous"],"event_times":[1.0,1.0375],"schedules":["constant","last-before","first-at-or-after","next-boundary"],"repeat_schedule":"first-at-or-after","main":192,"repeat":48,"planned_points":7440},
+  "neighbors": {"post_event_endpoint_ulps":[-4,-2,-1,0,1,2,4],"pre_event_restart_ulps":[-4,-2,-1],"input_changes":[false,true],"cases":80,"definition":"Exactly contiguous calls. Post: endpoints .5,.95,neighbor(1),1.1,1.2; switch at .95 if selected. Pre: .5,neighbor(1),1,1.1,1.2; switch before step ending at1 if selected. Never round an endpoint across the event."},
+  "linear_probe": {"starts":[0.000001,1.0,1024.0],"endpoint_ulps":[1,2,4,8],"slopes":[1.0,1000000000000.0,-1000000000000.0],"cases":144,"definition":"One state x=.5, der(x)=slope*u, u=1 initially. First step reaches start plus N nextafter increments. Continue to start plus32 increments with u=-1, then start+.125 with u=0. This checks nonzero integration and restoration after restart; exact reference uses recorded double endpoint durations."},
+  "checks": [
+    "Run all240 scheduled cases and80 neighbor cases with baseline and candidate pairs, preserving every baseline failure; every tiny/combined case must complete within unchanged limits.",
+    "Original80 baseline scheduled CSVs must match PR16 exactly, including partial trajectories. Contiguous calls must have zero gap/overlap; classify their failures separately.",
+    "All144 linear probe cases run in isolated timeout-bounded workers; preserve baseline failures and require all candidate cases to pass the analytic state reference, including large positive/negative derivatives.",
+    "Every candidate repeat must be complete and byte-identical; source-paired variants differ only in the real-input guard and/or cvode_solver_fmi_step candidate.",
+    "Independent50-digit verification checks every returned observation and event snapshot. No bound relaxation after execution.",
+    "Use narrowly scoped diagnostic logging to establish override selection and restoration; no suppression of arbitrary negative solver statuses.",
+    "After focused success, rerun the720 input matrix,384 lifecycle trajectories, and established coupled FMPy/Modelica-FMI/native scope with an explicit opt-in candidate. Require previous numerical CSV bytes unchanged where the tiny-step branch is inactive.",
+    "Protect six accepted-installation hashes; preserve all original failures and artifacts. No installed runtime promotion or compiler rebuild."
+  ],
+  "limits": ["No general state-event, nonlinear/stiff, rollback, concurrent-instance, allocation, performance or FMI-compliance claim.","Discrete-real-output exporter repair, upstream contact, access/visibility changes and signing remain separate."]
+}
