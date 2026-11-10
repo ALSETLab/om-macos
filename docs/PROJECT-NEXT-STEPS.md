@@ -1,6 +1,6 @@
 # Project next steps
 
-Updated 2026-11-08. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
+Updated 2026-11-10. The latest scientific result is the [standalone absolute-time diagnosis](TIME-ORIGIN-DIAGNOSIS.md); next test a solver-local elapsed clock while preserving physical model time and event semantics. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
 
 Original 2026-11-05 overview: The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
 
@@ -71,3 +71,9 @@ Next design and predeclare a narrowly scoped FMU-local treatment of tiny interna
 The [narrow candidate](TINY-STEP-CANDIDATE.md) passes all 160 scheduled/neighbor cases and historical compatibility: all 720 input, 384 lifecycle and 26 coupled/native CSVs plus the loader repeat match prior evidence. The full focused gate remains failed because the combined policy exceeds the accuracy bound in eight large-time/large-derivative probes. [Evidence](../results/tiny-step-20261110/README.md) distinguishes accurate tiny first steps from later inactive-branch errors. No installation promotion is justified.
 
 Next reduce that linear accuracy problem with constant-input and shifted-time controls; inspect automatic startup, represented solver time and dense output before changing the policy. Keep the threshold and acceptance limit fixed, preserve the candidate, and keep the separate discrete-real-output exporter defect isolated. Broader coupling and release/contact/signing gates remain unchanged.
+
+## Absolute-time diagnosis and bounded clock experiment, 2026-11-10
+
+The [time-origin diagnosis](TIME-ORIGIN-DIAGNOSIS.md) completes the preceding reduction: a one-step constant-input standalone CVODE case fails at time1024 and passes for the same elapsed duration at zero. Internal state advances with h while the stored absolute timestamp rounds differently; subsequent dense output quantitatively preserves the discrepancy. The 80-run matrix, 12 trace identities and six native comparisons are preserved in [dated evidence](../results/time-origin-20261110/README.md). The numerical gate remains failed; the current candidate and installation are unchanged.
+
+Next predeclare a separate solver-local elapsed-clock experiment, explicitly mapping callbacks to physical model time. Check event/root/sample scheduling, restart and stop boundaries, returned state/time and uninterrupted continuation. Compare against these frozen failures and then rerun focused event/input/lifecycle/coupled regressions before considering promotion. Shifting this time-invariant fixture to zero is diagnostic, not a general model-time workaround. The exporter defect and release/contact/signing work remain separate.

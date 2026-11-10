@@ -1,0 +1,27 @@
+{
+  "description": "Isolate large-absolute-time accuracy loss in the time-invariant constant-derivative FMU; preserve PR17 candidate unchanged.",
+  "acceptance_max_abs": 2e-7,
+  "decimal_precision": 50,
+  "variants": ["input", "combined"],
+  "origins": [0.0, 1024.0],
+  "slopes": [1000000000000.0, -1000000000000.0],
+  "first_ulps": [1, 2, 4, 8],
+  "quantum": "nextafter(1024,+infinity)-1024 = 2^-42. Use identical elapsed durations for both origins, not the ULP at each origin.",
+  "schedules": {
+    "replay": "Elapsed endpoints N*q,32*q,.125; inputs1,-1,0. Preserve all original1024 input/combined CSV bytes.",
+    "constant_split": "Elapsed endpoints N*q,32*q; inputs1,1; no input discontinuity.",
+    "constant_single": "One elapsed endpoint32*q, input1; no earlier communication or input discontinuity. Independent of N, run once per variant/origin/slope."
+  },
+  "expected": {"main_cases":72,"repeats":8,"total_cases":80},
+  "repeats": "Repeat the eight combined/origin1024/replay cases byte-for-byte.",
+  "trace": "Build boundary-getter and internal-step trace copies of the combined FMU. Probe constant_single at both origins and replay N=4/8 at both origins, slope+1e12: six cases per trace. Require observational trace CSV identity; label any CV_ONE_STEP intervention that changes results rather than calling it observational.",
+  "checks": [
+    "Exactly contiguous host calls, finite outputs, fixed parameters assigned only before initialization, setters followed by doStep before getReal.",
+    "Independently recompute x=.5+slope*sum(u*duration) at50 digits from exact double endpoints. Preserve failures; no numerical bound changes.",
+    "Record CVODE returned/internal time, accepted step lengths/counts/orders, returned/internal states and derivative, and local error estimates. Test whether state error is quantitatively explained by the difference between integrated step length and represented clock advance.",
+    "Bind original input/combined FMUs to PR17 hashes; trace changes only solver instrumentation. Protect six installation hashes.",
+    "If local packaged static CVODE libraries are available, build a standalone constant-derivative CVODE reproducer with matching tolerances/settings and compare the six traced cases independently of the FMU host.",
+    "No change to the tiny-step predicate or accepted runtime, no new repair promotion, and no broad historical-suite rerun for observational diagnosis."
+  ],
+  "limits": ["Time-invariant scalar constant-derivative diagnosis only; origin translation is not a generic workaround for time-dependent/eventful models.","No general stiffness, event, rollback, tunable, allocation/performance, release or FMI-compliance claim; upstream contact remains separate."]
+}

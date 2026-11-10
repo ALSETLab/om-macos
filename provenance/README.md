@@ -75,3 +75,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Tiny-step candidate evidence, 2026-11-10
 
 `results/tiny-step-20261110/` preserves the frozen 464-trial focused matrix, all 464 full/partial CSVs, independent 50-digit checks, branch-attribution logs and historical compatibility receipts. The full focused gate remains failed. Text paths are normalized, CSV bytes unchanged, and executed sources before CLI/reporting edits are retained. The top-level exit-only correction and wrong-directory loader failure are explicit. Prior result/patch artifacts and accepted installation hashes remain unchanged; source/build/binary trees are external.
+
+## Time-origin diagnosis, 2026-11-10
+
+`results/time-origin-20261110/` adds 210 raw/import-hash-bound artifacts, including all 98 CSVs and 104 command logs. Paths are normalized and CSV bytes preserved. The fixed pre-run specification, source-bound tracing, 50-digit audit, original/repeat identities and standalone CVODE comparisons retain negative classifications. Source-audit corrections preserve the failed parent-repository lookup and whole-build-archive assumption; the successful checks use the pinned submodule Git object and exact installed-archive/build-member identities. No numerical rerun was needed for those audit corrections. Earlier result/patch files and six protected installation hashes remain unchanged; source/build/binary trees stay external.

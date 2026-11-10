@@ -1,0 +1,67 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+TIME_TRACE,before,0,1.8189894035458565e-12,0,0,0,0,0,0.5,0.5,0,0,0,0
+TIME_TRACE,after,1.8189894035458565e-12,1.8189894035458565e-12,1.8189894035458557e-12,8.1898940354585579e-13,8.1898940354585579e-13,2,1,2.3189894035458565,2.3189894035458556,1000000000000,-1.130968871621008e-17,400000000000,1
+TIME_TRACE,before,1.8189894035458565e-12,7.2759576141834259e-12,1.8189894035458565e-12,0,0,0,0,2.3189894035458565,2.3189894035458565,0,0,0,0
+TIME_TRACE,after,7.2759576141834259e-12,7.2759576141834259e-12,7.2759576141834219e-12,4.4569682106375656e-12,4.4569682106375656e-12,2,1,-3.137978807091713,-3.137978807091709,-1000000000000,1.3209620591187805e-16,431222324030.86774,1
+TIME_TRACE,before,7.2759576141834259e-12,0.125,7.2759576141834259e-12,0,0,0,0,-3.137978807091713,-3.137978807091713,0,0,0,0
+TIME_TRACE,after,0.125,0.125,0.12499999999999994,0.082092471359734756,0.082092471359734756,3,1,-3.137978807091713,-3.137978807091713,0,0,241663876645.81296,1
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-time-origin-build-20261110-01/diagnosis/boundary/s0.0-d1000000000000.0-n8-replay/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-time-origin-build-20261110-01/diagnosis/boundary/s0.0-d1000000000000.0-n8-replay/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] Initializing CVODE ODE Solver
+[OK] fmi2Instantiate: GUID={d1670323-fa36-4e6f-84d4-7226fd7eee67}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=2048
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r5# = 1000000000000
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = 1
+[OK] fmi2ExitInitializationMode...
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r4# = 0.5
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1000000000000
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 1.81898940354586e-12.
+[OK] fmi2SetContinuousStates: #r0# = 2.318989403545856
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 2.318989403545856
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = -1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = -1000000000000
+[OK] fmi2GetContinuousStates: #r0# = 2.318989403545856
+[OK] fmi2DoStep:##CVODE## step done to time = 7.27595761418343e-12.
+[OK] fmi2SetContinuousStates: #r0# = -3.137978807091713
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = -3.137978807091713
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = 0
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 0
+[OK] fmi2GetContinuousStates: #r0# = -3.137978807091713
+[OK] fmi2DoStep:##CVODE## step done to time = 0.125.
+[OK] fmi2SetContinuousStates: #r0# = -3.137978807091713
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = -3.137978807091713
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.
