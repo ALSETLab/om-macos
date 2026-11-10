@@ -237,7 +237,10 @@ def main():
     parser.add_argument('--app', type=Path, help='GUI app protected during a packaged-prefix test')
     parser.add_argument('--restart-input-solver', action='store_true',
         help='Rebuild the new FMUs with the local changed-input CVODE restart repair')
+    parser.add_argument('--tiny-initial-step', action='store_true', help='Opt-in FMU-local tiny startup interval experiment')
     args = parser.parse_args()
+    if args.tiny_initial_step and not args.restart_input_solver:
+        parser.error('--tiny-initial-step requires --restart-input-solver')
     root, base = args.root.resolve(), args.base.resolve()
     root.mkdir(parents=True, exist_ok=False)
     prefix = (args.install or base/'install-gui-v1.27.2-apple-04').resolve()
@@ -297,7 +300,7 @@ buildModel(CoupledCSReference.Monolithic,startTime=0,stopTime=5,numberOfInterval
         for name in ['StageA', 'StageB']:
             original, compatible = export/(name+'.fmu'), root/(name+'_ARM64.fmu')
             if args.restart_input_solver:
-                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute, cmake)
+                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step)
             metadata = prepare(original, compatible)
             with zipfile.ZipFile(original) as z:
                 xml = ET.fromstring(z.read('modelDescription.xml'))
