@@ -171,7 +171,7 @@ end {class_name};
 '''
 
 
-def rebuild_with_input_restart(original, root, execute, cmake):
+def rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=False):
     """Rebuild only this FMU's runtime copy; no installed runtime mutation."""
     name = original.stem
     folder = root/('runtime-'+name)
@@ -197,6 +197,11 @@ def rebuild_with_input_restart(original, root, execute, cmake):
     patch = folder/'input-restart.patch'
     patch.write_text(''.join(difflib.unified_diff(before.splitlines(True), after.splitlines(True),
         fromfile='a/fmu2_model_interface.c', tofile='b/fmu2_model_interface.c')))
+    tiny_metadata = {}
+    if tiny_initial_step:
+        tiny_metadata = runpy.run_path(str(Path(__file__).with_name('patch-tiny-initial-step.py')))['apply'](
+            unpacked/'sources/simulation/solver/cvode_solver.c')
+        (folder/'tiny-initial-step.patch').write_text(tiny_metadata.pop('patch_text'))
     execute([cmake, '-S', unpacked/'sources', '-B', build, '-G', 'Ninja',
         '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_C_COMPILER=/usr/bin/clang',
         '-DCMAKE_OSX_ARCHITECTURES=arm64', '-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2'],
@@ -209,7 +214,7 @@ def rebuild_with_input_restart(original, root, execute, cmake):
     return rebuilt, dict(original_sha256=sha(original), rebuilt_sha256=sha(rebuilt),
         patch=str(patch), patch_sha256=sha(patch), before_sha256=hashlib.sha256(before.encode()).hexdigest(),
         after_sha256=sha(runtime), scope='Changed real inputs in this freshly exported CS FMU only',
-        input_guard='unsigned-invalid-sentinel-v2')
+        input_guard='unsigned-invalid-sentinel-v2', tiny_initial_step=tiny_metadata)
 
 
 def gui_source(root):
