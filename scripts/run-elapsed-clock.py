@@ -49,7 +49,7 @@ def main():
     prior=json.loads((a.prior/'summary.json').read_text());origins=json.loads((a.origins/'summary.json').read_text())
     inputs=['scripts/run-elapsed-clock.py','scripts/patch-elapsed-clock.py','scripts/run-coupled-cs.py','scripts/run-tiny-step.py','scripts/prepare-arm64-fmu.py','models/PhysicalClockCS.mo','research/cvode-elapsed-root.c','research/ELAPSED-CLOCK-EXPERIMENT.json']
     report=dict(status='RUNNING',inputs={n:sha(PROJECT/n) for n in inputs},cases=[],commands=[],builds={},native=[],protected_before={p:sha(Path(p)) for p in prior['protected_before']})
-    env=dict(os.environ,PATH=str(prefix/'bin')+':/usr/bin:/bin:/usr/sbin:/sbin',OPENMODELICAHOME=str(prefix),DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer',PYTHONDONTWRITEBYTECODE='1')
+    env=dict(os.environ,PATH=str(prefix/'bin')+':/usr/bin:/bin:/usr/sbin:/sbin',OPENMODELICAHOME=str(prefix),DEVELOPER_DIR='/Applications/Xcode.app/Contents/Developer',PYTHONDONTWRITEBYTECODE='1',CMAKE_GENERATOR='Ninja')
     def execute(argv,cwd,log,tolerate=False,timeout=180,stdout=None):
         print(str(log.relative_to(root)),flush=True)
         with log.open('w') as stream:
