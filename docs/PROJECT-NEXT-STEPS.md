@@ -1,6 +1,6 @@
 # Project next steps
 
-Updated 2026-11-10. The latest scientific result is the [standalone absolute-time diagnosis](TIME-ORIGIN-DIAGNOSIS.md); next test a solver-local elapsed clock while preserving physical model time and event semantics. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
+Updated 2026-11-12. The planned [elapsed-clock and compatibility tests](ELAPSED-CLOCK-CANDIDATE.md) are complete; the root-enabled precision limitation keeps the original full gate failed. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
 
 Original 2026-11-05 overview: The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
 
@@ -77,3 +77,9 @@ Next reduce that linear accuracy problem with constant-input and shifted-time co
 The [time-origin diagnosis](TIME-ORIGIN-DIAGNOSIS.md) completes the preceding reduction: a one-step constant-input standalone CVODE case fails at time1024 and passes for the same elapsed duration at zero. Internal state advances with h while the stored absolute timestamp rounds differently; subsequent dense output quantitatively preserves the discrepancy. The 80-run matrix, 12 trace identities and six native comparisons are preserved in [dated evidence](../results/time-origin-20261110/README.md). The numerical gate remains failed; the current candidate and installation are unchanged.
 
 Next predeclare a separate solver-local elapsed-clock experiment, explicitly mapping callbacks to physical model time. Check event/root/sample scheduling, restart and stop boundaries, returned state/time and uninterrupted continuation. Compare against these frozen failures and then rerun focused event/input/lifecycle/coupled regressions before considering promotion. Shifting this time-invariant fixture to zero is diagnostic, not a general model-time workaround. The exporter defect and release/contact/signing work remain separate.
+
+## Elapsed-clock results and precision boundary, 2026-11-12
+
+The [clock candidate](ELAPSED-CLOCK-CANDIDATE.md) passes all174 focused FMI trials and planned input/lifecycle/coupled compatibility tests. Physical-time equations and sample resets are verified. Its separate native root-enabled probe fails after physical-time rounding flattens the root function; the original full gate remains failed. The committed addendum limits compatibility conclusions to the existing roots-disabled FMI configuration. [Dated evidence](../results/elapsed-clock-20261112/README.md) preserves all failures, changed candidate bytes and unchanged controls.
+
+The planned tests are complete. Before promotion or broader event coupling, define a precision policy for root-enabled physical-time callbacks and long uninterrupted integration, then predeclare discriminating tests. Keep the current candidate and original root failure frozen. Do not solve the root case by silently suppressing roots or rounding event times. Exporter repair, release/signing and upstream contact remain separate.

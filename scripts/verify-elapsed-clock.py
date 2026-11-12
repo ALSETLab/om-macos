@@ -20,6 +20,21 @@ def main():
         for n,h in s['inputs'].items():require(sha(PROJECT/n)==h,'Executed input changed: '+n)
         require(sha(Path(s['scheduled_worker']['path']))==s['scheduled_worker']['sha256'],'Scheduled worker changed')
         require(len(s['cases'])==348,'Incomplete trial collection')
+        expected_folders=set()
+        prior=json.loads((PROJECT/'results/tiny-step-20261110/focused-summary.json').read_text())
+        origins=json.loads((PROJECT/'results/time-origin-20261110/summary.json').read_text())
+        for variant in ['control','elapsed']:
+            for c in prior['cases']:
+                if c['variant']=='combined':expected_folders.add('focused/'+variant+'/'+c['kind']+'-'+Path(c['folder']).name)
+            for c in origins['cases']:
+                if c['variant']=='combined':expected_folders.add('origins/'+variant+'/'+Path(c['folder']).name)
+            for origin in spec['physical_time']['origins']:
+                for h in spec['physical_time']['steps']:
+                    for schedule in spec['physical_time']['schedules']:
+                        name=f'physical/{variant}/s{origin}-h{h}-{schedule}';expected_folders.add(name)
+                        if h==.01 and schedule=='before-sample':expected_folders.add(name+'-repeat')
+        require({c['folder'] for c in s['cases']}==expected_folders and len(expected_folders)==348,'Frozen case coverage differs')
+        require({(n['origin'],n['roots']) for n in s['native']}=={(o,r) for o in [0.,1024.] for r in [False,True]},'Native coverage differs')
         counts=Counter();seen=set();ids=repeat_ids=points=logged_steps=0;worst=Decimal(0);candidate_failures=[]
         with localcontext() as ctx:
             ctx.prec=50

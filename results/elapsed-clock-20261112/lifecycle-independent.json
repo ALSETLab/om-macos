@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "lifecycle_trajectories": 384,
+  "lifecycle_points": 38400,
+  "decimal_precision": 50,
+  "max_error_report_difference": 4.2690959060753703e-16,
+  "input_order_identities": 216,
+  "legacy_corrected_identities": 8,
+  "reset_fresh_identities": 48,
+  "prior_regression_identical_csvs": 486,
+  "prior_regression_points": 72000,
+  "guard_input_references": [
+    6,
+    7
+  ],
+  "guard_legacy_noninputs_accepted": 10,
+  "solver_tolerance_initializations": 408,
+  "source_pairs_checked": 3,
+  "source_files_per_pair": 264,
+  "lifecycle_summary_sha256": "396a3e844a5b9017bd504b03de2a16ffa1dc3abf36d07362d7dd467167042391",
+  "regression_summary_sha256": "610e52898edbae8ad32afa45b332809f01fce2d3be1864eb7a4c6bbaf742e819",
+  "verifier_sha256": "0552dc83935fa210c41d3e5b057d6f3a194a0e714e43f8cb748a69f541d74d47"
+}

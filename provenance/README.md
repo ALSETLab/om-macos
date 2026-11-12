@@ -79,3 +79,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Time-origin diagnosis, 2026-11-10
 
 `results/time-origin-20261110/` adds 210 raw/import-hash-bound artifacts, including all 98 CSVs and 104 command logs. Paths are normalized and CSV bytes preserved. The fixed pre-run specification, source-bound tracing, 50-digit audit, original/repeat identities and standalone CVODE comparisons retain negative classifications. Source-audit corrections preserve the failed parent-repository lookup and whole-build-archive assumption; the successful checks use the pinned submodule Git object and exact installed-archive/build-member identities. No numerical rerun was needed for those audit corrections. Earlier result/patch files and six protected installation hashes remain unchanged; source/build/binary trees stay external.
+
+## Elapsed-clock experiment, 2026-11-12
+
+`results/elapsed-clock-20261112/` adds527 imported artifacts, including443 CSVs and461 main-command raw-log receipts. Complete focused/native/coupled CSVs and selected historical-regression trajectories are included; all case metadata/hashes and full local roots remain preserved. Text paths are normalized; CSV bytes are exact. Earlier result/patch artifacts and six selected installation hashes remain unchanged. The original root-enabled gate stays failed despite passing roots-disabled FMI compatibility. Initial anchor/Make failures, differing executed sources, the original verifier and explicit continuation addendum are retained. No build/binary/cache tree is imported.

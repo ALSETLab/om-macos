@@ -1,0 +1,106 @@
+--- a/simulation/solver/cvode_solver.c
++++ b/simulation/solver/cvode_solver.c
+@@ -101,6 +101,10 @@
+   cvodeData = (CVODE_SOLVER *)userData;
+   data = cvodeData->simData->data;
+   threadData = cvodeData->simData->threadData;
++#ifdef OMC_FMI_RUNTIME
++  /* Keep generated equations and context timestamps in physical model time. */
++  time += cvodeData->fmiTimeOrigin;
++#endif
+ 
+   infoStreamPrint(OMC_LOG_SOLVER_V, 1, "### eval cvodeRightHandSideODEFunction ###");
+ 
+@@ -298,6 +302,9 @@
+ 
+   int saveJumpState;
+ 
++#ifdef OMC_FMI_RUNTIME
++  time += cvodeData->fmiTimeOrigin;
++#endif
+   infoStreamPrint(OMC_LOG_SOLVER_V, 1, "### eval rootsFunctionCVODE ###");
+ 
+   if (data->simulationInfo->currentContext == CONTEXT_ALGEBRAIC)
+@@ -539,6 +546,9 @@
+   cvodeData->simData->threadData = threadData;
+ 
+   cvodeData->isInitialized = FALSE;
++#ifdef OMC_FMI_RUNTIME
++  cvodeData->fmiTimeOrigin = data->simulationInfo->startTime;
++#endif
+ 
+   /* Get CVODE settings from user flags */
+   cvodeGetConfig(&(cvodeData->config), threadData, isFMI);
+@@ -560,7 +570,11 @@
+   /* Provide problem and solution specifications, allocate internal memory and initializes CVODE */
+   flag = CVodeInit(cvodeData->cvode_mem,
+                    cvodeRightHandSideODEFunction,
++#ifdef OMC_FMI_RUNTIME
++                   0.0,
++#else
+                    data->simulationInfo->startTime,
++#endif
+                    cvodeData->y);
+   checkReturnFlag_SUNDIALS(flag, SUNDIALS_CV_FLAG, "CVodeInit");
+ 
+@@ -737,8 +751,16 @@
+   /* Calculate matrix for residual scaling */
+   /* TODO: Add scaling */
+ 
++#ifdef OMC_FMI_RUNTIME
++  /* Rebase only where the existing policy already invalidates history. */
++  cvodeData->fmiTimeOrigin = solverInfo->currentTime;
++#endif
+   flag = CVodeReInit(cvodeData->cvode_mem,
++#ifdef OMC_FMI_RUNTIME
++                     0.0,
++#else
+                      solverInfo->currentTime,
++#endif
+                      cvodeData->y);
+   checkReturnFlag_SUNDIALS(flag, SUNDIALS_CV_FLAG, "CVodeReInit");
+ 
+@@ -1010,6 +1032,7 @@
+   /* Variables */
+   int flag;
+   int retVal = 0;
++  realtype localTarget, localReturned;
+ 
+   CVODE_SOLVER *cvodeData;
+ 
+@@ -1022,16 +1045,20 @@
+     cvode_solver_reinit(data, threadData, solverInfo, cvodeData);
+     cvodeData->isInitialized = TRUE;
+   }
+-  flag = CVodeSetStopTime(cvodeData->cvode_mem, tNext);
++  localTarget = tNext - cvodeData->fmiTimeOrigin;
++  localReturned = solverInfo->currentTime - cvodeData->fmiTimeOrigin;
++  flag = CVodeSetStopTime(cvodeData->cvode_mem, localTarget);
+   if (flag < 0) {
+     FILTERED_LOG(comp, fmi2Fatal, LOG_STATUSFATAL, "fmi2DoStep: ##CVODE## CVodeSetStopTime failed with flag %i.", flag)
+     return -1;
+   }
+   flag = CVode(cvodeData->cvode_mem,
+-               tNext,
++               localTarget,
+                cvodeData->y,
+-               &(solverInfo->currentTime),
++               &localReturned,
+                CV_NORMAL);
++  solverInfo->currentTime = cvodeData->fmiTimeOrigin + localReturned;
++  FILTERED_LOG(comp, fmi2OK, LOG_ALL, "EPOCH_STEP origin=%.17g target=%.17g returned=%.17g physical=%.17g", cvodeData->fmiTimeOrigin, localTarget, localReturned, solverInfo->currentTime)
+   /* Error handling */
+   if ((flag == CV_SUCCESS || flag == CV_TSTOP_RETURN) && solverInfo->currentTime >= tNext)
+   {
+--- a/simulation/solver/cvode_solver.h
++++ b/simulation/solver/cvode_solver.h
+@@ -121,6 +121,9 @@
+   /* CVODE internal data */
+   void *cvode_mem;            /* Internal CVODE memory block */
+   CVODE_USERDATA *simData;
++#ifdef OMC_FMI_RUNTIME
++  double fmiTimeOrigin;       /* Per-instance physical epoch, reset with history. */
++#endif
+ } CVODE_SOLVER;
+ 
+ #else /* WITH_SUNDIALS */

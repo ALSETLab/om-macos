@@ -1,0 +1,1234 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export/export.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/StageA_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/ImportedStageA.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/StageA-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/configure.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/StageB_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/ImportedStageB.mo"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/StageB-import.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "build.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/build.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export/CoupledCSReference.Monolithic",
+        "-override=directGain=0.0",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/native-0.0.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/native-0.0.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.1",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.1,directGain=0.0",
+        "-stepSize=0.1",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.05",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.05,directGain=0.0",
+        "-stepSize=0.05",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.025",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.025,directGain=0.0",
+        "-stepSize=0.025",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export/CoupledCSReference.Monolithic",
+        "-override=directGain=0.25",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/native-0.25.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/export",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/native-0.25.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.1",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.1,directGain=0.25",
+        "-stepSize=0.1",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.1.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.1.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.05",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.05,directGain=0.25",
+        "-stepSize=0.05",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.05.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.05.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.025",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.025,directGain=0.25",
+        "-stepSize=0.025",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.025.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.025.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.0125.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.0125.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.0",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat3.csv",
+        "reverse"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.0",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat3.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-coupled-cs.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled",
+        "0.0125",
+        "0.25",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat3.csv",
+        "reverse"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat3.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat2.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat2.log",
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU",
+        "-override=communicationStep=0.0125,directGain=0.25",
+        "-stepSize=0.0125",
+        "-stopTime=5.00625",
+        "-r=/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat3.csv"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import",
+      "log": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat3.log",
+      "exit": 0
+    }
+  ],
+  "cases": [
+    {
+      "directGain": 0.0,
+      "step": 0.1,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.1.csv",
+          "csv_sha256": "17425d1a0d19b17f12e5f4238be22393285b6f3f9b921bfcfffc223467e11c25",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963343383366,
+            "z": 0.010607834561150109,
+            "y": 0.014122963343383366
+          },
+          "recurrence_errors": {
+            "x": 9.924727706334124e-11,
+            "z": 7.935230250666336e-11,
+            "y": 9.924727706334124e-11
+          },
+          "native_errors": {
+            "x": 0.014122963200660366,
+            "z": 0.010607834740462618,
+            "y": 0.014122963200660366
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.1.csv",
+          "csv_sha256": "813a100b618abf543f978ead7fd654ccf62deab826c3795d9ee6675ba2d65b59",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.014122963343383865,
+            "z": 0.010607834561150303,
+            "y": 0.014122963343383865
+          },
+          "recurrence_errors": {
+            "x": 9.924711052988755e-11,
+            "z": 7.935210821763405e-11,
+            "y": 9.924711052988755e-11
+          },
+          "native_errors": {
+            "x": 0.014122963200660588,
+            "z": 0.010607834740462702,
+            "y": 0.014122963200660588
+          }
+        }
+      },
+      "host_errors": {
+        "x": 9.409140133698202e-15,
+        "z": 2.831068712794149e-15,
+        "y": 9.409140133698202e-15
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.05,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.05.csv",
+          "csv_sha256": "e56f521d239f749a7c142a392df9643b9bea412409ee113d7c503312aee40491",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.007035986537229366,
+            "z": 0.005286368682238252,
+            "y": 0.007035986537229366
+          },
+          "recurrence_errors": {
+            "x": 1.0547540618688345e-10,
+            "z": 5.0744811130876144e-11,
+            "y": 1.0547540618688345e-10
+          },
+          "native_errors": {
+            "x": 0.007035986400692418,
+            "z": 0.005286368877821829,
+            "y": 0.007035986400692418
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.05.csv",
+          "csv_sha256": "8884d6746484e08c2e395bbca022bfce97c7df20d85ef1bfe5577e0bc740a255",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.007035986537229089,
+            "z": 0.005286368682238224,
+            "y": 0.007035986537229089
+          },
+          "recurrence_errors": {
+            "x": 1.0547540618688345e-10,
+            "z": 5.0744811130876144e-11,
+            "y": 1.0547540618688345e-10
+          },
+          "native_errors": {
+            "x": 0.007035986400692418,
+            "z": 0.005286368877821801,
+            "y": 0.007035986400692418
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.4432899320127035e-15,
+        "z": 8.326672684688674e-16,
+        "y": 1.4432899320127035e-15
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.025,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.025.csv",
+          "csv_sha256": "fecdd4dc2b9b57593c60377d5025eb0d56edb29db6e7729a5eab9704fa8850d1",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.003511102805702493,
+            "z": 0.0026384795527479576,
+            "y": 0.003511102805702493
+          },
+          "recurrence_errors": {
+            "x": 2.4484758665010986e-10,
+            "z": 1.6869862451418527e-10,
+            "y": 2.4484758665010986e-10
+          },
+          "native_errors": {
+            "x": 0.003511102673458777,
+            "z": 0.0026384797483315348,
+            "y": 0.003511102673458777
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.025.csv",
+          "csv_sha256": "8cef9251da6d2961ed1cb9b42b8385ca49ba10217007842a2e793cc5511a4af4",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.0035111028057029925,
+            "z": 0.0026384795527472638,
+            "y": 0.0035111028057029925
+          },
+          "recurrence_errors": {
+            "x": 2.448474756278074e-10,
+            "z": 1.6869931840357566e-10,
+            "y": 2.448474756278074e-10
+          },
+          "native_errors": {
+            "x": 0.0035111026734598316,
+            "z": 0.0026384797483312017,
+            "y": 0.0035111026734598316
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.2490009027033011e-15,
+        "z": 5.6343818499726694e-15,
+        "y": 1.2490009027033011e-15
+      }
+    },
+    {
+      "directGain": 0.0,
+      "step": 0.0125,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-h0.0125.csv",
+          "csv_sha256": "21a8d22de2e67ac41d17af750cf97a859a6cedda2044a1a1821a5bc114bae826",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.0017537637611074186,
+            "z": 0.0013180091042793718,
+            "y": 0.0017537637611074186
+          },
+          "recurrence_errors": {
+            "x": 2.7840096894493627e-10,
+            "z": 1.5676857034740976e-10,
+            "y": 2.7840096894493627e-10
+          },
+          "native_errors": {
+            "x": 0.0017537636325058448,
+            "z": 0.0013180093037842289,
+            "y": 0.0017537636325058448
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-h0.0125.csv",
+          "csv_sha256": "907a3ffa1e27472d65c3cace71362d2238e08e0b679c60c9a2f90129711ab816",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.00175376376110703,
+            "z": 0.0013180091042792053,
+            "y": 0.00175376376110703
+          },
+          "recurrence_errors": {
+            "x": 2.7840185712335597e-10,
+            "z": 1.5676820952492676e-10,
+            "y": 2.7840185712335597e-10
+          },
+          "native_errors": {
+            "x": 0.0017537636325046235,
+            "z": 0.0013180093037840068,
+            "y": 0.0017537636325046235
+          }
+        }
+      },
+      "host_errors": {
+        "x": 1.7763568394002505e-15,
+        "z": 1.2212453270876722e-15,
+        "y": 1.7763568394002505e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.1,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.1.csv",
+          "csv_sha256": "fa1171ae0cdf1d33987274ecc2591065fdb9eb936833fa6a05e47a84263324c4",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.016800622384958608,
+            "z": 0.013975499913774114,
+            "y": 0.02184641260261838
+          },
+          "recurrence_errors": {
+            "x": 1.1961154289252818e-10,
+            "z": 1.0654244153585068e-10,
+            "y": 1.447870712212307e-10
+          },
+          "native_errors": {
+            "x": 0.016800622319189662,
+            "z": 0.013975500127487717,
+            "y": 0.021846412534578474
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.1.csv",
+          "csv_sha256": "229a0cbe0bf2b31da6666deb9c800a6dddc1a3d06ce028852e59fe5ea7ad8435",
+          "points": 51,
+          "continuous_errors": {
+            "x": 0.016800622385142516,
+            "z": 0.013975499913801953,
+            "y": 0.02184641260285819
+          },
+          "recurrence_errors": {
+            "x": 1.195716303747929e-10,
+            "z": 1.0651474147138629e-10,
+            "y": 1.447403863430452e-10
+          },
+          "native_errors": {
+            "x": 0.01680062231937357,
+            "z": 0.013975500127515417,
+            "y": 0.02184641253481817
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.333688797762079e-13,
+        "z": 7.993605777301127e-14,
+        "y": 2.396971510165713e-13
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.05,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.05.csv",
+          "csv_sha256": "5cfbf1e044f865b8a3673f1ecda7d5a62c7a1508949528933177f6635bbf9dea",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.00841928081522414,
+            "z": 0.007006410437971566,
+            "y": 0.010953780769849042
+          },
+          "recurrence_errors": {
+            "x": 9.113496068913207e-11,
+            "z": 5.429509619681028e-11,
+            "y": 1.0408623962732122e-10
+          },
+          "native_errors": {
+            "x": 0.008419280744158875,
+            "z": 0.007006410677749458,
+            "y": 0.010953780692091242
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.05.csv",
+          "csv_sha256": "4256beaec3a312c29d40393a1cc1307406322d5a77e7ac7223dc5f9ef85a365b",
+          "points": 101,
+          "continuous_errors": {
+            "x": 0.00841928081522425,
+            "z": 0.007006410437971733,
+            "y": 0.010953780769849208
+          },
+          "recurrence_errors": {
+            "x": 9.113471088895153e-11,
+            "z": 5.429490190778097e-11,
+            "y": 1.040858510492626e-10
+          },
+          "native_errors": {
+            "x": 0.008419280744159707,
+            "z": 0.007006410677749819,
+            "y": 0.010953780692091852
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.3314683517128287e-15,
+        "z": 1.0547118733938987e-15,
+        "y": 2.4424906541753444e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.025,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.025.csv",
+          "csv_sha256": "04f15a4923c0322eb4e54156387d2c9796e57f0e21ed4e42be9ab658e3fce847",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.004213941945601041,
+            "z": 0.0035075239355335797,
+            "y": 0.005483550965019346
+          },
+          "recurrence_errors": {
+            "x": 2.5976507056491016e-10,
+            "z": 2.0578067028154123e-10,
+            "y": 3.108261703577142e-10
+          },
+          "native_errors": {
+            "x": 0.004213941869025739,
+            "z": 0.0035075241753114716,
+            "y": 0.00548355088494179
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.025.csv",
+          "csv_sha256": "e25d8f3aa60fbd3bbbff10e550f2bf2f8b920c861a5318f75986ec0267a86402",
+          "points": 201,
+          "continuous_errors": {
+            "x": 0.004213941945601651,
+            "z": 0.003507523935534218,
+            "y": 0.0054835509650197345
+          },
+          "recurrence_errors": {
+            "x": 2.5976573669872494e-10,
+            "z": 2.0578111437075108e-10,
+            "y": 3.1082697526940706e-10
+          },
+          "native_errors": {
+            "x": 0.004213941869027404,
+            "z": 0.0035075241753126096,
+            "y": 0.0054835508849430115
+          }
+        }
+      },
+      "host_errors": {
+        "x": 2.9976021664879227e-15,
+        "z": 1.609823385706477e-15,
+        "y": 3.3306690738754696e-15
+      }
+    },
+    {
+      "directGain": 0.25,
+      "step": 0.0125,
+      "hosts": {
+        "fmpy": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-h0.0125.csv",
+          "csv_sha256": "63ee4f492a544d6269fe31818f2cec4cfd268da553db930f2f35285bb2dec9bc",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.002107955974069986,
+            "z": 0.0017547791203015584,
+            "y": 0.002743368460752127
+          },
+          "recurrence_errors": {
+            "x": 3.1707780845380285e-10,
+            "z": 2.62938726347528e-10,
+            "y": 3.780982749113093e-10
+          },
+          "native_errors": {
+            "x": 0.0021079558961525913,
+            "z": 0.0017547793660214472,
+            "y": 0.002743368378013311
+          }
+        },
+        "modelica-fmi": {
+          "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-h0.0125.csv",
+          "csv_sha256": "8107333382c25a35dc071e56688a18abe12b37c5a7b2337ca6a8e347bdc8d7bd",
+          "points": 401,
+          "continuous_errors": {
+            "x": 0.0021079559740717624,
+            "z": 0.0017547791203018914,
+            "y": 0.002743368460754181
+          },
+          "recurrence_errors": {
+            "x": 3.1707853009876885e-10,
+            "z": 2.629390594144354e-10,
+            "y": 3.780989965562753e-10
+          },
+          "native_errors": {
+            "x": 0.0021079558961525913,
+            "z": 0.0017547793660210032,
+            "y": 0.002743368378013422
+          }
+        }
+      },
+      "host_errors": {
+        "x": 3.3306690738754696e-15,
+        "z": 1.5543122344752192e-15,
+        "y": 3.6637359812630166e-15
+      }
+    }
+  ],
+  "native": [
+    {
+      "directGain": 0.0,
+      "errors": {
+        "x": 3.733634512670392e-10,
+        "z": 5.730578234164341e-10,
+        "y": 3.733634512670392e-10
+      },
+      "csv_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77"
+    },
+    {
+      "directGain": 0.25,
+      "errors": {
+        "x": 3.8299508009487226e-10,
+        "z": 5.610922282350828e-10,
+        "y": 2.4902679918170634e-10
+      },
+      "csv_sha256": "b76aec2dddaf7f8ebea1e56d9c03a1cfb0bc1b810f4cd4d122e1bd1abf015b34"
+    }
+  ],
+  "comparison_stop": 5.0,
+  "modelica_simulation_stop": 5.00625,
+  "stop_note": "Run half the smallest communication step past t=5 so accumulated sample-clock rounding cannot omit its final event. Compare only 0..5.",
+  "criteria": {
+    "host_and_recurrence_max_abs": 2e-07,
+    "native_max_abs": 1e-07,
+    "convergence_ratio_range": [
+      1.7,
+      2.3
+    ],
+    "finest_continuous_max_abs": 0.005
+  },
+  "initialization_fix": "Generated wrappers only: set u_start during Initialization Mode; skip t=0 Step Mode setter.",
+  "prior_examples_absent": [
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/user-models/SMIB_FMI_CS_Only.mo",
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01/user-models/SMIB_FMI_CS.mo"
+  ],
+  "protected_hashes_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "cmake": "/opt/homebrew/bin/cmake",
+  "fmus": {
+    "StageA": {
+      "source": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/StageA.fmu",
+      "destination": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/StageA_ARM64.fmu",
+      "source_sha256": "f492737700ffafb7074c296d9c8c1c3e4c1f7288cacb9165eebbf8adf1ddf56a",
+      "destination_sha256": "e6e6858c42983063b4c8d95e41e68c9b9417f99ea5defe0feaf4790be5371471",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageA",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 6\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"7\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n      <Unknown index=\"8\" dependencies=\"1 6 9\" dependenciesKind=\"dependent dependent dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_x",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "1.0"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_x)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_y)",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "_D_x_der",
+          "valueReference": "4",
+          "type": {}
+        },
+        {
+          "name": "_D_y_der",
+          "valueReference": "5",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "6",
+          "causality": "input",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "x",
+          "valueReference": "7",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "y",
+          "valueReference": "8",
+          "causality": "output",
+          "type": {}
+        },
+        {
+          "name": "directGain",
+          "valueReference": "9",
+          "variability": "fixed",
+          "causality": "parameter",
+          "type": {
+            "start": "0.25"
+          }
+        }
+      ]
+    },
+    "StageB": {
+      "source": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/StageB.fmu",
+      "destination": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/StageB_ARM64.fmu",
+      "source_sha256": "fe1e812e4a49684f80a20f3b0d2c6d03dcb6363587736f2d4b0c59f50d506da1",
+      "destination_sha256": "81acadc5c33dad8ba9e622442efc0016a3ac36e805b39f5ec9eeeff9bb4b9c75",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied.",
+      "co_simulation": {
+        "modelIdentifier": "StageB",
+        "needsExecutionTool": "false",
+        "canHandleVariableCommunicationStepSize": "true",
+        "canInterpolateInputs": "true",
+        "maxOutputDerivativeOrder": "1",
+        "canRunAsynchronuously": "false",
+        "canBeInstantiatedOnlyOncePerProcess": "false",
+        "canNotUseMemoryManagementFunctions": "false",
+        "canGetAndSetFMUstate": "false",
+        "canSerializeFMUstate": "false",
+        "providesDirectionalDerivative": "false"
+      },
+      "model_structure": "<ModelStructure>\n    <Outputs>\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </Outputs>\n    <Derivatives>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n    </Derivatives>\n    <InitialUnknowns>\n      <Unknown index=\"2\" dependencies=\"1 4\" dependenciesKind=\"dependent dependent\" />\n      <Unknown index=\"5\" dependencies=\"1\" dependenciesKind=\"dependent\" />\n    </InitialUnknowns>\n  </ModelStructure>\n",
+      "variables": [
+        {
+          "name": "_D_outputAlias_z",
+          "valueReference": "0",
+          "initial": "exact",
+          "type": {
+            "start": "0.5"
+          }
+        },
+        {
+          "name": "der(_D_outputAlias_z)",
+          "valueReference": "1",
+          "type": {
+            "derivative": "1"
+          }
+        },
+        {
+          "name": "_D_z_der",
+          "valueReference": "2",
+          "type": {}
+        },
+        {
+          "name": "u",
+          "valueReference": "3",
+          "causality": "input",
+          "type": {
+            "start": "1.125"
+          }
+        },
+        {
+          "name": "z",
+          "valueReference": "4",
+          "causality": "output",
+          "type": {}
+        }
+      ]
+    }
+  },
+  "runtime_repairs": {
+    "StageA": {
+      "original_sha256": "0eb0fa4b9bb2dacf35fe23d49aa80679c9eaacee06963ce1156fac80c97c29d2",
+      "rebuilt_sha256": "f492737700ffafb7074c296d9c8c1c3e4c1f7288cacb9165eebbf8adf1ddf56a",
+      "patch": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageA/input-restart.patch",
+      "patch_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "before_sha256": "e50ba8d6c33d36c0f812ae836643f1f0004c5dc1586dfdad9fa030d9fe3ab452",
+      "after_sha256": "8663f3807bdd96a0fd8cc5a2d4fbd6a1a845a965e14efba078404e5a5205ba30",
+      "scope": "Changed real inputs in this freshly exported CS FMU only",
+      "input_guard": "unsigned-invalid-sentinel-v2",
+      "tiny_initial_step": {},
+      "elapsed_clock": {
+        "policy": "fmi-restart-elapsed-clock-v1",
+        "files": [
+          {
+            "path": "simulation/solver/cvode_solver.c",
+            "before_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+            "after_sha256": "7247766d5a1605ec3943e0eb7f7e3f359d81c64969ab76c9adf4d5e59f3ad960"
+          },
+          {
+            "path": "simulation/solver/cvode_solver.h",
+            "before_sha256": "7cda4902ff62dc740eae3c61a786e3f5b454ef78d5c10d24454b0efb6d703acb",
+            "after_sha256": "6bc921bd41ea8c9d44adc2124a1971e66cf3cdfe6a2f849b91a2e623a38c0ba9"
+          }
+        ]
+      }
+    },
+    "StageB": {
+      "original_sha256": "9137039a348b6b4bf736f12fa102fce51041a5cb36ac2ff4ffed3476980c64cf",
+      "rebuilt_sha256": "fe1e812e4a49684f80a20f3b0d2c6d03dcb6363587736f2d4b0c59f50d506da1",
+      "patch": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/runtime-StageB/input-restart.patch",
+      "patch_sha256": "a9ea180726872affb3fb391888d9a616200ece1a1f4ca126edc4ccd9884cb9c9",
+      "before_sha256": "722436c62b15c95f7b55357ee94f18b5634189ef481d762688c632f103067ce6",
+      "after_sha256": "6c11c1ade0bab6161b96dfb4d265262675330ff5dff7ed8cfa5e5e1678f60d64",
+      "scope": "Changed real inputs in this freshly exported CS FMU only",
+      "input_guard": "unsigned-invalid-sentinel-v2",
+      "tiny_initial_step": {},
+      "elapsed_clock": {
+        "policy": "fmi-restart-elapsed-clock-v1",
+        "files": [
+          {
+            "path": "simulation/solver/cvode_solver.c",
+            "before_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+            "after_sha256": "7247766d5a1605ec3943e0eb7f7e3f359d81c64969ab76c9adf4d5e59f3ad960"
+          },
+          {
+            "path": "simulation/solver/cvode_solver.h",
+            "before_sha256": "7cda4902ff62dc740eae3c61a786e3f5b454ef78d5c10d24454b0efb6d703acb",
+            "after_sha256": "6bc921bd41ea8c9d44adc2124a1971e66cf3cdfe6a2f849b91a2e623a38c0ba9"
+          }
+        ]
+      }
+    }
+  },
+  "convergence": [
+    {
+      "directGain": 0.0,
+      "host": "fmpy",
+      "errors": [
+        0.014122963343383366,
+        0.007035986537229366,
+        0.003511102805702493,
+        0.0017537637611074186
+      ],
+      "ratios": [
+        2.0072470674374987,
+        2.003924956512808,
+        2.002038634602301
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.0,
+      "host": "modelica-fmi",
+      "errors": [
+        0.014122963343383865,
+        0.007035986537229089,
+        0.0035111028057029925,
+        0.00175376376110703
+      ],
+      "ratios": [
+        2.007247067437649,
+        2.003924956512444,
+        2.00203863460303
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.25,
+      "host": "fmpy",
+      "errors": [
+        0.02184641260261838,
+        0.010953780769849042,
+        0.005483550965019346,
+        0.002743368460752127
+      ],
+      "ratios": [
+        1.9944175496694239,
+        1.9975707055018495,
+        1.9988386698576994
+      ],
+      "passed": true
+    },
+    {
+      "directGain": 0.25,
+      "host": "modelica-fmi",
+      "errors": [
+        0.02184641260285819,
+        0.010953780769849208,
+        0.0054835509650197345,
+        0.002743368460754181
+      ],
+      "ratios": [
+        1.9944175496912862,
+        1.9975707055017382,
+        1.9988386698563447
+      ],
+      "passed": true
+    }
+  ],
+  "repeats": [
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat2.csv",
+      "csv_sha256": "21a8d22de2e67ac41d17af750cf97a859a6cedda2044a1a1821a5bc114bae826",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.0-repeat3.csv",
+      "csv_sha256": "21a8d22de2e67ac41d17af750cf97a859a6cedda2044a1a1821a5bc114bae826",
+      "reversed_fmpy_step_order": true
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat2.csv",
+      "csv_sha256": "907a3ffa1e27472d65c3cace71362d2238e08e0b679c60c9a2f90129711ab816",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.0-repeat3.csv",
+      "csv_sha256": "907a3ffa1e27472d65c3cace71362d2238e08e0b679c60c9a2f90129711ab816",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat2.csv",
+      "csv_sha256": "63ee4f492a544d6269fe31818f2cec4cfd268da553db930f2f35285bb2dec9bc",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/fmpy-d0.25-repeat3.csv",
+      "csv_sha256": "63ee4f492a544d6269fe31818f2cec4cfd268da553db930f2f35285bb2dec9bc",
+      "reversed_fmpy_step_order": true
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "repeat": 2,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat2.csv",
+      "csv_sha256": "8107333382c25a35dc071e56688a18abe12b37c5a7b2337ca6a8e347bdc8d7bd",
+      "reversed_fmpy_step_order": false
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "repeat": 3,
+      "identical": true,
+      "csv": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/modelica-fmi-d0.25-repeat3.csv",
+      "csv_sha256": "8107333382c25a35dc071e56688a18abe12b37c5a7b2337ca6a8e347bdc8d7bd",
+      "reversed_fmpy_step_order": false
+    }
+  ],
+  "source_sha256": "b696b7320f99b671659643386f23fc254304462c47c4553d01b96a419439cd13",
+  "protected_unchanged": true,
+  "linked_libraries": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/CoupledFMU:\n\t@rpath/libModelicaFMI.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libSimulationRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libOpenModelicaRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t@rpath/libomcgc.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n",
+  "gui_example": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/Coupled_FMI_CS.mo"
+}

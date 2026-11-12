@@ -27,3 +27,8 @@ results/tiny-step-20261110/*.patch whitespace=-blank-at-eol
 results/tiny-step-20261110/regression-csv/*.csv whitespace=cr-at-eol
 
 results/time-origin-20261110/*-trace.patch whitespace=-blank-at-eol
+
+results/elapsed-clock-20261112/*.patch whitespace=-blank-at-eol
+results/elapsed-clock-20261112/**/*.csv whitespace=cr-at-eol
+# Keep original failure-log whitespace as recorded.
+results/elapsed-clock-20261112/failures/*.log whitespace=-blank-at-eol,-blank-at-eof

@@ -106,3 +106,7 @@ An [opt-in initial-step hint](docs/TINY-STEP-CANDIDATE.md) removes the scheduled
 ## Absolute-time accuracy diagnosis, 2026-11-10
 
 The [remaining failure](docs/TIME-ORIGIN-DIAGNOSIS.md) now reproduces in one constant-input step of standalone CVODE. A mismatch between integrated step length and rounded absolute-time advance quantitatively explains the returned state error. All 36 main controls starting at zero pass; the origin1024 failures remain preserved. [Evidence](results/time-origin-20261110/README.md) includes 80 main/repeat runs, 12 byte-preserving traces and six native comparisons. This completes the diagnosis without changing installed runtimes; next test a solver-local elapsed clock with physical model time and event semantics preserved.
+
+## Elapsed-clock candidate, 2026-11-12
+
+The [solver-local clock experiment](docs/ELAPSED-CLOCK-CANDIDATE.md) passes all174 focused FMI cases and the planned720-input,384-lifecycle and coupled/cross-host regressions while preserving physical model time. A native root-enabled test exposes a separate physical-time rounding plateau, so the original full gate remains failed. [Evidence](results/elapsed-clock-20261112/README.md) retains that failure, controlled diagnosis and compatibility limited to the existing FMI configuration with CVODE roots disabled. No installed runtime was changed.

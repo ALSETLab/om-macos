@@ -15,7 +15,8 @@ static int rhs(realtype tau,N_Vector y,N_Vector dy,void *user) {
 }
 static int roots(realtype tau,N_Vector y,realtype *g,void *user) {
   Context *p=user;double physical=p->absolute?tau:p->epoch+tau;p->root_calls++;
-  g[0]=p->local_root?tau-(p->root-p->epoch):physical-p->root;return 0;
+  g[0]=p->local_root?tau-(p->root-p->epoch):physical-p->root;
+  fprintf(stderr,"ROOT_EVAL,%.17g,%.17g,%.17g\n",tau,physical,g[0]);return 0;
 }
 static void check(int flag) {if(flag<0){fprintf(stderr,"CVODE flag=%d\n",flag);exit(2);}}
 int main(int argc,char **argv) {

@@ -1,0 +1,49 @@
+true
+""
+true
+""
+""
+"[/Users/USER/Developer/om-macos-elapsed-clock-20261112/models/PhysicalClockCS.mo:6:3-6:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+Error: Error building simulator. Build log: cmd: cd '827.fmutmp/sources/' && mkdir build_cmake_static && cd build_cmake_static && cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER='clang' .. && cmake --build . --parallel -j4 --target install && cd .. && rm -rf build_cmake_static
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is AppleClang 21.0.0.21000401
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /usr/bin/clang
+-- Check for working C compiler: /usr/bin/clang - broken
+CMake Error at /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/libexec/cmake/share/cmake/Modules/CMakeTestCCompiler.cmake:65 (message):
+  The C compiler
+
+    \"/usr/bin/clang\"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/PhysicalClockCS/export/827.fmutmp/sources/build_cmake_static/CMakeFiles/CMakeScratch/TryCompile-R7MsiZ'
+    
+    Run Build Command(s): \"/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/libexec/cmake/bin/cmake\" -E env VERBOSE=1 \"/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/gmake\" -f Makefile cmTC_d40a5/fast
+    /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/gmake  -f CMakeFiles/cmTC_d40a5.dir/build.make CMakeFiles/cmTC_d40a5.dir/build
+    gmake: /Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica: No such file or directory
+    gmake: *** [Makefile:134: cmTC_d40a5/fast] Error 127
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:8 (project)
+
+
+-- Configuring incomplete, errors occurred!
+"
