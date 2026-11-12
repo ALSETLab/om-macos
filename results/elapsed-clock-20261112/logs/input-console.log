@@ -1,0 +1,67 @@
+stage-b-t1e-10/export/export.log
+stage-b-t1e-10/runtime-StageB/configure.log
+stage-b-t1e-10/runtime-StageB/build.log
+stage-b-t1e-10/control-build/configure.log
+stage-b-t1e-10/control-build/build.log
+stage-b-t1e-10/control/worker.log
+stage-b-t1e-10/repaired/worker.log
+stage-b-t1e-11/export/export.log
+stage-b-t1e-11/runtime-StageB/configure.log
+stage-b-t1e-11/runtime-StageB/build.log
+stage-b-t1e-11/control-build/configure.log
+stage-b-t1e-11/control-build/build.log
+stage-b-t1e-11/control/worker.log
+stage-b-t1e-11/repaired/worker.log
+stage-b-t1e-12/export/export.log
+stage-b-t1e-12/runtime-StageB/configure.log
+stage-b-t1e-12/runtime-StageB/build.log
+stage-b-t1e-12/control-build/configure.log
+stage-b-t1e-12/control-build/build.log
+stage-b-t1e-12/control/worker.log
+stage-b-t1e-12/repaired/worker.log
+probe-t1e-12/export/export.log
+probe-t1e-12/runtime-InputDiscontinuityCS/configure.log
+probe-t1e-12/runtime-InputDiscontinuityCS/build.log
+probe-t1e-12/control-build/configure.log
+probe-t1e-12/control-build/build.log
+probe-t1e-12/control/worker.log
+probe-t1e-12/repaired/worker.log
+{
+  "status": "PASS",
+  "variants": {
+    "control": {
+      "cases": 360,
+      "passed": 354,
+      "failed_ids": [
+        "stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-before-replay-duplicate-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-during-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-during-replay-duplicate-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-first-step-replay-x0.5",
+        "stage-b-t1e-12-h0.05-indexed-first-step-replay-duplicate-x0.5"
+      ],
+      "worst_max_abs": 4.3278496081322615e-07,
+      "worst_case": "stage-b-t1e-12-h0.05-indexed-before-replay-x0.5",
+      "worst_initial": 0.0
+    },
+    "repaired": {
+      "cases": 360,
+      "passed": 360,
+      "failed_ids": [],
+      "worst_max_abs": 5.666833391426707e-09,
+      "worst_case": "stage-b-t1e-10-h0.025-indexed-before-restore-constant-x0.5",
+      "worst_initial": 0.0
+    }
+  },
+  "checks": {
+    "expected_case_count": true,
+    "unique_cases": true,
+    "all_repaired_pass": true,
+    "all_initializations_pass": true,
+    "all_grids_complete": true,
+    "pinned_control_fails": true,
+    "pinned_repair_passes": true,
+    "frozen_control_byte_identical": true,
+    "redundant_and_unchanged_inputs_identical": true
+  }
+}

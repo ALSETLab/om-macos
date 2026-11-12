@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-elapsed-clock.py", line 117, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-elapsed-clock.py", line 72, in main
+    repair=patch(unpacked/'sources');(folder/'elapsed-clock.patch').write_text(repair.pop('patch_text'))
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/patch-elapsed-clock.py", line 16, in apply
+        replace('  threadData = cvodeData->simData->threadData;\n', '''  threadData = cvodeData->simData->threadData;
+        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    #ifdef OMC_FMI_RUNTIME
+    ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    #endif
+    ^^^^^^
+    ''')
+    ^^^^
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/patch-elapsed-clock.py", line 14, in replace
+    if code.count(old)!=1:raise ValueError('Unexpected source layout: '+old[:80])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unexpected source layout:   threadData = cvodeData->simData->threadData;
+

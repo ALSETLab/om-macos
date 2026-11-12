@@ -1,0 +1,199 @@
+{
+  "status": "VERIFIED_DIAGNOSIS",
+  "source_sha256": "82bd665a05b519162621c8e4686a612aefb7e9c85a6b04047fc3ac488a224d94",
+  "runner_sha256": "365f727c38586b85ea8738c7ae62acc671f32fd4a9f001285c7526e62a703f95",
+  "commands": [
+    {
+      "argv": [
+        "/usr/bin/clang",
+        "-O2",
+        "-arch",
+        "arm64",
+        "-I",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/focused/TinyIntervalCS/unpacked/sources/sundials",
+        "/Users/USER/Developer/om-macos-elapsed-clock-20261112/research/cvode-root-clock-controls.c",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_cvode.a",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_nvecserial.a",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunmatrixdense.a",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunlinsoldense.a",
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunnonlinsolnewton.a",
+        "-lm",
+        "-o",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe"
+      ],
+      "exit": 0,
+      "log": "compile.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output": "compile.csv",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "0.0",
+        "1",
+        "0"
+      ],
+      "exit": 0,
+      "log": "s0.0-mode0.log",
+      "log_sha256": "ecd230365c76849c66ebc3c4f0d5c755ecce47062d71330378eca0185a4a5fc6",
+      "output": "s0.0-mode0.csv",
+      "output_sha256": "5c51005fd2729089561f48ea168fffca9064d3dc7fdbd7d84d66172bb5256e59"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "0.0",
+        "1",
+        "1"
+      ],
+      "exit": 0,
+      "log": "s0.0-mode1.log",
+      "log_sha256": "ecd230365c76849c66ebc3c4f0d5c755ecce47062d71330378eca0185a4a5fc6",
+      "output": "s0.0-mode1.csv",
+      "output_sha256": "89c36a41c137c9f24767b8ee260b7b5a5aa5bd27bf482d37f131a97da0120499"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "0.0",
+        "1",
+        "2"
+      ],
+      "exit": 0,
+      "log": "s0.0-mode2.log",
+      "log_sha256": "ecd230365c76849c66ebc3c4f0d5c755ecce47062d71330378eca0185a4a5fc6",
+      "output": "s0.0-mode2.csv",
+      "output_sha256": "89c36a41c137c9f24767b8ee260b7b5a5aa5bd27bf482d37f131a97da0120499"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "1024.0",
+        "1",
+        "0"
+      ],
+      "exit": 0,
+      "log": "s1024.0-mode0.log",
+      "log_sha256": "7922bf714ac87e4a8dc466b42a6801d73e7c226655f4b48e1b271618556e14d6",
+      "output": "s1024.0-mode0.csv",
+      "output_sha256": "7ebeea5efe2582c7d4b7afe700ef97f89f66f433e6d9e4d55e2e126b1462817f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "1024.0",
+        "1",
+        "1"
+      ],
+      "exit": 2,
+      "log": "s1024.0-mode1.log",
+      "log_sha256": "5c0bc7ae58ee43efbb8b32e1cbe3b225bd0b64487e8f2bbfec88dac7a05d57b7",
+      "output": "s1024.0-mode1.csv",
+      "output_sha256": "3938f72baa9927bc4fe1a0a8b2e9a9cd38ff0931947c36c81d08f72c2b76a96f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/root-controls/probe",
+        "1024.0",
+        "1",
+        "2"
+      ],
+      "exit": 0,
+      "log": "s1024.0-mode2.log",
+      "log_sha256": "cf7600590ec9caedfa44395bff2a7b761f025c0c8f43a30caa96cf3691135739",
+      "output": "s1024.0-mode2.csv",
+      "output_sha256": "474ce877cf822847df7697531d35c1510d1b45d36e9dc080912fcdc24d200b14"
+    }
+  ],
+  "cases": [
+    {
+      "origin": 0.0,
+      "mode": "absolute",
+      "exit": 0,
+      "complete": true,
+      "points": 3,
+      "max_abs": "5.507150291350626503117382526397705078125E-12",
+      "plateau_pairs": [],
+      "csv": "s0.0-mode0.csv",
+      "csv_sha256": "5c51005fd2729089561f48ea168fffca9064d3dc7fdbd7d84d66172bb5256e59"
+    },
+    {
+      "origin": 0.0,
+      "mode": "translated-physical-root",
+      "exit": 0,
+      "complete": true,
+      "points": 3,
+      "max_abs": "5.507150291350626503117382526397705078125E-12",
+      "plateau_pairs": [],
+      "csv": "s0.0-mode1.csv",
+      "csv_sha256": "89c36a41c137c9f24767b8ee260b7b5a5aa5bd27bf482d37f131a97da0120499"
+    },
+    {
+      "origin": 0.0,
+      "mode": "translated-local-root",
+      "exit": 0,
+      "complete": true,
+      "points": 3,
+      "max_abs": "5.507150291350626503117382526397705078125E-12",
+      "plateau_pairs": [],
+      "csv": "s0.0-mode2.csv",
+      "csv_sha256": "89c36a41c137c9f24767b8ee260b7b5a5aa5bd27bf482d37f131a97da0120499"
+    },
+    {
+      "origin": 1024.0,
+      "mode": "absolute",
+      "exit": 0,
+      "complete": true,
+      "points": 3,
+      "max_abs": "4.912070750151542597450315952301025390625E-12",
+      "plateau_pairs": [],
+      "csv": "s1024.0-mode0.csv",
+      "csv_sha256": "7ebeea5efe2582c7d4b7afe700ef97f89f66f433e6d9e4d55e2e126b1462817f"
+    },
+    {
+      "origin": 1024.0,
+      "mode": "translated-physical-root",
+      "exit": 2,
+      "complete": false,
+      "points": 1,
+      "max_abs": "2.4382718066817687940783798694610595703125E-12",
+      "plateau_pairs": [
+        [
+          {
+            "local": 0.031249999999949103,
+            "physical": 1024.03125,
+            "value": 0.0
+          },
+          {
+            "local": 0.03124999999995081,
+            "physical": 1024.03125,
+            "value": 0.0
+          }
+        ]
+      ],
+      "csv": "s1024.0-mode1.csv",
+      "csv_sha256": "3938f72baa9927bc4fe1a0a8b2e9a9cd38ff0931947c36c81d08f72c2b76a96f"
+    },
+    {
+      "origin": 1024.0,
+      "mode": "translated-local-root",
+      "exit": 0,
+      "complete": true,
+      "points": 3,
+      "max_abs": "5.61872770532545473542995750904083251953125E-12",
+      "plateau_pairs": [],
+      "csv": "s1024.0-mode2.csv",
+      "csv_sha256": "474ce877cf822847df7697531d35c1510d1b45d36e9dc080912fcdc24d200b14"
+    }
+  ],
+  "libraries": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_cvode.a": "9dd80b411a9ba2eba15aaf6f1ab35998a44697b81c66fb309742f97acdcc74be",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_nvecserial.a": "4e8c377011e03014cc78ce933e14934dd33d9388a3822ed1ee77fed1eea131c4",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunmatrixdense.a": "e0129c01a4aecf1d72a650c3e1e52880154e89a206c4c87d490f1c741cbf80b4",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunlinsoldense.a": "1302231c6d4dc700305e15ea72f156ecce7ba5a9d7ce398629bdc54848982206",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libsundials_sunnonlinsolnewton.a": "8606247a40cc28ca39a707f105786241bf024200d590a042815bc0d508a6ef3a"
+  },
+  "original_candidate_gate_pass": false,
+  "binary_sha256": "fac01a717c97207ae4e2a035325baa4dd1fa7468bbee625992824e6a54fe4644"
+}

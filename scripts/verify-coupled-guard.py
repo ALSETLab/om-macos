@@ -151,7 +151,7 @@ def main():
                    for p in archive.namelist() if p.startswith('sources/') and not p.endswith('/')}
         new = {str(p.relative_to(sources)):sha(p) for p in sources.rglob('*') if p.is_file()}
         changed = [p for p in sorted(old.keys()|new.keys()) if old.get(p)!=new.get(p)]
-        expected=['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if summary['runtime_repairs'][name].get('tiny_initial_step') else [])
+        expected=['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c','simulation/solver/cvode_solver.h'] if summary['runtime_repairs'][name].get('elapsed_clock') else ['simulation/solver/cvode_solver.c'] if summary['runtime_repairs'][name].get('tiny_initial_step') else [])
         require(len(old)==264 and changed==expected,'Unexpected generated source changes')
         interface = (sources/'fmi-export/fmu2_model_interface.c').read_text()
         require('mapInputReference2InputNumber(vr[i]) != (fmi2ValueReference)-1' in interface,

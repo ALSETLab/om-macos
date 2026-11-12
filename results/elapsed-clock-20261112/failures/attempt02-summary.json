@@ -1,0 +1,176 @@
+{
+  "status": "FAIL",
+  "inputs": {
+    "scripts/run-elapsed-clock.py": "a777d0561dd261fc4890d9fc912e8cc4fe7d8afa3e58c4e08b3cda21bf429932",
+    "scripts/patch-elapsed-clock.py": "0308abc3123705fcb819412c3c755f749193c9e9447a7fa1158f5c8050b4e0c4",
+    "scripts/run-coupled-cs.py": "8795a8fc5c45513886743350b8433ff90ee06666b4853b547b6a1eade25074ee",
+    "scripts/run-tiny-step.py": "8745bfdd5f8fe491f6bbb9ad43d95eeb9194fe7ca127dcfca6967523768a5e8c",
+    "scripts/prepare-arm64-fmu.py": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0",
+    "models/PhysicalClockCS.mo": "6606f67bcce53edcf59f4a8eb0406ddebcc7f8df6e8e9b4de5a48952d5e10b32",
+    "research/cvode-elapsed-root.c": "61fbdc03d98d3fec7c088cc7952079f41859d00ce331749a30a3d16b34eeefa7",
+    "research/ELAPSED-CLOCK-EXPERIMENT.json": "475730e4b3400e42cf84b0371d1e0ac3d07e320a78796e985a3f145a1ad85b43"
+  },
+  "cases": [],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/TinyIntervalCS/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/TinyIntervalCS/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "log": "TinyIntervalCS/configure.log",
+      "exit": 0,
+      "sha256": "f8a97df6303ae645f6a99a87591ca65de60846cc6b1b772a1c202f985d2b73e6"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/TinyIntervalCS/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "log": "TinyIntervalCS/build.log",
+      "exit": 0,
+      "sha256": "0160162b389819c18fad43c7a3efef5ac7416fa0e0175cb5690c2f7f6bb21199"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/ScheduledResetCS/unpacked/sources",
+        "-B",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/ScheduledResetCS/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "log": "ScheduledResetCS/configure.log",
+      "exit": 0,
+      "sha256": "61e1b4c4708dea275e7a3b7e0ec1f0de9c7dd39bb3b9dc57ab366305c8b2995d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/ScheduledResetCS/build",
+        "--parallel",
+        "4",
+        "--target",
+        "create_fmu"
+      ],
+      "log": "ScheduledResetCS/build.log",
+      "exit": 0,
+      "sha256": "02ceab16a75cacc70f9d590049bd4c201d673c9e8fa14b575913d86e180f022c"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "export.mos"
+      ],
+      "log": "PhysicalClockCS/export/export.log",
+      "exit": 0,
+      "sha256": "f6dae8003892a3f696e75deb1f09be2b379c5a09f4606c884e111892087fed41"
+    }
+  ],
+  "builds": {
+    "TinyIntervalCS": {
+      "source": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/TinyIntervalCS/input/runtime-TinyIntervalCS/TinyIntervalCS.fmu",
+      "source_sha256": "590f76c3c1df5a643bbdfdb28599eeff5b914b0e7cb62e67c9cc89de4becf883",
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/TinyIntervalCS/TinyIntervalCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/TinyIntervalCS/TinyIntervalCS_ARM64.fmu",
+        "source_sha256": "deb217c003785a9308a1f0040c653f37bb0c331ce6c25d213f82110cc9bc835c",
+        "destination_sha256": "b28004adecbb1f45e80039af8cb70bb89f4592be147ffd262b62771d4e452ae7",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repair": {
+        "policy": "fmi-restart-elapsed-clock-v1",
+        "files": [
+          {
+            "path": "simulation/solver/cvode_solver.c",
+            "before_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+            "after_sha256": "7247766d5a1605ec3943e0eb7f7e3f359d81c64969ab76c9adf4d5e59f3ad960"
+          },
+          {
+            "path": "simulation/solver/cvode_solver.h",
+            "before_sha256": "7cda4902ff62dc740eae3c61a786e3f5b454ef78d5c10d24454b0efb6d703acb",
+            "after_sha256": "6bc921bd41ea8c9d44adc2124a1971e66cf3cdfe6a2f849b91a2e623a38c0ba9"
+          }
+        ]
+      },
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/TinyIntervalCS/combined/runtime-TinyIntervalCS/TinyIntervalCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/TinyIntervalCS/combined/TinyIntervalCS_ARM64.fmu",
+        "source_sha256": "e37f51f87c49eb2e880829eb012cc0c940e30580019a5b971e815c5ae4275085",
+        "destination_sha256": "708f6487de2be2c37fd8bc954639cab3bc66a1ad7d86f307787ed1dac80c727e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    },
+    "ScheduledResetCS": {
+      "source": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/ScheduledResetCS/input/runtime-ScheduledResetCS/ScheduledResetCS.fmu",
+      "source_sha256": "d7ba7e27ccadf8b22d61e03873869299dffe80a8d9b81652ffdb98caa11c06cb",
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/ScheduledResetCS/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-02/focused/ScheduledResetCS/ScheduledResetCS_ARM64.fmu",
+        "source_sha256": "84e3e1d699e70c2bc8c8937565a9565d412ba0c2776114fdd0b8d0c1002d4a7e",
+        "destination_sha256": "d64c65e58be8ac630f05b22c72823d27f4923f676a24699b4ba635b7064c60fc",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "repair": {
+        "policy": "fmi-restart-elapsed-clock-v1",
+        "files": [
+          {
+            "path": "simulation/solver/cvode_solver.c",
+            "before_sha256": "7e397968b02a8ee34b6a2037fb9a77d88ccd94aebc8a84e9f183093727e7635f",
+            "after_sha256": "7247766d5a1605ec3943e0eb7f7e3f359d81c64969ab76c9adf4d5e59f3ad960"
+          },
+          {
+            "path": "simulation/solver/cvode_solver.h",
+            "before_sha256": "7cda4902ff62dc740eae3c61a786e3f5b454ef78d5c10d24454b0efb6d703acb",
+            "after_sha256": "6bc921bd41ea8c9d44adc2124a1971e66cf3cdfe6a2f849b91a2e623a38c0ba9"
+          }
+        ]
+      },
+      "control": {
+        "source": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/ScheduledResetCS/combined/runtime-ScheduledResetCS/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-tiny-step-build-20261110-01/focused/ScheduledResetCS/combined/ScheduledResetCS_ARM64.fmu",
+        "source_sha256": "58380d8513bbf591969bf24f6215191bebbb81550330b9d0927e5976a64e44aa",
+        "destination_sha256": "94b0739dee78f01a9dc055f4d05d7c1ef3777f26f42c2f4fe050ce44cf8f2b1a",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      }
+    }
+  },
+  "native": [],
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "exception": "ValueError('Physical model export failed')",
+  "protected_after": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "protected_unchanged": true
+}

@@ -1,0 +1,69 @@
+export/export.log
+runtime-MultiInputLifecycleCS/configure.log
+runtime-MultiInputLifecycleCS/build.log
+control-build/configure.log
+control-build/build.log
+legacy-build/configure.log
+legacy-build/build.log
+guard-probe/compile.log
+guard-probe/output.txt
+control/multi/worker.log
+control/instantiated-indexed/worker.log
+control/instantiated-accumulated/worker.log
+control/initialization-indexed/worker.log
+control/initialization-accumulated/worker.log
+control/step-complete-indexed/worker.log
+control/step-complete-accumulated/worker.log
+control/terminated-indexed/worker.log
+control/terminated-accumulated/worker.log
+legacy/multi/worker.log
+legacy/instantiated-indexed/worker.log
+legacy/instantiated-accumulated/worker.log
+legacy/initialization-indexed/worker.log
+legacy/initialization-accumulated/worker.log
+legacy/step-complete-indexed/worker.log
+legacy/step-complete-accumulated/worker.log
+legacy/terminated-indexed/worker.log
+legacy/terminated-accumulated/worker.log
+corrected/multi/worker.log
+corrected/instantiated-indexed/worker.log
+corrected/instantiated-accumulated/worker.log
+corrected/initialization-indexed/worker.log
+corrected/initialization-accumulated/worker.log
+corrected/step-complete-indexed/worker.log
+corrected/step-complete-accumulated/worker.log
+corrected/terminated-indexed/worker.log
+corrected/terminated-accumulated/worker.log
+{
+  "status": "PASS",
+  "checks": {
+    "multi_count": true,
+    "reset_workers": true,
+    "reset_trajectory_count": true,
+    "all_workers_complete": true,
+    "all_corrected_numerical_pass": true,
+    "all_initial_observations_pass": true,
+    "input_order_count": true,
+    "legacy_corrected_count": true,
+    "required_input_order_and_variant_identities": true,
+    "reset_comparison_count": true,
+    "reset_fresh_identities": true
+  },
+  "numerical": {
+    "control": {
+      "cases": 128,
+      "passed": 128,
+      "max_abs": 9.056666527840207e-11
+    },
+    "legacy": {
+      "cases": 128,
+      "passed": 128,
+      "max_abs": 8.652800698172314e-11
+    },
+    "corrected": {
+      "cases": 128,
+      "passed": 128,
+      "max_abs": 8.652834004863053e-11
+    }
+  }
+}

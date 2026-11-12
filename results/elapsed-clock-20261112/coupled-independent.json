@@ -1,0 +1,427 @@
+{
+  "status": "PASS",
+  "decimal_precision": 50,
+  "primary_host_runs": 16,
+  "repeat_host_runs": 8,
+  "native_runs": 2,
+  "compared_grid_points": 7026,
+  "signals": [
+    "x",
+    "z",
+    "y"
+  ],
+  "worst_sampled_error": 3.7809903594023005e-10,
+  "worst_native_error": 5.730577675217667e-10,
+  "worst_cross_host_error": 2.396971510165713e-13,
+  "worst_float_report_difference": 6.773985650840427e-16,
+  "results": [
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "step": 0.1,
+      "points": 51,
+      "sampled_errors": {
+        "x": 9.924738966091906e-11,
+        "z": 7.935233445401571e-11,
+        "y": 9.924738966091906e-11
+      },
+      "continuous_errors": {
+        "x": 0.014122963343383374,
+        "z": 0.010607834561150113,
+        "y": 0.014122963343383374
+      },
+      "csv_sha256": "17425d1a0d19b17f12e5f4238be22393285b6f3f9b921bfcfffc223467e11c25"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "step": 0.1,
+      "points": 51,
+      "sampled_errors": {
+        "x": 9.924722312746537e-11,
+        "z": 7.93521401649864e-11,
+        "y": 9.924722312746537e-11
+      },
+      "continuous_errors": {
+        "x": 0.014122963343383699,
+        "z": 0.010607834561150236,
+        "y": 0.014122963343383699
+      },
+      "csv_sha256": "813a100b618abf543f978ead7fd654ccf62deab826c3795d9ee6675ba2d65b59"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "step": 0.05,
+      "points": 101,
+      "sampled_errors": {
+        "x": 1.0547537455786757e-10,
+        "z": 5.074475051000416e-11,
+        "y": 1.0547537455786757e-10
+      },
+      "continuous_errors": {
+        "x": 0.007035986537229262,
+        "z": 0.00528636868223824,
+        "y": 0.007035986537229262
+      },
+      "csv_sha256": "e56f521d239f749a7c142a392df9643b9bea412409ee113d7c503312aee40491"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "step": 0.05,
+      "points": 101,
+      "sampled_errors": {
+        "x": 1.0547537455786757e-10,
+        "z": 5.074475051000416e-11,
+        "y": 1.0547537455786757e-10
+      },
+      "continuous_errors": {
+        "x": 0.007035986537229002,
+        "z": 0.005286368682238213,
+        "y": 0.007035986537229002
+      },
+      "csv_sha256": "8884d6746484e08c2e395bbca022bfce97c7df20d85ef1bfe5577e0bc740a255"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "step": 0.025,
+      "points": 201,
+      "sampled_errors": {
+        "x": 2.448469092515448e-10,
+        "z": 1.6869832291229832e-10,
+        "y": 2.448469092515448e-10
+      },
+      "continuous_errors": {
+        "x": 0.003511102805702673,
+        "z": 0.002638479552747947,
+        "y": 0.003511102805702673
+      },
+      "csv_sha256": "fecdd4dc2b9b57593c60377d5025eb0d56edb29db6e7729a5eab9704fa8850d1"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "step": 0.025,
+      "points": 201,
+      "sampled_errors": {
+        "x": 2.448467982292423e-10,
+        "z": 1.686990168016887e-10,
+        "y": 2.448467982292423e-10
+      },
+      "continuous_errors": {
+        "x": 0.003511102805702991,
+        "z": 0.002638479552747251,
+        "y": 0.003511102805702991
+      },
+      "csv_sha256": "8cef9251da6d2961ed1cb9b42b8385ca49ba10217007842a2e793cc5511a4af4"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "step": 0.0125,
+      "points": 401,
+      "sampled_errors": {
+        "x": 2.7840073451496947e-10,
+        "z": 1.567685875314652e-10,
+        "y": 2.7840073451496947e-10
+      },
+      "continuous_errors": {
+        "x": 0.001753763761107377,
+        "z": 0.0013180091042794507,
+        "y": 0.001753763761107377
+      },
+      "csv_sha256": "21a8d22de2e67ac41d17af750cf97a859a6cedda2044a1a1821a5bc114bae826"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "step": 0.0125,
+      "points": 401,
+      "sampled_errors": {
+        "x": 2.7840162269338917e-10,
+        "z": 1.567682267089822e-10,
+        "y": 2.7840162269338917e-10
+      },
+      "continuous_errors": {
+        "x": 0.001753763761107107,
+        "z": 0.0013180091042791478,
+        "y": 0.001753763761107107
+      },
+      "csv_sha256": "907a3ffa1e27472d65c3cace71362d2238e08e0b679c60c9a2f90129711ab816"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "step": 0.1,
+      "points": 51,
+      "sampled_errors": {
+        "x": 1.196117686215496e-10,
+        "z": 1.06542600020741e-10,
+        "y": 1.447873306135469e-10
+      },
+      "continuous_errors": {
+        "x": 0.016800622384958427,
+        "z": 0.013975499913773977,
+        "y": 0.021846412602618114
+      },
+      "csv_sha256": "fa1171ae0cdf1d33987274ecc2591065fdb9eb936833fa6a05e47a84263324c4"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "step": 0.1,
+      "points": 51,
+      "sampled_errors": {
+        "x": 1.1957185610381431e-10,
+        "z": 1.065148999562766e-10,
+        "y": 1.447406457353614e-10
+      },
+      "continuous_errors": {
+        "x": 0.016800622385142485,
+        "z": 0.013975499913801802,
+        "y": 0.021846412602858002
+      },
+      "csv_sha256": "229a0cbe0bf2b31da6666deb9c800a6dddc1a3d06ce028852e59fe5ea7ad8435"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "step": 0.05,
+      "points": 101,
+      "sampled_errors": {
+        "x": 9.113494070344072e-11,
+        "z": 5.4295087434226476e-11,
+        "y": 1.0408621748420101e-10
+      },
+      "continuous_errors": {
+        "x": 0.008419280815223949,
+        "z": 0.007006410437971499,
+        "y": 0.010953780769848933
+      },
+      "csv_sha256": "5cfbf1e044f865b8a3673f1ecda7d5a62c7a1508949528933177f6635bbf9dea"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "step": 0.05,
+      "points": 101,
+      "sampled_errors": {
+        "x": 9.113469090326018e-11,
+        "z": 5.4294893145197166e-11,
+        "y": 1.0408582890614239e-10
+      },
+      "continuous_errors": {
+        "x": 0.008419280815224249,
+        "z": 0.007006410437971635,
+        "y": 0.010953780769849097
+      },
+      "csv_sha256": "4256beaec3a312c29d40393a1cc1307406322d5a77e7ac7223dc5f9ef85a365b"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "step": 0.025,
+      "points": 201,
+      "sampled_errors": {
+        "x": 2.5976464764156603e-10,
+        "z": 2.0578042769674005e-10,
+        "y": 3.108256735108985e-10
+      },
+      "continuous_errors": {
+        "x": 0.0042139419456007675,
+        "z": 0.003507523935533512,
+        "y": 0.00548355096501917
+      },
+      "csv_sha256": "04f15a4923c0322eb4e54156387d2c9796e57f0e21ed4e42be9ab658e3fce847"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "step": 0.025,
+      "points": 201,
+      "sampled_errors": {
+        "x": 2.597653137753808e-10,
+        "z": 2.057808717859499e-10,
+        "y": 3.1082647842259137e-10
+      },
+      "continuous_errors": {
+        "x": 0.004213941945601545,
+        "z": 0.003507523935534136,
+        "y": 0.00548355096501949
+      },
+      "csv_sha256": "e25d8f3aa60fbd3bbbff10e550f2bf2f8b920c861a5318f75986ec0267a86402"
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "step": 0.0125,
+      "points": 401,
+      "sampled_errors": {
+        "x": 3.170778045151233e-10,
+        "z": 2.629387416074712e-10,
+        "y": 3.7809831429526405e-10
+      },
+      "continuous_errors": {
+        "x": 0.0021079559740699526,
+        "z": 0.0017547791203014883,
+        "y": 0.0027433684607519925
+      },
+      "csv_sha256": "63ee4f492a544d6269fe31818f2cec4cfd268da553db930f2f35285bb2dec9bc"
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "step": 0.0125,
+      "points": 401,
+      "sampled_errors": {
+        "x": 3.170785261600893e-10,
+        "z": 2.629390746743786e-10,
+        "y": 3.7809903594023005e-10
+      },
+      "continuous_errors": {
+        "x": 0.0021079559740716978,
+        "z": 0.0017547791203018212,
+        "y": 0.002743368460753769
+      },
+      "csv_sha256": "8107333382c25a35dc071e56688a18abe12b37c5a7b2337ca6a8e347bdc8d7bd"
+    }
+  ],
+  "native": [
+    {
+      "directGain": 0.0,
+      "points": 401,
+      "errors": {
+        "x": 3.7336335243931714e-10,
+        "z": 5.730577675217667e-10,
+        "y": 3.7336335243931714e-10
+      },
+      "csv_sha256": "82dc0c1f306efb90c96e5211d480cfe714088ebd144d1595341124215c142d77"
+    },
+    {
+      "directGain": 0.25,
+      "points": 401,
+      "errors": {
+        "x": 3.829951104270765e-10,
+        "z": 5.610922649735737e-10,
+        "y": 2.490269026728544e-10
+      },
+      "csv_sha256": "b76aec2dddaf7f8ebea1e56d9c03a1cfb0bc1b810f4cd4d122e1bd1abf015b34"
+    }
+  ],
+  "convergence": [
+    {
+      "host": "fmpy",
+      "directGain": 0.0,
+      "ratios": [
+        2.0072470674375293,
+        2.0039249565126758,
+        2.0020386346024517
+      ],
+      "finest_error": 0.001753763761107377
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.0,
+      "ratios": [
+        2.0072470674376497,
+        2.00392495651242,
+        2.002038634602941
+      ],
+      "finest_error": 0.001753763761107107
+    },
+    {
+      "host": "fmpy",
+      "directGain": 0.25,
+      "ratios": [
+        1.9944175496694194,
+        1.9975707055018936,
+        1.9988386698577332
+      ],
+      "finest_error": 0.0027433684607519925
+    },
+    {
+      "host": "modelica-fmi",
+      "directGain": 0.25,
+      "ratios": [
+        1.9944175496912893,
+        1.997570705501807,
+        1.9988386698565557
+      ],
+      "finest_error": 0.002743368460753769
+    }
+  ],
+  "identical_repeats": 8,
+  "reversed_fmpy_runs": 2,
+  "artifact_checks": [
+    {
+      "model": "StageA",
+      "source_files": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c",
+        "simulation/solver/cvode_solver.c",
+        "simulation/solver/cvode_solver.h"
+      ],
+      "imported_files_identical": 269,
+      "fmu_sha256": "e6e6858c42983063b4c8d95e41e68c9b9417f99ea5defe0feaf4790be5371471",
+      "wrapper_sha256": "e896878a6a658959824550677003c8300864a957c284d4c73ada8a20905cd729",
+      "original_wrapper_sha256": "0b630dffcf8c849bf9a88acc184c85e9ac7c5b058402bc35501da5044653d5eb",
+      "guid": "{a100544a-f87f-47b5-a824-d9f268f0b7de}",
+      "binary_sha256": "dfe4ee5f96ae3f81abba8e8f36f70b298be9ac037ae28986161c32731c78bc1a"
+    },
+    {
+      "model": "StageB",
+      "source_files": 264,
+      "changed_sources": [
+        "fmi-export/fmu2_model_interface.c",
+        "simulation/solver/cvode_solver.c",
+        "simulation/solver/cvode_solver.h"
+      ],
+      "imported_files_identical": 269,
+      "fmu_sha256": "81acadc5c33dad8ba9e622442efc0016a3ac36e805b39f5ec9eeeff9bb4b9c75",
+      "wrapper_sha256": "a4ce25face49de8d341e7c2b49dcc3b96a3d4c43c3160c39bcf8f7ce0a980118",
+      "original_wrapper_sha256": "7191f58ff413250e86ae26fa5326a446b8b0a4c287cd87be49f3ccd86c15f4b4",
+      "guid": "{bdedf368-acfb-4a93-9285-b32efa73e4d6}",
+      "binary_sha256": "fe5548783f4ab7857ad46c7200ace4387055fbd9b6d480212e7b14e5cac22044"
+    }
+  ],
+  "effective_solver_tolerance_instances": 48,
+  "executable_rpaths": [
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib//omc",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib"
+  ],
+  "loader_check": {
+    "library": "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libModelicaFMI.dylib",
+    "library_sha256": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc",
+    "identical_to_protected_package_library": true,
+    "fmus": [
+      {
+        "model": "StageA",
+        "path": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/Resources/FMUs/e6e6858/binaries/aarch64-darwin/StageA.dylib",
+        "sha256": "dfe4ee5f96ae3f81abba8e8f36f70b298be9ac037ae28986161c32731c78bc1a"
+      },
+      {
+        "model": "StageB",
+        "path": "/Users/USER/Developer/om-macos-elapsed-clock-build-20261112-03/coupled/import/Resources/FMUs/81acadc/binaries/aarch64-darwin/StageB.dylib",
+        "sha256": "fe5548783f4ab7857ad46c7200ace4387055fbd9b6d480212e7b14e5cac22044"
+      }
+    ],
+    "repeat_identical": true,
+    "csv_sha256": "8107333382c25a35dc071e56688a18abe12b37c5a7b2337ca6a8e347bdc8d7bd",
+    "log_sha256": "607715558d1a0df16db073a8561af50515fda7e0d8e9f5db91448c1ea470103d",
+    "points": 401
+  },
+  "protected_after": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "protected_unchanged": true,
+  "summary_sha256": "066467db164ce5dc84dafd559615bb12b483e9812eb98036bbbd9883bbab06d7",
+  "preflight_sha256": "0f9f23df333360c7fc8fd8be33be2b33701f9aa37251615572c15fde30c2539a",
+  "verifier_sha256": "ab7464ac922482c33c8285923e63a4e335873e450c44f1cdfd01415ca9cafe5f"
+}

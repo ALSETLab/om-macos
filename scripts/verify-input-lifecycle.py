@@ -38,6 +38,7 @@ def main():
                           ('helper_sha256', 'scripts/run-coupled-cs.py')]:
         require(sha(PROJECT/filename) == summary[key], 'Executed input hash mismatch: '+filename)
     require(summary['status']=='PASS' and all(summary['checks'].values()), 'Lifecycle execution/check failure')
+    elapsed = bool(summary['repair'].get('elapsed_clock'))
     records = []
     for group in summary['multi']:
         records += [(root/group['variant']/'multi'/case['csv'], case) for case in group['cases']]
@@ -89,7 +90,10 @@ def main():
         else:
             first = lookup[('legacy', comparison['first'])]
             second = lookup[('corrected', comparison['first'])]
-        require(first.read_bytes()==second.read_bytes(), 'Input-order/variant identity failure')
+        identical=first.read_bytes()==second.read_bytes()
+        require(identical==comparison['identical'], 'Identity metadata differs')
+        if not elapsed or comparison['kind']=='input-order':
+            require(identical, 'Required input-order/variant identity failure')
     reset_identities = 0
     for group in summary['reset']:
         lookup_reset = {c['id']:root/group['folder']/c['csv'] for c in group['cases']}
@@ -104,7 +108,7 @@ def main():
     for comparison in summary['source_pairs']:
         a, b = (source_sets[comparison[k]] for k in ['first', 'second'])
         differences = [p for p in sorted(a.keys() | b.keys()) if a.get(p)!=b.get(p)]
-        expected=['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if summary['repair'].get('tiny_initial_step') and 'corrected' in [comparison['first'],comparison['second']] else [])
+        expected=['fmi-export/fmu2_model_interface.c'] + ((['simulation/solver/cvode_solver.c','simulation/solver/cvode_solver.h'] if elapsed else ['simulation/solver/cvode_solver.c'] if summary['repair'].get('tiny_initial_step') else []) if 'corrected' in [comparison['first'],comparison['second']] else [])
         require(differences==expected and len(a)==264, 'Paired source mismatch')
     xml = ET.parse(root/'control-build/unpacked/modelDescription.xml').getroot()
     real = [v for v in xml.find('ModelVariables') if v.find('Real') is not None]
@@ -125,14 +129,17 @@ def main():
     current = json.loads((args.regression/'cases.json').read_text())
     previous = {(c['variant'],c['id']):c for c in prior}
     require(len(previous)==720 and len(current)==720, 'Prior regression count mismatch')
+    prior_identities = 0
     for case in current:
         old = previous[(case['variant'],case['id'])]
-        require(sha(args.regression/case['csv'])==case['csv_sha256']==old['csv_sha256'], 'Prior numerical bytes changed')
+        require(sha(args.regression/case['csv'])==case['csv_sha256'], 'Regression CSV changed')
+        identical=case['csv_sha256']==old['csv_sha256'];prior_identities+=identical
+        if not elapsed or case['variant']=='control':require(identical, 'Required prior numerical identity changed')
         require(case['acceptance']==old['acceptance'], 'Prior classification changed')
     result = dict(status='PASS', lifecycle_trajectories=384, lifecycle_points=38400,
         decimal_precision=50, max_error_report_difference=max_difference,
-        input_order_identities=216, legacy_corrected_identities=96, reset_fresh_identities=reset_identities,
-        prior_regression_identical_csvs=720, prior_regression_points=72000,
+        input_order_identities=216, legacy_corrected_identities=sum(c['identical'] for c in summary['identity_comparisons'] if c['kind']=='legacy-corrected'), reset_fresh_identities=reset_identities,
+        prior_regression_identical_csvs=prior_identities, prior_regression_points=72000,
         guard_input_references=sorted(input_refs), guard_legacy_noninputs_accepted=10,
         solver_tolerance_initializations=408, source_pairs_checked=3,
         source_files_per_pair=264, lifecycle_summary_sha256=sha(root/'summary.json'),

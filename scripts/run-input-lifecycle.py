@@ -234,7 +234,10 @@ def main():
     parser.add_argument('--spec', type=Path, default=PROJECT/'research/INPUT-LIFECYCLE-MATRIX.json')
     parser.add_argument('--fixture', type=Path, default=PROJECT/'models/held-input-replay.json')
     parser.add_argument('--tiny-initial-step', action='store_true', help='Opt-in FMU-local tiny startup experiment')
+    parser.add_argument('--elapsed-clock', action='store_true', help='Opt-in roots-disabled FMI clock experiment')
     args = parser.parse_args()
+    if args.elapsed_clock and args.tiny_initial_step:
+        parser.error('Choose one experimental clock policy')
     root, prefix = args.root.resolve(), args.install.resolve()
     require(not root.exists() and not root.is_relative_to(PROJECT) and not root.is_relative_to(prefix)
             and 'Dropbox' not in root.parts, 'Use a fresh external unsynchronized output directory')
@@ -275,7 +278,7 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
         original = export/(NAME+'.fmu')
         cmake = prefix/'bin/cmake'
         helper = runpy.run_path(str(helper_path))['rebuild_with_input_restart']
-        corrected, repair = helper(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step)
+        corrected, repair = helper(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step, elapsed_clock=args.elapsed_clock)
         corrected_sources = root/('runtime-'+NAME)/'unpacked/sources'
         interface = corrected_sources/'fmi-export/fmu2_model_interface.c'
         require(interface.read_text().count(NEW) == 1 and OLD not in interface.read_text(), 'Unexpected corrected guard')
@@ -299,7 +302,7 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
         pairs = []
         for first, second in [('control', 'legacy'), ('control', 'corrected'), ('legacy', 'corrected')]:
             changed = [p for p in sorted(hashes[first].keys() | hashes[second].keys()) if hashes[first].get(p)!=hashes[second].get(p)]
-            expected = ['fmi-export/fmu2_model_interface.c'] + (['simulation/solver/cvode_solver.c'] if args.tiny_initial_step and 'corrected' in [first, second] else [])
+            expected = ['fmi-export/fmu2_model_interface.c'] + ((['simulation/solver/cvode_solver.c','simulation/solver/cvode_solver.h'] if args.elapsed_clock else ['simulation/solver/cvode_solver.c'] if args.tiny_initial_step else []) if 'corrected' in [first, second] else [])
             require(changed == expected, 'Unexpected paired source changes')
             pairs.append(dict(first=first, second=second, files=len(hashes[first]), changed=changed))
         report.update(repair=repair, source_pairs=pairs)
@@ -369,7 +372,7 @@ buildModelFMU({NAME},version="2.0",fmuType="cs",fileNamePrefix="{NAME}",platform
             all_initial_observations_pass=all(c['initial_max_abs']<=spec['acceptance_max_abs'] for c in all_cases+reset_cases),
             input_order_count=sum(c['kind']=='input-order' for c in comparisons)==216,
             legacy_corrected_count=sum(c['kind']=='legacy-corrected' for c in comparisons)==96,
-            input_order_and_variant_identities=all(c['identical'] for c in comparisons),
+            required_input_order_and_variant_identities=all(c['identical'] for c in comparisons if not args.elapsed_clock or c['kind']=='input-order'),
             reset_comparison_count=sum(len(g['comparisons']) for g in report['reset'])==48,
             reset_fresh_identities=all(c['identical'] for g in report['reset'] for c in g['comparisons']))
         report.update(checks=checks, identity_comparisons=comparisons,

@@ -1,0 +1,16 @@
+TinyIntervalCS/configure.log
+TinyIntervalCS/build.log
+ScheduledResetCS/configure.log
+ScheduledResetCS/build.log
+PhysicalClockCS/export/export.log
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-elapsed-clock.py", line 117, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-elapsed-clock.py", line 79, in main
+    execute([prefix/'bin/omc','export.mos'],export,export/'export.log');original=export/'PhysicalClockCS.fmu';require(original.exists(),'Physical model export failed')
+                                                                                                              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-elapsed-clock-20261112/scripts/run-elapsed-clock.py", line 9, in require
+    if not v:raise ValueError(m)
+             ^^^^^^^^^^^^^^^^^^^
+ValueError: Physical model export failed

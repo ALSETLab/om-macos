@@ -171,8 +171,10 @@ end {class_name};
 '''
 
 
-def rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=False):
+def rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=False, elapsed_clock=False):
     """Rebuild only this FMU's runtime copy; no installed runtime mutation."""
+    if tiny_initial_step and elapsed_clock:
+        raise ValueError('Choose one experimental clock policy')
     name = original.stem
     folder = root/('runtime-'+name)
     unpacked, build = folder/'unpacked', folder/'build'
@@ -202,6 +204,10 @@ def rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step
         tiny_metadata = runpy.run_path(str(Path(__file__).with_name('patch-tiny-initial-step.py')))['apply'](
             unpacked/'sources/simulation/solver/cvode_solver.c')
         (folder/'tiny-initial-step.patch').write_text(tiny_metadata.pop('patch_text'))
+    elapsed_metadata = {}
+    if elapsed_clock:
+        elapsed_metadata = runpy.run_path(str(Path(__file__).with_name('patch-elapsed-clock.py')))['apply'](unpacked/'sources')
+        (folder/'elapsed-clock.patch').write_text(elapsed_metadata.pop('patch_text'))
     execute([cmake, '-S', unpacked/'sources', '-B', build, '-G', 'Ninja',
         '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_C_COMPILER=/usr/bin/clang',
         '-DCMAKE_OSX_ARCHITECTURES=arm64', '-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2'],
@@ -214,7 +220,7 @@ def rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step
     return rebuilt, dict(original_sha256=sha(original), rebuilt_sha256=sha(rebuilt),
         patch=str(patch), patch_sha256=sha(patch), before_sha256=hashlib.sha256(before.encode()).hexdigest(),
         after_sha256=sha(runtime), scope='Changed real inputs in this freshly exported CS FMU only',
-        input_guard='unsigned-invalid-sentinel-v2', tiny_initial_step=tiny_metadata)
+        input_guard='unsigned-invalid-sentinel-v2', tiny_initial_step=tiny_metadata, elapsed_clock=elapsed_metadata)
 
 
 def gui_source(root):
@@ -238,7 +244,10 @@ def main():
     parser.add_argument('--restart-input-solver', action='store_true',
         help='Rebuild the new FMUs with the local changed-input CVODE restart repair')
     parser.add_argument('--tiny-initial-step', action='store_true', help='Opt-in FMU-local tiny startup interval experiment')
+    parser.add_argument('--elapsed-clock', action='store_true', help='Opt-in FMU-local elapsed-clock experiment')
     args = parser.parse_args()
+    if args.elapsed_clock and (args.tiny_initial_step or not args.restart_input_solver):
+        parser.error("--elapsed-clock requires --restart-input-solver and excludes --tiny-initial-step")
     if args.tiny_initial_step and not args.restart_input_solver:
         parser.error('--tiny-initial-step requires --restart-input-solver')
     root, base = args.root.resolve(), args.base.resolve()
@@ -300,7 +309,7 @@ buildModel(CoupledCSReference.Monolithic,startTime=0,stopTime=5,numberOfInterval
         for name in ['StageA', 'StageB']:
             original, compatible = export/(name+'.fmu'), root/(name+'_ARM64.fmu')
             if args.restart_input_solver:
-                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step)
+                original, report['runtime_repairs'][name] = rebuild_with_input_restart(original, root, execute, cmake, tiny_initial_step=args.tiny_initial_step, elapsed_clock=args.elapsed_clock)
             metadata = prepare(original, compatible)
             with zipfile.ZipFile(original) as z:
                 xml = ET.fromstring(z.read('modelDescription.xml'))
