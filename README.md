@@ -110,3 +110,7 @@ The [remaining failure](docs/TIME-ORIGIN-DIAGNOSIS.md) now reproduces in one con
 ## Elapsed-clock candidate, 2026-11-12
 
 The [solver-local clock experiment](docs/ELAPSED-CLOCK-CANDIDATE.md) passes all174 focused FMI cases and the planned720-input,384-lifecycle and coupled/cross-host regressions while preserving physical model time. A native root-enabled test exposes a separate physical-time rounding plateau, so the original full gate remains failed. [Evidence](results/elapsed-clock-20261112/README.md) retains that failure, controlled diagnosis and compatibility limited to the existing FMI configuration with CVODE roots disabled. No installed runtime was changed.
+
+## Clock-resolution and aging boundaries, 2026-11-12
+
+The [next bounded investigation](docs/CLOCK-RESOLUTION-BOUNDARY.md) passes all 74 unchanged-input aging trajectories through elapsed 2^20 seconds, reusing the existing experimental FMUs. The native root matrix retains six fatal stops and finds four completed absolute-clock root-time misses; neither clock representation provides general root-enabled clearance. [Evidence](results/clock-resolution-20261112/README.md) preserves all 124 CSVs/logs, independent checks and source/binary binding. Installed runtimes remain unchanged. The next bounded task is the separate minimal CS discrete-output exporter reproducer.

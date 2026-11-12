@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "collector_sha256": "a52cd2388f2a0feac4e3d3d6f058133dfeb3f2224ac1a06012a9c04f3ab4c8f4",
+  "source_head": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "third_party_gitlink": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+  "cvode_source_sha256": "42dfd44e40bfcab81b656f0d2714c0ea0bbd84b58ce2a2b66fdd9fcf63d2e1cd",
+  "excerpts": {
+    "3846-3898": "3846:   int i, retval;\n3847:   realtype smallh, hratio, tplus;\n3848:   booleantype zroot;\n3849: \n3850:   if (cv_mem->cv_irfnd == 0) return(CV_SUCCESS);\n3851: \n3852:   (void) CVodeGetDky(cv_mem, cv_mem->cv_tlo, 0, cv_mem->cv_y);\n3853:   retval = cv_mem->cv_gfun(cv_mem->cv_tlo, cv_mem->cv_y,\n3854:                            cv_mem->cv_glo, cv_mem->cv_user_data);\n3855:   cv_mem->cv_nge++;\n3856:   if (retval != 0) return(CV_RTFUNC_FAIL);\n3857: \n3858:   zroot = SUNFALSE;\n3859:   for (i = 0; i < cv_mem->cv_nrtfn; i++) cv_mem->cv_iroots[i] = 0;\n3860:   for (i = 0; i < cv_mem->cv_nrtfn; i++) {\n3861:     if (!cv_mem->cv_gactive[i]) continue;\n3862:     if (SUNRabs(cv_mem->cv_glo[i]) == ZERO) {\n3863:       zroot = SUNTRUE;\n3864:       cv_mem->cv_iroots[i] = 1;\n3865:     }\n3866:   }\n3867:   if (!zroot) return(CV_SUCCESS);\n3868: \n3869:   /* One or more g_i has a zero at tlo.  Check g at tlo+smallh. */\n3870:   cv_mem->cv_ttol = (SUNRabs(cv_mem->cv_tn) + SUNRabs(cv_mem->cv_h)) *\n3871:     cv_mem->cv_uround * HUNDRED;\n3872:   smallh = (cv_mem->cv_h > ZERO) ? cv_mem->cv_ttol : -cv_mem->cv_ttol;\n3873:   tplus = cv_mem->cv_tlo + smallh;\n3874:   if ( (tplus - cv_mem->cv_tn)*cv_mem->cv_h >= ZERO) {\n3875:     hratio = smallh/cv_mem->cv_h;\n3876:     N_VLinearSum(ONE, cv_mem->cv_y, hratio, cv_mem->cv_zn[1], cv_mem->cv_y);\n3877:   } else {\n3878:     (void) CVodeGetDky(cv_mem, tplus, 0, cv_mem->cv_y);\n3879:   }\n3880:   retval = cv_mem->cv_gfun(tplus, cv_mem->cv_y,\n3881:                            cv_mem->cv_ghi, cv_mem->cv_user_data);\n3882:   cv_mem->cv_nge++;\n3883:   if (retval != 0) return(CV_RTFUNC_FAIL);\n3884: \n3885:   /* Check for close roots (error return), for a new zero at tlo+smallh,\n3886:   and for a g_i that changed from zero to nonzero. */\n3887:   zroot = SUNFALSE;\n3888:   for (i = 0; i < cv_mem->cv_nrtfn; i++) {\n3889:     if (!cv_mem->cv_gactive[i]) continue;\n3890:     if (SUNRabs(cv_mem->cv_ghi[i]) == ZERO) {\n3891:       if (cv_mem->cv_iroots[i] == 1) return(CLOSERT);\n3892:       zroot = SUNTRUE;\n3893:       cv_mem->cv_iroots[i] = 1;\n3894:     } else {\n3895:       if (cv_mem->cv_iroots[i] == 1)\n3896:         cv_mem->cv_glo[i] = cv_mem->cv_ghi[i];\n3897:     }\n3898:   }",
+    "3939-3946": "3939:   if (retval != 0) return(CV_RTFUNC_FAIL);\n3940: \n3941:   cv_mem->cv_ttol = (SUNRabs(cv_mem->cv_tn) + SUNRabs(cv_mem->cv_h)) *\n3942:     cv_mem->cv_uround * HUNDRED;\n3943:   ier = cvRootfind(cv_mem);\n3944:   if (ier == CV_RTFUNC_FAIL) return(CV_RTFUNC_FAIL);\n3945:   for(i=0; i<cv_mem->cv_nrtfn; i++) {\n3946:     if(!cv_mem->cv_gactive[i] && cv_mem->cv_grout[i] != ZERO)",
+    "4088-4098": "4088:   /* A sign change was found.  Loop to locate nearest root. */\n4089: \n4090:   side = 0;  sideprev = -1;\n4091:   for(;;) {                                    /* Looping point */\n4092: \n4093:     /* If interval size is already less than tolerance ttol, break. */\n4094:       if (SUNRabs(cv_mem->cv_thi - cv_mem->cv_tlo) <= cv_mem->cv_ttol) break;\n4095: \n4096:     /* Set weight alph.\n4097:        On the first two passes, set alph = 1.  Thereafter, reset alph\n4098:        according to the side (low vs high) of the subinterval in which",
+    "4157-4197": "4157:     if (sgnchg) {\n4158:       /* Sign change found in (tlo,tmid); replace thi with tmid. */\n4159:       cv_mem->cv_thi = tmid;\n4160:       for (i = 0; i < cv_mem->cv_nrtfn; i++)\n4161:         cv_mem->cv_ghi[i] = cv_mem->cv_grout[i];\n4162:       side = 1;\n4163:       /* Stop at root thi if converged; otherwise loop. */\n4164:       if (SUNRabs(cv_mem->cv_thi - cv_mem->cv_tlo) <= cv_mem->cv_ttol) break;\n4165:       continue;  /* Return to looping point. */\n4166:     }\n4167: \n4168:     if (zroot) {\n4169:       /* No sign change in (tlo,tmid), but g = 0 at tmid; return root tmid. */\n4170:       cv_mem->cv_thi = tmid;\n4171:       for (i = 0; i < cv_mem->cv_nrtfn; i++)\n4172:         cv_mem->cv_ghi[i] = cv_mem->cv_grout[i];\n4173:       break;\n4174:     }\n4175: \n4176:     /* No sign change in (tlo,tmid), and no zero at tmid.\n4177:        Sign change must be in (tmid,thi).  Replace tlo with tmid. */\n4178:     cv_mem->cv_tlo = tmid;\n4179:     for (i = 0; i < cv_mem->cv_nrtfn; i++)\n4180:       cv_mem->cv_glo[i] = cv_mem->cv_grout[i];\n4181:     side = 2;\n4182:     /* Stop at root thi if converged; otherwise loop back. */\n4183:     if (SUNRabs(cv_mem->cv_thi - cv_mem->cv_tlo) <= cv_mem->cv_ttol) break;\n4184: \n4185:   } /* End of root-search loop */\n4186: \n4187:   /* Reset trout and grout, set iroots, and return RTFOUND. */\n4188:   cv_mem->cv_trout = cv_mem->cv_thi;\n4189:   for (i = 0; i < cv_mem->cv_nrtfn; i++) {\n4190:     cv_mem->cv_grout[i] = cv_mem->cv_ghi[i];\n4191:     cv_mem->cv_iroots[i] = 0;\n4192:     if(!cv_mem->cv_gactive[i]) continue;\n4193:     if ( (SUNRabs(cv_mem->cv_ghi[i]) == ZERO) &&\n4194:          (cv_mem->cv_rootdir[i]*cv_mem->cv_glo[i] <= ZERO) )\n4195:       cv_mem->cv_iroots[i] = cv_mem->cv_glo[i] > 0 ? -1 : 1;\n4196:     if ( (cv_mem->cv_glo[i]*cv_mem->cv_ghi[i] < ZERO) &&\n4197:          (cv_mem->cv_rootdir[i]*cv_mem->cv_glo[i] <= ZERO) )"
+  },
+  "native_archives": {
+    "libsundials_cvode.a": {
+      "sha256": "9dd80b411a9ba2eba15aaf6f1ab35998a44697b81c66fb309742f97acdcc74be",
+      "prior_source_and_object_binding": "results/time-origin-20261110/source-review.json",
+      "prior_report_sha256": "c88aa5d85bf6bd0752613ee68242636501c6ec507c9cc61ca8d61ba8e46067ad"
+    },
+    "libsundials_nvecserial.a": {
+      "sha256": "4e8c377011e03014cc78ce933e14934dd33d9388a3822ed1ee77fed1eea131c4",
+      "prior_source_and_object_binding": "results/time-origin-20261110/source-review.json",
+      "prior_report_sha256": "c88aa5d85bf6bd0752613ee68242636501c6ec507c9cc61ca8d61ba8e46067ad"
+    },
+    "libsundials_sunmatrixdense.a": {
+      "sha256": "e0129c01a4aecf1d72a650c3e1e52880154e89a206c4c87d490f1c741cbf80b4",
+      "prior_source_and_object_binding": "results/time-origin-20261110/source-review.json",
+      "prior_report_sha256": "c88aa5d85bf6bd0752613ee68242636501c6ec507c9cc61ca8d61ba8e46067ad"
+    },
+    "libsundials_sunlinsoldense.a": {
+      "sha256": "1302231c6d4dc700305e15ea72f156ecce7ba5a9d7ce398629bdc54848982206",
+      "prior_source_and_object_binding": "results/time-origin-20261110/source-review.json",
+      "prior_report_sha256": "c88aa5d85bf6bd0752613ee68242636501c6ec507c9cc61ca8d61ba8e46067ad"
+    },
+    "libsundials_sunnonlinsolnewton.a": {
+      "sha256": "8606247a40cc28ca39a707f105786241bf024200d590a042815bc0d508a6ef3a",
+      "prior_source_and_object_binding": "results/time-origin-20261110/source-review.json",
+      "prior_report_sha256": "c88aa5d85bf6bd0752613ee68242636501c6ec507c9cc61ca8d61ba8e46067ad"
+    }
+  },
+  "fmus": {
+    "combined-control": {
+      "sha256": "708f6487de2be2c37fd8bc954639cab3bc66a1ad7d86f307787ed1dac80c727e",
+      "members": {
+        "binaries/darwin64/TinyIntervalCS.dylib": "a7c9a7bc45c821588baa4c2394272cc4d1f4669796c761a5e4773cd4a32fd587",
+        "binaries/aarch64-darwin/TinyIntervalCS.dylib": "a7c9a7bc45c821588baa4c2394272cc4d1f4669796c761a5e4773cd4a32fd587"
+      },
+      "matched_workers": 37,
+      "prior_report_sha256": "6068b484a9660732319eb5ef81cbcaed726b8d13aefe4551435f5a3a0c989138"
+    },
+    "elapsed": {
+      "sha256": "4e5c4eb172495dab2517f35b1e165847a56597f492ba6d254dd8556491f755d4",
+      "members": {
+        "binaries/darwin64/TinyIntervalCS.dylib": "e65d07f987b1d2e67d42ccc5ca2bd70a801d039b0f107dec9168268c684b1d2b",
+        "binaries/aarch64-darwin/TinyIntervalCS.dylib": "e65d07f987b1d2e67d42ccc5ca2bd70a801d039b0f107dec9168268c684b1d2b"
+      },
+      "matched_workers": 37,
+      "prior_report_sha256": "6068b484a9660732319eb5ef81cbcaed726b8d13aefe4551435f5a3a0c989138"
+    }
+  },
+  "root_accuracy_failures": [
+    {
+      "folder": "native/o1048576.0-absolute-state-d0.03125",
+      "returned_root": 1048576.0312500116,
+      "error": "1.16415321826934814453125E-8",
+      "physical_ulp": 2.3283064365386963e-10,
+      "error_in_ulps": 50.0,
+      "last_accepted_step": 0.12476910604163993,
+      "internal_time": 1048576.125,
+      "mechanism": "Pinned cvRootfind accepts a sign-changing bracket once its width is at most cv_ttol, returning its upper endpoint. cv_ttol scales with absolute internal time; callback trace contains a small negative residual at represented R and a positive residual at the reported root. No internal cv_ttol instrumentation was added."
+    },
+    {
+      "folder": "native/o1048576.0-absolute-state-d0.0375",
+      "returned_root": 1048576.0375000117,
+      "error": "1.16415321826934814453125E-8",
+      "physical_ulp": 2.3283064365386963e-10,
+      "error_in_ulps": 50.0,
+      "last_accepted_step": 0.12476910604163993,
+      "internal_time": 1048576.125,
+      "mechanism": "Pinned cvRootfind accepts a sign-changing bracket once its width is at most cv_ttol, returning its upper endpoint. cv_ttol scales with absolute internal time; callback trace contains a small negative residual at represented R and a positive residual at the reported root. No internal cv_ttol instrumentation was added."
+    },
+    {
+      "folder": "native/o1048576.0-absolute-mixed-d0.03125",
+      "returned_root": 1048576.0312500116,
+      "error": "1.16415321826934814453125E-8",
+      "physical_ulp": 2.3283064365386963e-10,
+      "error_in_ulps": 50.0,
+      "last_accepted_step": 0.12476910604163993,
+      "internal_time": 1048576.125,
+      "mechanism": "Pinned cvRootfind accepts a sign-changing bracket once its width is at most cv_ttol, returning its upper endpoint. cv_ttol scales with absolute internal time; callback trace contains a small negative residual at represented R and a positive residual at the reported root. No internal cv_ttol instrumentation was added."
+    },
+    {
+      "folder": "native/o1048576.0-absolute-mixed-d0.0375",
+      "returned_root": 1048576.0375000117,
+      "error": "1.16415321826934814453125E-8",
+      "physical_ulp": 2.3283064365386963e-10,
+      "error_in_ulps": 50.0,
+      "last_accepted_step": 0.12476910604163993,
+      "internal_time": 1048576.125,
+      "mechanism": "Pinned cvRootfind accepts a sign-changing bracket once its width is at most cv_ttol, returning its upper endpoint. cv_ttol scales with absolute internal time; callback trace contains a small negative residual at represented R and a positive residual at the reported root. No internal cv_ttol instrumentation was added."
+    }
+  ],
+  "one_ulp_zero_increments": [
+    {
+      "folder": "aging/combined-control/o0.0-a1024.0-d1.0-n1",
+      "before": {
+        "point": "0.0",
+        "end": "1024.0",
+        "x": "1024.5",
+        "phase": "warmup"
+      },
+      "after": {
+        "point": "1024.0",
+        "end": "1024.0000000000002",
+        "x": "1024.5",
+        "phase": "tail"
+      },
+      "exact_increment": "2.27373675443232059478759765625E-13",
+      "note": "At slope1 and origin0, warm state1024.5 is exact; next expected state is one ULP larger. Observed state is unchanged, so this is a one-ULP error, not a sub-ULP representability limit."
+    },
+    {
+      "folder": "aging/elapsed/o0.0-a1024.0-d1.0-n1",
+      "before": {
+        "point": "0.0",
+        "end": "1024.0",
+        "x": "1024.5",
+        "phase": "warmup"
+      },
+      "after": {
+        "point": "1024.0",
+        "end": "1024.0000000000002",
+        "x": "1024.5",
+        "phase": "tail"
+      },
+      "exact_increment": "2.27373675443232059478759765625E-13",
+      "note": "At slope1 and origin0, warm state1024.5 is exact; next expected state is one ULP larger. Observed state is unchanged, so this is a one-ULP error, not a sub-ULP representability limit."
+    }
+  ],
+  "frozen_specification_commit": "a2717c334afd589055f6cb32b92cc40e3d173ae8",
+  "frozen_specification_sha256": "eb66874d96f9e26a058ff2801bad79cb8d4d224d29140dc2237bf45268e7dc3b",
+  "prior_root_gate_preserved": true,
+  "native_successful_rows": 94,
+  "native_failed_call_rows": 6,
+  "subulp_zero_increments": 160,
+  "one_ulp_zero_increments_count": 2,
+  "limits": [
+    "Source interpretation is pinned CVODE5.4.0, not an assessment of current upstream behavior.",
+    "The supplied root target is the represented double R, not an unrounded real-valued requested time.",
+    "No library rebuild, runtime repair or installed promotion; existing FMU/native bytes reused."
+  ]
+}

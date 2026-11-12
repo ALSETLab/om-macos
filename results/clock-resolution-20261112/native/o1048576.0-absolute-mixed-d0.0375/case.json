@@ -1,0 +1,8 @@
+{
+  "origin": 1048576.0,
+  "clock": "absolute",
+  "kind": "mixed",
+  "offset": 0.0375,
+  "represented_target": 1048576.0375,
+  "stop": 1048576.125
+}

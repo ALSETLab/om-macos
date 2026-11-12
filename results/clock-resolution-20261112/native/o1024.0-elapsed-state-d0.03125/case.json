@@ -1,0 +1,8 @@
+{
+  "origin": 1024.0,
+  "clock": "elapsed",
+  "kind": "state",
+  "offset": 0.03125,
+  "represented_target": 1024.03125,
+  "stop": 1024.125
+}

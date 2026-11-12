@@ -1,0 +1,8 @@
+{
+  "origin": 0.0,
+  "clock": "absolute",
+  "kind": "state",
+  "offset": 0.03125,
+  "represented_target": 0.03125,
+  "stop": 0.125
+}
