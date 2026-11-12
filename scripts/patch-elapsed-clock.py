@@ -13,7 +13,8 @@ def apply(sources):
         nonlocal code
         if code.count(old)!=1:raise ValueError('Unexpected source layout: '+old[:80])
         code=code.replace(old,new)
-    replace('  threadData = cvodeData->simData->threadData;\n', '''  threadData = cvodeData->simData->threadData;
+    replace('  data = cvodeData->simData->data;\n  threadData = cvodeData->simData->threadData;\n', '''  data = cvodeData->simData->data;
+  threadData = cvodeData->simData->threadData;
 #ifdef OMC_FMI_RUNTIME
   /* Keep generated equations and context timestamps in physical model time. */
   time += cvodeData->fmiTimeOrigin;
