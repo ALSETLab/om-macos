@@ -1,0 +1,1234 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-clock-resolution-build-20261112-01/matrix/aging/combined-control/o1024.0-a1.0-d1.0-n128/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-clock-resolution-build-20261112-01/matrix/aging/combined-control/o1024.0-a1.0-d1.0-n128/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] Initializing CVODE ODE Solver
+[OK] fmi2Instantiate: GUID={d1670323-fa36-4e6f-84d4-7226fd7eee67}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=1024 stopTimeDefined=1 stopTime=1025.12
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r5# = 1
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = 1
+[OK] fmi2ExitInitializationMode...
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r4# = 0.5
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0078125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5078124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5078124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5078124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.015625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5156249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5156249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5156249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0234375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5234374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5234374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5234374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.03125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5312499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5312499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5312499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0390625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5390624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5390624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5390624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.046875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5468749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5468749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5468749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0546875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5546874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5546874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5546874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5624999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5624999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5624999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0703125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5703124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5703124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5703124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.078125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5781249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5781249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5781249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0859375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5859374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5859374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5859374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.09375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5937499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5937499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.5937499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1015625.
+[OK] fmi2SetContinuousStates: #r0# = 0.6015624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6015624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6015624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.109375.
+[OK] fmi2SetContinuousStates: #r0# = 0.6093749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6093749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6093749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1171875.
+[OK] fmi2SetContinuousStates: #r0# = 0.6171874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6171874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6171874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.125.
+[OK] fmi2SetContinuousStates: #r0# = 0.6249999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6249999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6249999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1328125.
+[OK] fmi2SetContinuousStates: #r0# = 0.6328124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6328124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6328124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.140625.
+[OK] fmi2SetContinuousStates: #r0# = 0.6406249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6406249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6406249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1484375.
+[OK] fmi2SetContinuousStates: #r0# = 0.6484374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6484374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6484374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.15625.
+[OK] fmi2SetContinuousStates: #r0# = 0.6562499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6562499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6562499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1640625.
+[OK] fmi2SetContinuousStates: #r0# = 0.6640624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6640624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6640624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.171875.
+[OK] fmi2SetContinuousStates: #r0# = 0.6718749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6718749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6718749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1796875.
+[OK] fmi2SetContinuousStates: #r0# = 0.6796874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6796874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6796874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1875.
+[OK] fmi2SetContinuousStates: #r0# = 0.6874999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6874999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6874999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1953125.
+[OK] fmi2SetContinuousStates: #r0# = 0.6953124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.6953124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.6953124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.203125.
+[OK] fmi2SetContinuousStates: #r0# = 0.7031249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7031249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7031249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2109375.
+[OK] fmi2SetContinuousStates: #r0# = 0.7109374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7109374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7109374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.21875.
+[OK] fmi2SetContinuousStates: #r0# = 0.7187499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7187499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7187499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2265625.
+[OK] fmi2SetContinuousStates: #r0# = 0.7265624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7265624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7265624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.234375.
+[OK] fmi2SetContinuousStates: #r0# = 0.7343749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7343749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7343749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2421875.
+[OK] fmi2SetContinuousStates: #r0# = 0.7421874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7421874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7421874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.25.
+[OK] fmi2SetContinuousStates: #r0# = 0.7499999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7499999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7499999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2578125.
+[OK] fmi2SetContinuousStates: #r0# = 0.7578124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7578124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7578124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.265625.
+[OK] fmi2SetContinuousStates: #r0# = 0.7656249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7656249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7656249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2734375.
+[OK] fmi2SetContinuousStates: #r0# = 0.7734374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7734374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7734374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.28125.
+[OK] fmi2SetContinuousStates: #r0# = 0.7812499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7812499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7812499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2890625.
+[OK] fmi2SetContinuousStates: #r0# = 0.7890624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7890624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7890624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.296875.
+[OK] fmi2SetContinuousStates: #r0# = 0.7968749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.7968749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.7968749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3046875.
+[OK] fmi2SetContinuousStates: #r0# = 0.8046874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8046874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8046874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3125.
+[OK] fmi2SetContinuousStates: #r0# = 0.8124999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8124999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8124999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3203125.
+[OK] fmi2SetContinuousStates: #r0# = 0.8203124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8203124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8203124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.328125.
+[OK] fmi2SetContinuousStates: #r0# = 0.8281249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8281249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8281249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3359375.
+[OK] fmi2SetContinuousStates: #r0# = 0.8359374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8359374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8359374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.34375.
+[OK] fmi2SetContinuousStates: #r0# = 0.8437499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8437499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8437499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3515625.
+[OK] fmi2SetContinuousStates: #r0# = 0.8515624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8515624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8515624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.359375.
+[OK] fmi2SetContinuousStates: #r0# = 0.8593749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8593749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8593749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3671875.
+[OK] fmi2SetContinuousStates: #r0# = 0.8671874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8671874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8671874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.375.
+[OK] fmi2SetContinuousStates: #r0# = 0.8749999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8749999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8749999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3828125.
+[OK] fmi2SetContinuousStates: #r0# = 0.8828124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8828124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8828124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.390625.
+[OK] fmi2SetContinuousStates: #r0# = 0.8906249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8906249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8906249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3984375.
+[OK] fmi2SetContinuousStates: #r0# = 0.8984374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.8984374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.8984374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.40625.
+[OK] fmi2SetContinuousStates: #r0# = 0.9062499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9062499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9062499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4140625.
+[OK] fmi2SetContinuousStates: #r0# = 0.9140624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9140624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9140624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.421875.
+[OK] fmi2SetContinuousStates: #r0# = 0.9218749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9218749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9218749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4296875.
+[OK] fmi2SetContinuousStates: #r0# = 0.9296874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9296874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9296874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4375.
+[OK] fmi2SetContinuousStates: #r0# = 0.9374999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9374999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9374999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4453125.
+[OK] fmi2SetContinuousStates: #r0# = 0.9453124999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9453124999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9453124999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.453125.
+[OK] fmi2SetContinuousStates: #r0# = 0.9531249999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9531249999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9531249999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4609375.
+[OK] fmi2SetContinuousStates: #r0# = 0.9609374999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9609374999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9609374999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.46875.
+[OK] fmi2SetContinuousStates: #r0# = 0.9687499999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9687499999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9687499999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4765625.
+[OK] fmi2SetContinuousStates: #r0# = 0.9765624999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9765624999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9765624999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.484375.
+[OK] fmi2SetContinuousStates: #r0# = 0.9843749999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9843749999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9843749999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4921875.
+[OK] fmi2SetContinuousStates: #r0# = 0.9921874999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9921874999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9921874999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5.
+[OK] fmi2SetContinuousStates: #r0# = 0.9999999999999746
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.9999999999999746
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 0.9999999999999746
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5078125.
+[OK] fmi2SetContinuousStates: #r0# = 1.007812499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.007812499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.007812499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.515625.
+[OK] fmi2SetContinuousStates: #r0# = 1.015624999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.015624999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.015624999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5234375.
+[OK] fmi2SetContinuousStates: #r0# = 1.023437499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.023437499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.023437499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.53125.
+[OK] fmi2SetContinuousStates: #r0# = 1.031249999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.031249999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.031249999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5390625.
+[OK] fmi2SetContinuousStates: #r0# = 1.039062499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.039062499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.039062499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.546875.
+[OK] fmi2SetContinuousStates: #r0# = 1.046874999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.046874999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.046874999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5546875.
+[OK] fmi2SetContinuousStates: #r0# = 1.054687499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.054687499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.054687499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5625.
+[OK] fmi2SetContinuousStates: #r0# = 1.062499999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.062499999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.062499999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5703125.
+[OK] fmi2SetContinuousStates: #r0# = 1.070312499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.070312499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.070312499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.578125.
+[OK] fmi2SetContinuousStates: #r0# = 1.078124999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.078124999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.078124999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5859375.
+[OK] fmi2SetContinuousStates: #r0# = 1.085937499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.085937499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.085937499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.59375.
+[OK] fmi2SetContinuousStates: #r0# = 1.093749999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.093749999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.093749999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6015625.
+[OK] fmi2SetContinuousStates: #r0# = 1.101562499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.101562499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.101562499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.609375.
+[OK] fmi2SetContinuousStates: #r0# = 1.109374999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.109374999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.109374999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6171875.
+[OK] fmi2SetContinuousStates: #r0# = 1.117187499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.117187499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.117187499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.625.
+[OK] fmi2SetContinuousStates: #r0# = 1.124999999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.124999999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.124999999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6328125.
+[OK] fmi2SetContinuousStates: #r0# = 1.132812499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.132812499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.132812499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.640625.
+[OK] fmi2SetContinuousStates: #r0# = 1.140624999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.140624999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.140624999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6484375.
+[OK] fmi2SetContinuousStates: #r0# = 1.148437499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.148437499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.148437499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.65625.
+[OK] fmi2SetContinuousStates: #r0# = 1.156249999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.156249999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.156249999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6640625.
+[OK] fmi2SetContinuousStates: #r0# = 1.164062499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.164062499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.164062499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.671875.
+[OK] fmi2SetContinuousStates: #r0# = 1.171874999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.171874999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.171874999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6796875.
+[OK] fmi2SetContinuousStates: #r0# = 1.179687499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.179687499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.179687499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6875.
+[OK] fmi2SetContinuousStates: #r0# = 1.187499999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.187499999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.187499999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6953125.
+[OK] fmi2SetContinuousStates: #r0# = 1.195312499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.195312499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.195312499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.703125.
+[OK] fmi2SetContinuousStates: #r0# = 1.203124999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.203124999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.203124999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7109375.
+[OK] fmi2SetContinuousStates: #r0# = 1.210937499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.210937499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.210937499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.71875.
+[OK] fmi2SetContinuousStates: #r0# = 1.218749999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.218749999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.218749999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7265625.
+[OK] fmi2SetContinuousStates: #r0# = 1.226562499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.226562499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.226562499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.734375.
+[OK] fmi2SetContinuousStates: #r0# = 1.234374999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.234374999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.234374999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7421875.
+[OK] fmi2SetContinuousStates: #r0# = 1.242187499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.242187499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.242187499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.75.
+[OK] fmi2SetContinuousStates: #r0# = 1.249999999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.249999999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.249999999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7578125.
+[OK] fmi2SetContinuousStates: #r0# = 1.257812499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.257812499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.257812499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.765625.
+[OK] fmi2SetContinuousStates: #r0# = 1.265624999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.265624999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.265624999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7734375.
+[OK] fmi2SetContinuousStates: #r0# = 1.273437499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.273437499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.273437499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.78125.
+[OK] fmi2SetContinuousStates: #r0# = 1.281249999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.281249999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.281249999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7890625.
+[OK] fmi2SetContinuousStates: #r0# = 1.289062499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.289062499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.289062499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.796875.
+[OK] fmi2SetContinuousStates: #r0# = 1.296874999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.296874999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.296874999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8046875.
+[OK] fmi2SetContinuousStates: #r0# = 1.304687499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.304687499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.304687499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8125.
+[OK] fmi2SetContinuousStates: #r0# = 1.312499999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.312499999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.312499999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8203125.
+[OK] fmi2SetContinuousStates: #r0# = 1.320312499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.320312499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.320312499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.828125.
+[OK] fmi2SetContinuousStates: #r0# = 1.328124999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.328124999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.328124999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8359375.
+[OK] fmi2SetContinuousStates: #r0# = 1.335937499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.335937499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.335937499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.84375.
+[OK] fmi2SetContinuousStates: #r0# = 1.343749999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.343749999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.343749999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8515625.
+[OK] fmi2SetContinuousStates: #r0# = 1.351562499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.351562499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.351562499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.859375.
+[OK] fmi2SetContinuousStates: #r0# = 1.359374999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.359374999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.359374999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8671875.
+[OK] fmi2SetContinuousStates: #r0# = 1.367187499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.367187499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.367187499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.875.
+[OK] fmi2SetContinuousStates: #r0# = 1.374999999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.374999999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.374999999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8828125.
+[OK] fmi2SetContinuousStates: #r0# = 1.382812499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.382812499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.382812499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.890625.
+[OK] fmi2SetContinuousStates: #r0# = 1.390624999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.390624999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.390624999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8984375.
+[OK] fmi2SetContinuousStates: #r0# = 1.398437499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.398437499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.398437499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.90625.
+[OK] fmi2SetContinuousStates: #r0# = 1.406249999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.406249999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.406249999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9140625.
+[OK] fmi2SetContinuousStates: #r0# = 1.414062499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.414062499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.414062499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.921875.
+[OK] fmi2SetContinuousStates: #r0# = 1.421874999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.421874999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.421874999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9296875.
+[OK] fmi2SetContinuousStates: #r0# = 1.429687499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.429687499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.429687499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9375.
+[OK] fmi2SetContinuousStates: #r0# = 1.437499999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.437499999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.437499999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9453125.
+[OK] fmi2SetContinuousStates: #r0# = 1.445312499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.445312499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.445312499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.953125.
+[OK] fmi2SetContinuousStates: #r0# = 1.453124999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.453124999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.453124999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9609375.
+[OK] fmi2SetContinuousStates: #r0# = 1.460937499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.460937499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.460937499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.96875.
+[OK] fmi2SetContinuousStates: #r0# = 1.468749999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.468749999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.468749999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9765625.
+[OK] fmi2SetContinuousStates: #r0# = 1.476562499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.476562499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.476562499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.984375.
+[OK] fmi2SetContinuousStates: #r0# = 1.484374999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.484374999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.484374999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9921875.
+[OK] fmi2SetContinuousStates: #r0# = 1.492187499999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.492187499999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.492187499999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 1.499999999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.499999999999974
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.499999999999974
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 1.500000000000202
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.500000000000202
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.500000000000202
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 1.500000000000429
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.500000000000429
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.500000000000429
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 1.500000000000884
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.500000000000884
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.500000000000884
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 1.500000000001793
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.500000000001793
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.500000000001793
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.00000000001.
+[OK] fmi2SetContinuousStates: #r0# = 1.50000000000725
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.50000000000725
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1
+[OK] fmi2GetContinuousStates: #r0# = 1.50000000000725
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.125.
+[OK] fmi2SetContinuousStates: #r0# = 1.624999999999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 1.624999999999974
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.

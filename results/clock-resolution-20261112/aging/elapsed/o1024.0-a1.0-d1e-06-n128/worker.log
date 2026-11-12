@@ -1,0 +1,1368 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-clock-resolution-build-20261112-01/matrix/aging/elapsed/o1024.0-a1.0-d1e-06-n128/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-clock-resolution-build-20261112-01/matrix/aging/elapsed/o1024.0-a1.0-d1e-06-n128/unpacked/resources/TinyIntervalCS_flags.json.
+[OK] Initializing CVODE ODE Solver
+[OK] fmi2Instantiate: GUID={d1670323-fa36-4e6f-84d4-7226fd7eee67}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=1024 stopTimeDefined=1 stopTime=1025.12
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r5# = 1e-06
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2SetReal: nvr = 1
+[OK] fmi2SetReal: #r3# = 1
+[OK] fmi2ExitInitializationMode...
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r4# = 0.5
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5
+[OK] EPOCH_STEP origin=1024 target=0.0078125 returned=0.0078125 physical=1024.0078125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0078125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000078125
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000078125
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000078125
+[OK] EPOCH_STEP origin=1024 target=0.015625 returned=0.015625 physical=1024.015625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.015625.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000015625
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000015625
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000015625
+[OK] EPOCH_STEP origin=1024 target=0.0234375 returned=0.0234375 physical=1024.0234375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0234375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000234374999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000234374999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000234374999
+[OK] EPOCH_STEP origin=1024 target=0.03125 returned=0.03125 physical=1024.03125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.03125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000312499999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000312499999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000312499999
+[OK] EPOCH_STEP origin=1024 target=0.0390625 returned=0.0390625 physical=1024.0390625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0390625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000390624999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000390624999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000390624999
+[OK] EPOCH_STEP origin=1024 target=0.046875 returned=0.046875 physical=1024.046875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.046875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000468749999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000468749999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000468749999
+[OK] EPOCH_STEP origin=1024 target=0.0546875 returned=0.0546875 physical=1024.0546875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0546875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000546874999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000546874999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000546874999
+[OK] EPOCH_STEP origin=1024 target=0.0625 returned=0.0625 physical=1024.0625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000624999998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000624999998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000624999998
+[OK] EPOCH_STEP origin=1024 target=0.0703125 returned=0.0703125 physical=1024.0703125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0703125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000703124998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000703124998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000703124998
+[OK] EPOCH_STEP origin=1024 target=0.078125 returned=0.078125 physical=1024.078125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.078125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000781249998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000781249998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000781249998
+[OK] EPOCH_STEP origin=1024 target=0.0859375 returned=0.0859375 physical=1024.0859375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.0859375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000859374998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000859374998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000859374998
+[OK] EPOCH_STEP origin=1024 target=0.09375 returned=0.09375 physical=1024.09375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.09375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000000937499998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000000937499998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000000937499998
+[OK] EPOCH_STEP origin=1024 target=0.1015625 returned=0.1015625 physical=1024.1015625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1015625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001015624997
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001015624997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001015624997
+[OK] EPOCH_STEP origin=1024 target=0.109375 returned=0.109375 physical=1024.109375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.109375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001093749997
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001093749997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001093749997
+[OK] EPOCH_STEP origin=1024 target=0.1171875 returned=0.1171875 physical=1024.1171875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1171875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001171874997
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001171874997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001171874997
+[OK] EPOCH_STEP origin=1024 target=0.125 returned=0.125 physical=1024.125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001249999997
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001249999997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001249999997
+[OK] EPOCH_STEP origin=1024 target=0.1328125 returned=0.1328125 physical=1024.1328125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1328125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001328124997
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001328124997
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001328124997
+[OK] EPOCH_STEP origin=1024 target=0.140625 returned=0.140625 physical=1024.140625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.140625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001406249996
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001406249996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001406249996
+[OK] EPOCH_STEP origin=1024 target=0.1484375 returned=0.1484375 physical=1024.1484375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1484375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001484374996
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001484374996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001484374996
+[OK] EPOCH_STEP origin=1024 target=0.15625 returned=0.15625 physical=1024.15625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.15625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001562499996
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001562499996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001562499996
+[OK] EPOCH_STEP origin=1024 target=0.1640625 returned=0.1640625 physical=1024.1640625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1640625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001640624996
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001640624996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001640624996
+[OK] EPOCH_STEP origin=1024 target=0.171875 returned=0.171875 physical=1024.171875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.171875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001718749996
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001718749996
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001718749996
+[OK] EPOCH_STEP origin=1024 target=0.1796875 returned=0.1796875 physical=1024.1796875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1796875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001796874995
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001796874995
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001796874995
+[OK] EPOCH_STEP origin=1024 target=0.1875 returned=0.1875 physical=1024.1875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001874999995
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001874999995
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001874999995
+[OK] EPOCH_STEP origin=1024 target=0.1953125 returned=0.1953125 physical=1024.1953125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.1953125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000001953124995
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000001953124995
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000001953124995
+[OK] EPOCH_STEP origin=1024 target=0.203125 returned=0.203125 physical=1024.203125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.203125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002031249995
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002031249995
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002031249995
+[OK] EPOCH_STEP origin=1024 target=0.2109375 returned=0.2109375 physical=1024.2109375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2109375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002109374995
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002109374995
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002109374995
+[OK] EPOCH_STEP origin=1024 target=0.21875 returned=0.21875 physical=1024.21875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.21875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002187499994
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002187499994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002187499994
+[OK] EPOCH_STEP origin=1024 target=0.2265625 returned=0.2265625 physical=1024.2265625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2265625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002265624994
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002265624994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002265624994
+[OK] EPOCH_STEP origin=1024 target=0.234375 returned=0.234375 physical=1024.234375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.234375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002343749994
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002343749994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002343749994
+[OK] EPOCH_STEP origin=1024 target=0.2421875 returned=0.2421875 physical=1024.2421875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2421875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002421874994
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002421874994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002421874994
+[OK] EPOCH_STEP origin=1024 target=0.25 returned=0.25 physical=1024.25
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.25.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002499999994
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002499999994
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002499999994
+[OK] EPOCH_STEP origin=1024 target=0.2578125 returned=0.2578125 physical=1024.2578125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2578125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002578124993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002578124993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002578124993
+[OK] EPOCH_STEP origin=1024 target=0.265625 returned=0.265625 physical=1024.265625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.265625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002656249993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002656249993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002656249993
+[OK] EPOCH_STEP origin=1024 target=0.2734375 returned=0.2734375 physical=1024.2734375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2734375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002734374993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002734374993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002734374993
+[OK] EPOCH_STEP origin=1024 target=0.28125 returned=0.28125 physical=1024.28125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.28125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002812499993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002812499993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002812499993
+[OK] EPOCH_STEP origin=1024 target=0.2890625 returned=0.2890625 physical=1024.2890625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.2890625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002890624993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002890624993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002890624993
+[OK] EPOCH_STEP origin=1024 target=0.296875 returned=0.296875 physical=1024.296875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.296875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000002968749993
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000002968749993
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000002968749993
+[OK] EPOCH_STEP origin=1024 target=0.3046875 returned=0.3046875 physical=1024.3046875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3046875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003046874992
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003046874992
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003046874992
+[OK] EPOCH_STEP origin=1024 target=0.3125 returned=0.3125 physical=1024.3125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003124999992
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003124999992
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003124999992
+[OK] EPOCH_STEP origin=1024 target=0.3203125 returned=0.3203125 physical=1024.3203125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3203125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003203124992
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003203124992
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003203124992
+[OK] EPOCH_STEP origin=1024 target=0.328125 returned=0.328125 physical=1024.328125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.328125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003281249992
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003281249992
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003281249992
+[OK] EPOCH_STEP origin=1024 target=0.3359375 returned=0.3359375 physical=1024.3359375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3359375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003359374992
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003359374992
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003359374992
+[OK] EPOCH_STEP origin=1024 target=0.34375 returned=0.34375 physical=1024.34375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.34375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003437499991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003437499991
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003437499991
+[OK] EPOCH_STEP origin=1024 target=0.3515625 returned=0.3515625 physical=1024.3515625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3515625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003515624991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003515624991
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003515624991
+[OK] EPOCH_STEP origin=1024 target=0.359375 returned=0.359375 physical=1024.359375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.359375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003593749991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003593749991
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003593749991
+[OK] EPOCH_STEP origin=1024 target=0.3671875 returned=0.3671875 physical=1024.3671875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3671875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003671874991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003671874991
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003671874991
+[OK] EPOCH_STEP origin=1024 target=0.375 returned=0.375 physical=1024.375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000003749999991
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000003749999991
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000003749999991
+[OK] EPOCH_STEP origin=1024 target=0.3828125 returned=0.3828125 physical=1024.3828125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3828125.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000382812499
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000382812499
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000382812499
+[OK] EPOCH_STEP origin=1024 target=0.390625 returned=0.390625 physical=1024.390625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.390625.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000390624999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000390624999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000390624999
+[OK] EPOCH_STEP origin=1024 target=0.3984375 returned=0.3984375 physical=1024.3984375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.3984375.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000398437499
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000398437499
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000398437499
+[OK] EPOCH_STEP origin=1024 target=0.40625 returned=0.40625 physical=1024.40625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.40625.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000406249999
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000406249999
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000406249999
+[OK] EPOCH_STEP origin=1024 target=0.4140625 returned=0.4140625 physical=1024.4140625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4140625.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000414062499
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000414062499
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000414062499
+[OK] EPOCH_STEP origin=1024 target=0.421875 returned=0.421875 physical=1024.421875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.421875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004218749989
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004218749989
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004218749989
+[OK] EPOCH_STEP origin=1024 target=0.4296875 returned=0.4296875 physical=1024.4296875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4296875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004296874989
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004296874989
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004296874989
+[OK] EPOCH_STEP origin=1024 target=0.4375 returned=0.4375 physical=1024.4375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004374999989
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004374999989
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004374999989
+[OK] EPOCH_STEP origin=1024 target=0.4453125 returned=0.4453125 physical=1024.4453125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4453125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004453124989
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004453124989
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004453124989
+[OK] EPOCH_STEP origin=1024 target=0.453125 returned=0.453125 physical=1024.453125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.453125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004531249989
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004531249989
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004531249989
+[OK] EPOCH_STEP origin=1024 target=0.4609375 returned=0.4609375 physical=1024.4609375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4609375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004609374988
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004609374988
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004609374988
+[OK] EPOCH_STEP origin=1024 target=0.46875 returned=0.46875 physical=1024.46875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.46875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004687499988
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004687499988
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004687499988
+[OK] EPOCH_STEP origin=1024 target=0.4765625 returned=0.4765625 physical=1024.4765625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4765625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004765624988
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004765624988
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004765624988
+[OK] EPOCH_STEP origin=1024 target=0.484375 returned=0.484375 physical=1024.484375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.484375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004843749988
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004843749988
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004843749988
+[OK] EPOCH_STEP origin=1024 target=0.4921875 returned=0.4921875 physical=1024.4921875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.4921875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004921874988
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004921874988
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004921874988
+[OK] EPOCH_STEP origin=1024 target=0.5 returned=0.5 physical=1024.5
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000004999999987
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000004999999987
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000004999999987
+[OK] EPOCH_STEP origin=1024 target=0.5078125 returned=0.5078125 physical=1024.5078125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5078125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005078124987
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005078124987
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005078124987
+[OK] EPOCH_STEP origin=1024 target=0.515625 returned=0.515625 physical=1024.515625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.515625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005156249987
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005156249987
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005156249987
+[OK] EPOCH_STEP origin=1024 target=0.5234375 returned=0.5234375 physical=1024.5234375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5234375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005234374987
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005234374987
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005234374987
+[OK] EPOCH_STEP origin=1024 target=0.53125 returned=0.53125 physical=1024.53125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.53125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005312499987
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005312499987
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005312499987
+[OK] EPOCH_STEP origin=1024 target=0.5390625 returned=0.5390625 physical=1024.5390625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5390625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005390624986
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005390624986
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005390624986
+[OK] EPOCH_STEP origin=1024 target=0.546875 returned=0.546875 physical=1024.546875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.546875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005468749986
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005468749986
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005468749986
+[OK] EPOCH_STEP origin=1024 target=0.5546875 returned=0.5546875 physical=1024.5546875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5546875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005546874986
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005546874986
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005546874986
+[OK] EPOCH_STEP origin=1024 target=0.5625 returned=0.5625 physical=1024.5625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005624999986
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005624999986
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005624999986
+[OK] EPOCH_STEP origin=1024 target=0.5703125 returned=0.5703125 physical=1024.5703125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5703125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005703124986
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005703124986
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005703124986
+[OK] EPOCH_STEP origin=1024 target=0.578125 returned=0.578125 physical=1024.578125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.578125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005781249985
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005781249985
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005781249985
+[OK] EPOCH_STEP origin=1024 target=0.5859375 returned=0.5859375 physical=1024.5859375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.5859375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005859374985
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005859374985
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005859374985
+[OK] EPOCH_STEP origin=1024 target=0.59375 returned=0.59375 physical=1024.59375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.59375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000005937499985
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000005937499985
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000005937499985
+[OK] EPOCH_STEP origin=1024 target=0.6015625 returned=0.6015625 physical=1024.6015625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6015625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006015624985
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006015624985
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006015624985
+[OK] EPOCH_STEP origin=1024 target=0.609375 returned=0.609375 physical=1024.609375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.609375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006093749985
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006093749985
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006093749985
+[OK] EPOCH_STEP origin=1024 target=0.6171875 returned=0.6171875 physical=1024.6171875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6171875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006171874984
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006171874984
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006171874984
+[OK] EPOCH_STEP origin=1024 target=0.625 returned=0.625 physical=1024.625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006249999984
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006249999984
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006249999984
+[OK] EPOCH_STEP origin=1024 target=0.6328125 returned=0.6328125 physical=1024.6328125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6328125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006328124984
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006328124984
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006328124984
+[OK] EPOCH_STEP origin=1024 target=0.640625 returned=0.640625 physical=1024.640625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.640625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006406249984
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006406249984
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006406249984
+[OK] EPOCH_STEP origin=1024 target=0.6484375 returned=0.6484375 physical=1024.6484375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6484375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006484374984
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006484374984
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006484374984
+[OK] EPOCH_STEP origin=1024 target=0.65625 returned=0.65625 physical=1024.65625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.65625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006562499983
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006562499983
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006562499983
+[OK] EPOCH_STEP origin=1024 target=0.6640625 returned=0.6640625 physical=1024.6640625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6640625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006640624983
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006640624983
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006640624983
+[OK] EPOCH_STEP origin=1024 target=0.671875 returned=0.671875 physical=1024.671875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.671875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006718749983
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006718749983
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006718749983
+[OK] EPOCH_STEP origin=1024 target=0.6796875 returned=0.6796875 physical=1024.6796875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6796875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006796874983
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006796874983
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006796874983
+[OK] EPOCH_STEP origin=1024 target=0.6875 returned=0.6875 physical=1024.6875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006874999983
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006874999983
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006874999983
+[OK] EPOCH_STEP origin=1024 target=0.6953125 returned=0.6953125 physical=1024.6953125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.6953125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000006953124982
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000006953124982
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000006953124982
+[OK] EPOCH_STEP origin=1024 target=0.703125 returned=0.703125 physical=1024.703125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.703125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007031249982
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007031249982
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007031249982
+[OK] EPOCH_STEP origin=1024 target=0.7109375 returned=0.7109375 physical=1024.7109375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7109375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007109374982
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007109374982
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007109374982
+[OK] EPOCH_STEP origin=1024 target=0.71875 returned=0.71875 physical=1024.71875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.71875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007187499982
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007187499982
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007187499982
+[OK] EPOCH_STEP origin=1024 target=0.7265625 returned=0.7265625 physical=1024.7265625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7265625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007265624982
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007265624982
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007265624982
+[OK] EPOCH_STEP origin=1024 target=0.734375 returned=0.734375 physical=1024.734375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.734375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007343749981
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007343749981
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007343749981
+[OK] EPOCH_STEP origin=1024 target=0.7421875 returned=0.7421875 physical=1024.7421875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7421875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007421874981
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007421874981
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007421874981
+[OK] EPOCH_STEP origin=1024 target=0.75 returned=0.75 physical=1024.75
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.75.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007499999981
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007499999981
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007499999981
+[OK] EPOCH_STEP origin=1024 target=0.7578125 returned=0.7578125 physical=1024.7578125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7578125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007578124981
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007578124981
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007578124981
+[OK] EPOCH_STEP origin=1024 target=0.765625 returned=0.765625 physical=1024.765625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.765625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000007656249981
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000007656249981
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000007656249981
+[OK] EPOCH_STEP origin=1024 target=0.7734375 returned=0.7734375 physical=1024.7734375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7734375.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000773437498
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000773437498
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000773437498
+[OK] EPOCH_STEP origin=1024 target=0.78125 returned=0.78125 physical=1024.78125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.78125.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000781249998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000781249998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000781249998
+[OK] EPOCH_STEP origin=1024 target=0.7890625 returned=0.7890625 physical=1024.7890625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.7890625.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000789062498
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000789062498
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000789062498
+[OK] EPOCH_STEP origin=1024 target=0.796875 returned=0.796875 physical=1024.796875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.796875.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000796874998
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000796874998
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000796874998
+[OK] EPOCH_STEP origin=1024 target=0.8046875 returned=0.8046875 physical=1024.8046875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8046875.
+[OK] fmi2SetContinuousStates: #r0# = 0.500000804687498
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.500000804687498
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.500000804687498
+[OK] EPOCH_STEP origin=1024 target=0.8125 returned=0.8125 physical=1024.8125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008124999979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008124999979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008124999979
+[OK] EPOCH_STEP origin=1024 target=0.8203125 returned=0.8203125 physical=1024.8203125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8203125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008203124979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008203124979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008203124979
+[OK] EPOCH_STEP origin=1024 target=0.828125 returned=0.828125 physical=1024.828125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.828125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008281249979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008281249979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008281249979
+[OK] EPOCH_STEP origin=1024 target=0.8359375 returned=0.8359375 physical=1024.8359375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8359375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008359374979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008359374979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008359374979
+[OK] EPOCH_STEP origin=1024 target=0.84375 returned=0.84375 physical=1024.84375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.84375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008437499979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008437499979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008437499979
+[OK] EPOCH_STEP origin=1024 target=0.8515625 returned=0.8515625 physical=1024.8515625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8515625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008515624979
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008515624979
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008515624979
+[OK] EPOCH_STEP origin=1024 target=0.859375 returned=0.859375 physical=1024.859375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.859375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008593749978
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008593749978
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008593749978
+[OK] EPOCH_STEP origin=1024 target=0.8671875 returned=0.8671875 physical=1024.8671875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8671875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008671874978
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008671874978
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008671874978
+[OK] EPOCH_STEP origin=1024 target=0.875 returned=0.875 physical=1024.875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008749999978
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008749999978
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008749999978
+[OK] EPOCH_STEP origin=1024 target=0.8828125 returned=0.8828125 physical=1024.8828125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8828125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008828124978
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008828124978
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008828124978
+[OK] EPOCH_STEP origin=1024 target=0.890625 returned=0.890625 physical=1024.890625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.890625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008906249978
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008906249978
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008906249978
+[OK] EPOCH_STEP origin=1024 target=0.8984375 returned=0.8984375 physical=1024.8984375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.8984375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000008984374977
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000008984374977
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000008984374977
+[OK] EPOCH_STEP origin=1024 target=0.90625 returned=0.90625 physical=1024.90625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.90625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009062499977
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009062499977
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009062499977
+[OK] EPOCH_STEP origin=1024 target=0.9140625 returned=0.9140625 physical=1024.9140625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9140625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009140624977
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009140624977
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009140624977
+[OK] EPOCH_STEP origin=1024 target=0.921875 returned=0.921875 physical=1024.921875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.921875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009218749977
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009218749977
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009218749977
+[OK] EPOCH_STEP origin=1024 target=0.9296875 returned=0.9296875 physical=1024.9296875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9296875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009296874977
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009296874977
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009296874977
+[OK] EPOCH_STEP origin=1024 target=0.9375 returned=0.9375 physical=1024.9375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009374999976
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009374999976
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009374999976
+[OK] EPOCH_STEP origin=1024 target=0.9453125 returned=0.9453125 physical=1024.9453125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9453125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009453124976
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009453124976
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009453124976
+[OK] EPOCH_STEP origin=1024 target=0.953125 returned=0.953125 physical=1024.953125
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.953125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009531249976
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009531249976
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009531249976
+[OK] EPOCH_STEP origin=1024 target=0.9609375 returned=0.9609375 physical=1024.9609375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9609375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009609374976
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009609374976
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009609374976
+[OK] EPOCH_STEP origin=1024 target=0.96875 returned=0.96875 physical=1024.96875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.96875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009687499976
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009687499976
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009687499976
+[OK] EPOCH_STEP origin=1024 target=0.9765625 returned=0.9765625 physical=1024.9765625
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9765625.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009765624975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009765624975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009765624975
+[OK] EPOCH_STEP origin=1024 target=0.984375 returned=0.984375 physical=1024.984375
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.984375.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009843749975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009843749975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009843749975
+[OK] EPOCH_STEP origin=1024 target=0.9921875 returned=0.9921875 physical=1024.9921875
+[OK] fmi2DoStep:##CVODE## step done to time = 1024.9921875.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009921874975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009921874975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009921874975
+[OK] EPOCH_STEP origin=1024 target=1 returned=1 physical=1025
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.0000000000002274 returned=1.0000000000002274 physical=1025.0000000000002
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.0000000000004547 returned=1.0000000000004547 physical=1025.0000000000005
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.0000000000009095 returned=1.0000000000009095 physical=1025.0000000000009
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.000000000001819 returned=1.000000000001819 physical=1025.0000000000018
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.000000000007276 returned=1.000000000007276 physical=1025.0000000000073
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.00000000001.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000009999999975
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000009999999975
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2GetDerivatives: #r1# = 1e-06
+[OK] fmi2GetContinuousStates: #r0# = 0.5000009999999975
+[OK] EPOCH_STEP origin=1024 target=1.125 returned=1.125 physical=1025.125
+[OK] fmi2DoStep:##CVODE## step done to time = 1025.125.
+[OK] fmi2SetContinuousStates: #r0# = 0.5000011249999974
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r4# = 0.5000011249999974
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.
