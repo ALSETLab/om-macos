@@ -1,0 +1,33 @@
+{
+  "description": "Predeclared boundary tests following PR19: root-coordinate resolution and aging of an uninterrupted FMI solver clock. Diagnose limits before any new repair or promotion.",
+  "state_max_abs": 2e-7,
+  "root_time_max_abs": 1e-10,
+  "decimal_precision": 50,
+  "native_roots": {
+    "origins": [0.0,1.0,1024.0,1048576.0],
+    "clock_modes": ["absolute","elapsed"],
+    "root_kinds": ["time","state","mixed"],
+    "offsets": [0.03125,0.0375],
+    "stop_elapsed": 0.125,
+    "main_cases": 48,
+    "repeats": 2,
+    "repeat_selection": "origin1024, elapsed clock, time root, both offsets",
+    "equations": "x' = 1, x(start)=.5. Define represented target R=double(origin+offset). time root g=physicalTime-R; state root g=x-(.5+(R-origin)); mixed root is their sum. Expected root is R; record requested-versus-represented offset separately. Translate physicalTime=origin+localTime only in elapsed mode. Keep roots active after the first return and require exactly one root followed by the final stop for acceptance.",
+    "checks": ["Do not skip a repeated zero, disable roots after the first return, alter timestamps or relax the root bound.","Trace callback solver time, rounded physical time, state and root value. Preserve all fatal/partial output and classify complete inaccurate roots separately.","Public CVODE getters record internal time, step length and accepted-step count. Check state against exact represented physical endpoints and roots against represented R."]
+  },
+  "fmi_aging": {
+    "variants": ["combined-control","elapsed"],
+    "origins": [0.0,1024.0],
+    "ages": [1.0,1024.0,1048576.0],
+    "slopes": [1.0,0.000001,-0.000001],
+    "warmup_calls": [1,128],
+    "tail_ulps": [1,2,4,8,32],
+    "main_cases": 72,
+    "repeats": 2,
+    "repeat_selection": "both variants, origin1024, age1048576, slope1e-6,128 warmup calls",
+    "recipe": "Reuse exact PR19 TinyIntervalCS FMUs. Set slope and initial held u=1 before initialization. Never change u, parameters or state afterward. Reach origin+age in one or128 exactly contiguous communication steps; continue to warm endpoint plus N*ulp(warm endpoint), then plus.125. Read every endpoint. No event/reset/reinitialization intervention. For elapsed FMU all EPOCH_STEP origins must remain the initial physical origin.",
+    "checks": ["Use unchanged2e-7 absolute-state bound with independent50-digit linear reference from exact double times/slopes.","Record state quantization floor, observed-versus-exact tail increments, represented step sizes and all returned outputs. Do not mistake sub-ULP state increments for a solver accuracy failure.","Require finite complete observations, exact contiguous endpoints and byte-identical repeats. Classify both variants separately; the previous root-enabled gate is not changed by aging success."]
+  },
+  "evidence": ["Commit this specification before execution. Fresh external output roots only; preserve prior results and installed runtimes.","Bind reused FMUs to PR19 hashes and packaged native archives to prior provenance. Capture executed source hashes, all command exits/log hashes, partial CSVs,50-digit checks and six protected installation hashes.","No new runtime policy or broad historical-suite rerun: the compiled FMU bytes are unchanged. Additional diagnostic work must be explicit if a boundary fails."],
+  "limits": ["Bounded scalar linear trajectories only; elapsed span2^20 seconds is not an arbitrary-duration guarantee.","Root matrix is standalone CVODE; FMI continues to have CVODE roots disabled. State/mixed-root success would not establish general nonlinear/state-event support.","Physical time and states remain binary64. No new root suppression, endpoint rounding or generic repair is authorized by these findings.","No installed-runtime promotion, upstream contact, visibility/access change or signing/enrollment."]
+}
