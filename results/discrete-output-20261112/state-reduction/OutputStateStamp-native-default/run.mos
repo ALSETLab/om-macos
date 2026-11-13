@@ -1,0 +1,7 @@
+loadFile("OutputStateStamp.mo"); getErrorString();
+checkModel(OutputStateStamp); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(OutputStateStamp); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+simulate(OutputStateStamp,startTime=0,stopTime=1.75,numberOfIntervals=14,tolerance=1e-12,outputFormat="csv"); getErrorString();

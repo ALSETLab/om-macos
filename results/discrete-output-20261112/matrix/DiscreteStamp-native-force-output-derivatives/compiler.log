@@ -1,0 +1,36 @@
+true
+""
+"Check of DiscreteStamp completed successfully.
+Class DiscreteStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class DiscreteStamp
+  discrete output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end DiscreteStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'DiscreteStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "Failed to build model: DiscreteStamp",
+    timeFrontend = 0.0,
+    timeBackend = 0.0,
+    timeSimCode = 0.0,
+    timeTemplates = 0.0,
+    timeCompile = 0.0,
+    timeSimulation = 0.0,
+    timeTotal = 0.0
+end SimulationResult;
+"[/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-native-force-output-derivatives/DiscreteStamp.mo:3:3-3:47:writable] Error: Argument 'y' of der is not differentiable.
+Error: pre-optimization module expandDerOperator (simulation) failed.
+"

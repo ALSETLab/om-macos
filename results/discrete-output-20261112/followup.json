@@ -1,0 +1,133 @@
+{
+  "workers": [
+    {
+      "folder": "matrix/DiscreteStamp-cs-default/followup",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-cs-default/DiscreteStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-cs-default/followup/DiscreteStamp_ARM64.fmu",
+        "source_sha256": "a3ab394b5bc9d0b1bf89c4526f1d2ee40a88eb2644442393dd26d94ab0f1466a",
+        "destination_sha256": "b908005adbef4bcb66f1c9bb6d6df99cfa15826bb440cb48475f872833174d3d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-cs-default/followup/DiscreteStamp_ARM64.fmu",
+        "DiscreteStamp",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-cs-default/followup"
+      ],
+      "log_sha256": "9227daa050c13ba3d00a027c50f6c516c1ee11d5045c0f4c487f34e9ec0dda2f",
+      "status": "PASS",
+      "fmu_sha256": "b908005adbef4bcb66f1c9bb6d6df99cfa15826bb440cb48475f872833174d3d",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.5,
+          "expected": 1.5,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "folder": "matrix/ImplicitStamp-cs-default/followup",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-cs-default/ImplicitStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-cs-default/followup/ImplicitStamp_ARM64.fmu",
+        "source_sha256": "8edbf0cd3fa7c6cb4b754967412cfb409635753405d8bbae46c55d8871fd7c69",
+        "destination_sha256": "9c94d10bc443cb42feda4bf8b3213161ea49cd23087475430deb693c988092a4",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-cs-default/followup/ImplicitStamp_ARM64.fmu",
+        "ImplicitStamp",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-cs-default/followup"
+      ],
+      "log_sha256": "b135d31a3eaa98beb44b2c6cd516292c3d787d26915d2384f6f4277b9c595376",
+      "status": "PASS",
+      "fmu_sha256": "9c94d10bc443cb42feda4bf8b3213161ea49cd23087475430deb693c988092a4",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.5,
+          "expected": 1.5,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    }
+  ],
+  "runner_sha256": "7a299c82b00b21fb53d42f2efa4c8fb7012fc6362dbb758b3b0d3c9ef56fc3b7"
+}

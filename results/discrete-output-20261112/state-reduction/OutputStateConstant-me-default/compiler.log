@@ -1,0 +1,29 @@
+true
+""
+"Check of OutputStateConstant completed successfully.
+Class OutputStateConstant has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class OutputStateConstant
+  discrete output Real y(start = -1.0, fixed = true);
+  output Real x(start = 0.5, fixed = true);
+equation
+  der(x) = 1.0;
+  when sample(0.5, 1.0) then
+    y = 2.0;
+  end when;
+end OutputStateConstant;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/state-reduction/OutputStateConstant-me-default/OutputStateConstant.fmu"
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der($outputAlias_x) = 1.0\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der($outputAlias_x) = 1.0\" w.r.t. \"$outputAlias_x\"
+"

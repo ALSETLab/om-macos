@@ -1,0 +1,15 @@
+# Discrete-output exporter reduction, 2026-11-12
+
+**A two-variable CS-only export failure is reproducible.** Native simulation and ME export pass; CS export differentiates the sampled discrete output and fails dynamic state selection. Removing the reset, making the state local, or making the discrete output local restores CS export. [Reproducer, interpretation and next repair scope](../../docs/DISCRETE-OUTPUT-EXPORT.md).
+
+`matrix/`, `reduction/` and `state-reduction/` preserve all 71 compiler model/script/log triples and phase summaries. They record 62 artifacts (20 native CSVs and 42 FMUs), three state-selection failures, four diagnostic template failures and two forced-native derivative failures. No missing artifact is classified as success despite omc returning 0 in every call. The initial simple discrete models pass; they remain explicit controls.
+
+All 38 native/FMI CSVs, all 42 FMU XML descriptions, executed worker logs/reports and selected generated C/header files are archived. Phase summaries retain hashes for every captured generated file and command. All 18 runnable FMI workers pass; three are skipped because their FMU export failed. `followup.json` adds the two predeclared timestamp-only workers from the first phase. Compiled FMUs, executables, extraction trees and full generated/build trees remain outside Git.
+
+`independent-corrected.json` independently checks all 355 native and 90 FMI observations at 50 digits, with worst error 1.73e-11 under the unchanged 2e-7 bound. It verifies five repeat classifications/flattened models, all source/artifact hashes, worker binary aliases, causalities/variabilities and six unchanged protected hashes. The minimal failed repeat also has an identical normalized compiler trace. `source-review.json` and `audit-source.py` bind eight pinned compiler source files, the three single-edit controls and the derivative-generation/mapping analysis.
+
+`failures/` retains the first verifier and its failed report: it expected fixed parameter u in a native CSV that does not expose fixed parameters. The corrected verifier changes only expected column coverage; model source, numerical data and limits are unchanged. `executed/` preserves the earlier runner versions, whose input hashes remain in each phase summary. The first and second adaptive specifications were committed before their runs, with all earlier evidence retained.
+
+`import-manifest.json` binds 374 raw/normalized artifacts, including 38 unchanged CSVs. Personal home paths are normalized. Original raw root: `/Users/USER/Developer/om-macos-discrete-output-build-20261112-01`. Historical executed collectors retain normalized paths and are evidence rather than portable command-line entry points. No binary, credential, private screenshot or cache is included.
+
+This is a scoped exporter diagnosis, not a compiler fix or general FMI acceptance. Six installed-file hashes are unchanged. No installed-runtime promotion, upstream contact, repository access change, signing or enrollment occurred.

@@ -1,0 +1,2336 @@
+{
+  "status": "COLLECTED_FINDINGS",
+  "cases": [
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "1169bed6238caec2687617b6a4631af3673ba71bf957182263454ac43592cfb4",
+      "generated": {
+        "generated/DiscreteInput.c": "590ede996714dceef78d54a93611281ccc6b9f86ba3b4b42c5ad606e900e807c",
+        "generated/DiscreteInput_01exo.c": "6f0fbe87a2de5fd5239a7e9b640a6380a49a3bccb3cd60924983b6cf0bcddd47",
+        "generated/DiscreteInput_02nls.c": "7a423f512c23b805b1e3955c7d135efec5ea82dc370d7e48a4414b74c5a8f154",
+        "generated/DiscreteInput_03lsy.c": "ceca94a5a52b686370f50976e0f9fb7b81286f4507bf7595f8e196514fb5baa4",
+        "generated/DiscreteInput_04set.c": "165700ac6d25c32153e0f718e6240d9c9f7ded9ee2f5631fe0c68fc51ba37f04",
+        "generated/DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a",
+        "generated/DiscreteInput_06inz.c": "51ebd69e985218b3ae643d00ecb79c0fd262502806f5bc52e02c5c3807217200",
+        "generated/DiscreteInput_07dly.c": "b768d3f2b36f16399002b60a7935e7606cf78d0f02dc05b74a5ff662aa6922f8",
+        "generated/DiscreteInput_08bnd.c": "e25d268ac33c2e155d6678ce975867154b7026ec738699fa65c9b0e19de40ee3",
+        "generated/DiscreteInput_09alg.c": "ab3cdef7f353d498323053a393153d673b95cbcdbc75ecb9da943a96b08c7bc9",
+        "generated/DiscreteInput_10asr.c": "33e22b01edd71788f58cf6ca57934fabe3aa06278b6b5e06e6b1a4ad9cd00ae5",
+        "generated/DiscreteInput_11mix.c": "3f0832b826e35bb65d2505ea8cfa4f4d244ae5e5a5c9fa466d84a711dda5b111",
+        "generated/DiscreteInput_12jac.c": "fd9ce892288930d02fd35329ae819162f99fec3b196389883c5b022f754e4c81",
+        "generated/DiscreteInput_13opt.c": "2eb2850518014ed1d585f6d5bf74384197629847d7fdecb7e5e00a9b7a8f16ec",
+        "generated/DiscreteInput_14lnz.c": "69ca86a1f1c0f3ddfd9b06383cc17ea701b36e6692fe7f08982918fa72818047",
+        "generated/DiscreteInput_15syn.c": "20415bd7d75383e29edbe08d241f99967fda5216f4df6be044509446a2a2fa16",
+        "generated/DiscreteInput_16dae.c": "8aea3c7616e4d38e59c1c14c6ee380b67382ed2e00b671d07830a175cc94ee3b",
+        "generated/DiscreteInput_17inl.c": "78f2cdc58c9e4a3fba201ceec8f342a49cf32158ca8545417f4cf829ba9c90eb",
+        "generated/DiscreteInput_18spd.c": "c68300dc1a0df3e02eaea59e30795b83836252b0a1d52b9974e1f00b80949c6f",
+        "generated/DiscreteInput_functions.c": "387a8452bde5ca21cca66b4b327b5b6ec3641bedfb75556fb351fd84cad1a050",
+        "generated/DiscreteInput_records.c": "230f67f1c156c854fbed016453f0040f143f92cc073d649e1ff04d9ee3099efc"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "e16c30420119955d1a59f3e11c71abbfe42a3fcaed09cd3095cec07e34586009",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "6883270b84ccaab77ce301913268d97c89555c260d3f59ee3b5adc89ce516c7f",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "DiscreteInput",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "u",
+            "valueReference": "1",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "2",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/DiscreteInput.c": "1a8e372e5d80c0d6f592dc90c4a59861a717195be05377a9ad24b3a184a949ff",
+        "generated/DiscreteInput_01exo.c": "6f0fbe87a2de5fd5239a7e9b640a6380a49a3bccb3cd60924983b6cf0bcddd47",
+        "generated/DiscreteInput_02nls.c": "7a423f512c23b805b1e3955c7d135efec5ea82dc370d7e48a4414b74c5a8f154",
+        "generated/DiscreteInput_03lsy.c": "ceca94a5a52b686370f50976e0f9fb7b81286f4507bf7595f8e196514fb5baa4",
+        "generated/DiscreteInput_04set.c": "165700ac6d25c32153e0f718e6240d9c9f7ded9ee2f5631fe0c68fc51ba37f04",
+        "generated/DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a",
+        "generated/DiscreteInput_06inz.c": "26de038f875e3653c1cf616c5aa88e313744d3d5a728edc750ce6d803e2e2df9",
+        "generated/DiscreteInput_07dly.c": "b768d3f2b36f16399002b60a7935e7606cf78d0f02dc05b74a5ff662aa6922f8",
+        "generated/DiscreteInput_08bnd.c": "e25d268ac33c2e155d6678ce975867154b7026ec738699fa65c9b0e19de40ee3",
+        "generated/DiscreteInput_09alg.c": "33be023dc2150b01312e11ae0835e4273c367ffef379d62e47009d1775e451e8",
+        "generated/DiscreteInput_10asr.c": "33e22b01edd71788f58cf6ca57934fabe3aa06278b6b5e06e6b1a4ad9cd00ae5",
+        "generated/DiscreteInput_11mix.c": "3f0832b826e35bb65d2505ea8cfa4f4d244ae5e5a5c9fa466d84a711dda5b111",
+        "generated/DiscreteInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_12jac.c": "fd9ce892288930d02fd35329ae819162f99fec3b196389883c5b022f754e4c81",
+        "generated/DiscreteInput_12jac.h": "92b08d0e6033544e4529078216f4e8b9df2363d1beb4ed56930873ce5b979fc5",
+        "generated/DiscreteInput_13opt.c": "2eb2850518014ed1d585f6d5bf74384197629847d7fdecb7e5e00a9b7a8f16ec",
+        "generated/DiscreteInput_13opt.h": "e400b00df2991c74867c64a31f75be456fee91f5184d8833df69a744206cfb63",
+        "generated/DiscreteInput_14lnz.c": "69ca86a1f1c0f3ddfd9b06383cc17ea701b36e6692fe7f08982918fa72818047",
+        "generated/DiscreteInput_15syn.c": "20415bd7d75383e29edbe08d241f99967fda5216f4df6be044509446a2a2fa16",
+        "generated/DiscreteInput_16dae.c": "8aea3c7616e4d38e59c1c14c6ee380b67382ed2e00b671d07830a175cc94ee3b",
+        "generated/DiscreteInput_17inl.c": "78f2cdc58c9e4a3fba201ceec8f342a49cf32158ca8545417f4cf829ba9c90eb",
+        "generated/DiscreteInput_18spd.c": "c68300dc1a0df3e02eaea59e30795b83836252b0a1d52b9974e1f00b80949c6f",
+        "generated/DiscreteInput_FMU.c": "a8f76278f76f5d30a255782737f25984c4f696de54a0ec7d8209f4e4c84c7ae1",
+        "generated/DiscreteInput_FMU.h": "b471a6abca7b7893455d5f7ffc260d32804729c2558f99f35d730fcccac3195a",
+        "generated/DiscreteInput_functions.c": "387a8452bde5ca21cca66b4b327b5b6ec3641bedfb75556fb351fd84cad1a050",
+        "generated/DiscreteInput_functions.h": "972585660d537d883840518cbade55c3dbf18052aa7b49f2a795b29bd656f526",
+        "generated/DiscreteInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_init_fmu.c": "06aa90c745e2308d0eba86f392eba4cd3ad350dbec73596437a921fe1130cb32",
+        "generated/DiscreteInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "generated/DiscreteInput_records.c": "230f67f1c156c854fbed016453f0040f143f92cc073d649e1ff04d9ee3099efc",
+        "generated/modelDescription.xml": "8942f9ec46a9ba3de7beb9e8421e21f46c539ef02809f76f61918f7614677c6d"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "88ef9c6fa129fccb713d20c55c9dfd46973806620995a6441e25d99fe2b62ebb",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "6515d5ba6138c3548b0bce91f4d74f9386eeef677f74b8b545d417bfd46e945d",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "DiscreteInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "0",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "3",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "4",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/DiscreteInput.c": "641147f08237e71832e2d602f15aeebd6a8dc3e3343e3f7bb13e8a91603abeb6",
+        "generated/DiscreteInput_01exo.c": "6f0fbe87a2de5fd5239a7e9b640a6380a49a3bccb3cd60924983b6cf0bcddd47",
+        "generated/DiscreteInput_02nls.c": "7a423f512c23b805b1e3955c7d135efec5ea82dc370d7e48a4414b74c5a8f154",
+        "generated/DiscreteInput_03lsy.c": "c74e416ce2a69daf8f921f3705a4081a4fc9d90ab43f10e1d4c2cb14f40a89c9",
+        "generated/DiscreteInput_04set.c": "165700ac6d25c32153e0f718e6240d9c9f7ded9ee2f5631fe0c68fc51ba37f04",
+        "generated/DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a",
+        "generated/DiscreteInput_06inz.c": "ebc2574a073d1a2ea85f1fc0bed43548a70724bde6ebefda7f9677c5c3a7e2a5",
+        "generated/DiscreteInput_07dly.c": "b768d3f2b36f16399002b60a7935e7606cf78d0f02dc05b74a5ff662aa6922f8",
+        "generated/DiscreteInput_08bnd.c": "e25d268ac33c2e155d6678ce975867154b7026ec738699fa65c9b0e19de40ee3",
+        "generated/DiscreteInput_09alg.c": "0e14227c897216354ab9bb4cd454c1d3666ddf8b653c20df9cbf6e395e0bd3fb",
+        "generated/DiscreteInput_10asr.c": "33e22b01edd71788f58cf6ca57934fabe3aa06278b6b5e06e6b1a4ad9cd00ae5",
+        "generated/DiscreteInput_11mix.c": "3f0832b826e35bb65d2505ea8cfa4f4d244ae5e5a5c9fa466d84a711dda5b111",
+        "generated/DiscreteInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_12jac.c": "f5c89a6807adeea6e664aa0f3de82053873e57cde5830a86ae9162113f061dad",
+        "generated/DiscreteInput_12jac.h": "ed64cce4af748113030c3be2f71cec9a10473219edd9cd2585cdaacbad1481b9",
+        "generated/DiscreteInput_13opt.c": "2eb2850518014ed1d585f6d5bf74384197629847d7fdecb7e5e00a9b7a8f16ec",
+        "generated/DiscreteInput_13opt.h": "e400b00df2991c74867c64a31f75be456fee91f5184d8833df69a744206cfb63",
+        "generated/DiscreteInput_14lnz.c": "69ca86a1f1c0f3ddfd9b06383cc17ea701b36e6692fe7f08982918fa72818047",
+        "generated/DiscreteInput_15syn.c": "20415bd7d75383e29edbe08d241f99967fda5216f4df6be044509446a2a2fa16",
+        "generated/DiscreteInput_16dae.c": "8aea3c7616e4d38e59c1c14c6ee380b67382ed2e00b671d07830a175cc94ee3b",
+        "generated/DiscreteInput_17inl.c": "78f2cdc58c9e4a3fba201ceec8f342a49cf32158ca8545417f4cf829ba9c90eb",
+        "generated/DiscreteInput_18spd.c": "c68300dc1a0df3e02eaea59e30795b83836252b0a1d52b9974e1f00b80949c6f",
+        "generated/DiscreteInput_FMU.c": "3bec1720cea2231e0c6f00cf3cca2c214612703c7be7355635b0d722bacdc1dd",
+        "generated/DiscreteInput_FMU.h": "0e8a16841bb4d0ab6de29f8a6c785e3864dba8dbcfd915310ab29ddf99b715c4",
+        "generated/DiscreteInput_functions.c": "387a8452bde5ca21cca66b4b327b5b6ec3641bedfb75556fb351fd84cad1a050",
+        "generated/DiscreteInput_functions.h": "972585660d537d883840518cbade55c3dbf18052aa7b49f2a795b29bd656f526",
+        "generated/DiscreteInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_init_fmu.c": "472be7316b6ea061070d94044b190612b056ec8109c3f3dc7f7efc8f2a659f87",
+        "generated/DiscreteInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/DiscreteInput_model.h": "06fe9674a65e5c33021ec165f75fe7ad0e2367e1576e3732a7dffdcd88a2cc8f",
+        "generated/DiscreteInput_records.c": "230f67f1c156c854fbed016453f0040f143f92cc073d649e1ff04d9ee3099efc",
+        "generated/modelDescription.xml": "a9263f0ce8d1789f0a3fb31e85b83e44c1a243927a2592feb0720069cb5945d4"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "LocalInput-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "e8904b848d7bd056ed964e488bb784b6e4a061509a607474d65ba3f2a3286330",
+      "generated": {
+        "generated/LocalInput.c": "a5e76a6534f53d6f7e0c943fa12aaa92384e1f5758efc9f095a805228170e2f0",
+        "generated/LocalInput_01exo.c": "99fa0348d4bea8a011eed7713e11bf69bb169a1523da9655ff679328915e3caf",
+        "generated/LocalInput_02nls.c": "21c251aeaa26fd21620575d0c6ad7ac6d9b2d5145ce66b13db2cd5e5f12c3177",
+        "generated/LocalInput_03lsy.c": "572e48d4b37145b6ceefe1ae0f26afb12dbbfbed6ac0baba92f09e4708d120fc",
+        "generated/LocalInput_04set.c": "473954a203c623507ea80ba6e12579eceb48a5815555828350f94559125373b5",
+        "generated/LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee",
+        "generated/LocalInput_06inz.c": "ad8c93cb506e5c35a2216a9df5463420cf8d6d888f5c16db76b46467ca76aa2f",
+        "generated/LocalInput_07dly.c": "a9c02ba9e1833e2a8c5abfa30b3d16ce4df7cbb9d477cf7be020b31666036654",
+        "generated/LocalInput_08bnd.c": "eece5850731cdd7d7d1cd47451225e4c70c1782c65b6fcc4517a517b57b93d91",
+        "generated/LocalInput_09alg.c": "8214751e90708d3ed2cf35936caac6aafa7a8113c34a33f818b56dc740931faa",
+        "generated/LocalInput_10asr.c": "6afe8394120532d1f40eaac77406bbb3fb3ac0ed79e21c3a6d6f4b2d601286db",
+        "generated/LocalInput_11mix.c": "934b98e934c336fe797e35ccb54d095de6050c2f558f7fd9e4781dd722745464",
+        "generated/LocalInput_12jac.c": "d5afeb77eb0e8c5b591c93f96f8fcaa0b83ada96f0fbf161843c454005318821",
+        "generated/LocalInput_13opt.c": "3802489b9e98a0c11e925ff1e993902996aac1780cb586b5b8e0f57ead66bd52",
+        "generated/LocalInput_14lnz.c": "1254113842f7d9b38a77500d2bb890cecd9dadf65e7f8b3a5f89e1d81f4a5256",
+        "generated/LocalInput_15syn.c": "925b5f5aee9fef528f9b2147364f7523788e664aa8ed0f2f8fbc23080213c527",
+        "generated/LocalInput_16dae.c": "6c1fe063eb08695e0e3c943cddd2aaeb754243fd35b5f38223e7080f30ae1166",
+        "generated/LocalInput_17inl.c": "b4492da024b280422a0ca7c7728277ed76a01c284c8a06d4d57c58bd57e2118f",
+        "generated/LocalInput_18spd.c": "180fc890f5315e2ea6c867239a1f17056634e9e40c5abdb5c334a8bfb2ab73ea",
+        "generated/LocalInput_functions.c": "6410eedec34b28eca3a83e99cddc0998927fabbafbb0a9d4f05e9e1ca0c66291",
+        "generated/LocalInput_records.c": "b28a5b76be67262b7b908346cefd2ed0e233992ed90eec93966add7fbfdbd0c7"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "LocalInput-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "0586cdf6e83482fd7d3cc6075643df2ad62f9220532e49ed326c8f4369a47b49",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "7ce839be2c66a4ed9492299282af2415dc914589960d9b2153d567d298071f92",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "LocalInput",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "u",
+            "valueReference": "0",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "1",
+            "variability": "discrete",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.0"
+            }
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/LocalInput.c": "b9ff3fb5859821cdde06c910dfbe1607492097e1cce6f114fd996b7d70ca11a4",
+        "generated/LocalInput_01exo.c": "99fa0348d4bea8a011eed7713e11bf69bb169a1523da9655ff679328915e3caf",
+        "generated/LocalInput_02nls.c": "21c251aeaa26fd21620575d0c6ad7ac6d9b2d5145ce66b13db2cd5e5f12c3177",
+        "generated/LocalInput_03lsy.c": "572e48d4b37145b6ceefe1ae0f26afb12dbbfbed6ac0baba92f09e4708d120fc",
+        "generated/LocalInput_04set.c": "473954a203c623507ea80ba6e12579eceb48a5815555828350f94559125373b5",
+        "generated/LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee",
+        "generated/LocalInput_06inz.c": "ad8c93cb506e5c35a2216a9df5463420cf8d6d888f5c16db76b46467ca76aa2f",
+        "generated/LocalInput_07dly.c": "a9c02ba9e1833e2a8c5abfa30b3d16ce4df7cbb9d477cf7be020b31666036654",
+        "generated/LocalInput_08bnd.c": "eece5850731cdd7d7d1cd47451225e4c70c1782c65b6fcc4517a517b57b93d91",
+        "generated/LocalInput_09alg.c": "8214751e90708d3ed2cf35936caac6aafa7a8113c34a33f818b56dc740931faa",
+        "generated/LocalInput_10asr.c": "6afe8394120532d1f40eaac77406bbb3fb3ac0ed79e21c3a6d6f4b2d601286db",
+        "generated/LocalInput_11mix.c": "934b98e934c336fe797e35ccb54d095de6050c2f558f7fd9e4781dd722745464",
+        "generated/LocalInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/LocalInput_12jac.c": "d5afeb77eb0e8c5b591c93f96f8fcaa0b83ada96f0fbf161843c454005318821",
+        "generated/LocalInput_12jac.h": "fc2524e747977b0ea6ae3b57fc8ce06f8ad7899b2a00601651dd8c81a20f78d0",
+        "generated/LocalInput_13opt.c": "3802489b9e98a0c11e925ff1e993902996aac1780cb586b5b8e0f57ead66bd52",
+        "generated/LocalInput_13opt.h": "7814473bae9c8143ba1ea3f1b4e2bf49dfb4a50d40a8888e6b93f387c844baca",
+        "generated/LocalInput_14lnz.c": "1254113842f7d9b38a77500d2bb890cecd9dadf65e7f8b3a5f89e1d81f4a5256",
+        "generated/LocalInput_15syn.c": "925b5f5aee9fef528f9b2147364f7523788e664aa8ed0f2f8fbc23080213c527",
+        "generated/LocalInput_16dae.c": "6c1fe063eb08695e0e3c943cddd2aaeb754243fd35b5f38223e7080f30ae1166",
+        "generated/LocalInput_17inl.c": "b4492da024b280422a0ca7c7728277ed76a01c284c8a06d4d57c58bd57e2118f",
+        "generated/LocalInput_18spd.c": "180fc890f5315e2ea6c867239a1f17056634e9e40c5abdb5c334a8bfb2ab73ea",
+        "generated/LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "generated/LocalInput_FMU.h": "e3ec295671326bd1a95a11136e54b464ac5e482700cd2b8c51b003f231c62494",
+        "generated/LocalInput_functions.c": "6410eedec34b28eca3a83e99cddc0998927fabbafbb0a9d4f05e9e1ca0c66291",
+        "generated/LocalInput_functions.h": "eaf03df73893ba34ecd2d7f753f4ec58815f299172cd08962b1a1b31bae3bd24",
+        "generated/LocalInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/LocalInput_init_fmu.c": "439e57b75526a5bf97c125fdd4c9b1166e97e60229bb08ead24d0c8e6e03cd9e",
+        "generated/LocalInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "generated/LocalInput_records.c": "b28a5b76be67262b7b908346cefd2ed0e233992ed90eec93966add7fbfdbd0c7",
+        "generated/modelDescription.xml": "97631b62daf3e448c1337b86f460f90ce3fa23138d7f49853f9dd5cb3bd96a33"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "LocalInput-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "33c8814de22302074e4961b758ee9a0a4267672c4330b14c743f4c5f26d937e1",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "8dc667fafb7f27739749fda53ece5c1e5cbebe5bde03a9f06331dfd937d3ba84",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "LocalInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "u",
+            "valueReference": "0",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "1",
+            "variability": "discrete",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.0"
+            }
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/LocalInput.c": "da1e822d6355e6240f2cc88fdab587b4894727fdd7d1d319c01857c3571a9b59",
+        "generated/LocalInput_01exo.c": "99fa0348d4bea8a011eed7713e11bf69bb169a1523da9655ff679328915e3caf",
+        "generated/LocalInput_02nls.c": "21c251aeaa26fd21620575d0c6ad7ac6d9b2d5145ce66b13db2cd5e5f12c3177",
+        "generated/LocalInput_03lsy.c": "572e48d4b37145b6ceefe1ae0f26afb12dbbfbed6ac0baba92f09e4708d120fc",
+        "generated/LocalInput_04set.c": "473954a203c623507ea80ba6e12579eceb48a5815555828350f94559125373b5",
+        "generated/LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee",
+        "generated/LocalInput_06inz.c": "ad8c93cb506e5c35a2216a9df5463420cf8d6d888f5c16db76b46467ca76aa2f",
+        "generated/LocalInput_07dly.c": "a9c02ba9e1833e2a8c5abfa30b3d16ce4df7cbb9d477cf7be020b31666036654",
+        "generated/LocalInput_08bnd.c": "eece5850731cdd7d7d1cd47451225e4c70c1782c65b6fcc4517a517b57b93d91",
+        "generated/LocalInput_09alg.c": "8214751e90708d3ed2cf35936caac6aafa7a8113c34a33f818b56dc740931faa",
+        "generated/LocalInput_10asr.c": "6afe8394120532d1f40eaac77406bbb3fb3ac0ed79e21c3a6d6f4b2d601286db",
+        "generated/LocalInput_11mix.c": "934b98e934c336fe797e35ccb54d095de6050c2f558f7fd9e4781dd722745464",
+        "generated/LocalInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/LocalInput_12jac.c": "d5afeb77eb0e8c5b591c93f96f8fcaa0b83ada96f0fbf161843c454005318821",
+        "generated/LocalInput_12jac.h": "fc2524e747977b0ea6ae3b57fc8ce06f8ad7899b2a00601651dd8c81a20f78d0",
+        "generated/LocalInput_13opt.c": "3802489b9e98a0c11e925ff1e993902996aac1780cb586b5b8e0f57ead66bd52",
+        "generated/LocalInput_13opt.h": "7814473bae9c8143ba1ea3f1b4e2bf49dfb4a50d40a8888e6b93f387c844baca",
+        "generated/LocalInput_14lnz.c": "1254113842f7d9b38a77500d2bb890cecd9dadf65e7f8b3a5f89e1d81f4a5256",
+        "generated/LocalInput_15syn.c": "925b5f5aee9fef528f9b2147364f7523788e664aa8ed0f2f8fbc23080213c527",
+        "generated/LocalInput_16dae.c": "6c1fe063eb08695e0e3c943cddd2aaeb754243fd35b5f38223e7080f30ae1166",
+        "generated/LocalInput_17inl.c": "b4492da024b280422a0ca7c7728277ed76a01c284c8a06d4d57c58bd57e2118f",
+        "generated/LocalInput_18spd.c": "180fc890f5315e2ea6c867239a1f17056634e9e40c5abdb5c334a8bfb2ab73ea",
+        "generated/LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "generated/LocalInput_FMU.h": "c95b0911bc167663f1c3aef690c182e9f2cd0b9bbb0b3f8fc5d5c988d6fae859",
+        "generated/LocalInput_functions.c": "6410eedec34b28eca3a83e99cddc0998927fabbafbb0a9d4f05e9e1ca0c66291",
+        "generated/LocalInput_functions.h": "eaf03df73893ba34ecd2d7f753f4ec58815f299172cd08962b1a1b31bae3bd24",
+        "generated/LocalInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/LocalInput_init_fmu.c": "f1df0450843512b68f954e78864e33e16517c6e161a5acd6b0df085a1928d46e",
+        "generated/LocalInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "generated/LocalInput_records.c": "b28a5b76be67262b7b908346cefd2ed0e233992ed90eec93966add7fbfdbd0c7",
+        "generated/modelDescription.xml": "33d1f4e14576f43995a6cd7fa4d0d26b2994ee19e00f598ee9cdadd12fa7f1fc"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "0a4ec2fd789840c5045def0fec256a0433fa28c156a33cc812ee8210f5f62500",
+      "generated": {
+        "generated/ImplicitInput.c": "67ea21c14ac5089f71d8a43ac697288c7400bec274311cb4f17e66427b460f24",
+        "generated/ImplicitInput_01exo.c": "15cdd5b2c6d52e6b0d3debb47b9705602ffc2ba2e714e688c071b5edd7197f54",
+        "generated/ImplicitInput_02nls.c": "17fc9b0359ba176f2346ecb77c8262f896a8f6564c73cd66fb93fbcb7e96974e",
+        "generated/ImplicitInput_03lsy.c": "b8adf9dc6bc2a8f3438c51694497b3ae99509a05a673ee8cbcce44924aa4be13",
+        "generated/ImplicitInput_04set.c": "b31d78121ac4c4f2631426694b45c137285599fca8704a16f2658baba2539aa1",
+        "generated/ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "generated/ImplicitInput_06inz.c": "b4edc543abb411390fad549b379d0e38a3db2a69a3cb08c4ff50d4bb35399073",
+        "generated/ImplicitInput_07dly.c": "f7f134e833beada97e995400fde4322d278187e3ed56dd1de16bf3d69cd266be",
+        "generated/ImplicitInput_08bnd.c": "b32423b6db8cffa101eb0fa7f3f202917f43961cb7e53bc4e3a7ae97a63d4c90",
+        "generated/ImplicitInput_09alg.c": "1e905ff9863c3f242ce4ec48192511926bb58ccaef0bfdbae6192ccadebb8923",
+        "generated/ImplicitInput_10asr.c": "262d347b568ea56cf12d4f8cab3028407ac960f6bc437e6d82c9c39b80b86f82",
+        "generated/ImplicitInput_11mix.c": "3daf6f8d8b7e72bd8300ff492c808ae5bfde54745bd7240230f7ebb6c4c96055",
+        "generated/ImplicitInput_12jac.c": "5e5e7b1f06e312e8dc82aee9026ad3bbe3704fe48ad1e491806328f5365a0189",
+        "generated/ImplicitInput_13opt.c": "9c0df855b0998fa143d1cfb498a460b23713f3ba480c7f7195a9250fb064117f",
+        "generated/ImplicitInput_14lnz.c": "6186d5cc7df519890ba53f2b4383eb7f3393750cad5e1999340e99b6b61ba734",
+        "generated/ImplicitInput_15syn.c": "3af238db6fd437166ddced2317b1b4991d72f475dd49051dbf4e11e2e7e4d02a",
+        "generated/ImplicitInput_16dae.c": "08b7e9ab09ed2b690edb9bdbf4ed2c3bb498850b1049d312e428a7cfdd4a55e7",
+        "generated/ImplicitInput_17inl.c": "db43d0bcce1cee108b6a053efc61b25596d66c337c94fca867e628b667e47632",
+        "generated/ImplicitInput_18spd.c": "c4e55f4c95e7295ec00db195a020426a5f0f03e73cf31348580d8faed6c335b4",
+        "generated/ImplicitInput_functions.c": "a791e69fd9eb67fd8627141d51b4883fc1935da834125a41d83c9bef32866439",
+        "generated/ImplicitInput_records.c": "070761999b4bdba6c0cced5477f212f7c5ce25799d3365d651d467099216af84"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "b9c12a48103ae99b5cb5ed9c0a5135bfefced11377548d1e1c2bf84add0c1973",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "7185c31b57bdd46b248fd9eb4b7dcb5fa5a43f3edaedddde6f106739bb085656",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "ImplicitInput",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "u",
+            "valueReference": "1",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "2",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/ImplicitInput.c": "d5d2183f04bed649ad8724295a9e893646412988ada881d1e731383db0ba03c9",
+        "generated/ImplicitInput_01exo.c": "15cdd5b2c6d52e6b0d3debb47b9705602ffc2ba2e714e688c071b5edd7197f54",
+        "generated/ImplicitInput_02nls.c": "17fc9b0359ba176f2346ecb77c8262f896a8f6564c73cd66fb93fbcb7e96974e",
+        "generated/ImplicitInput_03lsy.c": "b8adf9dc6bc2a8f3438c51694497b3ae99509a05a673ee8cbcce44924aa4be13",
+        "generated/ImplicitInput_04set.c": "b31d78121ac4c4f2631426694b45c137285599fca8704a16f2658baba2539aa1",
+        "generated/ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "generated/ImplicitInput_06inz.c": "938fca60b6e9d6ce849019524456682da25f0132f510648ee207b9066e0f7eb7",
+        "generated/ImplicitInput_07dly.c": "f7f134e833beada97e995400fde4322d278187e3ed56dd1de16bf3d69cd266be",
+        "generated/ImplicitInput_08bnd.c": "b32423b6db8cffa101eb0fa7f3f202917f43961cb7e53bc4e3a7ae97a63d4c90",
+        "generated/ImplicitInput_09alg.c": "8803370684220b92405a18fb1bfbb18dad235f9ab77b4b9d529268643c981bb1",
+        "generated/ImplicitInput_10asr.c": "262d347b568ea56cf12d4f8cab3028407ac960f6bc437e6d82c9c39b80b86f82",
+        "generated/ImplicitInput_11mix.c": "3daf6f8d8b7e72bd8300ff492c808ae5bfde54745bd7240230f7ebb6c4c96055",
+        "generated/ImplicitInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ImplicitInput_12jac.c": "5e5e7b1f06e312e8dc82aee9026ad3bbe3704fe48ad1e491806328f5365a0189",
+        "generated/ImplicitInput_12jac.h": "0ca272f19cc1dba7ef5546d843219aa4460ee32b86bd4028e42541b68fbab3fe",
+        "generated/ImplicitInput_13opt.c": "9c0df855b0998fa143d1cfb498a460b23713f3ba480c7f7195a9250fb064117f",
+        "generated/ImplicitInput_13opt.h": "fd74726e003068cef2a427a543eca56eda5276b8ef84f01d2205a06c3e79eed4",
+        "generated/ImplicitInput_14lnz.c": "6186d5cc7df519890ba53f2b4383eb7f3393750cad5e1999340e99b6b61ba734",
+        "generated/ImplicitInput_15syn.c": "3af238db6fd437166ddced2317b1b4991d72f475dd49051dbf4e11e2e7e4d02a",
+        "generated/ImplicitInput_16dae.c": "08b7e9ab09ed2b690edb9bdbf4ed2c3bb498850b1049d312e428a7cfdd4a55e7",
+        "generated/ImplicitInput_17inl.c": "db43d0bcce1cee108b6a053efc61b25596d66c337c94fca867e628b667e47632",
+        "generated/ImplicitInput_18spd.c": "c4e55f4c95e7295ec00db195a020426a5f0f03e73cf31348580d8faed6c335b4",
+        "generated/ImplicitInput_FMU.c": "6f49380f4c0d4c06d0c850b7657429bf1944cec332a704edb4109f43ee63bf13",
+        "generated/ImplicitInput_FMU.h": "6a3f1a7379008dbeb1c8134fea767dde535835d2b7d50a15638959a23fc6f720",
+        "generated/ImplicitInput_functions.c": "a791e69fd9eb67fd8627141d51b4883fc1935da834125a41d83c9bef32866439",
+        "generated/ImplicitInput_functions.h": "943fef123efc1daf0739556dfec4336c1761bb6f94bad63f347ac2296af775d9",
+        "generated/ImplicitInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ImplicitInput_init_fmu.c": "83a090fa735b4f96986fa5d93269e99ebb6f97ef27b378bb3f1579c5cda798ca",
+        "generated/ImplicitInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/ImplicitInput_model.h": "9f127deb3bb7e9d0b890ff35bad2755d2064da3ac507e6ad923d994965a51656",
+        "generated/ImplicitInput_records.c": "070761999b4bdba6c0cced5477f212f7c5ce25799d3365d651d467099216af84",
+        "generated/modelDescription.xml": "5f572bfd6a9403d37b27f0233547e354956c32fec5b2fa8be21cd959c14acacd"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "f296b11baf411c43f9744518b7144fdf440a6c57a59b4f792472c58fbe36506b",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "1944d6bb1db0369204d6e05659e4440a5cb4b7d61fb8717a873085e3e3e27a07",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "ImplicitInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "0",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "3",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "4",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/ImplicitInput.c": "f2bf5d1cfd18622d6345f1b39f83e6a56475d1344bf3f2b39368debae71b80f0",
+        "generated/ImplicitInput_01exo.c": "15cdd5b2c6d52e6b0d3debb47b9705602ffc2ba2e714e688c071b5edd7197f54",
+        "generated/ImplicitInput_02nls.c": "17fc9b0359ba176f2346ecb77c8262f896a8f6564c73cd66fb93fbcb7e96974e",
+        "generated/ImplicitInput_03lsy.c": "85bf161842cfaa84234bb1f51ab9000f4ef9b9187291215b03d027840f9ddc48",
+        "generated/ImplicitInput_04set.c": "b31d78121ac4c4f2631426694b45c137285599fca8704a16f2658baba2539aa1",
+        "generated/ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "generated/ImplicitInput_06inz.c": "43afe28d1d517ea19d36519a82d9a1aea556b885312089b8c4ee88df0e9eb9fe",
+        "generated/ImplicitInput_07dly.c": "f7f134e833beada97e995400fde4322d278187e3ed56dd1de16bf3d69cd266be",
+        "generated/ImplicitInput_08bnd.c": "b32423b6db8cffa101eb0fa7f3f202917f43961cb7e53bc4e3a7ae97a63d4c90",
+        "generated/ImplicitInput_09alg.c": "89a7bd6558941a65acf1d6df86695331dfc23c9dd219f80615fdf7b030f1173a",
+        "generated/ImplicitInput_10asr.c": "262d347b568ea56cf12d4f8cab3028407ac960f6bc437e6d82c9c39b80b86f82",
+        "generated/ImplicitInput_11mix.c": "3daf6f8d8b7e72bd8300ff492c808ae5bfde54745bd7240230f7ebb6c4c96055",
+        "generated/ImplicitInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ImplicitInput_12jac.c": "62a0461d15e853980e1eed189eaa1b7e784ccef155f247881830ed793eebd64e",
+        "generated/ImplicitInput_12jac.h": "74e442162a57c7acc118cb72ae2e12906b7e7e7a72c6d4577b1468aeefa9c81a",
+        "generated/ImplicitInput_13opt.c": "9c0df855b0998fa143d1cfb498a460b23713f3ba480c7f7195a9250fb064117f",
+        "generated/ImplicitInput_13opt.h": "fd74726e003068cef2a427a543eca56eda5276b8ef84f01d2205a06c3e79eed4",
+        "generated/ImplicitInput_14lnz.c": "6186d5cc7df519890ba53f2b4383eb7f3393750cad5e1999340e99b6b61ba734",
+        "generated/ImplicitInput_15syn.c": "3af238db6fd437166ddced2317b1b4991d72f475dd49051dbf4e11e2e7e4d02a",
+        "generated/ImplicitInput_16dae.c": "08b7e9ab09ed2b690edb9bdbf4ed2c3bb498850b1049d312e428a7cfdd4a55e7",
+        "generated/ImplicitInput_17inl.c": "db43d0bcce1cee108b6a053efc61b25596d66c337c94fca867e628b667e47632",
+        "generated/ImplicitInput_18spd.c": "c4e55f4c95e7295ec00db195a020426a5f0f03e73cf31348580d8faed6c335b4",
+        "generated/ImplicitInput_FMU.c": "38bd49446f599e3f76ce111816de5d6c2d21f8da47bac7618320d932f2b024e3",
+        "generated/ImplicitInput_FMU.h": "32cee690b51c1bad9b54b505a929785640d8835c772f8590f5c91e2b312a6b4c",
+        "generated/ImplicitInput_functions.c": "a791e69fd9eb67fd8627141d51b4883fc1935da834125a41d83c9bef32866439",
+        "generated/ImplicitInput_functions.h": "943fef123efc1daf0739556dfec4336c1761bb6f94bad63f347ac2296af775d9",
+        "generated/ImplicitInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ImplicitInput_init_fmu.c": "72814e36d7c98b0d21d07878661f965a10ab6aba2300df881c2163b2e520fdb7",
+        "generated/ImplicitInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/ImplicitInput_model.h": "b99ed294bb76a2798fc9fb1894f9efb799f0e6c16519c9ef9cd3bb130c092037",
+        "generated/ImplicitInput_records.c": "070761999b4bdba6c0cced5477f212f7c5ce25799d3365d651d467099216af84",
+        "generated/modelDescription.xml": "dbfef31eb9561fe5e1c429d67aae9b5942c7c6e6521e2f59ca4243c47dc624b0"
+      }
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "68346184c606c281f7709264f89c6beba3d5cc80ea0ff166c386d3cbf4bb914a",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "e4ab0c4063ca266ef3ca269bb108d9fc466274378b6375a5a1820376143ca7e3",
+      "generated": {
+        "generated/ParameterCapture.c": "7a1d4d4696e64240fcbd955388acb647e4267b18c6ae91d2630109f7cdb76285",
+        "generated/ParameterCapture_01exo.c": "5b0fe2b04ec43fbdecf41f28c20405a63320826756757abdda4db7861ae97b21",
+        "generated/ParameterCapture_02nls.c": "2e6800c4adbba52ffc74ce20be64b864e5af689afd6ea2f9804914e1b9ee98fe",
+        "generated/ParameterCapture_03lsy.c": "6d9141d39ee632d42b724ef44719e6996153f716e52a572c33db4a6e2f04393f",
+        "generated/ParameterCapture_04set.c": "26d13db79e73892154886fcb89284639aba94f8a371a6932c774c513af57128e",
+        "generated/ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a",
+        "generated/ParameterCapture_06inz.c": "1cbd5c0196822a75073fdbbbf017eebf2b27eef2dcf37433d1cbe7560f04c9fd",
+        "generated/ParameterCapture_07dly.c": "8cceca01d6c0de077db2ec9ee67e3e80dd0c6bbe698a9c7eabfdb4b9e131126d",
+        "generated/ParameterCapture_08bnd.c": "4a83f2d2ab454f2d12f1f7cdc63fed1861280d4df4e897818b56c0126a094f8e",
+        "generated/ParameterCapture_09alg.c": "ef0ecc41b3b9abdaadf27581c00f60c7a7714043a44541e85dcb05cd06f384e5",
+        "generated/ParameterCapture_10asr.c": "cd038fa85d075e1bb60d7778fb696548edfdf53f4db8a1068e246f7f4c095702",
+        "generated/ParameterCapture_11mix.c": "e59f02fbf46b47418c37e334ecd7732f832a652c59a146ea46ca5b655dbac000",
+        "generated/ParameterCapture_12jac.c": "47ad078b61cd5d665dccaca6f4ac0518d63c69b92a2dfe9f97c860d26f1ad855",
+        "generated/ParameterCapture_13opt.c": "01b375cf7e9e994f8651a43b66af7ce96f33498b44c9dab648892478acfda114",
+        "generated/ParameterCapture_14lnz.c": "23ec0facbc91bcc9c89f96ebc04ac71720a1f84a1a6bfd2bb1419e9ddf32ab80",
+        "generated/ParameterCapture_15syn.c": "6827d847aba086cf617be9995092fc6b0b34302b88057e8258b0b840c0ea7454",
+        "generated/ParameterCapture_16dae.c": "1ebc1cc4b54a38201433703fe550857fba31134f72951009127767e107fea1f4",
+        "generated/ParameterCapture_17inl.c": "03f1ff79b31cd68be3efbf6223ffbb952caa3d0f2098e6dde7bdc2483623b74c",
+        "generated/ParameterCapture_18spd.c": "5027312ea3649433307f7a96c52e100bae6098df094ba91e6c68b6ba5149d991",
+        "generated/ParameterCapture_functions.c": "7977541f97d8a83540b6bd57e143f9182c543493877ce4dd0fbb31351ae6340e",
+        "generated/ParameterCapture_records.c": "a435159fc31dbe0b5e79564f184fa29eab90b1bf8367cd0b9a49ce36e5127e2e"
+      }
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "50a0bfb5e2fa937b94b0d344b040d33584bdcf7797e402456351c511bd3a7103",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "c0d962cad182c1e01c99f80075c7e1048bb674b5f388d517aec724ac090277ff",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "ParameterCapture",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "y",
+            "valueReference": "1",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "2",
+            "variability": "fixed",
+            "causality": "parameter",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/ParameterCapture.c": "4c6db1d93652a7997e97fe27fe79b87ffae6dedd5c5737b4845ea93ab01f6ee2",
+        "generated/ParameterCapture_01exo.c": "5b0fe2b04ec43fbdecf41f28c20405a63320826756757abdda4db7861ae97b21",
+        "generated/ParameterCapture_02nls.c": "2e6800c4adbba52ffc74ce20be64b864e5af689afd6ea2f9804914e1b9ee98fe",
+        "generated/ParameterCapture_03lsy.c": "6d9141d39ee632d42b724ef44719e6996153f716e52a572c33db4a6e2f04393f",
+        "generated/ParameterCapture_04set.c": "26d13db79e73892154886fcb89284639aba94f8a371a6932c774c513af57128e",
+        "generated/ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a",
+        "generated/ParameterCapture_06inz.c": "b862a3b447838397b7d9ad2c9c1ad705d8f64ceaf5aca5bb4eff6442214ecd0a",
+        "generated/ParameterCapture_07dly.c": "8cceca01d6c0de077db2ec9ee67e3e80dd0c6bbe698a9c7eabfdb4b9e131126d",
+        "generated/ParameterCapture_08bnd.c": "4a83f2d2ab454f2d12f1f7cdc63fed1861280d4df4e897818b56c0126a094f8e",
+        "generated/ParameterCapture_09alg.c": "62c5ebbb4bf34e1b814cfe5e4b9a1683fbbf02ad25fbfff4dde56c1e0f40ebd4",
+        "generated/ParameterCapture_10asr.c": "cd038fa85d075e1bb60d7778fb696548edfdf53f4db8a1068e246f7f4c095702",
+        "generated/ParameterCapture_11mix.c": "e59f02fbf46b47418c37e334ecd7732f832a652c59a146ea46ca5b655dbac000",
+        "generated/ParameterCapture_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ParameterCapture_12jac.c": "47ad078b61cd5d665dccaca6f4ac0518d63c69b92a2dfe9f97c860d26f1ad855",
+        "generated/ParameterCapture_12jac.h": "4ab38d166e8d6bf2b8384173dda2d510af753be15bfc2ea8b9bdf1f82c96991f",
+        "generated/ParameterCapture_13opt.c": "01b375cf7e9e994f8651a43b66af7ce96f33498b44c9dab648892478acfda114",
+        "generated/ParameterCapture_13opt.h": "fa781f5c9ce3e195efc74a3e2394dceaafb76e2c34696c63b6f3a9e672dc7d66",
+        "generated/ParameterCapture_14lnz.c": "23ec0facbc91bcc9c89f96ebc04ac71720a1f84a1a6bfd2bb1419e9ddf32ab80",
+        "generated/ParameterCapture_15syn.c": "6827d847aba086cf617be9995092fc6b0b34302b88057e8258b0b840c0ea7454",
+        "generated/ParameterCapture_16dae.c": "1ebc1cc4b54a38201433703fe550857fba31134f72951009127767e107fea1f4",
+        "generated/ParameterCapture_17inl.c": "03f1ff79b31cd68be3efbf6223ffbb952caa3d0f2098e6dde7bdc2483623b74c",
+        "generated/ParameterCapture_18spd.c": "5027312ea3649433307f7a96c52e100bae6098df094ba91e6c68b6ba5149d991",
+        "generated/ParameterCapture_FMU.c": "71f34e7b5ddfc2f3f076e78081ceee6109bc32190fc21306da4b5c5a1efb6766",
+        "generated/ParameterCapture_FMU.h": "533fee00d0837415330935634271a87575f856e2bb24d6abbb939bd6331c9116",
+        "generated/ParameterCapture_functions.c": "7977541f97d8a83540b6bd57e143f9182c543493877ce4dd0fbb31351ae6340e",
+        "generated/ParameterCapture_functions.h": "d25d862da3b9506ec589c4bd3573d408af3587882d192d89580e234443f7054f",
+        "generated/ParameterCapture_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ParameterCapture_init_fmu.c": "2a1d06e01e0f2e8db0c29cf07d43f25d6585d23aba9a78e4b57d7a756d502b66",
+        "generated/ParameterCapture_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/ParameterCapture_model.h": "80bacb35f1ac2a8200376b3fc6f9aaa322e13fa8687da17f5bd39f6100642217",
+        "generated/ParameterCapture_records.c": "a435159fc31dbe0b5e79564f184fa29eab90b1bf8367cd0b9a49ce36e5127e2e",
+        "generated/modelDescription.xml": "24e550ab57c5a81d1366c832ad98cdfea34a9aacebde7e5e4b6f9924a96085e7"
+      }
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "0b368a315658ee0dec89776935150b90ca882e18c3915d25c0e9691347b17b31",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "c6c7b2d650b9c8feeff4fdbaa796b28bb28f4c93f7f97fe1b94740fb73f6d5f7",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "ParameterCapture",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "0",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "y",
+            "valueReference": "3",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "4",
+            "variability": "fixed",
+            "causality": "parameter",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/ParameterCapture.c": "b8ca0d3f05d74f74f7f15f29851b65785e9c67f1081e3b44e80d354632989620",
+        "generated/ParameterCapture_01exo.c": "5b0fe2b04ec43fbdecf41f28c20405a63320826756757abdda4db7861ae97b21",
+        "generated/ParameterCapture_02nls.c": "2e6800c4adbba52ffc74ce20be64b864e5af689afd6ea2f9804914e1b9ee98fe",
+        "generated/ParameterCapture_03lsy.c": "6dbf8e91472c2aa94337af45cd64063a19848d66e6b0f8e7c71ad5d961af7d10",
+        "generated/ParameterCapture_04set.c": "26d13db79e73892154886fcb89284639aba94f8a371a6932c774c513af57128e",
+        "generated/ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a",
+        "generated/ParameterCapture_06inz.c": "b8cda67e72b7e54cba5295849d49c85684cfbc125bcba6433318822172de4093",
+        "generated/ParameterCapture_07dly.c": "8cceca01d6c0de077db2ec9ee67e3e80dd0c6bbe698a9c7eabfdb4b9e131126d",
+        "generated/ParameterCapture_08bnd.c": "4a83f2d2ab454f2d12f1f7cdc63fed1861280d4df4e897818b56c0126a094f8e",
+        "generated/ParameterCapture_09alg.c": "a80a5f45c4c527854fbfe1acc3dad86af19b5cc04df50a36d151614735147a71",
+        "generated/ParameterCapture_10asr.c": "cd038fa85d075e1bb60d7778fb696548edfdf53f4db8a1068e246f7f4c095702",
+        "generated/ParameterCapture_11mix.c": "e59f02fbf46b47418c37e334ecd7732f832a652c59a146ea46ca5b655dbac000",
+        "generated/ParameterCapture_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ParameterCapture_12jac.c": "5fe5976f91c10b4a0718f633b2987707296380051ca47f7795d1e50ad59ff86e",
+        "generated/ParameterCapture_12jac.h": "b62611a801e8251c029d4f5f8fa5da040aaa43e6fe3c756daa134babbb0e2543",
+        "generated/ParameterCapture_13opt.c": "01b375cf7e9e994f8651a43b66af7ce96f33498b44c9dab648892478acfda114",
+        "generated/ParameterCapture_13opt.h": "fa781f5c9ce3e195efc74a3e2394dceaafb76e2c34696c63b6f3a9e672dc7d66",
+        "generated/ParameterCapture_14lnz.c": "23ec0facbc91bcc9c89f96ebc04ac71720a1f84a1a6bfd2bb1419e9ddf32ab80",
+        "generated/ParameterCapture_15syn.c": "6827d847aba086cf617be9995092fc6b0b34302b88057e8258b0b840c0ea7454",
+        "generated/ParameterCapture_16dae.c": "1ebc1cc4b54a38201433703fe550857fba31134f72951009127767e107fea1f4",
+        "generated/ParameterCapture_17inl.c": "03f1ff79b31cd68be3efbf6223ffbb952caa3d0f2098e6dde7bdc2483623b74c",
+        "generated/ParameterCapture_18spd.c": "5027312ea3649433307f7a96c52e100bae6098df094ba91e6c68b6ba5149d991",
+        "generated/ParameterCapture_FMU.c": "9536b4f3cb974c5b1f3e4be31317b43a17dcdf56f66deac63bae3f2864cdecfc",
+        "generated/ParameterCapture_FMU.h": "7f203cee8592e1a60e5ed27b5bdcadaeeb1d6d511288ad15fc6924a558cd42ff",
+        "generated/ParameterCapture_functions.c": "7977541f97d8a83540b6bd57e143f9182c543493877ce4dd0fbb31351ae6340e",
+        "generated/ParameterCapture_functions.h": "d25d862da3b9506ec589c4bd3573d408af3587882d192d89580e234443f7054f",
+        "generated/ParameterCapture_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/ParameterCapture_init_fmu.c": "9a903b806bb312797260efdd49fa86ce1e990a34ede264a6ad740478095c8eab",
+        "generated/ParameterCapture_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/ParameterCapture_model.h": "c4ebb1c8744283e65d296d1532f24a5eda7cd6cbfe436151c7fcda457b10df5b",
+        "generated/ParameterCapture_records.c": "a435159fc31dbe0b5e79564f184fa29eab90b1bf8367cd0b9a49ce36e5127e2e",
+        "generated/modelDescription.xml": "2fcfd14522723a3f414af521731a92a97dd3c79dbddc75db8bfbc178639ef84e"
+      }
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateInput-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "0dd9dee4c567e81f330f7323bbe502efa0bc5f5245264573d985f676f0af312d",
+      "generated": {
+        "generated/StateInput.c": "dca79ccb91321c9d7bf21fce2c0aadf7aa91c465766c02fb40eacb9a9fc5a28c",
+        "generated/StateInput_01exo.c": "ea30b6b4964d40664eac841b67d06b1de28105513f3243daa8657eaab306ad1d",
+        "generated/StateInput_02nls.c": "e2270baefb7d4c81b71bd750eef6f42394d129bdae31994eab4130c72cf40b79",
+        "generated/StateInput_03lsy.c": "5b799a631c05d3005f7278a9de9c142ecb86fb6344fcbe5556e9ea3590cfd276",
+        "generated/StateInput_04set.c": "9977aed933155ce9b22aa153ffe72ec206c3739173d90049ae70991283ffd0d1",
+        "generated/StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "generated/StateInput_06inz.c": "55371e71aad8e531ed1a2c225d9c4630d4d8d975b0f4596ca46895d73af6e8b6",
+        "generated/StateInput_07dly.c": "820782becec55aadf842c07cf7aca54a7f6075c7a5b0e06d1f56821f4661eb15",
+        "generated/StateInput_08bnd.c": "22325d9f48d390b454bf866f9e6db9bc648af3370f6edfb5ac50873adf39f590",
+        "generated/StateInput_09alg.c": "b862b940d2bd23393696c7c09d8c6b2b0798ba1cf537c79431c218f484a54044",
+        "generated/StateInput_10asr.c": "220ca32666be5e99c8c2603c9876ed286dc05f03220cd9e75d5ff7325a243606",
+        "generated/StateInput_11mix.c": "a85e7ad6f16e7b4663aeb8e2b7f3ead4b4fdc1452c564fbf21fce5eed9c37277",
+        "generated/StateInput_12jac.c": "6dccd28facf646dd9a5d9e76d33783b54b67a32368cf296854b53887747151bc",
+        "generated/StateInput_13opt.c": "732ae56efd389a270da9e246dd2d3f4d94b24f2401b403eb9f208b82ef975652",
+        "generated/StateInput_14lnz.c": "f14e41c6c05a0d10c98eb879839752340e501cef1075d9591128cc881deeb74e",
+        "generated/StateInput_15syn.c": "844a5d48aea6bccea3e9692fe1840121f872779517b878c2b0bf468c02f639aa",
+        "generated/StateInput_16dae.c": "c80c0925413ff51727f4c9cab35a435cb0acffc3554f46486684dc6d3b8aef86",
+        "generated/StateInput_17inl.c": "b727ade538c40cdb04f3bf9b6bd66c27f70c013fc6625c35441f10319041f529",
+        "generated/StateInput_18spd.c": "d2ccfcd85ccb0e78d74da35371e4ed00e8fe435d950f2b9f362d4567e03f5665",
+        "generated/StateInput_functions.c": "cecc0e14dc4eaba1ee544d28d702de8887ef401d0333dbe624f7039760774741",
+        "generated/StateInput_records.c": "df8a319e4f8629dcf469df8794faa8736252a2f2621ee294a023a765d8c5cd45"
+      }
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateInput-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "a247695e50875f6ae3bfbe7bb46e06a59941417ec5adc766168987ddf04d609b",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "7483e7dcf65b261420a209ed9a16edc50dcf837d9bba08ae388fdb574d26ae68",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "StateInput",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "x",
+            "valueReference": "0",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.5"
+            }
+          },
+          {
+            "name": "der(x)",
+            "valueReference": "1",
+            "type": "Real",
+            "attributes": {
+              "derivative": "1"
+            }
+          },
+          {
+            "name": "u",
+            "valueReference": "3",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "4",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": [
+          {
+            "index": "2",
+            "dependencies": "1 3",
+            "dependenciesKind": "dependent dependent"
+          }
+        ]
+      },
+      "generated": {
+        "generated/StateInput.c": "aa7415cceabc7d712e026ea540b6829fc370f4edb02426146bca3930a863addf",
+        "generated/StateInput_01exo.c": "ea30b6b4964d40664eac841b67d06b1de28105513f3243daa8657eaab306ad1d",
+        "generated/StateInput_02nls.c": "e2270baefb7d4c81b71bd750eef6f42394d129bdae31994eab4130c72cf40b79",
+        "generated/StateInput_03lsy.c": "5b799a631c05d3005f7278a9de9c142ecb86fb6344fcbe5556e9ea3590cfd276",
+        "generated/StateInput_04set.c": "9977aed933155ce9b22aa153ffe72ec206c3739173d90049ae70991283ffd0d1",
+        "generated/StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "generated/StateInput_06inz.c": "975a9dca33d5d478fce26999f69d5b63d8396a2d83a59f4480370ec2c575a482",
+        "generated/StateInput_07dly.c": "820782becec55aadf842c07cf7aca54a7f6075c7a5b0e06d1f56821f4661eb15",
+        "generated/StateInput_08bnd.c": "22325d9f48d390b454bf866f9e6db9bc648af3370f6edfb5ac50873adf39f590",
+        "generated/StateInput_09alg.c": "d6d9fb9b01b213b6219be1f52f435b568e698719ee1981cd0b6f840bc8a77830",
+        "generated/StateInput_10asr.c": "220ca32666be5e99c8c2603c9876ed286dc05f03220cd9e75d5ff7325a243606",
+        "generated/StateInput_11mix.c": "a85e7ad6f16e7b4663aeb8e2b7f3ead4b4fdc1452c564fbf21fce5eed9c37277",
+        "generated/StateInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateInput_12jac.c": "6dccd28facf646dd9a5d9e76d33783b54b67a32368cf296854b53887747151bc",
+        "generated/StateInput_12jac.h": "802223464b2208e93a7e31aaeeec8b26b790499a95543cfb7fbe860bb9478135",
+        "generated/StateInput_13opt.c": "732ae56efd389a270da9e246dd2d3f4d94b24f2401b403eb9f208b82ef975652",
+        "generated/StateInput_13opt.h": "b9817f7cd589db6641939b018bb88b25f8a10f06181966f9f11bc18bdd6a27c3",
+        "generated/StateInput_14lnz.c": "f14e41c6c05a0d10c98eb879839752340e501cef1075d9591128cc881deeb74e",
+        "generated/StateInput_15syn.c": "844a5d48aea6bccea3e9692fe1840121f872779517b878c2b0bf468c02f639aa",
+        "generated/StateInput_16dae.c": "c80c0925413ff51727f4c9cab35a435cb0acffc3554f46486684dc6d3b8aef86",
+        "generated/StateInput_17inl.c": "b727ade538c40cdb04f3bf9b6bd66c27f70c013fc6625c35441f10319041f529",
+        "generated/StateInput_18spd.c": "d2ccfcd85ccb0e78d74da35371e4ed00e8fe435d950f2b9f362d4567e03f5665",
+        "generated/StateInput_FMU.c": "d10015b32c4c568de939956df49fc8fe3cee6c90deb8c9d95f87ee66ee246df4",
+        "generated/StateInput_FMU.h": "b1e90257443f5dbd78134b37ffe6e67420fb19faa00a2d9976673d6aed13bad8",
+        "generated/StateInput_functions.c": "cecc0e14dc4eaba1ee544d28d702de8887ef401d0333dbe624f7039760774741",
+        "generated/StateInput_functions.h": "e1182243cefea4c75c94ae0cdc114101edb9a3b5456f3c79148d9aed3c50e806",
+        "generated/StateInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateInput_init_fmu.c": "3cd54df3146c71cb0d01aae13ff19d6d4d3cd6d3fc49276e5c7d9cfed829cee7",
+        "generated/StateInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/StateInput_model.h": "3eb1f52386e383b817af9ad441fb5971f7eabdfecb0ba66982d180d4357ef052",
+        "generated/StateInput_records.c": "df8a319e4f8629dcf469df8794faa8736252a2f2621ee294a023a765d8c5cd45",
+        "generated/modelDescription.xml": "83baea0b84b7b676dabcdef843c3d910501581faedbfbfb3713cb392cbfd6643"
+      }
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateInput-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "998d23d3b4bc57c477b0bf7040a4d1277006466e6f382dde356590b48e77d0d0",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "5037285f0c2d273e6fcf44024c7188636515a8643fefe53e3c3f8d0841fdd78f",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "StateInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "x",
+            "valueReference": "0",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.5"
+            }
+          },
+          {
+            "name": "der(x)",
+            "valueReference": "1",
+            "type": "Real",
+            "attributes": {
+              "derivative": "1"
+            }
+          },
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "4",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "5",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "6",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": [
+          {
+            "index": "2",
+            "dependencies": "1 5",
+            "dependenciesKind": "dependent dependent"
+          }
+        ]
+      },
+      "generated": {
+        "generated/StateInput.c": "aeca03be48797df2ef33f5c3606b8b0f84bf4c38bb09f12f52b98737e907bb42",
+        "generated/StateInput_01exo.c": "ea30b6b4964d40664eac841b67d06b1de28105513f3243daa8657eaab306ad1d",
+        "generated/StateInput_02nls.c": "e2270baefb7d4c81b71bd750eef6f42394d129bdae31994eab4130c72cf40b79",
+        "generated/StateInput_03lsy.c": "db499ea3f30830cf804b3cec7bec062d06d13533477fc2918c09ba7c90a5c1ac",
+        "generated/StateInput_04set.c": "9977aed933155ce9b22aa153ffe72ec206c3739173d90049ae70991283ffd0d1",
+        "generated/StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "generated/StateInput_06inz.c": "6c2e8d16ebbc11336e67d43d34225f4d9bbad3cb68da8fa4ad246a490090710e",
+        "generated/StateInput_07dly.c": "820782becec55aadf842c07cf7aca54a7f6075c7a5b0e06d1f56821f4661eb15",
+        "generated/StateInput_08bnd.c": "22325d9f48d390b454bf866f9e6db9bc648af3370f6edfb5ac50873adf39f590",
+        "generated/StateInput_09alg.c": "67fd0c54f0483922af06178f3aaa7470d524d0cde5f07f0cece142950f78fcc5",
+        "generated/StateInput_10asr.c": "220ca32666be5e99c8c2603c9876ed286dc05f03220cd9e75d5ff7325a243606",
+        "generated/StateInput_11mix.c": "a85e7ad6f16e7b4663aeb8e2b7f3ead4b4fdc1452c564fbf21fce5eed9c37277",
+        "generated/StateInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateInput_12jac.c": "497926c456d858cbcdd7e2f9f643742ab0f2679efe18d581010004dc0d1d784d",
+        "generated/StateInput_12jac.h": "dc8f149941d23c415699e872f20e34a5350f09314a8b91635fdf91c5829d4176",
+        "generated/StateInput_13opt.c": "732ae56efd389a270da9e246dd2d3f4d94b24f2401b403eb9f208b82ef975652",
+        "generated/StateInput_13opt.h": "b9817f7cd589db6641939b018bb88b25f8a10f06181966f9f11bc18bdd6a27c3",
+        "generated/StateInput_14lnz.c": "f14e41c6c05a0d10c98eb879839752340e501cef1075d9591128cc881deeb74e",
+        "generated/StateInput_15syn.c": "844a5d48aea6bccea3e9692fe1840121f872779517b878c2b0bf468c02f639aa",
+        "generated/StateInput_16dae.c": "c80c0925413ff51727f4c9cab35a435cb0acffc3554f46486684dc6d3b8aef86",
+        "generated/StateInput_17inl.c": "b727ade538c40cdb04f3bf9b6bd66c27f70c013fc6625c35441f10319041f529",
+        "generated/StateInput_18spd.c": "d2ccfcd85ccb0e78d74da35371e4ed00e8fe435d950f2b9f362d4567e03f5665",
+        "generated/StateInput_FMU.c": "94a6528662e184f7d3ed1d61a2a0e4f1966b7249b52281c06ab785a208d61fa2",
+        "generated/StateInput_FMU.h": "295414cb19f143664e4928a2a5229eaebafc208b20baa342ef7a008dd88db3eb",
+        "generated/StateInput_functions.c": "cecc0e14dc4eaba1ee544d28d702de8887ef401d0333dbe624f7039760774741",
+        "generated/StateInput_functions.h": "e1182243cefea4c75c94ae0cdc114101edb9a3b5456f3c79148d9aed3c50e806",
+        "generated/StateInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateInput_init_fmu.c": "f95139c13aee96a8c7f45702688b4c4f1cc01049e78b2906684ce1810dfb6286",
+        "generated/StateInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/StateInput_model.h": "74be810810fd2c59f6bcd01c8879d5591fd864a7ae8819016e5ee23e2c561f3f",
+        "generated/StateInput_records.c": "df8a319e4f8629dcf469df8794faa8736252a2f2621ee294a023a765d8c5cd45",
+        "generated/modelDescription.xml": "02c275d77cebd256951797ba041a5f93da55bc5b656b1cc05fa227a1939b0184"
+      }
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "native",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateStamp-native-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42",
+      "dynamic_state_selection_failure": false,
+      "backend_error": true,
+      "log_sha256": "9e7ec3ddcac01dc7d1df02c109385e4d9915078d75ab519e7b4d1f91effa87f7",
+      "generated": {
+        "generated/StateStamp.c": "a74c4b1915b6f03b4264f39ea3520663781c4424858db77d1859dfd30d18cccb",
+        "generated/StateStamp_01exo.c": "e7a404f1d0743fafafc122c2b84b648eaa90e6a103eb9956a100a57679a66872",
+        "generated/StateStamp_02nls.c": "423b471bd613b0b298c035b03ff730a77297f94db9a63f33169ca0431a3b7a04",
+        "generated/StateStamp_03lsy.c": "a960fb6b8bab592cfa79c38eb367cdc4eed76d7705cbacf6e67436fca2968050",
+        "generated/StateStamp_04set.c": "890b3b9cc0b645130809968104c434d3b3940a474e8d332fe077b3859da356fb",
+        "generated/StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "generated/StateStamp_06inz.c": "fff752ad73c31decbd8c6076f4e18968e263938945de9e0384548444eab3e009",
+        "generated/StateStamp_07dly.c": "b6a52c6dc2fc88a03e13524efb3434c7b86666eb052c13997b23e95458b6e0b9",
+        "generated/StateStamp_08bnd.c": "4f22a51e75dcb93bd8d1d0aa59e9e9edb2917e8ae3bf4fafe5b2f431c9b68b27",
+        "generated/StateStamp_09alg.c": "a29f19dbe3093e9db39e12fd836e11518e86a412c32d3352881627f77e1314d0",
+        "generated/StateStamp_10asr.c": "45276d4c1bea5b9bb2c596c1c6fced1d8f861988efd53eeeb6261250f09737dd",
+        "generated/StateStamp_11mix.c": "684625ab9ef1fe3625d2d8b368a7824bdb038a113304838a1b84614f05645673",
+        "generated/StateStamp_12jac.c": "bcd2cb60fa537bdc035354838e8aa82433b4dfc83c66f392792dd57d229b4df8",
+        "generated/StateStamp_13opt.c": "a75f9bbebf4c57b95e918b4c103a597f210ba5c16dc0937ab0802078962c4810",
+        "generated/StateStamp_14lnz.c": "73f1d98c47fcd557afefb47fd7e8cfb892cfcb35e03134b0e84628b358b833b9",
+        "generated/StateStamp_15syn.c": "67b635f9d70ae7748662fb78ff2e6aeb96aeb0795a9e316c3699fb63685d1dcc",
+        "generated/StateStamp_16dae.c": "e2422eba58f633c30a96b18c0707cc76ded5adc5c4a0f76f1defb7293db8bd3b",
+        "generated/StateStamp_17inl.c": "7284a23a239db40dab4e1305f07c0f61cfbc4b7a084260aac97f8a2cbebeae61",
+        "generated/StateStamp_18spd.c": "90191d3d1ecc8c72555e7f0866307b08c9a80d3008ea4b4fa7e9baece6620d44",
+        "generated/StateStamp_functions.c": "234faca8e2087901cf942fda8824c6527909eb580fcf760383472c8d031555b8",
+        "generated/StateStamp_records.c": "797f16e4c0c1f4e4a4e5e72c20d197b28ce88e8ba318b0f94514d167a008c10d"
+      }
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "me",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateStamp-me-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "b430cb5c1ac936e43afdd75ade12128bc80a98662e8dc7897b77d18cdcc2e17e",
+      "dynamic_state_selection_failure": false,
+      "backend_error": true,
+      "log_sha256": "4c1a5f6ae42de2745147d2ac9a7d124f33ca42a57410b33bba5db5227b98064f",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "StateStamp",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "x",
+            "valueReference": "0",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.5"
+            }
+          },
+          {
+            "name": "der(x)",
+            "valueReference": "1",
+            "type": "Real",
+            "attributes": {
+              "derivative": "1"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "3",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": [
+          {
+            "index": "2",
+            "dependencies": "",
+            "dependenciesKind": ""
+          }
+        ]
+      },
+      "generated": {
+        "generated/StateStamp.c": "f9784eabdaebfbc119d62139f45785337db6274600d7b98f1396377c4d100481",
+        "generated/StateStamp_01exo.c": "e7a404f1d0743fafafc122c2b84b648eaa90e6a103eb9956a100a57679a66872",
+        "generated/StateStamp_02nls.c": "423b471bd613b0b298c035b03ff730a77297f94db9a63f33169ca0431a3b7a04",
+        "generated/StateStamp_03lsy.c": "a960fb6b8bab592cfa79c38eb367cdc4eed76d7705cbacf6e67436fca2968050",
+        "generated/StateStamp_04set.c": "890b3b9cc0b645130809968104c434d3b3940a474e8d332fe077b3859da356fb",
+        "generated/StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "generated/StateStamp_06inz.c": "83bce2174bd0bb1a636440c88227be7b728a134d494a8a7a6ded565a39c2b05c",
+        "generated/StateStamp_07dly.c": "b6a52c6dc2fc88a03e13524efb3434c7b86666eb052c13997b23e95458b6e0b9",
+        "generated/StateStamp_08bnd.c": "4f22a51e75dcb93bd8d1d0aa59e9e9edb2917e8ae3bf4fafe5b2f431c9b68b27",
+        "generated/StateStamp_09alg.c": "10fa662881685758960219428e0c2bf2ed15de49f6fa61e5afab1fb3168405d6",
+        "generated/StateStamp_10asr.c": "45276d4c1bea5b9bb2c596c1c6fced1d8f861988efd53eeeb6261250f09737dd",
+        "generated/StateStamp_11mix.c": "684625ab9ef1fe3625d2d8b368a7824bdb038a113304838a1b84614f05645673",
+        "generated/StateStamp_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateStamp_12jac.c": "bcd2cb60fa537bdc035354838e8aa82433b4dfc83c66f392792dd57d229b4df8",
+        "generated/StateStamp_12jac.h": "66878e0ef795140ad23022587b8e7cbf99bc139238b9ceeb438af47cab993dcd",
+        "generated/StateStamp_13opt.c": "a75f9bbebf4c57b95e918b4c103a597f210ba5c16dc0937ab0802078962c4810",
+        "generated/StateStamp_13opt.h": "789e035c83f1b434cbd5d87fd0bb5acb812f4513d50a51cac5263df50a6af585",
+        "generated/StateStamp_14lnz.c": "73f1d98c47fcd557afefb47fd7e8cfb892cfcb35e03134b0e84628b358b833b9",
+        "generated/StateStamp_15syn.c": "67b635f9d70ae7748662fb78ff2e6aeb96aeb0795a9e316c3699fb63685d1dcc",
+        "generated/StateStamp_16dae.c": "e2422eba58f633c30a96b18c0707cc76ded5adc5c4a0f76f1defb7293db8bd3b",
+        "generated/StateStamp_17inl.c": "7284a23a239db40dab4e1305f07c0f61cfbc4b7a084260aac97f8a2cbebeae61",
+        "generated/StateStamp_18spd.c": "90191d3d1ecc8c72555e7f0866307b08c9a80d3008ea4b4fa7e9baece6620d44",
+        "generated/StateStamp_FMU.c": "78fd8b2761a2045d632c2cc5ee3dfbab6bb6b40ffdf84b09e36b50e5b18872b4",
+        "generated/StateStamp_FMU.h": "8d781866ded6441a70a0b69dabd99f536f24003003359d3e955bf713a182c43c",
+        "generated/StateStamp_functions.c": "234faca8e2087901cf942fda8824c6527909eb580fcf760383472c8d031555b8",
+        "generated/StateStamp_functions.h": "21ccca461ab21b055f3520bd538260b5bc95cb0172e17ddce040f39a31a3621d",
+        "generated/StateStamp_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateStamp_init_fmu.c": "bab931f8d6b2b2cb8d24f337147b91b2416a966ace8d24cfb6301dca2a2c44bb",
+        "generated/StateStamp_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/StateStamp_model.h": "fe00de1655486c9a64a26710b954ac9cf440a32365cca31a939a3dfce5ed4c08",
+        "generated/StateStamp_records.c": "797f16e4c0c1f4e4a4e5e72c20d197b28ce88e8ba318b0f94514d167a008c10d",
+        "generated/modelDescription.xml": "06b97729d38c9e22c949ad4377d82c8e1c1f0a53bffa313c4b0798e1626dfe3c"
+      }
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "StateStamp-cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "2812792e770a52fb4d531fad1f53c86dc1f2b32d635b2cc7990b79c61fbede9e",
+      "dynamic_state_selection_failure": false,
+      "backend_error": true,
+      "log_sha256": "0c0f969cee7c30bac1f84b433728dad886f2d8539b22f4ef6164c355bbce0b39",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "StateStamp",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "x",
+            "valueReference": "0",
+            "initial": "exact",
+            "type": "Real",
+            "attributes": {
+              "start": "0.5"
+            }
+          },
+          {
+            "name": "der(x)",
+            "valueReference": "1",
+            "type": "Real",
+            "attributes": {
+              "derivative": "1"
+            }
+          },
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "4",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "y",
+            "valueReference": "5",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": [
+          {
+            "index": "2",
+            "dependencies": "",
+            "dependenciesKind": ""
+          }
+        ]
+      },
+      "generated": {
+        "generated/StateStamp.c": "82850d97ed46119f30cb6eeed547ced98cab51ce642171b046c818c829d48bf8",
+        "generated/StateStamp_01exo.c": "e7a404f1d0743fafafc122c2b84b648eaa90e6a103eb9956a100a57679a66872",
+        "generated/StateStamp_02nls.c": "423b471bd613b0b298c035b03ff730a77297f94db9a63f33169ca0431a3b7a04",
+        "generated/StateStamp_03lsy.c": "dbe021e020b4d9db90662d041d2809def87f02237354c48c719dcbbcde6b29e2",
+        "generated/StateStamp_04set.c": "890b3b9cc0b645130809968104c434d3b3940a474e8d332fe077b3859da356fb",
+        "generated/StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "generated/StateStamp_06inz.c": "837ca04d566d41ea1a158b557ba524c84d8e4851379808e8e3ab9968364a59f1",
+        "generated/StateStamp_07dly.c": "b6a52c6dc2fc88a03e13524efb3434c7b86666eb052c13997b23e95458b6e0b9",
+        "generated/StateStamp_08bnd.c": "4f22a51e75dcb93bd8d1d0aa59e9e9edb2917e8ae3bf4fafe5b2f431c9b68b27",
+        "generated/StateStamp_09alg.c": "6622eae5b854a9e9724b4b35e01773772aecbe90c37e89759df1de061570c9b9",
+        "generated/StateStamp_10asr.c": "45276d4c1bea5b9bb2c596c1c6fced1d8f861988efd53eeeb6261250f09737dd",
+        "generated/StateStamp_11mix.c": "684625ab9ef1fe3625d2d8b368a7824bdb038a113304838a1b84614f05645673",
+        "generated/StateStamp_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateStamp_12jac.c": "20d09ad756a160ec5a8eac4d6db88bbd5000bbd8e3c43d864857c228268fd193",
+        "generated/StateStamp_12jac.h": "f8d388b5f87c4637f8bc1b03dfde39cc5ece005fb258b8d43fe127bc64ed44e8",
+        "generated/StateStamp_13opt.c": "a75f9bbebf4c57b95e918b4c103a597f210ba5c16dc0937ab0802078962c4810",
+        "generated/StateStamp_13opt.h": "789e035c83f1b434cbd5d87fd0bb5acb812f4513d50a51cac5263df50a6af585",
+        "generated/StateStamp_14lnz.c": "73f1d98c47fcd557afefb47fd7e8cfb892cfcb35e03134b0e84628b358b833b9",
+        "generated/StateStamp_15syn.c": "67b635f9d70ae7748662fb78ff2e6aeb96aeb0795a9e316c3699fb63685d1dcc",
+        "generated/StateStamp_16dae.c": "e2422eba58f633c30a96b18c0707cc76ded5adc5c4a0f76f1defb7293db8bd3b",
+        "generated/StateStamp_17inl.c": "7284a23a239db40dab4e1305f07c0f61cfbc4b7a084260aac97f8a2cbebeae61",
+        "generated/StateStamp_18spd.c": "90191d3d1ecc8c72555e7f0866307b08c9a80d3008ea4b4fa7e9baece6620d44",
+        "generated/StateStamp_FMU.c": "f6e74591815e548ff74877ec1081f9cd8ec1c6f914623b823cd44d1c67cf5be5",
+        "generated/StateStamp_FMU.h": "068a2e65f305cfc6839c4dea8e71127f3587a13d7d7f7f5ee43889cea749e13a",
+        "generated/StateStamp_functions.c": "234faca8e2087901cf942fda8824c6527909eb580fcf760383472c8d031555b8",
+        "generated/StateStamp_functions.h": "21ccca461ab21b055f3520bd538260b5bc95cb0172e17ddce040f39a31a3621d",
+        "generated/StateStamp_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/StateStamp_init_fmu.c": "0a7d869f7ab0740e21b5c259d60a8757b9ee1a3dd643997b37c74c09f1e364c3",
+        "generated/StateStamp_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/StateStamp_model.h": "eaebbaa5c8b01fb405f0fe186d8d326a111edaf587afd0be393b2a7a8341b9c3",
+        "generated/StateStamp_records.c": "797f16e4c0c1f4e4a4e5e72c20d197b28ce88e8ba318b0f94514d167a008c10d",
+        "generated/modelDescription.xml": "1a17227f45c16d18a90f91fbcde2afaed8e56eac8fb05b4610ec7e84006458da"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "cs",
+        "policy": "disable-output-derivatives",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-cs-disable-output-derivatives",
+      "exit": 0,
+      "artifact_exists": false,
+      "artifact_sha256": null,
+      "dynamic_state_selection_failure": false,
+      "backend_error": true,
+      "log_sha256": "f874d44ab9bcd8d149b9cdefa2e5831b31a42e47d35570f0ba412b86fb72f09b",
+      "generated": {}
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "native",
+        "policy": "force-output-derivatives",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-native-force-output-derivatives",
+      "exit": 0,
+      "artifact_exists": false,
+      "artifact_sha256": null,
+      "dynamic_state_selection_failure": false,
+      "backend_error": true,
+      "log_sha256": "6e9eed752d73c283b32ee3cbd41fb069848f56846d4ff5e20e61502f97fb27fb",
+      "generated": {}
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "me_cs",
+        "policy": "default",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-me_cs-default",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "432d050840fabbc86aed6f5b731a7f9c9f7a3bd3a9c80ce0e6b8a5a72466d398",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "8f0b352f7402b83f2bd4b3b79c4aaf9095288c9819eae16602aa9193fda8cfbb",
+      "metadata": {
+        "interfaces": {
+          "ModelExchange": {
+            "modelIdentifier": "DiscreteInput",
+            "needsExecutionTool": "false",
+            "completedIntegratorStepNotNeeded": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          },
+          "CoSimulation": {
+            "modelIdentifier": "DiscreteInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "u",
+            "valueReference": "1",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "2",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/DiscreteInput.c": "06ea85238202da008976a63979231606954df865038affae70baea846f5b276d",
+        "generated/DiscreteInput_01exo.c": "6f0fbe87a2de5fd5239a7e9b640a6380a49a3bccb3cd60924983b6cf0bcddd47",
+        "generated/DiscreteInput_02nls.c": "7a423f512c23b805b1e3955c7d135efec5ea82dc370d7e48a4414b74c5a8f154",
+        "generated/DiscreteInput_03lsy.c": "ceca94a5a52b686370f50976e0f9fb7b81286f4507bf7595f8e196514fb5baa4",
+        "generated/DiscreteInput_04set.c": "165700ac6d25c32153e0f718e6240d9c9f7ded9ee2f5631fe0c68fc51ba37f04",
+        "generated/DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a",
+        "generated/DiscreteInput_06inz.c": "26de038f875e3653c1cf616c5aa88e313744d3d5a728edc750ce6d803e2e2df9",
+        "generated/DiscreteInput_07dly.c": "b768d3f2b36f16399002b60a7935e7606cf78d0f02dc05b74a5ff662aa6922f8",
+        "generated/DiscreteInput_08bnd.c": "e25d268ac33c2e155d6678ce975867154b7026ec738699fa65c9b0e19de40ee3",
+        "generated/DiscreteInput_09alg.c": "33be023dc2150b01312e11ae0835e4273c367ffef379d62e47009d1775e451e8",
+        "generated/DiscreteInput_10asr.c": "33e22b01edd71788f58cf6ca57934fabe3aa06278b6b5e06e6b1a4ad9cd00ae5",
+        "generated/DiscreteInput_11mix.c": "3f0832b826e35bb65d2505ea8cfa4f4d244ae5e5a5c9fa466d84a711dda5b111",
+        "generated/DiscreteInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_12jac.c": "fd9ce892288930d02fd35329ae819162f99fec3b196389883c5b022f754e4c81",
+        "generated/DiscreteInput_12jac.h": "92b08d0e6033544e4529078216f4e8b9df2363d1beb4ed56930873ce5b979fc5",
+        "generated/DiscreteInput_13opt.c": "2eb2850518014ed1d585f6d5bf74384197629847d7fdecb7e5e00a9b7a8f16ec",
+        "generated/DiscreteInput_13opt.h": "e400b00df2991c74867c64a31f75be456fee91f5184d8833df69a744206cfb63",
+        "generated/DiscreteInput_14lnz.c": "69ca86a1f1c0f3ddfd9b06383cc17ea701b36e6692fe7f08982918fa72818047",
+        "generated/DiscreteInput_15syn.c": "20415bd7d75383e29edbe08d241f99967fda5216f4df6be044509446a2a2fa16",
+        "generated/DiscreteInput_16dae.c": "8aea3c7616e4d38e59c1c14c6ee380b67382ed2e00b671d07830a175cc94ee3b",
+        "generated/DiscreteInput_17inl.c": "78f2cdc58c9e4a3fba201ceec8f342a49cf32158ca8545417f4cf829ba9c90eb",
+        "generated/DiscreteInput_18spd.c": "c68300dc1a0df3e02eaea59e30795b83836252b0a1d52b9974e1f00b80949c6f",
+        "generated/DiscreteInput_FMU.c": "a8f76278f76f5d30a255782737f25984c4f696de54a0ec7d8209f4e4c84c7ae1",
+        "generated/DiscreteInput_FMU.h": "fd29529e3e16136f0ca307f83eeb2cd113013e19a09d1fed16977451064012ee",
+        "generated/DiscreteInput_functions.c": "387a8452bde5ca21cca66b4b327b5b6ec3641bedfb75556fb351fd84cad1a050",
+        "generated/DiscreteInput_functions.h": "972585660d537d883840518cbade55c3dbf18052aa7b49f2a795b29bd656f526",
+        "generated/DiscreteInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_init_fmu.c": "a63acb4ec0c7f4626f7bf8c4302e6626688848d8b12f5b087cf16ef4bac2bd6e",
+        "generated/DiscreteInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "generated/DiscreteInput_records.c": "230f67f1c156c854fbed016453f0040f143f92cc073d649e1ff04d9ee3099efc",
+        "generated/modelDescription.xml": "16e9f07bbc721b8cc859db6e8a9d25122199933e53b68665c663ae63a8145cdb"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "cs",
+        "policy": "default",
+        "repeat": true
+      },
+      "folder": "DiscreteInput-cs-default-repeat",
+      "exit": 0,
+      "artifact_exists": true,
+      "artifact_sha256": "cd2b13d516ba22982fd1e5459665c38a473b37223bca6a20d89ce8cfc59bf656",
+      "dynamic_state_selection_failure": false,
+      "backend_error": false,
+      "log_sha256": "372cb19d05492e9451ccf531840d44befa83419292692b8edad8779a2b99ad16",
+      "metadata": {
+        "interfaces": {
+          "CoSimulation": {
+            "modelIdentifier": "DiscreteInput",
+            "needsExecutionTool": "false",
+            "canHandleVariableCommunicationStepSize": "true",
+            "canInterpolateInputs": "true",
+            "maxOutputDerivativeOrder": "1",
+            "canRunAsynchronuously": "false",
+            "canBeInstantiatedOnlyOncePerProcess": "false",
+            "canNotUseMemoryManagementFunctions": "false",
+            "canGetAndSetFMUstate": "false",
+            "canSerializeFMUstate": "false",
+            "providesDirectionalDerivative": "false"
+          }
+        },
+        "variables": [
+          {
+            "name": "der(_D_outputAlias_y)",
+            "valueReference": "0",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "_D_y_der",
+            "valueReference": "2",
+            "type": "Real",
+            "attributes": {}
+          },
+          {
+            "name": "u",
+            "valueReference": "3",
+            "causality": "input",
+            "type": "Real",
+            "attributes": {
+              "start": "1.0"
+            }
+          },
+          {
+            "name": "y",
+            "valueReference": "4",
+            "variability": "discrete",
+            "causality": "output",
+            "type": "Real",
+            "attributes": {}
+          }
+        ],
+        "derivatives": []
+      },
+      "generated": {
+        "generated/DiscreteInput.c": "f7982117aa4d8db305272f65c8c6e5f93fd5965c5ebdf5d0e9bb6a3fa813ee27",
+        "generated/DiscreteInput_01exo.c": "6f0fbe87a2de5fd5239a7e9b640a6380a49a3bccb3cd60924983b6cf0bcddd47",
+        "generated/DiscreteInput_02nls.c": "7a423f512c23b805b1e3955c7d135efec5ea82dc370d7e48a4414b74c5a8f154",
+        "generated/DiscreteInput_03lsy.c": "c74e416ce2a69daf8f921f3705a4081a4fc9d90ab43f10e1d4c2cb14f40a89c9",
+        "generated/DiscreteInput_04set.c": "165700ac6d25c32153e0f718e6240d9c9f7ded9ee2f5631fe0c68fc51ba37f04",
+        "generated/DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a",
+        "generated/DiscreteInput_06inz.c": "ebc2574a073d1a2ea85f1fc0bed43548a70724bde6ebefda7f9677c5c3a7e2a5",
+        "generated/DiscreteInput_07dly.c": "b768d3f2b36f16399002b60a7935e7606cf78d0f02dc05b74a5ff662aa6922f8",
+        "generated/DiscreteInput_08bnd.c": "e25d268ac33c2e155d6678ce975867154b7026ec738699fa65c9b0e19de40ee3",
+        "generated/DiscreteInput_09alg.c": "0e14227c897216354ab9bb4cd454c1d3666ddf8b653c20df9cbf6e395e0bd3fb",
+        "generated/DiscreteInput_10asr.c": "33e22b01edd71788f58cf6ca57934fabe3aa06278b6b5e06e6b1a4ad9cd00ae5",
+        "generated/DiscreteInput_11mix.c": "3f0832b826e35bb65d2505ea8cfa4f4d244ae5e5a5c9fa466d84a711dda5b111",
+        "generated/DiscreteInput_11mix.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_12jac.c": "f5c89a6807adeea6e664aa0f3de82053873e57cde5830a86ae9162113f061dad",
+        "generated/DiscreteInput_12jac.h": "ed64cce4af748113030c3be2f71cec9a10473219edd9cd2585cdaacbad1481b9",
+        "generated/DiscreteInput_13opt.c": "2eb2850518014ed1d585f6d5bf74384197629847d7fdecb7e5e00a9b7a8f16ec",
+        "generated/DiscreteInput_13opt.h": "e400b00df2991c74867c64a31f75be456fee91f5184d8833df69a744206cfb63",
+        "generated/DiscreteInput_14lnz.c": "69ca86a1f1c0f3ddfd9b06383cc17ea701b36e6692fe7f08982918fa72818047",
+        "generated/DiscreteInput_15syn.c": "20415bd7d75383e29edbe08d241f99967fda5216f4df6be044509446a2a2fa16",
+        "generated/DiscreteInput_16dae.c": "8aea3c7616e4d38e59c1c14c6ee380b67382ed2e00b671d07830a175cc94ee3b",
+        "generated/DiscreteInput_17inl.c": "78f2cdc58c9e4a3fba201ceec8f342a49cf32158ca8545417f4cf829ba9c90eb",
+        "generated/DiscreteInput_18spd.c": "c68300dc1a0df3e02eaea59e30795b83836252b0a1d52b9974e1f00b80949c6f",
+        "generated/DiscreteInput_FMU.c": "3bec1720cea2231e0c6f00cf3cca2c214612703c7be7355635b0d722bacdc1dd",
+        "generated/DiscreteInput_FMU.h": "84a8455c7fc08c7b19769cb362183fcbed0fff8afb7346f3c6a8360e9b2f1406",
+        "generated/DiscreteInput_functions.c": "387a8452bde5ca21cca66b4b327b5b6ec3641bedfb75556fb351fd84cad1a050",
+        "generated/DiscreteInput_functions.h": "972585660d537d883840518cbade55c3dbf18052aa7b49f2a795b29bd656f526",
+        "generated/DiscreteInput_includes.h": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generated/DiscreteInput_init_fmu.c": "91d83de9f9f596920647fed1c5b3df538527e53202cbb63f1ca47fd0d924da92",
+        "generated/DiscreteInput_literals.h": "378bb920bc0ab217c36fe33a99e7ae06cb3fb08b8b732420541adfc8d73579f9",
+        "generated/DiscreteInput_model.h": "06fe9674a65e5c33021ec165f75fe7ad0e2367e1576e3732a7dffdcd88a2cc8f",
+        "generated/DiscreteInput_records.c": "230f67f1c156c854fbed016453f0040f143f92cc073d649e1ff04d9ee3099efc",
+        "generated/modelDescription.xml": "5c503955a8f07064e2aa439c08a2fb7f543f0597b81cdb803ef029c469d8934b"
+      }
+    }
+  ],
+  "workers": [
+    {
+      "folder": "DiscreteInput-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-cs-default/DiscreteInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-cs-default/fmpy/DiscreteInput_ARM64.fmu",
+        "source_sha256": "88ef9c6fa129fccb713d20c55c9dfd46973806620995a6441e25d99fe2b62ebb",
+        "destination_sha256": "45451fa2f764a107926a0637c2d09af4e5cedc6b8309fa26037285a85c719b4f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "45451fa2f764a107926a0637c2d09af4e5cedc6b8309fa26037285a85c719b4f",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    },
+    {
+      "folder": "LocalInput-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/LocalInput-cs-default/LocalInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/LocalInput-cs-default/fmpy/LocalInput_ARM64.fmu",
+        "source_sha256": "33c8814de22302074e4961b758ee9a0a4267672c4330b14c743f4c5f26d937e1",
+        "destination_sha256": "57bdf4d677479700ed0a87fd3511bfa3030209ec366990e8f50e5c4660330c14",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "57bdf4d677479700ed0a87fd3511bfa3030209ec366990e8f50e5c4660330c14",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "local",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    },
+    {
+      "folder": "ImplicitInput-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-cs-default/ImplicitInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-cs-default/fmpy/ImplicitInput_ARM64.fmu",
+        "source_sha256": "f296b11baf411c43f9744518b7144fdf440a6c57a59b4f792472c58fbe36506b",
+        "destination_sha256": "fefb50fde1f853e1107ee3683c38096d62f829c7b750dfd0b2e7cd9f89ecf22e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "fefb50fde1f853e1107ee3683c38096d62f829c7b750dfd0b2e7cd9f89ecf22e",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    },
+    {
+      "folder": "ParameterCapture-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ParameterCapture-cs-default/ParameterCapture.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ParameterCapture-cs-default/fmpy/ParameterCapture_ARM64.fmu",
+        "source_sha256": "0b368a315658ee0dec89776935150b90ca882e18c3915d25c0e9691347b17b31",
+        "destination_sha256": "3474b4c1367e4d7c30fcf7c99aea25ea21d5be67a5ccda7a204143113bef7bed",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "3474b4c1367e4d7c30fcf7c99aea25ea21d5be67a5ccda7a204143113bef7bed",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    },
+    {
+      "folder": "StateInput-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateInput-cs-default/StateInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateInput-cs-default/fmpy/StateInput_ARM64.fmu",
+        "source_sha256": "998d23d3b4bc57c477b0bf7040a4d1277006466e6f382dde356590b48e77d0d0",
+        "destination_sha256": "71d4291445f34d83b72bd705ec0ed6d6c9523cc91c4e523a8a3aac591cc3167f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "71d4291445f34d83b72bd705ec0ed6d6c9523cc91c4e523a8a3aac591cc3167f",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    },
+    {
+      "folder": "StateStamp-cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateStamp-cs-default/StateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateStamp-cs-default/fmpy/StateStamp_ARM64.fmu",
+        "source_sha256": "2812792e770a52fb4d531fad1f53c86dc1f2b32d635b2cc7990b79c61fbede9e",
+        "destination_sha256": "eef80e8c629e6c7f7935d04ebec08c68ade4d674e40b678671b116f6c071e1af",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "eef80e8c629e6c7f7935d04ebec08c68ade4d674e40b678671b116f6c071e1af",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": -1.0,
+          "expected": -1.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 0.5,
+          "expected": 0.5,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.5,
+          "expected": 1.5,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "folder": "DiscreteInput-me_cs-default",
+      "exit": 0,
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-me_cs-default/DiscreteInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-me_cs-default/fmpy/DiscreteInput_ARM64.fmu",
+        "source_sha256": "432d050840fabbc86aed6f5b731a7f9c9f7a3bd3a9c80ce0e6b8a5a72466d398",
+        "destination_sha256": "cc2e48738b285f801df0eb1c07573c9c901789a8700d30cb97f2f60846830d6d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "status": "PASS",
+      "fmu_sha256": "cc2e48738b285f801df0eb1c07573c9c901789a8700d30cb97f2f60846830d6d",
+      "fmpy_version": "0.3.32",
+      "observations": [
+        {
+          "end": 0.0,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.25,
+          "y": 0.0,
+          "expected": 0.0,
+          "error": 0.0
+        },
+        {
+          "end": 0.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.25,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        },
+        {
+          "end": 1.75,
+          "y": 1.0,
+          "expected": 1.0,
+          "error": 0.0
+        }
+      ],
+      "variable": {
+        "name": "y",
+        "type": "Real",
+        "causality": "output",
+        "variability": "discrete"
+      },
+      "maxOutputDerivativeOrder": 1,
+      "derivative_observations": [],
+      "csv_sha256": "fe86cb28fe40c5c544c71e63d0a8252a4ef737dd4db1e7b6dd41ffc440d6e2d3"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "--version"
+      ],
+      "exit": 0,
+      "log": "version.log",
+      "sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-native-default/compiler.log",
+      "sha256": "1169bed6238caec2687617b6a4631af3673ba71bf957182263454ac43592cfb4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-me-default/compiler.log",
+      "sha256": "6883270b84ccaab77ce301913268d97c89555c260d3f59ee3b5adc89ce516c7f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-cs-default/compiler.log",
+      "sha256": "6515d5ba6138c3548b0bce91f4d74f9386eeef677f74b8b545d417bfd46e945d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "LocalInput-native-default/compiler.log",
+      "sha256": "e8904b848d7bd056ed964e488bb784b6e4a061509a607474d65ba3f2a3286330"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "LocalInput-me-default/compiler.log",
+      "sha256": "7ce839be2c66a4ed9492299282af2415dc914589960d9b2153d567d298071f92"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "LocalInput-cs-default/compiler.log",
+      "sha256": "8dc667fafb7f27739749fda53ece5c1e5cbebe5bde03a9f06331dfd937d3ba84"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ImplicitInput-native-default/compiler.log",
+      "sha256": "0a4ec2fd789840c5045def0fec256a0433fa28c156a33cc812ee8210f5f62500"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ImplicitInput-me-default/compiler.log",
+      "sha256": "7185c31b57bdd46b248fd9eb4b7dcb5fa5a43f3edaedddde6f106739bb085656"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ImplicitInput-cs-default/compiler.log",
+      "sha256": "1944d6bb1db0369204d6e05659e4440a5cb4b7d61fb8717a873085e3e3e27a07"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ParameterCapture-native-default/compiler.log",
+      "sha256": "e4ab0c4063ca266ef3ca269bb108d9fc466274378b6375a5a1820376143ca7e3"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ParameterCapture-me-default/compiler.log",
+      "sha256": "c0d962cad182c1e01c99f80075c7e1048bb674b5f388d517aec724ac090277ff"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "ParameterCapture-cs-default/compiler.log",
+      "sha256": "c6c7b2d650b9c8feeff4fdbaa796b28bb28f4c93f7f97fe1b94740fb73f6d5f7"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateInput-native-default/compiler.log",
+      "sha256": "0dd9dee4c567e81f330f7323bbe502efa0bc5f5245264573d985f676f0af312d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateInput-me-default/compiler.log",
+      "sha256": "7483e7dcf65b261420a209ed9a16edc50dcf837d9bba08ae388fdb574d26ae68"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateInput-cs-default/compiler.log",
+      "sha256": "5037285f0c2d273e6fcf44024c7188636515a8643fefe53e3c3f8d0841fdd78f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateStamp-native-default/compiler.log",
+      "sha256": "9e7ec3ddcac01dc7d1df02c109385e4d9915078d75ab519e7b4d1f91effa87f7"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateStamp-me-default/compiler.log",
+      "sha256": "4c1a5f6ae42de2745147d2ac9a7d124f33ca42a57410b33bba5db5227b98064f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "StateStamp-cs-default/compiler.log",
+      "sha256": "0c0f969cee7c30bac1f84b433728dad886f2d8539b22f4ef6164c355bbce0b39"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-cs-disable-output-derivatives/compiler.log",
+      "sha256": "f874d44ab9bcd8d149b9cdefa2e5831b31a42e47d35570f0ba412b86fb72f09b"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-native-force-output-derivatives/compiler.log",
+      "sha256": "6e9eed752d73c283b32ee3cbd41fb069848f56846d4ff5e20e61502f97fb27fb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-me_cs-default/compiler.log",
+      "sha256": "8f0b352f7402b83f2bd4b3b79c4aaf9095288c9819eae16602aa9193fda8cfbb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-cs-default-repeat/compiler.log",
+      "sha256": "372cb19d05492e9451ccf531840d44befa83419292692b8edad8779a2b99ad16"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-cs-default/fmpy/DiscreteInput_ARM64.fmu",
+        "DiscreteInput",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-cs-default/fmpy/worker.log",
+      "sha256": "86707153c78ef6234f76d9dba4d843467d52e4ed209693280969a084e1697aa5"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/LocalInput-cs-default/fmpy/LocalInput_ARM64.fmu",
+        "LocalInput",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/LocalInput-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "LocalInput-cs-default/fmpy/worker.log",
+      "sha256": "24d4b7c3bcb3941dcd505ef66e1bc04c5c65cf8489fe66d29c23d5b350d11b84"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-cs-default/fmpy/ImplicitInput_ARM64.fmu",
+        "ImplicitInput",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "ImplicitInput-cs-default/fmpy/worker.log",
+      "sha256": "f321033cae4215c1e8238ff009e67fbec057b1c506552a7de8d1360999278f9a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ParameterCapture-cs-default/fmpy/ParameterCapture_ARM64.fmu",
+        "ParameterCapture",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ParameterCapture-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "ParameterCapture-cs-default/fmpy/worker.log",
+      "sha256": "8c8ed41299d43370d5a10f8edf848a1284c48362ccb3b79e9751e930c6e5cf0f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateInput-cs-default/fmpy/StateInput_ARM64.fmu",
+        "StateInput",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateInput-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "StateInput-cs-default/fmpy/worker.log",
+      "sha256": "34ae4445a4faecdd182aed5254289f449c90258807f52b5330505b9621250384"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateStamp-cs-default/fmpy/StateStamp_ARM64.fmu",
+        "StateStamp",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/StateStamp-cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "StateStamp-cs-default/fmpy/worker.log",
+      "sha256": "895dfd4c6ad2ec87d7df8347fd312f33fb69127663cf32b626cd2262060accbb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-discrete-output-20261112/scripts/run-discrete-output.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-me_cs-default/fmpy/DiscreteInput_ARM64.fmu",
+        "DiscreteInput",
+        "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-me_cs-default/fmpy"
+      ],
+      "exit": 0,
+      "log": "DiscreteInput-me_cs-default/fmpy/worker.log",
+      "sha256": "4bd74f091c2b05ce390ac7aa830ab75138125793396b4b77a0c039010d634dbf"
+    }
+  ],
+  "inputs": {
+    "scripts/run-discrete-output.py": "73e4259a8ff2fe75685f1bef6f58dfec7e8c35c8d963a4edd59af1a2c31bd6a8",
+    "research/DISCRETE-OUTPUT-REDUCTION-ADDENDUM.json": "477cb6514a89115127530fcc6876e00031c1ff0cab655cb144d5a8c939e745c4",
+    "scripts/prepare-arm64-fmu.py": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0",
+    "models/discrete-output/ContinuousOutput.mo": "d576d3e3a3720b649fdbe12f198b84e305653ef22ae7382215d0df39ebec5a16",
+    "models/discrete-output/DiscreteConstant.mo": "7216842a0f7d1483ce501b8243a968f1332290e1c35cfc26c30d646552dbc58c",
+    "models/discrete-output/DiscreteInput.mo": "1031081867695d0e594c0fa9945100c203a442ecd05f8579a759a0d34ea11b2b",
+    "models/discrete-output/DiscreteStamp.mo": "95e43349b99fdf3414b06dc7a7bb9600925ed4815c19fee8637cd63ad282e6b3",
+    "models/discrete-output/ImplicitInput.mo": "e694593134f7c380dc2ecad95fa8675a8eb4010246d085cdb64a36222e424f83",
+    "models/discrete-output/ImplicitStamp.mo": "787fac5befaa9b721c4d8b6cd8c49598061418df2841a9a51933c0aad8f37879",
+    "models/discrete-output/IntegerCounter.mo": "a94e247013afb312db76a7ce6083cc071887b1b25ed883f5b824e5c6ff724597",
+    "models/discrete-output/LocalInput.mo": "5335fd669ecea12db48b721f25afd3fb81e514caf586e1477f1e0dd06356365c",
+    "models/discrete-output/LocalStamp.mo": "0e7fa0bca502b8b3266529a00a1967590dbf2cb7e890ac7de0c7c7eb21243bc4",
+    "models/discrete-output/ParameterCapture.mo": "024ee4a65218fa80fa7e00963046ffd7e5402a9ea812d8e9ecdb19c4c7595ed2",
+    "models/discrete-output/ScheduledResetCS.mo": "a572ba5b9c4c2a2e7399326ec80c35c5c4d626a9050890cf8b9625a4955341bf",
+    "models/discrete-output/StateInput.mo": "3d16e07c1243de85739abde4f5fa4dab9cc287713029831e229e08df32e5e651",
+    "models/discrete-output/StateStamp.mo": "b5d5e52fd127b9201985c96fc804c1285e3d4439b88061b46660b0ad8fe6fd2f"
+  },
+  "protected_before": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "base_commit": "bcbc068b7769eacca94eb3ec5298cdb2041fbfa3",
+  "protected_after": {
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc": "83dc8236e6b5f6fb9f98e9d61f0999457b7fae1bf0212b5777f0e3090c971e41",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaFMIRuntimeC.a": "2db252374ff5c1ee817b17d5cbf66f09c10b06e3d9e3c343078443a1ff2d6499",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit": "45dd2334707b5209618ebcaea2ce83137a8c3bf7e18eaca646e26342d76c0318",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin": "6d8a538a35d192856460e251b1d19625486dc4d6f4df68c205cd8cff7cdd515b",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/modelica-fmi": "4cf9c1372054516c8c6ab966b79a4ef1463bf3735d621da5716c0783e3c8d06e",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/Resources/Library/darwin64/libModelicaFMI.dylib": "4b0f4640a6254c823ff26eac7e6ef280bdaf95ed5a92b4c65945154938b3d7bc"
+  },
+  "protected_unchanged": true
+}

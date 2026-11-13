@@ -1,0 +1,640 @@
+{
+  "status": "VERIFIED_FINDINGS",
+  "script_sha256": "679b6d4add4474f41cd5e7caddb3477c32efa86aa6ad3dc566e69cb733fe6434",
+  "cases": [
+    {
+      "folder": "matrix/DiscreteStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/DiscreteStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/DiscreteStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/LocalStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/LocalStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/LocalStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ImplicitStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/ImplicitStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ImplicitStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/IntegerCounter-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/IntegerCounter-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/IntegerCounter-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ContinuousOutput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 16,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/ContinuousOutput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ContinuousOutput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/DiscreteConstant-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/DiscreteConstant-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/DiscreteConstant-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ScheduledResetCS-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 17,
+      "max_abs": "1.729453023798255797935704161439215533073625E-11"
+    },
+    {
+      "folder": "matrix/ScheduledResetCS-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/ScheduledResetCS-cs-default",
+      "classification": "state_selection_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "matrix/DiscreteStamp-cs-disable-output-derivatives",
+      "classification": "template_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "matrix/ScheduledResetCS-cs-disable-output-derivatives",
+      "classification": "template_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "matrix/ContinuousOutput-cs-disable-output-derivatives",
+      "classification": "template_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "matrix/DiscreteStamp-native-force-output-derivatives",
+      "classification": "nondifferentiable_derivative",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "matrix/ContinuousOutput-native-force-output-derivatives",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 16,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/DiscreteStamp-me_cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/DiscreteStamp-cs-default-repeat",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "matrix/LocalStamp-cs-default-repeat",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/DiscreteInput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/DiscreteInput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/DiscreteInput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/LocalInput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/LocalInput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/LocalInput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/ImplicitInput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/ImplicitInput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/ImplicitInput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/ParameterCapture-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/ParameterCapture-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/ParameterCapture-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/StateInput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/StateInput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/StateInput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/StateStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "reduction/StateStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/StateStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/DiscreteInput-cs-disable-output-derivatives",
+      "classification": "template_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "reduction/DiscreteInput-native-force-output-derivatives",
+      "classification": "nondifferentiable_derivative",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "reduction/DiscreteInput-me_cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "reduction/DiscreteInput-cs-default-repeat",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateInput-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/OutputStateInput-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateInput-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-cs-default",
+      "classification": "state_selection_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    },
+    {
+      "folder": "state-reduction/ResetLocalStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "state-reduction/ResetLocalStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetLocalStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetStateStamp-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "state-reduction/ResetStateStamp-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetStateStamp-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateConstant-native-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true,
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "state-reduction/OutputStateConstant-me-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateConstant-cs-default",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-cs-default-repeat",
+      "classification": "artifact",
+      "process_exit": 0,
+      "artifact_exists": true
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-cs-default-repeat",
+      "classification": "state_selection_failure",
+      "process_exit": 0,
+      "artifact_exists": false
+    }
+  ],
+  "workers": [
+    {
+      "folder": "matrix/LocalStamp-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/IntegerCounter-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/ContinuousOutput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/DiscreteStamp-cs-disable-output-derivatives",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "matrix/ContinuousOutput-cs-disable-output-derivatives",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "matrix/DiscreteStamp-me_cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/DiscreteInput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/LocalInput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/ImplicitInput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/ParameterCapture-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/StateInput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/StateStamp-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "reduction/DiscreteInput-me_cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/OutputStateInput-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-cs-default",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "state-reduction/ResetLocalStamp-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/ResetStateStamp-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "state-reduction/OutputStateConstant-cs-default",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/DiscreteStamp-cs-default/followup",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    },
+    {
+      "folder": "matrix/ImplicitStamp-cs-default/followup",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0"
+    }
+  ],
+  "repeats": [
+    {
+      "folder": "matrix/DiscreteStamp-cs-default-repeat",
+      "classification_and_flatten_identical": true,
+      "full_normalized_log_identical": true
+    },
+    {
+      "folder": "matrix/LocalStamp-cs-default-repeat",
+      "classification_and_flatten_identical": true,
+      "full_normalized_log_identical": true
+    },
+    {
+      "folder": "reduction/DiscreteInput-cs-default-repeat",
+      "classification_and_flatten_identical": true,
+      "full_normalized_log_identical": true
+    },
+    {
+      "folder": "state-reduction/OutputStateStamp-cs-default-repeat",
+      "classification_and_flatten_identical": true,
+      "full_normalized_log_identical": true
+    },
+    {
+      "folder": "state-reduction/ResetOutputStamp-cs-default-repeat",
+      "classification_and_flatten_identical": true,
+      "full_normalized_log_identical": true
+    }
+  ],
+  "compiler_cases": 71,
+  "classifications": {
+    "artifact": 62,
+    "state_selection_failure": 3,
+    "template_failure": 4,
+    "nondifferentiable_derivative": 2
+  },
+  "native_points": 355,
+  "worker_points": 90,
+  "max_numerical_abs": "1.729453023798255797935704161439215533073625E-11",
+  "workers_pass": 18,
+  "workers_skipped": 3,
+  "protected_files_unchanged": 6,
+  "limits": [
+    "Successful artifact creation is not full FMI acceptance.",
+    "Three missing-FMU workers remain skipped, not passed.",
+    "Native event-neighborhood rows allow either analytic pre/post state; no event-time accuracy claim.",
+    "FMPy workers check y only; native CSV verification also checks x/der(x) where present."
+  ]
+}

@@ -1,0 +1,24 @@
+true
+""
+"Check of LocalInput completed successfully.
+Class LocalInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class LocalInput
+  input Real u(start = 1.0);
+  discrete Real y(start = 0.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = u;
+  end when;
+end LocalInput;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/LocalInput-me-default/LocalInput.fmu"
+""

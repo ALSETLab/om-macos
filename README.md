@@ -114,3 +114,7 @@ The [solver-local clock experiment](docs/ELAPSED-CLOCK-CANDIDATE.md) passes all1
 ## Clock-resolution and aging boundaries, 2026-11-12
 
 The [next bounded investigation](docs/CLOCK-RESOLUTION-BOUNDARY.md) passes all 74 unchanged-input aging trajectories through elapsed 2^20 seconds, reusing the existing experimental FMUs. The native root matrix retains six fatal stops and finds four completed absolute-clock root-time misses; neither clock representation provides general root-enabled clearance. [Evidence](results/clock-resolution-20261112/README.md) preserves all 124 CSVs/logs, independent checks and source/binary binding. Installed runtimes remain unchanged. The next bounded task is the separate minimal CS discrete-output exporter reproducer.
+
+## Minimal discrete-output export failure, 2026-11-12
+
+The [exporter reduction](docs/DISCRETE-OUTPUT-EXPORT.md) isolates a two-variable failure involving a reinitialized continuous output state and a sampled discrete Real output. Native simulation and ME export succeed; CS-only export fails reproducibly. Three single-change controls pass, while simple discrete outputs alone export successfully. [Evidence](results/discrete-output-20261112/README.md) records 71 compiler cases, all 18 runnable FMI checks passing and three missing-FMU skips. No installed compiler/runtime changed; a consistent backend/codegen repair remains next.

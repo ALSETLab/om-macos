@@ -1,0 +1,66 @@
+version.log
+DiscreteInput-native-default/compiler.log
+DiscreteInput-me-default/compiler.log
+DiscreteInput-cs-default/compiler.log
+LocalInput-native-default/compiler.log
+LocalInput-me-default/compiler.log
+LocalInput-cs-default/compiler.log
+ImplicitInput-native-default/compiler.log
+ImplicitInput-me-default/compiler.log
+ImplicitInput-cs-default/compiler.log
+ParameterCapture-native-default/compiler.log
+ParameterCapture-me-default/compiler.log
+ParameterCapture-cs-default/compiler.log
+StateInput-native-default/compiler.log
+StateInput-me-default/compiler.log
+StateInput-cs-default/compiler.log
+StateStamp-native-default/compiler.log
+StateStamp-me-default/compiler.log
+StateStamp-cs-default/compiler.log
+DiscreteInput-cs-disable-output-derivatives/compiler.log
+DiscreteInput-native-force-output-derivatives/compiler.log
+DiscreteInput-me_cs-default/compiler.log
+DiscreteInput-cs-default-repeat/compiler.log
+DiscreteInput-cs-default/fmpy/worker.log
+LocalInput-cs-default/fmpy/worker.log
+ImplicitInput-cs-default/fmpy/worker.log
+ParameterCapture-cs-default/fmpy/worker.log
+StateInput-cs-default/fmpy/worker.log
+StateStamp-cs-default/fmpy/worker.log
+DiscreteInput-me_cs-default/fmpy/worker.log
+{
+  "status": "COLLECTED_FINDINGS",
+  "compiler_cases": 22,
+  "artifacts": 20,
+  "state_selection_failures": 0,
+  "workers": [
+    {
+      "folder": "DiscreteInput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "LocalInput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "ImplicitInput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "ParameterCapture-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "StateInput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "StateStamp-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "DiscreteInput-me_cs-default",
+      "status": "PASS"
+    }
+  ]
+}

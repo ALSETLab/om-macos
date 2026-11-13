@@ -1,0 +1,7 @@
+loadFile("DiscreteStamp.mo"); getErrorString();
+checkModel(DiscreteStamp); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(DiscreteStamp); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(DiscreteStamp,version="2.0",fmuType="me",fileNamePrefix="DiscreteStamp",platforms={"static"}); getErrorString();

@@ -1,0 +1,43 @@
+true
+""
+"Check of ResetOutputStamp completed successfully.
+Class ResetOutputStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ResetOutputStamp
+  discrete output Real y(start = -1.0, fixed = true);
+  output Real x(start = 0.5, fixed = true);
+equation
+  der(x) = 1.0;
+  when sample(0.5, 1.0) then
+    reinit(x, -0.75);
+    y = time;
+  end when;
+end ResetOutputStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/state-reduction/ResetOutputStamp-native-default/ResetOutputStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ResetOutputStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.004305738,
+    timeBackend = 0.006160783,
+    timeSimCode = 0.0022279400000000003,
+    timeTemplates = 0.002212729,
+    timeCompile = 0.37795899200000005,
+    timeSimulation = 0.10557746000000001,
+    timeTotal = 0.49857619500000006
+end SimulationResult;
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+"

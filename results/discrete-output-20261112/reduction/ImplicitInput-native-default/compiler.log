@@ -1,0 +1,37 @@
+true
+""
+"Check of ImplicitInput completed successfully.
+Class ImplicitInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ImplicitInput
+  input Real u(start = 1.0);
+  output Real y(start = 0.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = u;
+  end when;
+end ImplicitInput;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-native-default/ImplicitInput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ImplicitInput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0035958640000000003,
+    timeBackend = 0.005310976,
+    timeSimCode = 0.002093091,
+    timeTemplates = 0.0021330660000000003,
+    timeCompile = 0.379973691,
+    timeSimulation = 0.108059026,
+    timeTotal = 0.501281457
+end SimulationResult;
+""

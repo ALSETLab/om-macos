@@ -1,0 +1,36 @@
+true
+""
+"Check of IntegerCounter completed successfully.
+Class IntegerCounter has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class IntegerCounter
+  output Integer y(start = 0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = pre(y) + 1;
+  end when;
+end IntegerCounter;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/IntegerCounter-native-default/IntegerCounter_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'IntegerCounter', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.004494502,
+    timeBackend = 0.005381701,
+    timeSimCode = 0.002123144,
+    timeTemplates = 0.001918472,
+    timeCompile = 0.38133837600000003,
+    timeSimulation = 0.09546517900000001,
+    timeTotal = 0.49085995400000004
+end SimulationResult;
+""

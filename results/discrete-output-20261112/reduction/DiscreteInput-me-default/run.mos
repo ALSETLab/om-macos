@@ -1,0 +1,7 @@
+loadFile("DiscreteInput.mo"); getErrorString();
+checkModel(DiscreteInput); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(DiscreteInput); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(DiscreteInput,version="2.0",fmuType="me",fileNamePrefix="DiscreteInput",platforms={"static"}); getErrorString();

@@ -1,0 +1,35 @@
+true
+""
+"Check of ScheduledResetCS completed successfully.
+Class ScheduledResetCS has 6 equation(s) and 6 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ScheduledResetCS \"One scheduled sample event resets a scalar state and records its held input\"
+  parameter Real eventTime = 1.0;
+  input Real u(start = 1.0);
+  output Real x(start = 0.5, fixed = true);
+  output Real y;
+  discrete output Integer eventCount(start = 0, fixed = true);
+  discrete output Real eventStamp(start = -1.0, fixed = true);
+  discrete output Real eventInput(start = 0.0, fixed = true);
+equation
+  der(x) = u - 2.0 * x;
+  y = x + 0.25 * u;
+  when sample(eventTime, 10.0) then
+    reinit(x, -0.75);
+    eventCount = pre(eventCount) + 1;
+    eventStamp = time;
+    eventInput = u;
+  end when;
+end ScheduledResetCS;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ScheduledResetCS-me-default/ScheduledResetCS.fmu"
+"[/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ScheduledResetCS-me-default/ScheduledResetCS.mo:6:3-6:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+"

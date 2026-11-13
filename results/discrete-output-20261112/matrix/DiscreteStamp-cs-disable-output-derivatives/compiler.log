@@ -1,0 +1,24 @@
+true
+""
+"Check of DiscreteStamp completed successfully.
+Class DiscreteStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class DiscreteStamp
+  discrete output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end DiscreteStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+""
+"Error: Template error: A template call failed (/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib: closure2_inFun). One possible reason could be that a template imported function call failed (which should not happen for functions called from within template code; templates assert pure 'match'/non-failing semantics).
+"

@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "collector_sha256": "0515362e0990e7a6e5c4e9097608c9edba40769fa8efa62270d853cb3da0965f",
+  "files": [
+    {
+      "source": "OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo",
+      "sha256": "cd5ea4751cba9cb70144d7b2247e818bb6dd44d85de23ece16442af3f8b779e6",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "1840-1875": "1840: public function introduceOutputRealDerivatives\n1841: \"Find output variables of Real type and replace them with derivative equation\n1842:  (e.g) output Real y;\n1843:   $y_der = der(y)\n1844:  \"\n1845:   input BackendDAE.BackendDAE inDAE;\n1846:   output BackendDAE.BackendDAE outDAE;\n1847: protected\n1848:   BackendDAE.EqSystem currentSystem;\n1849:   DAE.ComponentRef newCref;\n1850:   DAE.Exp lhs, rhs;\n1851:   list<BackendDAE.Equation> newEqnlst;\n1852:   list<BackendDAE.Var> daeVarsLst;\n1853: algorithm\n1854:   {currentSystem} := inDAE.eqs;\n1855:   daeVarsLst := {};\n1856:   newEqnlst := {};\n1857:   for var in BackendVariable.varList(currentSystem.orderedVars) loop\n1858:     if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) then\n1859:       newCref := ComponentReference.appendStringLastIdent(\"_der\", var.varName); // append _der\n1860:       newCref := ComponentReference.prependStringCref(\"$\", newCref); // prepend $\n1861:       daeVarsLst := BackendVariable.makeVar(newCref) :: daeVarsLst;\n1862:       lhs := Expression.crefExp(newCref);\n1863:       rhs := IndexReduction.makeder(BackendVariable.varExp(var));\n1864:       newEqnlst := BackendEquation.generateEquation(lhs, rhs, DAE.emptyElementSource, BackendDAE.EQ_ATTR_DEFAULT_BINDING) :: newEqnlst;\n1865:     end if;\n1866:   end for;\n1867:   //BackendDump.dumpEquationList(newEqnlst, \"first order derivative equation\");\n1868: \n1869:   currentSystem := BackendVariable.addVarsDAE(daeVarsLst, currentSystem);\n1870:   currentSystem.orderedEqs := BackendEquation.merge(currentSystem.orderedEqs, BackendEquation.listEquation(newEqnlst));\n1871: \n1872:   outDAE := BackendDAE.DAE({currentSystem}, inDAE.shared);\n1873: \n1874:   //BackendDump.printBackendDAE(outDAE);\n1875: end introduceOutputRealDerivatives;",
+        "1903-1941": "1903:       else\n1904:         cref := BackendVariable.varCref(v);\n1905:         topLevelOutputs := BaseHashSet.add(cref, topLevelOutputs);\n1906: \n1907:         // generate new internal alias var\n1908:         newCref := ComponentReference.prependStringCref(BackendDAE.outputAliasPrefix, cref);\n1909:         newVar := BackendVariable.copyVarNewName(newCref, v);\n1910:         newVar := BackendVariable.setVarDirection(newVar, DAE.BIDIR());\n1911:         newVar := BackendVariable.setVarKind(newVar, BackendDAE.VARIABLE());\n1912:         /* fix issue https://github.com/OpenModelica/OpenModelica/issues/15311\n1913:          * force StateSelect.never on the alias variable so that state selection never picks the alias\n1914:          * instead of original state variable, which would cause wrong code generation and simulation results.\n1915:          */\n1916:         if BackendVariable.isRealVar(v) then\n1917:           newVar := BackendVariable.setVarStateSelect(newVar, DAE.AVOID());\n1918:         end if;\n1919:         newVars := BackendVariable.addVar(newVar, newVars);\n1920: \n1921:         /*fix issue https://github.com/OpenModelica/OpenModelica/issues/13342\n1922:          *do not change the varkind of the output variable, except if var = BackendDAE.STATE()\n1923:         */\n1924:         if BackendVariable.isStateVar(v) then\n1925:           v := BackendVariable.setVarKind(v, BackendDAE.VARIABLE());\n1926:         end if;\n1927:         v := BackendVariable.removeFixedAttribute(v);\n1928:         v := BackendVariable.removeStartAttribute(v);\n1929:         newVars := BackendVariable.addVar(v, newVars);\n1930: \n1931:         // generate new equation and add it\n1932:         newEqn := BackendEquation.generateEquation(Expression.crefToExp(cref), Expression.crefToExp(newCref), DAE.emptyElementSource, BackendDAE.EQ_ATTR_DEFAULT_BINDING);\n1933:         newEqns := newEqn::newEqns;\n1934:       end if;\n1935:     end for;\n1936: \n1937:     // Replace variable with alias variable in all equations\n1938:     traverseBackendDAEExpsEqns(eqs, introduceOutputAliases_eqs, topLevelOutputs);\n1939:     eqs := BackendEquation.addList(newEqns, eqs);\n1940:     traverseBackendDAEExpsEqns(removedEqs, introduceOutputAliases_eqs, topLevelOutputs);\n1941:     removedEqs := BackendEquation.addList(newRemovedEqs, removedEqs);",
+        "8515-8526": "8515: \n8516: public function getPreOptModules\n8517:   input Option<list<String>> inPreOptModules;\n8518:   output list<tuple<BackendDAEFunc.optimizationModule, String>> outPreOptModules;\n8519: protected\n8520:   list<String> preOptModules;\n8521:   list<String> enabledModules = Flags.getConfigStringList(Flags.PRE_OPT_MODULES_ADD);\n8522:   list<String> disabledModules = Flags.getConfigStringList(Flags.PRE_OPT_MODULES_SUB);\n8523: algorithm\n8524:   preOptModules := getPreOptModulesString();\n8525:   preOptModules := Util.getOptionOrDefault(inPreOptModules, preOptModules);\n8526: ",
+        "8557-8563": "8557:     Error.addCompilerError(\"It's not possible to combine following flags: --postOptModules-=... and --\" + FlagsUtil.configFlagName(Flags.DEFAULT_OPT_MODULES_ORDERING) + \"=false\");\n8558:     fail();\n8559:   end if;\n8560: \n8561:   outPreOptModules := selectOptModules(preOptModules, enabledModules, disabledModules, allPreOptimizationModules());\n8562: end getPreOptModules;\n8563: "
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/BackEnd/BackendVariable.mo",
+      "sha256": "4877484d70326205d4c2236447c9b88ecd334e8a3e59f7ca1caa072f63668e3d",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "932-960": "932: public function isVarDiscrete\n933: \"This functions checks if BackendDAE.Var is discrete\"\n934:   input BackendDAE.Var inVar;\n935:   output Boolean outBoolean;\n936: algorithm\n937:   outBoolean := match inVar\n938:     case BackendDAE.VAR(varKind = BackendDAE.DISCRETE()) then true;\n939:     case BackendDAE.VAR(varKind = BackendDAE.PARAM()) then true;\n940:     case BackendDAE.VAR(varKind = BackendDAE.CONST()) then true;\n941:     case BackendDAE.VAR(varType = DAE.T_INTEGER()) then true;\n942:     case BackendDAE.VAR(varType = DAE.T_BOOL()) then true;\n943:     case BackendDAE.VAR(varType = DAE.T_ENUMERATION()) then true;\n944:     else false;\n945:   end match;\n946: end isVarDiscrete;\n947: \n948: public function isVarNonDifferentiable\n949: \"This functions checks if BackendDAE.Var is not differentiable\"\n950:   input BackendDAE.Var inVar;\n951:   output Boolean outBoolean;\n952: algorithm\n953:   outBoolean := match inVar\n954:     case BackendDAE.VAR(varKind = BackendDAE.DISCRETE()) then true;\n955:     case BackendDAE.VAR(varType = DAE.T_INTEGER()) then true;\n956:     case BackendDAE.VAR(varType = DAE.T_BOOL()) then true;\n957:     case BackendDAE.VAR(varType = DAE.T_ENUMERATION()) then true;\n958:     else false;\n959:   end match;\n960: end isVarNonDifferentiable;",
+        "1574-1587": "1574: public function isOutputVar \"Return true if variable is declared as output. Note that the output\n1575:   attribute sticks with a variable even if it is originating from a sub\n1576:   component, which is not the case for Dymola.\"\n1577:   input BackendDAE.Var inVar;\n1578:   output Boolean outBoolean;\n1579: algorithm\n1580:   outBoolean := match inVar\n1581:     case BackendDAE.VAR(varDirection = DAE.OUTPUT()) then true;\n1582:     else false;\n1583:   end match;\n1584: end isOutputVar;\n1585: \n1586: public function isOutputAliasVar \"Return true if variable is declared as output alias.\n1587:   introduce by preoptmodule introduceOutputAliases\"",
+        "1600-1612": "1600: public function isRealVar \"Return true if variable is type Real\"\n1601:   input BackendDAE.Var inVar;\n1602:   output Boolean outBoolean;\n1603: algorithm\n1604:   outBoolean := match inVar\n1605:     case BackendDAE.VAR(varType = DAE.T_REAL()) then true;\n1606:     else false;\n1607:   end match;\n1608: end isRealVar;\n1609: \n1610: public function isRealOutputVar \"Return true if variable is declared as output and type is Real. Note that the output\n1611:   attribute sticks with a variable even if it is originating from a sub\n1612:   component, which is not the case for Dymola.\""
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/SimCode/SimCodeMain.mo",
+      "sha256": "78ee3ce81216a9c4a4c61c7e4e3c6cf1d3fb4a3f05fad25627ad12eed68ae9fe",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "1428-1441": "1428:         else false;\n1429:       end match;\n1430:       // FMI 2.0: enable postOptModule to create alias variables for output states\n1431:       strPreOptModules := if (isFMI2) then SOME(\"introduceOutputAliases\"::BackendDAEUtil.getPreOptModulesString()) else NONE();\n1432: \n1433:       // FMI 2.0: enable postOptModule \"introduceOutputRealDerivatives\" to set maxOutputDerivativeOrder = 1\n1434:       if (isFMI2 and fmuType == \"cs\") then\n1435:         strPreOptModules := SOME(\"introduceOutputRealDerivatives\":: Util.getOption(strPreOptModules));\n1436:       end if;\n1437: \n1438:       //BackendDump.printBackendDAE(dlow);\n1439:       (dlow, initDAE, initDAE_lambda0, inlineData, removedInitialEquationLst) := BackendDAEUtil.getSolvedSystem(dlow,inFileNamePrefix,strPreOptModules=strPreOptModules);\n1440: \n1441:       // generate derivatives"
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/SimCode/SimCodeUtil.mo",
+      "sha256": "006f7f4068c488091151c6dc518782c2b19ff72cee4d54d8fa67a54bc1583af5",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "15316-15338": "15316: public function lookupVRForRealOutputDerivative\n15317:   \"function which maps output Real var ValueReference to an internal real variable ValueReference of\n15318:   pattern $X_der where x = varname, this function will be used by fmi2GetRealOutputDerivatives\"\n15319:   input DAE.ComponentRef cr;\n15320:   input SimCode.SimCode simCode;\n15321:   input String fmuType;\n15322:   output Integer vr;\n15323: protected\n15324:   DAE.ComponentRef outputRealDerivativeCref;\n15325: algorithm\n15326:   if (fmuType == \"cs\") then\n15327:     // map the cref to the internal real var (e.g) output Real y => $y_der\n15328:     outputRealDerivativeCref := ComponentReference.appendStringLastIdent(\"_der\", cr); // append _der\n15329:     outputRealDerivativeCref := ComponentReference.prependStringCref(\"$\", outputRealDerivativeCref); // prepend $\n15330:     vr := AvlTreeCRToInt.get(simCode.valueReferences, outputRealDerivativeCref);\n15331:   else\n15332:     vr := -1;\n15333:   end if;\n15334: end lookupVRForRealOutputDerivative;\n15335: \n15336: protected function getValueReferenceMapping\n15337:   input SimCode.ModelInfo modelInfo;\n15338:   output AvlTreeCRToInt.Tree tree;"
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/Template/CodegenFMU.tpl",
+      "sha256": "89b37c6b7cd88b5cdd45da6a3898afd7191345e1fb21dd6348e9044fc78636a3",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "1280-1297": "1280: \"\"\n1281: ::=\n1282: match simCode\n1283: case SIMCODE(modelInfo=MODELINFO(vars=SIMVARS(outputVars=outputVars))) then\n1284:     <<\n1285:     /* function maps output references to an internal output Real derivatives */\n1286:     fmi2ValueReference mapOutputReference2RealOutputDerivatives(const fmi2ValueReference vr) {\n1287:         switch (vr) {\n1288:           <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL()) then\n1289:           'case <%lookupVR(name, simCode)%>: return <%lookupVRForRealOutputDerivative(name, simCode, FMUType)%>; break;' ;separator=\"\\n\"%>\n1290:           default:\n1291:             return -1;\n1292:         }\n1293:     }\n1294:     >>\n1295: end match\n1296: end mapRealOutputDerivatives;\n1297: "
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/Template/CodegenFMU2.tpl",
+      "sha256": "b18c41118bd160a63e618fdd5b92a3a913be2e4be84fcdc4079f6eba839c4447",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "174-193": "174: template CoSimulation(SimCode simCode, list<String> sourceFiles)\n175:  \"Generates CoSimulation code for ModelDescription file for FMU target.\"\n176: ::=\n177: match simCode\n178: case SIMCODE(__) then\n179:   let modelIdentifier = modelNamePrefix(simCode)\n180:   <<\n181:   <CoSimulation\n182:     modelIdentifier=\"<%Util.escapeModelicaStringToXmlString(modelIdentifier)%>\"\n183:     needsExecutionTool=\"false\"\n184:     canHandleVariableCommunicationStepSize=\"true\"\n185:     canInterpolateInputs=\"true\"\n186:     maxOutputDerivativeOrder=\"1\"\n187:     canRunAsynchronuously = \"false\"\n188:     canBeInstantiatedOnlyOncePerProcess=\"false\"\n189:     canNotUseMemoryManagementFunctions=\"false\"\n190:     <% if Flags.isSet(FMU_EXPERIMENTAL) then 'canGetAndSetFMUstate=\"true\"' else 'canGetAndSetFMUstate=\"false\"'%>\n191:     <% if Flags.isSet(FMU_EXPERIMENTAL) then 'canSerializeFMUstate=\"true\"' else 'canSerializeFMUstate=\"false\"'%>\n192:     <% if Flags.isSet(FMU_EXPERIMENTAL) then 'providesDirectionalDerivative=\"true\"' else 'providesDirectionalDerivative=\"false\"'%>>\n193:     <%SourceFiles(sourceFiles)%>"
+      }
+    },
+    {
+      "source": "OMCompiler/Compiler/BackEnd/IndexReduction.mo",
+      "sha256": "1f81dfbab58e3507e9f7040baca70b2ea75189a4a6f81ea27322031676a0a230",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "1322-1356": "1322:   AvlTreePathFunction.Tree funcs;\n1323:   Integer numFreeStates,numOrgEqs;\n1324: algorithm\n1325:   (so,orgEqnsLst,mapEqnIncRow,mapIncRowEqn,_) := inArg;\n1326:   if Array.all(orgEqnsLst, listEmpty) then\n1327:     // no state selection necessary (OrgEqnsLst is Empty)\n1328:     osyst := inSystem;\n1329:     oshared := inShared;\n1330:     oHt := iHt;\n1331:   else\n1332:   try\n1333:     // do state selection\n1334:     BackendDAE.EQSYSTEM(orderedVars=vars) := inSystem;\n1335:     BackendDAE.SHARED(functionTree=funcs) := inShared;\n1336:     // do late Inline also in orgeqnslst\n1337:     orgEqnsLst := inlineOrgEqns(orgEqnsLst,(SOME(funcs),{DAE.NORM_INLINE(), DAE.AFTER_INDEX_RED_INLINE()}));\n1338:     if Flags.isSet(Flags.BLT_DUMP) then\n1339:       print(\"########################### STATE SELECTION ###########################\\n\");\n1340:     end if;\n1341:     // geth the number of states without stateSelect.always (free states), if the number of differentiated equations is equal to the number of free states no selection is necessary\n1342: \n1343:     numFreeStates := BackendVariable.traverseBackendDAEVars(vars,countStateCandidates,0);\n1344:     //numNeverStates := BackendVariable.traverseBackendDAEVars(vars,countStateCandidatesWithNever,0);\n1345:     numOrgEqs := countOrgEqns(orgEqnsLst,0);\n1346:     //print(\"got \"+ intString(numNeverStates) + \" never states and \" +  intString(numFreeStates)+\" free states and \"+intString(numOrgEqs)+\" orgeqns.\\n\");\n1347: \n1348:     // select dummy states\n1349:     (osyst,oshared,oHt,oSetIndex) := selectStates(numFreeStates,numOrgEqs,inSystem,inShared,so,orgEqnsLst,mapEqnIncRow,mapIncRowEqn,iHt,iSetIndex);\n1350:   else\n1351:     Error.addMessage(Error.INTERNAL_ERROR, {\"- IndexReduction.dynamicStateSelectionWork failed!\"});\n1352:     fail();\n1353:   end try;\n1354:   end if;\n1355: \n1356: end dynamicStateSelectionWork;"
+      }
+    },
+    {
+      "source": "OMCompiler/SimulationRuntime/fmi/export/openmodelica/fmu2_model_interface.c",
+      "sha256": "8754675dbb4903576cc5c2a3b190676ee6386914b8d2e19dc3e13a8915c3ee81",
+      "matches_pinned_git": true,
+      "excerpts": {
+        "2186-2216": "2186: fmi2Status fmi2GetRealOutputDerivatives(fmi2Component c, const fmi2ValueReference vr[], size_t nvr, const fmi2Integer order[], fmi2Real value[])\n2187: {\n2188:   /* Variables */\n2189:   int i;\n2190:   ModelInstance *comp = (ModelInstance*)c;\n2191: \n2192:   /* Check for valid call sequence */\n2193:   if (invalidState(comp, \"fmi2GetRealOutputDerivatives\", 0, model_state_cs_step_complete|model_state_cs_step_failed|model_state_cs_step_canceled|model_state_terminated|model_state_error))\n2194:     return fmi2Error;\n2195:   if (nvr > 0 && nullPointer(comp, \"fmi2GetRealOutputDerivatives\", \"vr[]\", vr))\n2196:     return fmi2Error;\n2197:   if (nvr > 0 && nullPointer(comp, \"fmi2GetRealOutputDerivatives\", \"value[]\", value))\n2198:     return fmi2Error;\n2199: \n2200: #if NUMBER_OF_REALS > 0\n2201:   if (updateIfNeeded(comp, \"fmi2GetRealOutputDerivatives\") != fmi2OK)\n2202:     return fmi2Error;\n2203: \n2204:   for (i = 0; i < nvr; i++)\n2205:   {\n2206:     if (vrOutOfRange(comp, \"fmi2GetRealOutputDerivatives\", vr[i], NUMBER_OF_REALS)) {\n2207:       return fmi2Error;\n2208:     }\n2209:     fmi2ValueReference mappedVR = mapOutputReference2RealOutputDerivatives(vr[i]);\n2210:     value[i] = getReal(comp, mappedVR); // to be implemented by the includer of this file\n2211:     FILTERED_LOG(comp, fmi2OK, LOG_FMI2_CALL, \"fmi2GetRealOutputDerivatives: #r%u# = %.16g\", vr[i], value[i])\n2212:   }\n2213: #endif\n2214:   return fmi2OK;\n2215: }\n2216: "
+      }
+    }
+  ],
+  "single_edit_controls": {
+    "OutputStateStamp": "3ce6b9d8b0692754b1931b0b9ab23ae3169efd0480108f0121024fca2917fc16",
+    "ResetLocalStamp": "9ec6b92229f0bcb5b70cbe1369f9e8aa62207a4adca0319b519019eb66089d85",
+    "ResetStateStamp": "d8024b43e295ad86c3a9fc5a727cd049d7912cd543cbf37bbdc797d0cdf8d9da"
+  },
+  "minimal_failure": {
+    "model_sha256": "8ab268938613876667a35deb41e82e655f37e1bfca7f26b5d6d0d9409084c095",
+    "log_sha256": "72e960d06e85b05212b60c1c3c0f7c8978d52870a37b301e764c6c779af856f3",
+    "repeat_normalized_log_identical": true,
+    "frontend": "two equations and two variables; native and ME succeed",
+    "backend": "CS trace differentiates sampled output alias and then fails dynamic state selection while attempting to solve the state derivative equation for the state."
+  },
+  "compiler_library_sha256": "981d5974235ae9bc8f7a600c307bfec0df5fad287554bf31653c0f06aefc10d4",
+  "interpretation": [
+    "The frozen failure is an interaction among continuous-state output causality, reinit and the sampled discrete Real output in this two-variable fixture. Removing each feature separately restores CS export.",
+    "The pinned CS-only branch inserts Real-output derivatives without a discreteness guard; output aliases and dynamic-state-selection traces show how a sampled assignment enters derivative processing.",
+    "Removing the pass globally is insufficient: codegen maps every Real output to the internal derivative symbol for cs, so the four disabled-pass exports fail template generation.",
+    "A candidate repair must review both derivative introduction and generated reference mapping and preserve continuous-output derivative support. No patch or compiler rebuild is claimed."
+  ],
+  "standard_reference": {
+    "url": "https://fmi-standard.org/assets/releases/FMI_for_ModelExchange_and_CoSimulation_v2.0.pdf",
+    "version": "2.0, July25 2014",
+    "sections": [
+      "4.1, page97: output derivatives for continuous-time variables",
+      "4.2.1, page100: output-derivative API and maximum-order capability"
+    ],
+    "note": "Used to frame the separate derivative-capability contract; no quotation or full specification is imported."
+  }
+}

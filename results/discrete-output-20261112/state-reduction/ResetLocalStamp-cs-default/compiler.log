@@ -1,0 +1,31 @@
+true
+""
+"Check of ResetLocalStamp completed successfully.
+Class ResetLocalStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ResetLocalStamp
+  discrete Real y(start = -1.0, fixed = true);
+  output Real x(start = 0.5, fixed = true);
+equation
+  der(x) = 1.0;
+  when sample(0.5, 1.0) then
+    reinit(x, -0.75);
+    y = time;
+  end when;
+end ResetLocalStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/state-reduction/ResetLocalStamp-cs-default/ResetLocalStamp.fmu"
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/state-reduction/ResetLocalStamp-cs-default/ResetLocalStamp.mo:4:3-4:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+"

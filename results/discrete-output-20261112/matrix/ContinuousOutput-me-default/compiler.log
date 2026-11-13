@@ -1,0 +1,21 @@
+true
+""
+"Check of ContinuousOutput completed successfully.
+Class ContinuousOutput has 1 equation(s) and 1 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ContinuousOutput
+  output Real y;
+equation
+  y = time;
+end ContinuousOutput;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ContinuousOutput-me-default/ContinuousOutput.fmu"
+""

@@ -1,0 +1,23 @@
+true
+""
+"Check of LocalStamp completed successfully.
+Class LocalStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class LocalStamp
+  discrete Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end LocalStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/LocalStamp-me-default/LocalStamp.fmu"
+""

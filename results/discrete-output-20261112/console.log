@@ -1,0 +1,66 @@
+version.log
+DiscreteStamp-native-default/compiler.log
+DiscreteStamp-me-default/compiler.log
+DiscreteStamp-cs-default/compiler.log
+LocalStamp-native-default/compiler.log
+LocalStamp-me-default/compiler.log
+LocalStamp-cs-default/compiler.log
+ImplicitStamp-native-default/compiler.log
+ImplicitStamp-me-default/compiler.log
+ImplicitStamp-cs-default/compiler.log
+IntegerCounter-native-default/compiler.log
+IntegerCounter-me-default/compiler.log
+IntegerCounter-cs-default/compiler.log
+ContinuousOutput-native-default/compiler.log
+ContinuousOutput-me-default/compiler.log
+ContinuousOutput-cs-default/compiler.log
+DiscreteConstant-native-default/compiler.log
+DiscreteConstant-me-default/compiler.log
+DiscreteConstant-cs-default/compiler.log
+ScheduledResetCS-native-default/compiler.log
+ScheduledResetCS-me-default/compiler.log
+ScheduledResetCS-cs-default/compiler.log
+DiscreteStamp-cs-disable-output-derivatives/compiler.log
+ScheduledResetCS-cs-disable-output-derivatives/compiler.log
+ContinuousOutput-cs-disable-output-derivatives/compiler.log
+DiscreteStamp-native-force-output-derivatives/compiler.log
+ContinuousOutput-native-force-output-derivatives/compiler.log
+DiscreteStamp-me_cs-default/compiler.log
+DiscreteStamp-cs-default-repeat/compiler.log
+LocalStamp-cs-default-repeat/compiler.log
+LocalStamp-cs-default/fmpy/worker.log
+IntegerCounter-cs-default/fmpy/worker.log
+ContinuousOutput-cs-default/fmpy/worker.log
+DiscreteStamp-me_cs-default/fmpy/worker.log
+{
+  "status": "COLLECTED_FINDINGS",
+  "compiler_cases": 29,
+  "artifacts": 24,
+  "state_selection_failures": 1,
+  "workers": [
+    {
+      "folder": "LocalStamp-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "IntegerCounter-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "ContinuousOutput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "DiscreteStamp-cs-disable-output-derivatives",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "ContinuousOutput-cs-disable-output-derivatives",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "DiscreteStamp-me_cs-default",
+      "status": "PASS"
+    }
+  ]
+}

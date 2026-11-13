@@ -1,0 +1,36 @@
+true
+""
+"Check of ImplicitStamp completed successfully.
+Class ImplicitStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ImplicitStamp
+  output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end ImplicitStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-native-default/ImplicitStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ImplicitStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.005136193000000001,
+    timeBackend = 0.005391992,
+    timeSimCode = 0.002124005,
+    timeTemplates = 0.002027573,
+    timeCompile = 0.376935468,
+    timeSimulation = 0.2592799,
+    timeTotal = 0.6510334240000001
+end SimulationResult;
+""
