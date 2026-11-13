@@ -17,7 +17,9 @@ def worker(fmu,model,out):
         md=fmpy.read_model_description(str(fmu));vs={v.name:v for v in md.modelVariables};v=vs['y'];require(md.coSimulation is not None,'No CS interface')
         fmpy.extract(str(fmu),unzipdir=str(out/'unpacked'))
         slave=FMU2Slave(guid=md.guid,unzipDirectory=str(out/'unpacked'),modelIdentifier=md.coSimulation.modelIdentifier,instanceName='discrete_output')
-        slave.instantiate(loggingOn=True);slave.setupExperiment(startTime=0.,stopTime=1.75,tolerance=1e-12);slave.enterInitializationMode();slave.exitInitializationMode()
+        slave.instantiate(loggingOn=True);slave.setupExperiment(startTime=0.,stopTime=1.75,tolerance=1e-12);slave.enterInitializationMode()
+        if 'u' in vs and vs['u'].causality=='input':slave.setReal([vs['u'].valueReference],[1.])
+        slave.exitInitializationMode()
         report.update(variable=dict(name=v.name,type=v.type,causality=v.causality,variability=v.variability),maxOutputDerivativeOrder=md.coSimulation.maxOutputDerivativeOrder,derivative_observations=[])
         with (out/'trajectory.csv').open('w',newline='') as stream:
             writer=csv.DictWriter(stream,['point','end','y'],lineterminator='\n');writer.writeheader();previous=0.
@@ -25,7 +27,7 @@ def worker(fmu,model,out):
                 if end:slave.doStep(currentCommunicationPoint=previous,communicationStepSize=end-previous)
                 y=(slave.getInteger if v.type=='Integer' else slave.getReal)([v.valueReference])[0]
                 require(math.isfinite(y),'Nonfinite value');writer.writerow(dict(point=previous,end=end,y=y));stream.flush()
-                expected=end if model=='ContinuousOutput' else (0 if end<.5 else 1 if end<1.5 else 2) if model=='IntegerCounter' else (-1. if end<.5 else .5 if end<1.5 else 1.5)
+                expected=(0. if end<.5 else 1.) if model in ['DiscreteInput','LocalInput','ImplicitInput','ParameterCapture','StateInput'] else end if model=='ContinuousOutput' else (0 if end<.5 else 1 if end<1.5 else 2) if model=='IntegerCounter' else (-1. if end<.5 else .5 if end<1.5 else 1.5)
                 report['observations'].append(dict(end=end,y=y,expected=expected,error=abs(y-expected)))
                 if model=='ContinuousOutput':
                     try:
@@ -45,7 +47,8 @@ def worker(fmu,model,out):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for key in ['root','app']:parser.add_argument('--'+key,type=Path,required=True)
-    a=parser.parse_args();root=a.root.resolve();app=a.app.resolve();prefix=app/'Contents/Resources/omc';libraries=app/'Contents/Resources/libraries';spec_path=PROJECT/'research/DISCRETE-OUTPUT-MATRIX.json';spec=json.loads(spec_path.read_text())
+    parser.add_argument('--spec',type=Path,default=PROJECT/'research/DISCRETE-OUTPUT-MATRIX.json')
+    a=parser.parse_args();root=a.root.resolve();app=a.app.resolve();prefix=app/'Contents/Resources/omc';libraries=app/'Contents/Resources/libraries';spec_path=a.spec.resolve();spec=json.loads(spec_path.read_text())
     require(not root.exists() and not root.is_relative_to(PROJECT) and not root.is_relative_to(app) and 'Dropbox' not in root.parts,'Fresh external output root required');root.mkdir(parents=True)
     protected=[prefix/'bin/omc',prefix/'lib/omc/libOpenModelicaFMIRuntimeC.a',app/'Contents/MacOS/OMEdit',app/'Contents/MacOS/OMEdit.bin',*[libraries/'FMI/Resources/Library/darwin64'/n for n in ['modelica-fmi','libModelicaFMI.dylib']]]
     inputs=[Path(__file__),spec_path,PROJECT/'scripts/prepare-arm64-fmu.py',*sorted((PROJECT/'models/discrete-output').glob('*.mo'))]
