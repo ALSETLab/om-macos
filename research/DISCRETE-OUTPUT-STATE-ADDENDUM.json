@@ -1,0 +1,205 @@
+{
+  "description": "Second predeclared reduction: input capture and a local continuous state export successfully. Isolate continuous-state output causality and reinit in two-variable fixtures.",
+  "cases": [
+    {
+      "model": "OutputStateStamp",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateStamp",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateInput",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateInput",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateInput",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetOutputStamp",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetOutputStamp",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetOutputStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetLocalStamp",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetLocalStamp",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetLocalStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetStateStamp",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetStateStamp",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "ResetStateStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateConstant",
+      "route": "native",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateConstant",
+      "route": "me",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateConstant",
+      "route": "cs",
+      "policy": "default",
+      "repeat": false
+    },
+    {
+      "model": "OutputStateStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": true
+    },
+    {
+      "model": "ResetOutputStamp",
+      "route": "cs",
+      "policy": "default",
+      "repeat": true
+    }
+  ],
+  "case_count": 20,
+  "stop": 1.75,
+  "intervals": 14,
+  "tolerance": 1e-12,
+  "numerical_max_abs": 2e-07,
+  "event_neighborhood": 1e-10,
+  "workers": [
+    {
+      "model": "OutputStateStamp",
+      "route": "cs",
+      "policy": "default"
+    },
+    {
+      "model": "OutputStateInput",
+      "route": "cs",
+      "policy": "default"
+    },
+    {
+      "model": "ResetOutputStamp",
+      "route": "cs",
+      "policy": "default"
+    },
+    {
+      "model": "ResetLocalStamp",
+      "route": "cs",
+      "policy": "default"
+    },
+    {
+      "model": "ResetStateStamp",
+      "route": "cs",
+      "policy": "default"
+    },
+    {
+      "model": "OutputStateConstant",
+      "route": "cs",
+      "policy": "default"
+    }
+  ],
+  "worker_endpoints": [
+    0.0,
+    0.25,
+    0.75,
+    1.25,
+    1.75
+  ],
+  "worker_checks": [
+    "Sampled timestamp starts -1 and becomes .5/1.5; Integer count starts0 then1/2; continuous y=time. Read after initialization and each exactly contiguous doStep. Input/parameter capture starts0 and becomes1 after .5; held inputu=1 is assigned during initialization and unchanged afterward. StateStamp follows the timestamp reference.",
+    "For continuous Real output only, record fmi2GetRealOutputDerivatives(order1) and compare with1; metadata/feature regressions remain separate from trajectory success.",
+    "Workers run only if the corresponding FMU exists; missing artifacts are reported, never treated as passed. Preserve exceptions and partial CSVs.",
+    "OutputStateInput follows held input1; OutputStateConstant is -1 before first sample then2; other new y variables follow timestamps. Worker checks y only; native CSV audit also verifies x where exposed."
+  ],
+  "method": [
+    "Every compiler call uses a fresh directory and the unchanged installed compiler. Check front-end flattening, artifact existence and backend errors, not just process exit.",
+    "Native simulate, FMI2 ME and FMI2 CS controls isolate export route; combined me_cs is one separate diagnostic.",
+    "The compiler-pass disable/force flags are diagnostic interventions only. No compiler rebuild, installed source edit, runtime repair or policy promotion.",
+    "Capture BLT/failure traces and generated derivative equations, XML metadata, relevant generated C and source hashes. No derivative-output support claim from successful export alone.",
+    "Repeat minimal failing CS and local passing CS in fresh directories; compare classifications and flattened models, not timestamped FMU archive hashes.",
+    "Bind pinned source excerpts to Git objects, preserve prior failures/evidence and protect six installed files. Commit specification/fixtures before execution."
+  ],
+  "limits": [
+    "Pinned v1.27.2 backend only; current upstream not assessed.",
+    "Pure discrete/no-state fixtures and one historical mixed model; not general FMI compliance or event-rich coupling.",
+    "No upstream contact, access changes, signing or installed-runtime promotion."
+  ],
+  "phase1_observations": {
+    "artifact_count": 24,
+    "compiler_cases": 29,
+    "historical_cs": "IndexReduction.dynamicStateSelectionWork failed",
+    "disabled_pass_cs": "all3 fail template generation; no FMU",
+    "forced_pass_native_discrete": "der(y) not differentiable during expandDerOperator",
+    "runtime_workers": "4 pass;2 skipped because FMU missing"
+  },
+  "phase2_observations": {
+    "cases": 22,
+    "artifacts": 20,
+    "default_exports": "all pass, including sampled input capture and local continuous state",
+    "disabled_pass": "template failure retained",
+    "forced_native_pass": "expandDerOperator failure retained",
+    "fmpy_workers": "7/7 pass"
+  }
+}

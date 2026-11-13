@@ -27,7 +27,7 @@ def worker(fmu,model,out):
                 if end:slave.doStep(currentCommunicationPoint=previous,communicationStepSize=end-previous)
                 y=(slave.getInteger if v.type=='Integer' else slave.getReal)([v.valueReference])[0]
                 require(math.isfinite(y),'Nonfinite value');writer.writerow(dict(point=previous,end=end,y=y));stream.flush()
-                expected=(0. if end<.5 else 1.) if model in ['DiscreteInput','LocalInput','ImplicitInput','ParameterCapture','StateInput'] else end if model=='ContinuousOutput' else (0 if end<.5 else 1 if end<1.5 else 2) if model=='IntegerCounter' else (-1. if end<.5 else .5 if end<1.5 else 1.5)
+                expected=(0. if end<.5 else 1.) if model in ['DiscreteInput','LocalInput','ImplicitInput','ParameterCapture','StateInput','OutputStateInput'] else (-1. if end<.5 else 2.) if model=='OutputStateConstant' else end if model=='ContinuousOutput' else (0 if end<.5 else 1 if end<1.5 else 2) if model=='IntegerCounter' else (-1. if end<.5 else .5 if end<1.5 else 1.5)
                 report['observations'].append(dict(end=end,y=y,expected=expected,error=abs(y-expected)))
                 if model=='ContinuousOutput':
                     try:
