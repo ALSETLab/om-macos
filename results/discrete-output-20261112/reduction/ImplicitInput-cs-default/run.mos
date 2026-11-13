@@ -1,0 +1,7 @@
+loadFile("ImplicitInput.mo"); getErrorString();
+checkModel(ImplicitInput); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(ImplicitInput); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(ImplicitInput,version="2.0",fmuType="cs",fileNamePrefix="ImplicitInput",platforms={"static"}); getErrorString();

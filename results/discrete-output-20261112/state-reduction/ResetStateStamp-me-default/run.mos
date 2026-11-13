@@ -1,0 +1,7 @@
+loadFile("ResetStateStamp.mo"); getErrorString();
+checkModel(ResetStateStamp); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(ResetStateStamp); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(ResetStateStamp,version="2.0",fmuType="me",fileNamePrefix="ResetStateStamp",platforms={"static"}); getErrorString();

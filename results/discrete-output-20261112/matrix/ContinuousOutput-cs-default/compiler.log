@@ -1,0 +1,44 @@
+true
+""
+"Check of ContinuousOutput completed successfully.
+Class ContinuousOutput has 1 equation(s) and 1 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ContinuousOutput
+  output Real y;
+equation
+  y = time;
+end ContinuousOutput;
+"
+""
+FLATTEN_END
+
+true
+""
+unmatched equations: 2
+
+Index Reduction neccessary!
+MSS subsets:
+ 2
+
+##############--MSSS--##############
+Indices of constraint equations: 2
+
+------------------2------------------
+Constraint equation to be differentiated:
+$outputAlias_y = time
+Differentiated equation:
+$y_der = 1.0
+
+Update Adjacency Matrix: 2
+
+########################### STATE SELECTION ###########################
+
+No state selection needed for following equations: (1)
+========================================
+1/1 (1): $outputAlias_y = time   [dynamic |0|0|0|0|]
+
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ContinuousOutput-cs-default/ContinuousOutput.fmu"
+""

@@ -1,0 +1,24 @@
+true
+""
+"Check of ImplicitInput completed successfully.
+Class ImplicitInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ImplicitInput
+  input Real u(start = 1.0);
+  output Real y(start = 0.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = u;
+  end when;
+end ImplicitInput;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/ImplicitInput-me-default/ImplicitInput.fmu"
+""

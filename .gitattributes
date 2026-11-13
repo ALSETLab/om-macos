@@ -32,3 +32,8 @@ results/elapsed-clock-20261112/*.patch whitespace=-blank-at-eol
 results/elapsed-clock-20261112/**/*.csv whitespace=cr-at-eol
 # Keep original failure-log whitespace as recorded.
 results/elapsed-clock-20261112/failures/*.log whitespace=-blank-at-eol,-blank-at-eof
+
+# Preserve discrete-output generated source and compiler-log whitespace.
+results/discrete-output-20261112/**/generated/* whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-20261112/**/*.log whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-20261112/**/*.csv whitespace=cr-at-eol

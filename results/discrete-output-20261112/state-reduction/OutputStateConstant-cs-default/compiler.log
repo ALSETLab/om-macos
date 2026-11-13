@@ -1,0 +1,112 @@
+true
+""
+"Check of OutputStateConstant completed successfully.
+Class OutputStateConstant has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class OutputStateConstant
+  discrete output Real y(start = -1.0, fixed = true);
+  output Real x(start = 0.5, fixed = true);
+equation
+  der(x) = 1.0;
+  when sample(0.5, 1.0) then
+    y = 2.0;
+  end when;
+end OutputStateConstant;
+"
+""
+FLATTEN_END
+
+true
+""
+unmatched equations: 2
+
+Index Reduction neccessary!
+MSS subsets:
+ 2
+
+##############--MSSS--##############
+Indices of constraint equations: 2
+
+------------------2------------------
+Constraint equation to be differentiated:
+when $whenCondition1 then
+  $outputAlias_y := 2.0;
+end when;
+Differentiated equation:
+when $whenCondition1 then
+  $y_der := 0.0;
+end when;
+
+Update Adjacency Matrix: 2
+
+########################### STATE SELECTION ###########################
+
+No state selection needed for following equations: (1)
+========================================
+1/1 (1): when $whenCondition1 then
+  $outputAlias_y := 2.0;
+end when;   [dynamic |0|0|0|0|]
+
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/state-reduction/OutputStateConstant-cs-default/OutputStateConstant.fmu"
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+Warning: The linear system: 
+1 : $PRE.$y_der = $y_der
+2 : $y_der = $PRE.$y_der
+[
+  -1.0 , 1.0 ;
+  1.0 , -1.0
+]
+  *
+[
+  $y_der ;
+  $PRE.$y_der
+]
+  =
+[
+  0.0 ;
+  0.0
+]
+ might be structurally or numerically singular for variable $PRE.$y_der since U(2,2) = 0.0. It might be hard to solve. Compilation continues anyway.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+Warning: The linear system: 
+1 : $PRE.$y_der = $y_der
+2 : $y_der = $PRE.$y_der
+[
+  1.0 , -1.0 ;
+  -1.0 , 1.0
+]
+  *
+[
+  $PRE.$y_der ;
+  $y_der
+]
+  =
+[
+  0.0 ;
+  0.0
+]
+ might be structurally or numerically singular for variable $y_der since U(2,2) = 0.0. It might be hard to solve. Compilation continues anyway.
+Warning: The linear system: 
+1 : $PRE.$y_der = $y_der
+2 : $y_der = $PRE.$y_der
+[
+  -1.0 , 1.0 ;
+  1.0 , -1.0
+]
+  *
+[
+  $y_der ;
+  $PRE.$y_der
+]
+  =
+[
+  0.0 ;
+  0.0
+]
+ might be structurally or numerically singular for variable $PRE.$y_der since U(2,2) = 0.0. It might be hard to solve. Compilation continues anyway.
+"

@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "fmu_sha256": "7a6803e40e38f092d76f9b83d401872d77f66394c469fef73f96a313c7c63c1a",
+  "fmpy_version": "0.3.32",
+  "observations": [
+    {
+      "end": 0.0,
+      "y": 0.0,
+      "expected": 0.0,
+      "error": 0.0
+    },
+    {
+      "end": 0.25,
+      "y": 0.25,
+      "expected": 0.25,
+      "error": 0.0
+    },
+    {
+      "end": 0.75,
+      "y": 0.75,
+      "expected": 0.75,
+      "error": 0.0
+    },
+    {
+      "end": 1.25,
+      "y": 1.25,
+      "expected": 1.25,
+      "error": 0.0
+    },
+    {
+      "end": 1.75,
+      "y": 1.75,
+      "expected": 1.75,
+      "error": 0.0
+    }
+  ],
+  "variable": {
+    "name": "y",
+    "type": "Real",
+    "causality": "output",
+    "variability": "continuous"
+  },
+  "maxOutputDerivativeOrder": 1,
+  "derivative_observations": [
+    {
+      "end": 0.0,
+      "value": 1.0,
+      "expected": 1.0,
+      "pass_": true
+    },
+    {
+      "end": 0.25,
+      "value": 1.0,
+      "expected": 1.0,
+      "pass_": true
+    },
+    {
+      "end": 0.75,
+      "value": 1.0,
+      "expected": 1.0,
+      "pass_": true
+    },
+    {
+      "end": 1.25,
+      "value": 1.0,
+      "expected": 1.0,
+      "pass_": true
+    },
+    {
+      "end": 1.75,
+      "value": 1.0,
+      "expected": 1.0,
+      "pass_": true
+    }
+  ],
+  "csv_sha256": "f5a20d047730a671167a33bf2d57114e5afb10c24fb73b5e163d261c82e8107c"
+}

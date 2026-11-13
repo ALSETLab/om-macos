@@ -1,0 +1,7 @@
+loadFile("ContinuousOutput.mo"); getErrorString();
+checkModel(ContinuousOutput); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(ContinuousOutput); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(ContinuousOutput,version="2.0",fmuType="me",fileNamePrefix="ContinuousOutput",platforms={"static"}); getErrorString();

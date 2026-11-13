@@ -1,0 +1,7 @@
+loadFile("IntegerCounter.mo"); getErrorString();
+checkModel(IntegerCounter); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(IntegerCounter); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(IntegerCounter,version="2.0",fmuType="cs",fileNamePrefix="IntegerCounter",platforms={"static"}); getErrorString();

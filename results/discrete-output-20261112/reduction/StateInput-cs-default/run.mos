@@ -1,0 +1,7 @@
+loadFile("StateInput.mo"); getErrorString();
+checkModel(StateInput); getErrorString();
+print("FLATTEN_BEGIN\n");
+instantiateModel(StateInput); getErrorString();
+print("FLATTEN_END\n");
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(StateInput,version="2.0",fmuType="cs",fileNamePrefix="StateInput",platforms={"static"}); getErrorString();

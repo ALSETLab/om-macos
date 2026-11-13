@@ -1,0 +1,36 @@
+true
+""
+"Check of DiscreteConstant completed successfully.
+Class DiscreteConstant has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class DiscreteConstant
+  discrete output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = 2.0;
+  end when;
+end DiscreteConstant;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteConstant-native-default/DiscreteConstant_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'DiscreteConstant', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.003647401,
+    timeBackend = 0.0053158960000000005,
+    timeSimCode = 0.0021179370000000003,
+    timeTemplates = 0.00222958,
+    timeCompile = 0.375867828,
+    timeSimulation = 0.09582425700000001,
+    timeTotal = 0.485148244
+end SimulationResult;
+""

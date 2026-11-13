@@ -1,0 +1,23 @@
+true
+""
+"Check of DiscreteStamp completed successfully.
+Class DiscreteStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class DiscreteStamp
+  discrete output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end DiscreteStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/DiscreteStamp-me_cs-default/DiscreteStamp.fmu"
+""

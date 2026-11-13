@@ -1,0 +1,24 @@
+true
+""
+"Check of DiscreteInput completed successfully.
+Class DiscreteInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class DiscreteInput
+  input Real u(start = 1.0);
+  discrete output Real y(start = 0.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = u;
+  end when;
+end DiscreteInput;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/reduction/DiscreteInput-me-default/DiscreteInput.fmu"
+""

@@ -1,0 +1,36 @@
+true
+""
+"Check of LocalStamp completed successfully.
+Class LocalStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class LocalStamp
+  discrete Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end LocalStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/LocalStamp-native-default/LocalStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'LocalStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.003465894,
+    timeBackend = 0.005341767000000001,
+    timeSimCode = 0.002112197,
+    timeTemplates = 0.002247784,
+    timeCompile = 0.37983097000000005,
+    timeSimulation = 0.098594873,
+    timeTotal = 0.49170504600000003
+end SimulationResult;
+""

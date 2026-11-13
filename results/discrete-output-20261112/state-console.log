@@ -1,0 +1,58 @@
+version.log
+OutputStateStamp-native-default/compiler.log
+OutputStateStamp-me-default/compiler.log
+OutputStateStamp-cs-default/compiler.log
+OutputStateInput-native-default/compiler.log
+OutputStateInput-me-default/compiler.log
+OutputStateInput-cs-default/compiler.log
+ResetOutputStamp-native-default/compiler.log
+ResetOutputStamp-me-default/compiler.log
+ResetOutputStamp-cs-default/compiler.log
+ResetLocalStamp-native-default/compiler.log
+ResetLocalStamp-me-default/compiler.log
+ResetLocalStamp-cs-default/compiler.log
+ResetStateStamp-native-default/compiler.log
+ResetStateStamp-me-default/compiler.log
+ResetStateStamp-cs-default/compiler.log
+OutputStateConstant-native-default/compiler.log
+OutputStateConstant-me-default/compiler.log
+OutputStateConstant-cs-default/compiler.log
+OutputStateStamp-cs-default-repeat/compiler.log
+ResetOutputStamp-cs-default-repeat/compiler.log
+OutputStateStamp-cs-default/fmpy/worker.log
+OutputStateInput-cs-default/fmpy/worker.log
+ResetLocalStamp-cs-default/fmpy/worker.log
+ResetStateStamp-cs-default/fmpy/worker.log
+OutputStateConstant-cs-default/fmpy/worker.log
+{
+  "status": "COLLECTED_FINDINGS",
+  "compiler_cases": 20,
+  "artifacts": 18,
+  "state_selection_failures": 2,
+  "workers": [
+    {
+      "folder": "OutputStateStamp-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "OutputStateInput-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "ResetOutputStamp-cs-default",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "ResetLocalStamp-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "ResetStateStamp-cs-default",
+      "status": "PASS"
+    },
+    {
+      "folder": "OutputStateConstant-cs-default",
+      "status": "PASS"
+    }
+  ]
+}

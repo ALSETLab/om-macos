@@ -1,0 +1,23 @@
+true
+""
+"Check of ImplicitStamp completed successfully.
+Class ImplicitStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ImplicitStamp
+  output Real y(start = -1.0, fixed = true);
+equation
+  when sample(0.5, 1.0) then
+    y = time;
+  end when;
+end ImplicitStamp;
+"
+""
+FLATTEN_END
+
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ImplicitStamp-me-default/ImplicitStamp.fmu"
+""

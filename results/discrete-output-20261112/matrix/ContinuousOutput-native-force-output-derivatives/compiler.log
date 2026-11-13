@@ -1,0 +1,57 @@
+true
+""
+"Check of ContinuousOutput completed successfully.
+Class ContinuousOutput has 1 equation(s) and 1 variable(s).
+1 of these are trivial equation(s)."
+""
+FLATTEN_BEGIN
+
+"class ContinuousOutput
+  output Real y;
+equation
+  y = time;
+end ContinuousOutput;
+"
+""
+FLATTEN_END
+
+true
+""
+unmatched equations: 2
+
+Index Reduction neccessary!
+MSS subsets:
+ 2
+
+##############--MSSS--##############
+Indices of constraint equations: 2
+
+------------------2------------------
+Constraint equation to be differentiated:
+y = time
+Differentiated equation:
+$y_der = 1.0
+
+Update Adjacency Matrix: 2
+
+########################### STATE SELECTION ###########################
+
+No state selection needed for following equations: (1)
+========================================
+1/1 (1): y = time   [dynamic |0|0|0|0|]
+
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-build-20261112-01/matrix/ContinuousOutput-native-force-output-derivatives/ContinuousOutput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ContinuousOutput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0028333050000000004,
+    timeBackend = 0.007189842,
+    timeSimCode = 0.0038350990000000002,
+    timeTemplates = 0.0020079340000000003,
+    timeCompile = 0.381596922,
+    timeSimulation = 0.10046049600000001,
+    timeTotal = 0.498036389
+end SimulationResult;
+""
