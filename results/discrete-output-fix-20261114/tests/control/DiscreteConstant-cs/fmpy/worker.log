@@ -1,0 +1,50 @@
+dyld[87909]: <F411CCEC-D53C-3D8E-BC72-07FB28C7F7F1> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/DiscreteConstant-cs/fmpy/unpacked/binaries/darwin64/DiscreteConstant.dylib
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/DiscreteConstant-cs/fmpy/unpacked/resources/DiscreteConstant_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/DiscreteConstant-cs/fmpy/unpacked/resources/DiscreteConstant_flags.json.
+[OK] fmi2Instantiate: No states present, continuing without ODE solver.
+[OK] fmi2Instantiate: GUID={63e3ad2f-7cd4-4688-9579-80e0fe66176f}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=1.75
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2ExitInitializationMode...
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0.5
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r3# = -1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = -1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2GetReal: #r3# = 2
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = 2
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 2.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 2.5
+[OK] fmi2GetReal: #r3# = 2
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.

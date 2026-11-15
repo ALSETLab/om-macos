@@ -1,0 +1,22 @@
+--- a/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
++++ b/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
+@@ -1855,7 +1855,7 @@
+   daeVarsLst := {};
+   newEqnlst := {};
+   for var in BackendVariable.varList(currentSystem.orderedVars) loop
+-    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) then
++    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) and not BackendVariable.isVarDiscrete(var) then
+       newCref := ComponentReference.appendStringLastIdent("_der", var.varName); // append _der
+       newCref := ComponentReference.prependStringCref("$", newCref); // prepend $
+       daeVarsLst := BackendVariable.makeVar(newCref) :: daeVarsLst;
+--- a/OMCompiler/Compiler/Template/CodegenFMU.tpl
++++ b/OMCompiler/Compiler/Template/CodegenFMU.tpl
+@@ -1285,7 +1285,7 @@
+     /* function maps output references to an internal output Real derivatives */
+     fmi2ValueReference mapOutputReference2RealOutputDerivatives(const fmi2ValueReference vr) {
+         switch (vr) {
+-          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL()) then
++          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL(), isDiscrete=false) then
+           'case <%lookupVR(name, simCode)%>: return <%lookupVRForRealOutputDerivative(name, simCode, FMUType)%>; break;' ;separator="\n"%>
+           default:
+             return -1;

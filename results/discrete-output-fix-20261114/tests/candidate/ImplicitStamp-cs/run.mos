@@ -1,0 +1,4 @@
+loadFile("ImplicitStamp.mo"); getErrorString();
+checkModel(ImplicitStamp); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(ImplicitStamp,version="2.0",fmuType="cs",fileNamePrefix="ImplicitStamp",platforms={"static"}); getErrorString();

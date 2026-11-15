@@ -1,0 +1,50 @@
+dyld[2640]: <8ACB6A36-2200-34CE-B24B-A0D71510D9C7> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/IntegerCounter-cs/fmpy/unpacked/binaries/darwin64/IntegerCounter.dylib
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/IntegerCounter-cs/fmpy/unpacked/resources/IntegerCounter_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/IntegerCounter-cs/fmpy/unpacked/resources/IntegerCounter_flags.json.
+[OK] fmi2Instantiate: No states present, continuing without ODE solver.
+[OK] fmi2Instantiate: GUID={708f20c1-2c49-463c-8964-3657e7b9ba62}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=1.75
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2ExitInitializationMode...
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0.5
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetInteger: #i1# = 0
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetInteger: #i1# = 0
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2GetInteger: #i1# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetInteger: #i1# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 1.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 2.5
+[OK] fmi2CompletedIntegratorStep
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 2.5
+[OK] fmi2GetInteger: #i1# = 2
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.

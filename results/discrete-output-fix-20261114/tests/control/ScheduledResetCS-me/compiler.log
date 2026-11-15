@@ -1,0 +1,12 @@
+dyld[86098]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ScheduledResetCS completed successfully.
+Class ScheduledResetCS has 6 equation(s) and 6 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/ScheduledResetCS-me/ScheduledResetCS.fmu"
+"[/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/ScheduledResetCS-me/ScheduledResetCS.mo:6:3-6:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+"

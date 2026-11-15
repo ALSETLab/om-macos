@@ -1,0 +1,4 @@
+loadFile("OutputStateStamp.mo"); getErrorString();
+checkModel(OutputStateStamp); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(OutputStateStamp,version="2.0",fmuType="cs",fileNamePrefix="OutputStateStamp",platforms={"static"}); getErrorString();

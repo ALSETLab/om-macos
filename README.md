@@ -118,3 +118,7 @@ The [next bounded investigation](docs/CLOCK-RESOLUTION-BOUNDARY.md) passes all 7
 ## Minimal discrete-output export failure, 2026-11-12
 
 The [exporter reduction](docs/DISCRETE-OUTPUT-EXPORT.md) isolates a two-variable failure involving a reinitialized continuous output state and a sampled discrete Real output. Native simulation and ME export succeed; CS-only export fails reproducibly. Three single-change controls pass, while simple discrete outputs alone export successfully. [Evidence](results/discrete-output-20261112/README.md) records 71 compiler cases, all 18 runnable FMI checks passing and three missing-FMU skips. No installed compiler/runtime changed; a consistent backend/codegen repair remains next.
+
+## Discrete-output compiler candidate, 2026-11-14
+
+The [isolated repair](docs/DISCRETE-OUTPUT-CANDIDATE.md) passes all 58 candidate compiler cases, restoring the minimal and original CS exports while preserving continuous-output derivatives. The matched control retains three expected failures. All 37 runnable FMI workers pass; three missing-control-FMU workers remain skipped. [Evidence](results/discrete-output-fix-20261114/README.md) binds the paired module rebuild, numerical checks and unchanged installation. A fresh normal compiler build and wider regression remain before promotion.

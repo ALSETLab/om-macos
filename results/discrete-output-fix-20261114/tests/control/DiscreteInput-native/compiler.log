@@ -1,0 +1,24 @@
+dyld[76280]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of DiscreteInput completed successfully.
+Class DiscreteInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/DiscreteInput-native/DiscreteInput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'DiscreteInput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 6.92736e-4,
+    timeBackend = 0.0053760430000000005,
+    timeSimCode = 0.002095182,
+    timeTemplates = 0.002185177,
+    timeCompile = 0.37373681200000003,
+    timeSimulation = 0.077000255,
+    timeTotal = 0.46120248100000005
+end SimulationResult;
+""

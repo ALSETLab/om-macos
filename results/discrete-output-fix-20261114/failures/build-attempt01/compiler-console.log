@@ -1,0 +1,17 @@
+control/template.log
+control/BackendDAEUtil-generate.log
+control/BackendDAEUtil-compile.log
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-discrete-output-fix-20261114/scripts/build-discrete-output-candidate.py", line 83, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/USER/Developer/om-macos-discrete-output-fix-20261114/scripts/build-discrete-output-candidate.py", line 55, in main
+    execute(argv,folder,folder/(stem+'-compile.log'))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-discrete-output-fix-20261114/scripts/build-discrete-output-candidate.py", line 24, in execute
+    report['commands'].append(dict(argv=list(map(str,argv)),cwd=str(cwd),log=str(log.relative_to(root)),exit=result.returncode,sha256=sha(log)));save(root/'summary.json',report);require(result.returncode==0,'Command failed: '+str(log));return log.read_text()
+                                                                                                                                                                                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-discrete-output-fix-20261114/scripts/build-discrete-output-candidate.py", line 10, in require
+    if not v:raise ValueError(m)
+             ^^^^^^^^^^^^^^^^^^^
+ValueError: Command failed: /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/BackendDAEUtil-compile.log

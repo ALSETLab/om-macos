@@ -1,0 +1,58 @@
+dyld[83886]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ParameterCapture completed successfully.
+Class ParameterCapture has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+unmatched equations: 2
+
+Index Reduction neccessary!
+MSS subsets:
+ 2
+
+##############--MSSS--##############
+Indices of constraint equations: 2
+
+------------------2------------------
+Constraint equation to be differentiated:
+when $whenCondition1 then
+  $outputAlias_y := u;
+end when;
+Differentiated equation:
+when $whenCondition1 then
+  $y_der := 0.0;
+end when;
+
+Update Adjacency Matrix: 2
+
+########################### STATE SELECTION ###########################
+
+No state selection needed for following equations: (1)
+========================================
+1/1 (1): when $whenCondition1 then
+  $outputAlias_y := u;
+end when;   [dynamic |0|0|0|0|]
+
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/ParameterCapture-cs/ParameterCapture.fmu"
+"Warning: The linear system: 
+1 : $PRE.$y_der = $y_der
+2 : $y_der = $PRE.$y_der
+[
+  -1.0 , 1.0 ;
+  1.0 , -1.0
+]
+  *
+[
+  $y_der ;
+  $PRE.$y_der
+]
+  =
+[
+  0.0 ;
+  0.0
+]
+ might be structurally or numerically singular for variable $PRE.$y_der since U(2,2) = 0.0. It might be hard to solve. Compilation continues anyway.
+"

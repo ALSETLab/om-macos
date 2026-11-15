@@ -1,0 +1,24 @@
+dyld[78445]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ImplicitStamp completed successfully.
+Class ImplicitStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/ImplicitStamp-native/ImplicitStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ImplicitStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 6.760490000000001e-4,
+    timeBackend = 0.005324752,
+    timeSimCode = 0.002089319,
+    timeTemplates = 0.0022375340000000002,
+    timeCompile = 0.378010611,
+    timeSimulation = 0.077059869,
+    timeTotal = 0.46554171600000005
+end SimulationResult;
+""
