@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "date": "2026-11-15",
+  "scope": "Fresh full CLI compiler/runtime build of experimental exporter repair with existing host dependencies, followed by focused and established broader numerical regression. Not a fresh GUI/app/dependency build, pristine-machine test or installation promotion.",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "predeclared_commit": "2d223239c9075660ffbdce94e5b97b2b8a666c33",
+  "build": {
+    "build_steps": 4861,
+    "build_time_seconds": 292.47,
+    "cache_files": 0,
+    "compiler_sha256": "d7f5425311a993d8eaecb9e49ecc9e3e120d39d8dbc7950cac5a1b887d249a35",
+    "bootstrap_sha256": "1da869bc37850c1c84a79090ec2d73708956f698f9ef366f07916039f30ab1b9"
+  },
+  "focused": {
+    "status": "PASS",
+    "script_sha256": "9db16cf31c150b3fe16ad396d6afbd0ea17b4575e47d2bc4d75ee2bebd3e56b9",
+    "reference_sha256": "679b6d4add4474f41cd5e7caddb3477c32efa86aa6ad3dc566e69cb733fe6434",
+    "summary_sha256": "a7fedcd540b6cbd0f25302691db061190d1febf8e4aad63c1c07f2279d9de725",
+    "artifacts": 58,
+    "native_points": 339,
+    "fmi_points": 100,
+    "derivative_points": 45,
+    "mapping_checks": 39,
+    "workers": 20,
+    "max_abs": "1.729453023798255797935704161439215533073625E-11",
+    "max_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+    "pr22_native_identities": 19,
+    "pr22_cs_identities": 20,
+    "candidate_repeat_identity": true
+  },
+  "broader": {
+    "status": "PASS",
+    "verifier_sha256": "ebb39a1b2a18b2887d509ecf4552c210a27c1c5e2d52dee3f5f6d7f613768233",
+    "stages": [
+      {
+        "name": "models",
+        "summary_sha256": "dc8ef85fe651eeecdb297137290ad7c69a55f909fa67380b7f5709cf30c7d88c",
+        "status": "PASS"
+      },
+      {
+        "name": "me-export",
+        "summary_sha256": "ec967ef17efbb52a43257ceafdc09c7d62287c8b1c5563968aac504995178cb3",
+        "status": "PASS"
+      },
+      {
+        "name": "cs-build",
+        "summary_sha256": "81d1aa591e8c29b09c14614fee4066b91ab9c51b8ee2b31e1cee35508ac9ce51",
+        "status": "PASS"
+      },
+      {
+        "name": "cs-repeat",
+        "summary_sha256": "142dc48651cdc919958823bc96017225508cad8636fd693def505545e7066313",
+        "status": "PASS"
+      },
+      {
+        "name": "cs-only",
+        "summary_sha256": "7ee241a4031aaa5381985390669af3702fb6d69342b9121b88007b2deff49abf",
+        "status": "PASS"
+      },
+      {
+        "name": "coupled",
+        "summary_sha256": "aeff0c32380a272dc80f595983774714b55eb1804eed81191dff470380d811c1",
+        "status": "PASS"
+      }
+    ],
+    "native_models": [
+      {
+        "name": "SMIB",
+        "runs": 2,
+        "compared_points": 995
+      },
+      {
+        "name": "IEEE9",
+        "runs": 2,
+        "compared_points": 992
+      },
+      {
+        "name": "IEEE14",
+        "runs": 2,
+        "compared_points": 995
+      },
+      {
+        "name": "Nordic44",
+        "runs": 2,
+        "compared_points": 998
+      }
+    ],
+    "native_runs": 8,
+    "coupled_points": 7026,
+    "coupled_max_sampled": 3.7810314376542117e-10,
+    "coupled_max_native": 5.730577675217667e-10,
+    "coupled_max_host": 2.5590640717609858e-14,
+    "coupled_repeat_identities": 8,
+    "modelica_fmi_actual_loads": 27,
+    "coupled_actual_fmu_loads": 24,
+    "smib_derivative_values": 21,
+    "protected_original_files": 7
+  },
+  "report_hashes": {
+    "build-audit.json": "2342d631babda66819fc5c6fa6d43ba6e7045551ed08405d5a4f525d0730832a",
+    "focused-independent.json": "1a6aae81c18e48ffcaf9a5ec446a83bf514ebbca112f88795657713424eeca58",
+    "regression-independent.json": "bf9c2fea05f21db3288482e211af4b8f5e894baf9c331258171de7e883eed924"
+  },
+  "preserved_failures": [
+    "Initial library-directory preflight selected OpenIPSL 3.1.0 instead of pinned 3.2.0-dev; no numerical case ran.",
+    "Second attempt passed models/ME, then CS wrapper linkage audit rejected the app-relocated runtime layout in the fresh CLI prefix. Successful continuation used preserved standalone Modelica-FMI and reused bound completed model/ME results."
+  ],
+  "limits": [
+    "Accepted app and original seven protected installed files unchanged. Standalone Modelica-FMI dependencies also unchanged.",
+    "Three accepted CLI patches plus explicit two-file compiler experiment only. No input/clock runtime experiment added to the installed compiler runtime.",
+    "Established coupled tests retain their own explicit FMU-local input-restart helper. Earlier elapsed-clock/root failures remain open.",
+    "No GUI, whole upstream testsuite, generic FMI compliance, release signing or upstream contact claim."
+  ]
+}

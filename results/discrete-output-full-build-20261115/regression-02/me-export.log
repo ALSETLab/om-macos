@@ -1,0 +1,8 @@
+compiler-version: PASS (0.021 s)
+export: PASS (6.239 s)
+architecture: PASS (0.004 s)
+dependencies: PASS (0.01 s)
+deployment: PASS (0.586 s)
+native: PASS (0.202 s)
+fmpy: PASS (1.014 s)
+PASS: /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/me-export/summary.json

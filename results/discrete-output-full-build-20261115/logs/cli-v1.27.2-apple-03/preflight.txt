@@ -1,0 +1,62 @@
+
+macOS and architecture
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+arm64
+Apple M2 Pro
+Physical memory (bytes): 34359738368
+Logical CPUs: 10
+Rosetta translation flag (1=translated, 0=native): 0
+
+Free disk at current folder
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   926Gi   403Gi   500Gi    45%    5.5M  5.2G    0%   /System/Volumes/Data
+
+Selected developer tools
+/Applications/Xcode.app/Contents/Developer
+27.2
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+
+Existing tools on PATH
+/opt/homebrew/bin/cmake
+cmake version 4.4.5
+
+/opt/homebrew/opt/make/libexec/gnubin/make
+GNU Make 4.4.1
+Built for aarch64-apple-darwin27.0.0
+/opt/homebrew/bin/ninja
+1.13.2
+/opt/homebrew/bin/ccache
+ccache version 4.14.2
+Features: crsh-storage file-storage http-storage redis+unix-storage redis-storage remote-storage
+/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java
+openjdk version "11.0.22" 2024-01-16 LTS
+OpenJDK Runtime Environment Corretto-11.0.22.7.1 (build 11.0.22+7-LTS)
+OpenJDK 64-Bit Server VM Corretto-11.0.22.7.1 (build 11.0.22+7-LTS, mixed mode)
+/opt/homebrew/bin/gfortran
+GNU Fortran (Homebrew GCC 16.2.0) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+cargo: not on PATH
+rustc: not on PATH
+
+Homebrew (read-only; auto-update disabled)
+/opt/homebrew
+Homebrew 7.0.11
+cmake 4.4.5
+ccache 4.14.2
+openjdk 27.0.1.0.3
+gcc 16.2.0
+boost 1.92.0_1
+libomp 23.1.4
+qtbase 6.12.0_2
+qtwebengine 6.11.2_1
+qt5compat 6.12.0_2
+qtsvg 6.12.0_1
+open-scene-graph 3.6.5_2
+
+Review items
+Check for mixed Intel/arm64 or conda paths before choosing dependencies.
+No packages were installed or updated; no configure/build/simulation was run.

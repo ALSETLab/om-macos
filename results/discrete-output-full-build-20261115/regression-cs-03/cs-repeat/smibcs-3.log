@@ -1,0 +1,43 @@
+dyld[46304]: <9EECF7A1-29A7-395B-A64F-8D58163AC146> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/cs-controls/accepted-smibcs/TestSMIBCS
+dyld[46304]: <964252E2-4B44-32E1-9F3D-15967160DB56> /Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib
+dyld[46304]: <EF5CE0CC-47DA-37C6-9D6F-6F7DFBF02834> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib
+dyld[46304]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[46304]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+dyld[46304]: <4B9BD4CB-54BB-3ABB-B2C7-A8A75A95A7B2> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/cs-controls/accepted-smibcs/Resources/FMUs/57bd6a3/binaries/aarch64-darwin/SMIB_DUAL.dylib
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-08
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |  0.000831521s          reading init.xml
+|                 | |       | | |   7.7777e-05s          reading info.xml
+|                 | |       | | |  0.000107584s [  0.1%] pre-initialization
+|                 | |       | | |   0.00104423s [  0.7%] initialization
+|                 | |       | | |     1.64e-07s [  0.0%] steps
+|                 | |       | | |  0.000120417s [  0.1%] solver (excl. callbacks)
+|                 | |       | | |    0.0336851s [ 21.2%] creating output-file
+|                 | |       | | |    0.0946608s [ 59.6%] event-handling
+|                 | |       | | |    0.0201556s [ 12.7%] overhead
+|                 | |       | | |   0.00909683s [  5.7%] simulation
+|                 | |       | | |     0.158871s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     0 state events
+|                 | |       | | | 10001 time events
+|                 | |       | | solver: euler
+|                 | |       | | | 90220025 steps taken
+|                 | |       | | | 90220025 calls of functionODE
+|                 | |       | | |     0 evaluations of jacobian
+|                 | |       | | |     0 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

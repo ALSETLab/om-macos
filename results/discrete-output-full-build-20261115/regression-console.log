@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-full-compiler-regression.py", line 61, in <module>
+    main()
+    ~~~~^^
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-full-compiler-regression.py", line 44, in main
+    run('models','check-openipsl.py',['--root',root/'models',*common],root/'models/summary.json')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-full-compiler-regression.py", line 39, in run
+    if result.returncode or item.get('status')!='PASS':raise RuntimeError(name+' failed')
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: models failed

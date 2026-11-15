@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "verifier_sha256": "ebb39a1b2a18b2887d509ecf4552c210a27c1c5e2d52dee3f5f6d7f613768233",
+  "native_models": [
+    {
+      "name": "SMIB",
+      "runs": 2,
+      "compared_points": 995
+    },
+    {
+      "name": "IEEE9",
+      "runs": 2,
+      "compared_points": 992
+    },
+    {
+      "name": "IEEE14",
+      "runs": 2,
+      "compared_points": 995
+    },
+    {
+      "name": "Nordic44",
+      "runs": 2,
+      "compared_points": 998
+    }
+  ],
+  "native_runs": 8,
+  "coupled_points": 7026,
+  "coupled_max_sampled": 3.7810314376542117e-10,
+  "coupled_max_native": 5.730577675217667e-10,
+  "coupled_max_host": 2.5590640717609858e-14,
+  "coupled_repeat_identities": 8,
+  "modelica_fmi_actual_loads": 27,
+  "coupled_actual_fmu_loads": 24,
+  "smib_derivative_values": 21,
+  "protected_original_files": 7
+}

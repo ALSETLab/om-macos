@@ -1,0 +1,5 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadFile("/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/package.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4");
+loadFile("ImportedDecay.mo"); loadFile("TestDecay.mo"); getErrorString();
+buildModel(TestDecay,startTime=0,stopTime=1,numberOfIntervals=1000,tolerance=1e-8,method="dassl",outputFormat="csv",variableFilter="x"); getErrorString();

@@ -1,0 +1,1927 @@
+{
+  "status": "COLLECTED",
+  "prefix": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03",
+  "compiler_sha256": "d7f5425311a993d8eaecb9e49ecc9e3e120d39d8dbc7950cac5a1b887d249a35",
+  "omc_sha256": "d354ff253075bcd43e5f58bafca1c4c598fa4309e2b9fce24a1dd2e1c03a919c",
+  "inputs": {
+    "scripts/run-full-compiler-focused.py": "3d21e4bda5134028ab2da6d43763add5eb1c3c7f5c9b7df620dd411401ede832",
+    "research/DISCRETE-OUTPUT-REPAIR.json": "9e92c8c64cc1523cacf5bb17750a2b832551807b0249a57764d05beb4f8b4265",
+    "scripts/run-discrete-output-repair.py": "db1270d8a261edb715e857dcda8511c81b54d2e0ca4690d702f6967c277d9640",
+    "scripts/prepare-arm64-fmu.py": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0",
+    "models/discrete-output/ContinuousOutput.mo": "d576d3e3a3720b649fdbe12f198b84e305653ef22ae7382215d0df39ebec5a16",
+    "models/discrete-output/DiscreteConstant.mo": "7216842a0f7d1483ce501b8243a968f1332290e1c35cfc26c30d646552dbc58c",
+    "models/discrete-output/DiscreteInput.mo": "1031081867695d0e594c0fa9945100c203a442ecd05f8579a759a0d34ea11b2b",
+    "models/discrete-output/DiscreteStamp.mo": "95e43349b99fdf3414b06dc7a7bb9600925ed4815c19fee8637cd63ad282e6b3",
+    "models/discrete-output/ImplicitInput.mo": "e694593134f7c380dc2ecad95fa8675a8eb4010246d085cdb64a36222e424f83",
+    "models/discrete-output/ImplicitStamp.mo": "787fac5befaa9b721c4d8b6cd8c49598061418df2841a9a51933c0aad8f37879",
+    "models/discrete-output/IntegerCounter.mo": "a94e247013afb312db76a7ce6083cc071887b1b25ed883f5b824e5c6ff724597",
+    "models/discrete-output/LocalInput.mo": "5335fd669ecea12db48b721f25afd3fb81e514caf586e1477f1e0dd06356365c",
+    "models/discrete-output/LocalStamp.mo": "0e7fa0bca502b8b3266529a00a1967590dbf2cb7e890ac7de0c7c7eb21243bc4",
+    "models/discrete-output/OutputStateConstant.mo": "3381ccbe15e3fc9ba078b283bc99ad3ddebfcafd415f57874a495004d523c0e7",
+    "models/discrete-output/OutputStateInput.mo": "a0811c2076416141360f4af86ed37b3866407bb90ef60f33fda3b4ca79066213",
+    "models/discrete-output/OutputStateStamp.mo": "3ce6b9d8b0692754b1931b0b9ab23ae3169efd0480108f0121024fca2917fc16",
+    "models/discrete-output/ParameterCapture.mo": "024ee4a65218fa80fa7e00963046ffd7e5402a9ea812d8e9ecdb19c4c7595ed2",
+    "models/discrete-output/ResetLocalStamp.mo": "9ec6b92229f0bcb5b70cbe1369f9e8aa62207a4adca0319b519019eb66089d85",
+    "models/discrete-output/ResetOutputStamp.mo": "8ab268938613876667a35deb41e82e655f37e1bfca7f26b5d6d0d9409084c095",
+    "models/discrete-output/ResetStateStamp.mo": "d8024b43e295ad86c3a9fc5a727cd049d7912cd543cbf37bbdc797d0cdf8d9da",
+    "models/discrete-output/ScheduledResetCS.mo": "a572ba5b9c4c2a2e7399326ec80c35c5c4d626a9050890cf8b9625a4955341bf",
+    "models/discrete-output/StateInput.mo": "3d16e07c1243de85739abde4f5fa4dab9cc287713029831e229e08df32e5e651",
+    "models/discrete-output/StateStamp.mo": "b5d5e52fd127b9201985c96fc804c1285e3d4439b88061b46660b0ad8fe6fd2f"
+  },
+  "cases": [
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-native",
+      "artifact": "ContinuousOutput-native/ContinuousOutput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "d860043525a5c6552292bdeb44f8e7b2446674f7c4d2c5970f4feefa1804945a"
+    },
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-me",
+      "artifact": "ContinuousOutput-me/ContinuousOutput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "3f1c0a03a87994b6b2fa0031fdaf68dda484753279709048021de1f779be8f1d",
+      "generated": {
+        "ContinuousOutput_FMU.c": "248267b8f67b5a25a320ca75cb5e9e25eca7a5418f290cdce7bf21e7e23d594d",
+        "modelDescription.xml": "c2914bf7453c77f38e519cf6e114a3068ca0fb84f8b03315248ed88d5561e995",
+        "ContinuousOutput_05evt.c": "0d0607c4623742101690769d2e7ebccc357131d1ab50e33383ce90b33bd10b21",
+        "ContinuousOutput_model.h": "ad3b4fd2c57119b3f5f371c22560194bfd0b22a0ec561bd2534835aedd431c52"
+      }
+    },
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-cs",
+      "artifact": "ContinuousOutput-cs/ContinuousOutput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "202276b133ab0768283cc483cd2152e65dc257275a55d810ef0b53962c3dd13d",
+      "generated": {
+        "ContinuousOutput_FMU.c": "336185fa5881e98e9d6942e373d6179b484bf38f40ee90eee26fa75d461792a7",
+        "modelDescription.xml": "4b0d98c8d8917167f73a4062a2be1def5d3ec3c0f30bc7c972c1fd7088d58633",
+        "ContinuousOutput_05evt.c": "0d0607c4623742101690769d2e7ebccc357131d1ab50e33383ce90b33bd10b21",
+        "ContinuousOutput_model.h": "ad3b4fd2c57119b3f5f371c22560194bfd0b22a0ec561bd2534835aedd431c52"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs/ContinuousOutput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs/fmpy/ContinuousOutput_ARM64.fmu",
+        "source_sha256": "202276b133ab0768283cc483cd2152e65dc257275a55d810ef0b53962c3dd13d",
+        "destination_sha256": "d88df5e6711e20c63f1a1b9cf24152ecd08b31b0eb4e56e370f07aef04be945a",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "ece85d2c17a4896dc60254b68889b1ecf1481a69b5f203fc644bd3eb91e36f95",
+      "worker_csv_sha256": "f5a20d047730a671167a33bf2d57114e5afb10c24fb73b5e163d261c82e8107c"
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-native",
+      "artifact": "DiscreteConstant-native/DiscreteConstant_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "2702e52e3385f9ca01ebf25244cbcbfbccbcd903329f748b269533e9e2cf06d9"
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-me",
+      "artifact": "DiscreteConstant-me/DiscreteConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "3f56e7f6e79de4cc1ac4277f688e84013018b46f2735cf6f71d4414881c809f7",
+      "generated": {
+        "DiscreteConstant_model.h": "16588d8e1416fb3cfa26544f2d458e02d04bef8cb0a0f7b4023ab82b1cada0a5",
+        "DiscreteConstant_FMU.c": "2cea79d2da879c2c7560b0b6804e39abdd46bb388e1b5d72b67235365c8b7d67",
+        "modelDescription.xml": "009512aa69d762ec1ac27bf2799a40209e2ce79bbf553b6dcbc7a229fa7c6a71",
+        "DiscreteConstant_05evt.c": "39ca7b78a551bbdee1c64f615296ed504d11679961a44ef5d233e31ff28a7107"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-cs",
+      "artifact": "DiscreteConstant-cs/DiscreteConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "dec7be70d824f98f20b2d05343fb8b27a68992b1d9b575a78ef6c7b41d2f54bd",
+      "generated": {
+        "DiscreteConstant_model.h": "16588d8e1416fb3cfa26544f2d458e02d04bef8cb0a0f7b4023ab82b1cada0a5",
+        "DiscreteConstant_FMU.c": "2cea79d2da879c2c7560b0b6804e39abdd46bb388e1b5d72b67235365c8b7d67",
+        "modelDescription.xml": "7858d2cb05c3cbd9adfd7d415b8b45f6571341014739ea30852ad89478ac159a",
+        "DiscreteConstant_05evt.c": "39ca7b78a551bbdee1c64f615296ed504d11679961a44ef5d233e31ff28a7107"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs/DiscreteConstant.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs/fmpy/DiscreteConstant_ARM64.fmu",
+        "source_sha256": "dec7be70d824f98f20b2d05343fb8b27a68992b1d9b575a78ef6c7b41d2f54bd",
+        "destination_sha256": "32d4111350c5bb286853772b65006c09a45582b7d6baf55a08df35070c78d26d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "169451847957cee8e19371dec94459238916f655a12cb1b49abcee7d5d91212a",
+      "worker_csv_sha256": "f75fc428f833b222b1a5db2eeab9b175e290b73337651fbad5a09d1517e3ec4f"
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-native",
+      "artifact": "DiscreteInput-native/DiscreteInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-me",
+      "artifact": "DiscreteInput-me/DiscreteInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "359826712d617fd87f8f391c6a884f32d75c22886f60704012fbb8027c75236a",
+      "generated": {
+        "modelDescription.xml": "696992770da22330e0f55a88f35dd9e64664af65d0c01fe9da9bb9341548ca03",
+        "DiscreteInput_FMU.c": "e59bafccb6b1a6ff430a3da0b47511c1e8c0c41b741957f74d30d0e8bc5d09ce",
+        "DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-cs",
+      "artifact": "DiscreteInput-cs/DiscreteInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "6573ec109cff589220f445146be865be99f8032741a72afe79d6c5b5707b447f",
+      "generated": {
+        "modelDescription.xml": "d0fe2bb4735f29bbb0d836b2184125bad8234f71a314e703b39d369db8d1f255",
+        "DiscreteInput_FMU.c": "e59bafccb6b1a6ff430a3da0b47511c1e8c0c41b741957f74d30d0e8bc5d09ce",
+        "DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs/DiscreteInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs/fmpy/DiscreteInput_ARM64.fmu",
+        "source_sha256": "6573ec109cff589220f445146be865be99f8032741a72afe79d6c5b5707b447f",
+        "destination_sha256": "c152c9b1269fbdd378c5c8ca81944d4be181ec63fa46ce0715a360da638d1e48",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "ff0ce7ff1967bb443fa5b5ed76ba13fefdbd53df3494b88557ca8f2bd13dd4d1",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-native",
+      "artifact": "DiscreteStamp-native/DiscreteStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-me",
+      "artifact": "DiscreteStamp-me/DiscreteStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "a3e6adb46e0cf877fb1fca8cdf78e259e66ad21b95e3393d38bbbe3e52fe362c",
+      "generated": {
+        "DiscreteStamp_05evt.c": "02e4f320fad4ae547ef6f7768511632237be24b4e4bca053f7896fe6a451557d",
+        "modelDescription.xml": "c98cc2246d9efdcbea900b976c34ad9ba840afbb053463a4273a428d6edcfb8f",
+        "DiscreteStamp_FMU.c": "a4e69db16bf33eecebc91d63de1edf34bb9d78ae93ef83cb50e35535105ee180",
+        "DiscreteStamp_model.h": "621a74d9f963999d62d630d88e5eb36a0ed80df554405f4ebbb53d5b1e897864"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-cs",
+      "artifact": "DiscreteStamp-cs/DiscreteStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "c19ab34521aaf9a0a279d72a168243e3d7d63c16ec85ea47cf62096d72a922a0",
+      "generated": {
+        "DiscreteStamp_05evt.c": "02e4f320fad4ae547ef6f7768511632237be24b4e4bca053f7896fe6a451557d",
+        "modelDescription.xml": "f1491e7abac8e69e711d5352daf92739c61245c1df3f498d049a098ed6ba7f17",
+        "DiscreteStamp_FMU.c": "a4e69db16bf33eecebc91d63de1edf34bb9d78ae93ef83cb50e35535105ee180",
+        "DiscreteStamp_model.h": "621a74d9f963999d62d630d88e5eb36a0ed80df554405f4ebbb53d5b1e897864"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs/DiscreteStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs/fmpy/DiscreteStamp_ARM64.fmu",
+        "source_sha256": "c19ab34521aaf9a0a279d72a168243e3d7d63c16ec85ea47cf62096d72a922a0",
+        "destination_sha256": "79a37f110d83af8dd5d4a9fb993ab8fef76ad51cf0acbb4e17f3a8ab56a32f12",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "00ed898e113299e65f3c458ab6e0e5d61a9d63eaf58fdaa8813bfc01a7165f0a",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-native",
+      "artifact": "ImplicitInput-native/ImplicitInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-me",
+      "artifact": "ImplicitInput-me/ImplicitInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "d7076d469825cb4e0af25dd0620e7180eae9351d0f8493b2ebd55f88747e8fa1",
+      "generated": {
+        "modelDescription.xml": "77ce5ab917dae0b15decff75205f4492c621d23da700c9455af8f911ed7b0c64",
+        "ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "ImplicitInput_model.h": "9f127deb3bb7e9d0b890ff35bad2755d2064da3ac507e6ad923d994965a51656",
+        "ImplicitInput_FMU.c": "ef200ca4db9e9dc5cdd341708a15ede9a1370f7ece620e7a8bcbda15f970d3da"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-cs",
+      "artifact": "ImplicitInput-cs/ImplicitInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "a9a8bce1a253a6e42262b1259cd8e965bcbdd2504a6095e694827ddd00f5d157",
+      "generated": {
+        "modelDescription.xml": "8c48ea3355ff2a51b23b802fffbfaebcab0d77781177e9cf99492ddcea050d15",
+        "ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "ImplicitInput_model.h": "9f127deb3bb7e9d0b890ff35bad2755d2064da3ac507e6ad923d994965a51656",
+        "ImplicitInput_FMU.c": "ef200ca4db9e9dc5cdd341708a15ede9a1370f7ece620e7a8bcbda15f970d3da"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs/ImplicitInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs/fmpy/ImplicitInput_ARM64.fmu",
+        "source_sha256": "a9a8bce1a253a6e42262b1259cd8e965bcbdd2504a6095e694827ddd00f5d157",
+        "destination_sha256": "a8c331abae7a29e5f73f509e37f5875fc52041489cfb578e201f77514661c2fa",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "83930d6b10cf3f770a24ae68e1e9a07a012b114331a9aeec7ac12cc1a47128d4",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-native",
+      "artifact": "ImplicitStamp-native/ImplicitStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-me",
+      "artifact": "ImplicitStamp-me/ImplicitStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "1ee095de13837e97b746329806747ca84669145a1ca0537cb7b749885065905f",
+      "generated": {
+        "modelDescription.xml": "3432e731cef2c5d20a99499fcc1e35ba2c661f9654fe983b927495710baf1403",
+        "ImplicitStamp_model.h": "a61855ce88913d9df8efecf9e27139c3b6cf9959ffaa627ce24feb8b63bff569",
+        "ImplicitStamp_FMU.c": "7b92a0366785a5244620e7203d4cf3edc03d18a53371bd56e6bcbb5d8a56cc0b",
+        "ImplicitStamp_05evt.c": "6c9dac37c65df68491fca1f4a96900ffd7bcc47caa37efc3ddb7664b1486e4b3"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-cs",
+      "artifact": "ImplicitStamp-cs/ImplicitStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "f2e196c464ab5a5f6fee55fe88d07a45e5ea9984dba2f80551df3550c422a67f",
+      "generated": {
+        "modelDescription.xml": "925cc7d9becae78eba2997867b8c269318fc7e370ebae650145b9be1637b546b",
+        "ImplicitStamp_model.h": "a61855ce88913d9df8efecf9e27139c3b6cf9959ffaa627ce24feb8b63bff569",
+        "ImplicitStamp_FMU.c": "7b92a0366785a5244620e7203d4cf3edc03d18a53371bd56e6bcbb5d8a56cc0b",
+        "ImplicitStamp_05evt.c": "6c9dac37c65df68491fca1f4a96900ffd7bcc47caa37efc3ddb7664b1486e4b3"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs/ImplicitStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs/fmpy/ImplicitStamp_ARM64.fmu",
+        "source_sha256": "f2e196c464ab5a5f6fee55fe88d07a45e5ea9984dba2f80551df3550c422a67f",
+        "destination_sha256": "169fd41f4b9caf90819192620cc9f0af1d0b0e1205ed9631f2c3a278110c9d95",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "f7c52519ec8dbe5da399936ac40dd92ebe70fe52d78b483b4abeecde14a0b56e",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-native",
+      "artifact": "IntegerCounter-native/IntegerCounter_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "a45155d4bf67f308da5545ba92585729c85e8a46a4cd0cc41aa3c0d86be86486"
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-me",
+      "artifact": "IntegerCounter-me/IntegerCounter.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "3616d5abd271df61d16ddeed598f3e6b7e66b73824edf5c030595bf5031be60f",
+      "generated": {
+        "modelDescription.xml": "055eea1fef340a010516f32336a7f8daeb047c17f08ba33661b1797f6d4a8801",
+        "IntegerCounter_FMU.c": "0dd60a96834c43c6df0577e9b88d1fb3052e3afb14f3d53cc56a91a541ae654e",
+        "IntegerCounter_05evt.c": "1668a29e1ed0cfc99833ac7635b744d9e5954b9299b1d5874374e26c5fdfa178",
+        "IntegerCounter_model.h": "5ce61ddc677facdc2799e4a2287b872bd4352d0388400fd03c72cfaad53b6d39"
+      }
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-cs",
+      "artifact": "IntegerCounter-cs/IntegerCounter.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "6331e5e95cb75d1eab5860feff57c22f674275f90d71cbb9bd7776d4bd9dc877",
+      "generated": {
+        "modelDescription.xml": "489f9045075eb2b0ebf68dd741eec061f266e5d1c79207d07be37e86f5347066",
+        "IntegerCounter_FMU.c": "0dd60a96834c43c6df0577e9b88d1fb3052e3afb14f3d53cc56a91a541ae654e",
+        "IntegerCounter_05evt.c": "1668a29e1ed0cfc99833ac7635b744d9e5954b9299b1d5874374e26c5fdfa178",
+        "IntegerCounter_model.h": "5ce61ddc677facdc2799e4a2287b872bd4352d0388400fd03c72cfaad53b6d39"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs/IntegerCounter.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs/fmpy/IntegerCounter_ARM64.fmu",
+        "source_sha256": "6331e5e95cb75d1eab5860feff57c22f674275f90d71cbb9bd7776d4bd9dc877",
+        "destination_sha256": "811e86b161616d1b6a3239962722e9eaae87f4446684c3780e7382c2feef1c1b",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "135e9b523c28bfbac5057d5824eaf4b602a7d9f715095cf7120a78c7285b79b3",
+      "worker_csv_sha256": "b446f6f7a8690fc7c9a23d79554d3394cf4ca20945f9ab4efdb330138e9b620a"
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "LocalInput-native",
+      "artifact": "LocalInput-native/LocalInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "LocalInput-me",
+      "artifact": "LocalInput-me/LocalInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "a5a904e134648e44906d008df9aba7427b0fc33113c9f0a95fbb26ce6e5fc6bd",
+      "generated": {
+        "LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "modelDescription.xml": "2562800a5542d3d4ae1ae5ac891bc06dfbbd4ee20346d10f4fc620097493decd",
+        "LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "LocalInput-cs",
+      "artifact": "LocalInput-cs/LocalInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "cb4c5a998289a17125b58c6b050b944ea7bfdd520fe95bc188f2c22dc68be30c",
+      "generated": {
+        "LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "modelDescription.xml": "1e9499466c4fc5baf973c16feb6a387ec538d1cf920649c9e2af836edcef0aad",
+        "LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs/LocalInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs/fmpy/LocalInput_ARM64.fmu",
+        "source_sha256": "cb4c5a998289a17125b58c6b050b944ea7bfdd520fe95bc188f2c22dc68be30c",
+        "destination_sha256": "36f663ea34a0d5235a3e7294a47450a63cd951080d3fc5171919e73df67d7b03",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "64afbe2fe1774088a01099fa3703d7862ee7ab6d62c9b5adef7c7cb619bf658d",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "LocalStamp-native",
+      "artifact": "LocalStamp-native/LocalStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "LocalStamp-me",
+      "artifact": "LocalStamp-me/LocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "bcb3e84f415fd912cb6a36b7aacff37604b21afe4f317380f4a76a5933f74160",
+      "generated": {
+        "LocalStamp_FMU.c": "ad8741190a5eccb835e295e3e003aef963f96b1ab3fd2b4fd62dddcd1230491a",
+        "modelDescription.xml": "0343b947605619f337df38449087e4e58826dab11c6d599d2af1af7ee7f71c58",
+        "LocalStamp_05evt.c": "48ae66287194a7ad3eb4cd4cd4bfe939d685439806d3ea2c034866ffbfcdceeb",
+        "LocalStamp_model.h": "41cefd7644fc329ff3ec43acf1ce407ef7bc3419f6bb53a7711d2c9fc95fb47b"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "LocalStamp-cs",
+      "artifact": "LocalStamp-cs/LocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "f17b255ddc1bbc1f7216002ab3c2be0ece9a5a83df4093dbaec96b6a9f70671c",
+      "generated": {
+        "LocalStamp_FMU.c": "ad8741190a5eccb835e295e3e003aef963f96b1ab3fd2b4fd62dddcd1230491a",
+        "modelDescription.xml": "e193db7dac7486fb093614cb95c328a2db78c0e01e2d0da1ee45c8c36219c0a6",
+        "LocalStamp_05evt.c": "48ae66287194a7ad3eb4cd4cd4bfe939d685439806d3ea2c034866ffbfcdceeb",
+        "LocalStamp_model.h": "41cefd7644fc329ff3ec43acf1ce407ef7bc3419f6bb53a7711d2c9fc95fb47b"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs/LocalStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs/fmpy/LocalStamp_ARM64.fmu",
+        "source_sha256": "f17b255ddc1bbc1f7216002ab3c2be0ece9a5a83df4093dbaec96b6a9f70671c",
+        "destination_sha256": "e4b83d1fbfdb93b8be7c22532a6de64fc23bb4499f537152f53074e7d30d85b7",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "d3769ca28f26a00335cd6957ecf119e7a74e6ebce38a5c13a3638b7d641d566e",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-native",
+      "artifact": "OutputStateConstant-native/OutputStateConstant_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "8b4444a9163eee55192ccd0d143975da222a8820243775e02290df362eeba9e4"
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-me",
+      "artifact": "OutputStateConstant-me/OutputStateConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "336830e2798e559f4d40d0f8856d9335bedb5aa7cb5b452d7aae48d5cff029eb",
+      "generated": {
+        "modelDescription.xml": "97abc7fed87e3dbe3b57b2daf2093882350de7b713e057e21049f59424ada889",
+        "OutputStateConstant_FMU.c": "a59d457093f2016d65f2b72e5bc4d3ac632811dde109f8e38cf7f3468fa3a2cb",
+        "OutputStateConstant_05evt.c": "4a7512d08d44413d970328dde4e1ba5cb77edf559ed69bb00c5df24e490ef56e",
+        "OutputStateConstant_model.h": "f64cc15cdd1788cd6d3e73e9ccccac3d72a5ebde2a9999ef312eb95abf1a2c99"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-cs",
+      "artifact": "OutputStateConstant-cs/OutputStateConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "9ae8d0f55f67847caedda2f2cc3349e35ad4f7bc86174c473e4ef5991668e846",
+      "generated": {
+        "modelDescription.xml": "e4687271777d01e7b68af2b7b3046d3c868834aac48f4f76733d774f5edc0d6a",
+        "OutputStateConstant_FMU.c": "8cddbc7a8879495752c28c50068f72e8a8b7ea45e9a0a2d3488193e4a2823163",
+        "OutputStateConstant_05evt.c": "4a7512d08d44413d970328dde4e1ba5cb77edf559ed69bb00c5df24e490ef56e",
+        "OutputStateConstant_model.h": "f64cc15cdd1788cd6d3e73e9ccccac3d72a5ebde2a9999ef312eb95abf1a2c99"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs/OutputStateConstant.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs/fmpy/OutputStateConstant_ARM64.fmu",
+        "source_sha256": "9ae8d0f55f67847caedda2f2cc3349e35ad4f7bc86174c473e4ef5991668e846",
+        "destination_sha256": "cbd3ddf550e2a3b3b0312c26677995b1f367089a0aefd7703fc6e83a0ebedb48",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "3d14c2c6fa578ab5395e6725cf963088ad0ce69626aaee65016d0eeb02a363bc",
+      "worker_csv_sha256": "05934d24b3d4ea787262bf9a598ff6321a67732d2ddd02d23b29fefef221b632"
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-native",
+      "artifact": "OutputStateInput-native/OutputStateInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-me",
+      "artifact": "OutputStateInput-me/OutputStateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "36892f6246c6d916ad2cbae4c7e2d06345dd07301409183ded227a343dd9f12c",
+      "generated": {
+        "modelDescription.xml": "d49ec6d40ecb39ab83280b4cbbd3b1d4b3bb6bd92c9e10040388f44e302087c8",
+        "OutputStateInput_05evt.c": "f82847d370680ccf9037665dc49108f6bb43b3e8f0405d60eaabe3e25933c559",
+        "OutputStateInput_FMU.c": "f749757f75684c62ffde3bcb78441b92e282fe78d8c70474ed581f71e3612f0d",
+        "OutputStateInput_model.h": "7da70c146062336ef8fd686be7aed04c728364a28a42e5a168279bcd70e98029"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-cs",
+      "artifact": "OutputStateInput-cs/OutputStateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "5c68f7bc9a5e8856bce7af947432693bba216dc482f93da54bcb14749edbb6a1",
+      "generated": {
+        "modelDescription.xml": "d15d6742712cb33d9052fc193dd7beb18298bee44cc3aef450e853bcefb72366",
+        "OutputStateInput_05evt.c": "f82847d370680ccf9037665dc49108f6bb43b3e8f0405d60eaabe3e25933c559",
+        "OutputStateInput_FMU.c": "9cbecab165b8bd0b9cde5ecaabde094f1a0fc54271b577bd19322aacc74ae68d",
+        "OutputStateInput_model.h": "7da70c146062336ef8fd686be7aed04c728364a28a42e5a168279bcd70e98029"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs/OutputStateInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs/fmpy/OutputStateInput_ARM64.fmu",
+        "source_sha256": "5c68f7bc9a5e8856bce7af947432693bba216dc482f93da54bcb14749edbb6a1",
+        "destination_sha256": "9cc46331b88ae940eeff18fc2cb234bae04e755b9e395127ac9d7504caa89238",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "bd223a5e1a57864d94599386901c205fd5049cdbb90be0d4167f25f710a83f8a",
+      "worker_csv_sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-native",
+      "artifact": "OutputStateStamp-native/OutputStateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-me",
+      "artifact": "OutputStateStamp-me/OutputStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "643b9b697e76e7fbae0c909ab9198736c336b82c7a4ad6328ecebc5000deff26",
+      "generated": {
+        "OutputStateStamp_FMU.c": "a3e7093b743620f07ee8e2623042fda46a1052ca52ccae80c3393cbfe2ba95d9",
+        "modelDescription.xml": "6b7313f670c92cbda59449041505f054198e9ffc74417024286c81d72ead2ee6",
+        "OutputStateStamp_model.h": "dc7d31deba6daf30b99b9aecaadeadd3559b7bf2fa78248d326abd4e8b1704f8",
+        "OutputStateStamp_05evt.c": "6e138b584aa8bca2fb7ffddcbc8f7cec4ee72b311a81337266b820e78780a9a4"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-cs",
+      "artifact": "OutputStateStamp-cs/OutputStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "0f30bca4e9ffd90d5b5539436b23b524699a5733506dbd9cf8269a909cb07ce6",
+      "generated": {
+        "OutputStateStamp_FMU.c": "cecb5ce9dcd26ee8fca19d432d6dabfd9baecb9bad7770b86fd757d20d841702",
+        "modelDescription.xml": "f0c6f66ed8ec893fa971f2c654e43788d902756b744e6d3afec038d894243741",
+        "OutputStateStamp_model.h": "dc7d31deba6daf30b99b9aecaadeadd3559b7bf2fa78248d326abd4e8b1704f8",
+        "OutputStateStamp_05evt.c": "6e138b584aa8bca2fb7ffddcbc8f7cec4ee72b311a81337266b820e78780a9a4"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs/OutputStateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs/fmpy/OutputStateStamp_ARM64.fmu",
+        "source_sha256": "0f30bca4e9ffd90d5b5539436b23b524699a5733506dbd9cf8269a909cb07ce6",
+        "destination_sha256": "e7bd477d86e65ef71f19123e428a131864ee1965ada02576402320bd1208cc1b",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "0d639d0b77e0791c5a5d831952c89d71e1cb6fb7f0f540cc0e6d94a9beaf735c",
+      "worker_csv_sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-native",
+      "artifact": "ParameterCapture-native/ParameterCapture_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "68346184c606c281f7709264f89c6beba3d5cc80ea0ff166c386d3cbf4bb914a"
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-me",
+      "artifact": "ParameterCapture-me/ParameterCapture.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "544801abaa39167fa6c8941818cd833b442c44b43f7519277ba83c56b5d571e6",
+      "generated": {
+        "modelDescription.xml": "1ad640c968878a88fd14dab8a93c66a1c8c360733f6f84ca6fc47ef2f1a5b2e9",
+        "ParameterCapture_model.h": "80bacb35f1ac2a8200376b3fc6f9aaa322e13fa8687da17f5bd39f6100642217",
+        "ParameterCapture_FMU.c": "341c91aee30754f0837fdcf8f0a130f8376fd74ea806d73959afb8a0ecb5fb6e",
+        "ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a"
+      }
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-cs",
+      "artifact": "ParameterCapture-cs/ParameterCapture.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "30f087f22e12da5a33e27e7962dd953c52f67361e8d6ee51ff68708aa4e7decd",
+      "generated": {
+        "modelDescription.xml": "d33498ea97c728d03724e20e1f2def1cd3720a3da1520566d98cbd9f006e94e4",
+        "ParameterCapture_model.h": "80bacb35f1ac2a8200376b3fc6f9aaa322e13fa8687da17f5bd39f6100642217",
+        "ParameterCapture_FMU.c": "341c91aee30754f0837fdcf8f0a130f8376fd74ea806d73959afb8a0ecb5fb6e",
+        "ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs/ParameterCapture.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs/fmpy/ParameterCapture_ARM64.fmu",
+        "source_sha256": "30f087f22e12da5a33e27e7962dd953c52f67361e8d6ee51ff68708aa4e7decd",
+        "destination_sha256": "ea2352f42fdab7de5c945f1cc9305e3724275168b6d916f023961595e4f2865d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "841c6005842ab63936a1e1a6041ca237b6af56c51a2462cdcd2decfa325d0dc0",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-native",
+      "artifact": "ResetLocalStamp-native/ResetLocalStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-me",
+      "artifact": "ResetLocalStamp-me/ResetLocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "4b5d0ca74ecbf6eefe0f835b2edbb15c4d743dabc6c4d5f03febe0625a635cb3",
+      "generated": {
+        "modelDescription.xml": "0a80b1158f0b9ee2be4dccf69cd8df4531fd177816e5b0daa14fa5e5e9006087",
+        "ResetLocalStamp_model.h": "1cd852fabc4be2712942ca624b026cbb855bf543aee92b7ac34fde52a8d8764c",
+        "ResetLocalStamp_05evt.c": "d2ff9c6ccb788cbf305fd7591da47f2fcdfbb9f3c4e574368244909dd6dbce7a",
+        "ResetLocalStamp_FMU.c": "592145efb45840659e16d1ce468d48699e2d85fd6743c6e74a2f4bb0480248f1"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-cs",
+      "artifact": "ResetLocalStamp-cs/ResetLocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "59005441094bc554d71946802a67df0a635ccebf88906dafca496c572806c1ac",
+      "generated": {
+        "modelDescription.xml": "d42e5c8d40070054650466d500306606c8410bbf935483f04f8db79504071c6e",
+        "ResetLocalStamp_model.h": "1cd852fabc4be2712942ca624b026cbb855bf543aee92b7ac34fde52a8d8764c",
+        "ResetLocalStamp_05evt.c": "d2ff9c6ccb788cbf305fd7591da47f2fcdfbb9f3c4e574368244909dd6dbce7a",
+        "ResetLocalStamp_FMU.c": "3aaa420bf6ee91e3f56d8a81e30d869717f45eb2a92598348aa0e64c3b3ada81"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs/ResetLocalStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs/fmpy/ResetLocalStamp_ARM64.fmu",
+        "source_sha256": "59005441094bc554d71946802a67df0a635ccebf88906dafca496c572806c1ac",
+        "destination_sha256": "0fcccb8a48c8ca9efa5377aa14a6fabd206ec2833ae165c14c14c204fdc52be6",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "9061c04a4e8bc6eea1023d2ae88784a9e616e35cd53f734feccd9936dffe991c",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-native",
+      "artifact": "ResetOutputStamp-native/ResetOutputStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-me",
+      "artifact": "ResetOutputStamp-me/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "94fb4df4e1c455abd4d9ae9d9dd23ff543c6e5540d663d9a28f8e22a103ab9c3",
+      "generated": {
+        "modelDescription.xml": "d3966a5d7e34641bf7a8b2e5668717178ef310fa8f57c8bf0806de810338c6d2",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "ada9fa204d7539b276a410cb08f9e84a695a167d16d234026fe31386207a8d8a"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-cs",
+      "artifact": "ResetOutputStamp-cs/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "9ca40d5bbcbdd84c2ae4d2d36e68b9c55c0823699752e79b771d9ce8e9122973",
+      "generated": {
+        "modelDescription.xml": "75fba536993d582a861a94909c4927c47fbc82300387ce8c36c799c903239932",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "96c2d08fe5b04e728a5b4bc3f33380c46f66c07833191b28f77eac5ab9af8ca0"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs/ResetOutputStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs/fmpy/ResetOutputStamp_ARM64.fmu",
+        "source_sha256": "9ca40d5bbcbdd84c2ae4d2d36e68b9c55c0823699752e79b771d9ce8e9122973",
+        "destination_sha256": "58ed7a8ba624fdc19d95b232c7db49255696882a14bd479c3113f2927516a44d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "85767069936844a4ef01386814c916015e76a2bf8d7e13cd53dfc40c35fd53bc",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-native",
+      "artifact": "ResetStateStamp-native/ResetStateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-me",
+      "artifact": "ResetStateStamp-me/ResetStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "d270fbcd9b1f5ff95745453ac30691d8ef67787d5e3fd209f354c69ae58570c2",
+      "generated": {
+        "modelDescription.xml": "d0d12ed39f146997c17ad8597ea198346b324924fd5c3f53e4d72c6ed9ad978e",
+        "ResetStateStamp_05evt.c": "719b3ac65462fc74952b15e93fa20c90931cfd3ef59aaa8eb4d6e362ae0d9316",
+        "ResetStateStamp_FMU.c": "767bb5e1fd8416bd746fcd8579ffe58e90eb4d91bfb45bf179a6f33868193b02",
+        "ResetStateStamp_model.h": "eb27793a692570623ba48bcd12dd4581933f7136df76675b74ad1ec70f48ddbe"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-cs",
+      "artifact": "ResetStateStamp-cs/ResetStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "fd8b5635b8894a17ef0dd5d0b570a0f9cfc269ebc03dae42f2cf5e1b5abde0c8",
+      "generated": {
+        "modelDescription.xml": "4a2920c6907a7b548970a304fff9e05c88540a0b2b8765e71af674ffffe95017",
+        "ResetStateStamp_05evt.c": "719b3ac65462fc74952b15e93fa20c90931cfd3ef59aaa8eb4d6e362ae0d9316",
+        "ResetStateStamp_FMU.c": "767bb5e1fd8416bd746fcd8579ffe58e90eb4d91bfb45bf179a6f33868193b02",
+        "ResetStateStamp_model.h": "eb27793a692570623ba48bcd12dd4581933f7136df76675b74ad1ec70f48ddbe"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs/ResetStateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs/fmpy/ResetStateStamp_ARM64.fmu",
+        "source_sha256": "fd8b5635b8894a17ef0dd5d0b570a0f9cfc269ebc03dae42f2cf5e1b5abde0c8",
+        "destination_sha256": "c88245071725921aefc44ad3712d6059f92e3cc89e4a4ddc46b5c9585b20a0d1",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "1e2240ea9fdc07bc769991aacf761f46b7c7af03babd2eefba18963fd4c39402",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-native",
+      "artifact": "ScheduledResetCS-native/ScheduledResetCS_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "423903c88b9b2fa5307e36e181cc85936eca575afc6fdf9326ca4e37984c120f"
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-me",
+      "artifact": "ScheduledResetCS-me/ScheduledResetCS.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "8b5963e3f983e0e91bf071aaa899c7a918e84cd8af6f901376780db2efe393f6",
+      "generated": {
+        "modelDescription.xml": "a379305a95e14d49432de72ca47a9e226c20710dea8e7751336fff5ea7745f23",
+        "ScheduledResetCS_model.h": "0bf71f1c764944518170357efa663da7108c0f5d7f7daa0a31f2a8a6d49e4616",
+        "ScheduledResetCS_05evt.c": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+        "ScheduledResetCS_FMU.c": "7e2861507c2cfcedd82a9d0fd6cef7864bcafaeec9bf867e102f309c1ffc9a04"
+      }
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-cs",
+      "artifact": "ScheduledResetCS-cs/ScheduledResetCS.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "2f3c134fcef2b88308b9e5a4b41f8484407c17eabad2addd397c48e775df3886",
+      "generated": {
+        "modelDescription.xml": "61e4700d3fb494f71e4b3bce9e5f2834a99112faef483bfddd3ddf31f10c453a",
+        "ScheduledResetCS_model.h": "0bf71f1c764944518170357efa663da7108c0f5d7f7daa0a31f2a8a6d49e4616",
+        "ScheduledResetCS_05evt.c": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+        "ScheduledResetCS_FMU.c": "003546c4cc4d8837bc4611f27bd373571e6afa198f2488f0d0ad4282a60f6a85"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/fmpy/ScheduledResetCS_ARM64.fmu",
+        "source_sha256": "2f3c134fcef2b88308b9e5a4b41f8484407c17eabad2addd397c48e775df3886",
+        "destination_sha256": "d28e3c42ce78f1850a11d118edeffb60fbb55728bf861d8353cd7c92f63bca6e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "9f66e821bdbad107f3d5a73c287f6f2b0e010c5e72fba434244b7c8077b59261",
+      "worker_csv_sha256": "31f8659f2cd7ff88f253d78fb9184a5843dc5b04c0ba6a9565ec68818b905d52"
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "StateInput-native",
+      "artifact": "StateInput-native/StateInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "StateInput-me",
+      "artifact": "StateInput-me/StateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "925e38e4a5e8cb36efdb71755495242c07083d281a980c5ad549a0e8a067dfb4",
+      "generated": {
+        "modelDescription.xml": "4d76fa001f4ecd83d7a94e8ac03d16d4fd4299f49265ce289306271dd8d8503d",
+        "StateInput_FMU.c": "63ef1e1d2aa8f504b7f4bdf37811b7364d5387c47fd4077d076b71c13024b545",
+        "StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "StateInput_model.h": "3eb1f52386e383b817af9ad441fb5971f7eabdfecb0ba66982d180d4357ef052"
+      }
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "StateInput-cs",
+      "artifact": "StateInput-cs/StateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "894c263f93ee42f91e18da3f453b1965f7d89468264e8c4cf75cd12909bb49ef",
+      "generated": {
+        "modelDescription.xml": "79c6a900cb3142b4b7ca76962ea67c7d7e46bc1428c307eca41e25730e991d0b",
+        "StateInput_FMU.c": "63ef1e1d2aa8f504b7f4bdf37811b7364d5387c47fd4077d076b71c13024b545",
+        "StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "StateInput_model.h": "3eb1f52386e383b817af9ad441fb5971f7eabdfecb0ba66982d180d4357ef052"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/StateInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/fmpy/StateInput_ARM64.fmu",
+        "source_sha256": "894c263f93ee42f91e18da3f453b1965f7d89468264e8c4cf75cd12909bb49ef",
+        "destination_sha256": "b50a3b5484c7a951c2e35dae86f3a059a774fdf7316026f1e90d5ec646befb32",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "0c4a50e2d0b6786d668a73c2187f7c89e32f7c75029f32fa66b2581b8cfa0c87",
+      "worker_csv_sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "StateStamp-native",
+      "artifact": "StateStamp-native/StateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "StateStamp-me",
+      "artifact": "StateStamp-me/StateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "7d4077d217dbee99788dbea38578d92699ec164646266783c6389d20c8853109",
+      "generated": {
+        "StateStamp_model.h": "fe00de1655486c9a64a26710b954ac9cf440a32365cca31a939a3dfce5ed4c08",
+        "modelDescription.xml": "59f63354249fc2e2f0cce1d93dffaa01d87a7d869475fc35fcad10804e349b5a",
+        "StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "StateStamp_FMU.c": "d765d2e61ed1e16b975b992cd9e5defabb6cfeb8d3e6a46a8999fef5169ca86d"
+      }
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "StateStamp-cs",
+      "artifact": "StateStamp-cs/StateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "f90f2bbfd8322cf19f6e24f87a39885d8b39e854736a4a4f6ed1cc9441439f17",
+      "generated": {
+        "StateStamp_model.h": "fe00de1655486c9a64a26710b954ac9cf440a32365cca31a939a3dfce5ed4c08",
+        "modelDescription.xml": "2cec39466e229622ba220a64d2403444e0eb63e5ac5667b0a3dab101d27f84b5",
+        "StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "StateStamp_FMU.c": "d765d2e61ed1e16b975b992cd9e5defabb6cfeb8d3e6a46a8999fef5169ca86d"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs/StateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs/fmpy/StateStamp_ARM64.fmu",
+        "source_sha256": "f90f2bbfd8322cf19f6e24f87a39885d8b39e854736a4a4f6ed1cc9441439f17",
+        "destination_sha256": "707c8eadc4eee712b21c6f0a75ef6cea154e73250b8991771f0942a680cc443b",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "0e4e6e5f61612a17b726c1ef5c96a69580aa6e026c3a95bf3461ea4ea83d26ff",
+      "worker_csv_sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "cs",
+        "repeat": true
+      },
+      "folder": "ResetOutputStamp-cs-repeat",
+      "artifact": "ResetOutputStamp-cs-repeat/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "0e79cb44245fd7b7a7513b8d148702cecc73b3a9fb95a2a772d3756f004ebd08",
+      "generated": {
+        "modelDescription.xml": "594a0d84d6c5dd02e09200e5c8f48a3b50cf46ebf8a7fc6762572dd51f62a8f1",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "96c2d08fe5b04e728a5b4bc3f33380c46f66c07833191b28f77eac5ab9af8ca0"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat/ResetOutputStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy/ResetOutputStamp_ARM64.fmu",
+        "source_sha256": "0e79cb44245fd7b7a7513b8d148702cecc73b3a9fb95a2a772d3756f004ebd08",
+        "destination_sha256": "056553d510f51fb684737a477596b1ad0fce6240f58c1f36215952d4cba85d81",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "3f75eb86b19c973bf9a26bada989726896b031e55ee224cbac58d461e36fc847",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-native",
+      "log": "ContinuousOutput-native/compiler.log",
+      "exit": 0,
+      "sha256": "36dac2986f9ee8848ac5f909307093ad3b5b752e0cda47d34f8cf7677866b430"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-me",
+      "log": "ContinuousOutput-me/compiler.log",
+      "exit": 0,
+      "sha256": "8418f24e9f90927971fcd143ef7f36c9e2690684344e256ca7390556e3e07225"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs",
+      "log": "ContinuousOutput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "9dac48b16c15094f7b6d30fd152075664231cd21641abad48117aeee2d8f49b0"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs/fmpy/ContinuousOutput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ContinuousOutput-cs/fmpy",
+      "log": "ContinuousOutput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "0f402716cc8fbe853cb3e7d4bedc9eb6fc134b1cdfd86287adb711fada8ba4ec"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-native",
+      "log": "DiscreteConstant-native/compiler.log",
+      "exit": 0,
+      "sha256": "c517c093bf7655ecdb48a6761653333f1abf17bd00596eac01151e76538d7cbe"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-me",
+      "log": "DiscreteConstant-me/compiler.log",
+      "exit": 0,
+      "sha256": "33e2d775a310611f94966059cc5627ed223e2a5b6890a23ab031a57cb1213849"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs",
+      "log": "DiscreteConstant-cs/compiler.log",
+      "exit": 0,
+      "sha256": "5586df7cb348e162a3cda661f7d4f1ad3e49efe8e4ff8dad13cf177be9f2bb3a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs/fmpy/DiscreteConstant_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteConstant-cs/fmpy",
+      "log": "DiscreteConstant-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "dd13058258920d8fe8326d416ce4ae361f7bbffcb4cdddace159e0c57156bf93"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-native",
+      "log": "DiscreteInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "0221db83f7746bad6ceda3832255e0211fa6bb267f4380bb65063100b263f33b"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-me",
+      "log": "DiscreteInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "d5c18a7f51ddb0ecb741034bc28127169cdacb4d955f49cd247d978d44a73b34"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs",
+      "log": "DiscreteInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "29d9a6b46e9fc7731eb72c25937162fdc0a2ebc13fb9e2555aa5f7f7c2a6a236"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs/fmpy/DiscreteInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-cs/fmpy",
+      "log": "DiscreteInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "c6e9c05202b2cbc222bf9bd18b16f5253e86c7d9b40653a0c88c1ed7a58210b2"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-native",
+      "log": "DiscreteStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "e2f3db0df3dc8fa6f015ea578f28990658cab1edccc2a0b94fc6960e8212e25d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-me",
+      "log": "DiscreteStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "843d89d99b7ccafe2343122bfc2db13455e80df7b14e9c9dcf11ed8905e40278"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs",
+      "log": "DiscreteStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "de7a3b578c71f529858a78b67c2305a7f0af41f174b5a2818130ad5e30155dad"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs/fmpy/DiscreteStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteStamp-cs/fmpy",
+      "log": "DiscreteStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "88904c020c8ca78dc4aae54fbdd4ed6425a668c3177e56501783a01ba09803e4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-native",
+      "log": "ImplicitInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "a170614153aa1bdac9e2c7d3b21522ebb715c4dc821dbd85df33d8a85b5f0313"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-me",
+      "log": "ImplicitInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "8256f333f704cea93490fc7cf53b629fe5afb54a56374462541226a65ce51816"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs",
+      "log": "ImplicitInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "721eeb4f550bdc8d83339482becaded1e6b2e2e4477f354d7ac83da15204452a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs/fmpy/ImplicitInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitInput-cs/fmpy",
+      "log": "ImplicitInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "127d9a304787cb4603d30bfe749b7826ab645a8c3125303a270ed3bc12b64ef7"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-native",
+      "log": "ImplicitStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "183cc3ed43f29a94ded88c5318209952a57c235650155ab33b40bec8937ea547"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-me",
+      "log": "ImplicitStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "d92594fb7df1990045e00aed0411c11abb3cec99d89808da47bd2d004d5fabfc"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs",
+      "log": "ImplicitStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "a9733fe8b7aea0201583c470c3c470face0c2f0d3b45eb72720bf88f7ab6c58e"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs/fmpy/ImplicitStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ImplicitStamp-cs/fmpy",
+      "log": "ImplicitStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "24e5240abf1faa04deda6617de964fe5c6a0c6737134e0e140df94bd27f749d7"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-native",
+      "log": "IntegerCounter-native/compiler.log",
+      "exit": 0,
+      "sha256": "7a9ad36610b2c1058ba53ccc2c7c4212f3949d83395ca7333b640c4216ff0e14"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-me",
+      "log": "IntegerCounter-me/compiler.log",
+      "exit": 0,
+      "sha256": "58460b403e2f875a1c2cecb86bc20f1cca915170c03ae1a9d918f316719415bf"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs",
+      "log": "IntegerCounter-cs/compiler.log",
+      "exit": 0,
+      "sha256": "5c94d0047a370e0ad0e7fe5e8fb16e49bb61464d65741f3001e0b9d7afc0bcaf"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs/fmpy/IntegerCounter_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/IntegerCounter-cs/fmpy",
+      "log": "IntegerCounter-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "59073f5f7e7551d9c41287ce3d83d0644990097d395b461a35a3a757e4e1559d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-native",
+      "log": "LocalInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "5d3c18f1f344742137f5b25beb1a80d0c0dc80ef26e8704d571eb523cea696e3"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-me",
+      "log": "LocalInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "4145801a12e0034166f6f901e60faa7e3de6e3a6231ec21415c3e1bfb0424323"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs",
+      "log": "LocalInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "24174b1cb9860c2a982a01f51e313a142530379ba0279e0cc710435e8bb32fba"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs/fmpy/LocalInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalInput-cs/fmpy",
+      "log": "LocalInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "05aa583a877212c52b7e38e322fecef139c566d224e631d264af0445ee4ed90a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-native",
+      "log": "LocalStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "cf362a99f2fd03b7748d375bb64fe9ce3fe0c0e3241a37cd0956c2d6145dca73"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-me",
+      "log": "LocalStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "18d0eade263e7b4ec8304b8078c4efc45e16458fadc4daf61173e7dcc153cc52"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs",
+      "log": "LocalStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "3561b3d80104b9891628db0f1d9ca4398b69d8e39026f4b74b33199985eaa4a6"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs/fmpy/LocalStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/LocalStamp-cs/fmpy",
+      "log": "LocalStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "dddeb93d19851dce13ce44e0d4dbc14cf1c4e749a427a87c833ba3ae23747e50"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-native",
+      "log": "OutputStateConstant-native/compiler.log",
+      "exit": 0,
+      "sha256": "3398c07001f9a8a58c866a98fd9baa4326654681cf17a0889e212501a2f1f647"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-me",
+      "log": "OutputStateConstant-me/compiler.log",
+      "exit": 0,
+      "sha256": "91b93d311253280e540aee67f5e1a07487c0d75bb33dc7b12f57db87e146ad08"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs",
+      "log": "OutputStateConstant-cs/compiler.log",
+      "exit": 0,
+      "sha256": "6ef420a5c4a27df9fb2890847ebd419bf489b1ec5bdf40f20af48c85f1a471f3"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs/fmpy/OutputStateConstant_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateConstant-cs/fmpy",
+      "log": "OutputStateConstant-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "802505a2d2a3c4cbfea3b36e209971aa897cbc7f882cebefd1523da93ce00aeb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-native",
+      "log": "OutputStateInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "4d255ef5d1ddb952c7905e8283bfcb2e42138e639e345102a89bc24eea64cdb4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-me",
+      "log": "OutputStateInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "d73a2aec98fd812dbaf8ea840afb87a780fc069741633242a02e7a530d441cdf"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs",
+      "log": "OutputStateInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "d0a0f1db285915ccd8ece3625417109ea75a100ccdb6a72651081579e8bb775c"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs/fmpy/OutputStateInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateInput-cs/fmpy",
+      "log": "OutputStateInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "da19469817c54c36f157e1b13a3c5b88d3a6bf64cc26890284e82ecf2719efef"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-native",
+      "log": "OutputStateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "af1e9a6404fe32f2eef52aabbb0c5067d9bb114dbcfd39ee569045ee31260019"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-me",
+      "log": "OutputStateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "30ce5932f1c3aee72756a2c0714d510ea322b06c373d374e9519544a1ecdd38f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs",
+      "log": "OutputStateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "e5c445f45d0ff5920ca1f575eb1227f8bce9d2c880fdd9c08e8d283a9a90bd76"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs/fmpy/OutputStateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/OutputStateStamp-cs/fmpy",
+      "log": "OutputStateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "c0145784fff3d393893b880d242aea2408d122d8c80a8ee5abd274eec34cc733"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-native",
+      "log": "ParameterCapture-native/compiler.log",
+      "exit": 0,
+      "sha256": "e3eaa795a0ec5fa82ecca98eec58bd656513fa940c50496bf5a004c5c777a508"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-me",
+      "log": "ParameterCapture-me/compiler.log",
+      "exit": 0,
+      "sha256": "482a2ee30c7bd368f31f69c1e1ab5fb51840f7aa4668d78fd0f0e9e8d08fd07a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs",
+      "log": "ParameterCapture-cs/compiler.log",
+      "exit": 0,
+      "sha256": "9fb2b427e5072138dcb777ca6444252d2a71a33bafb30a8f9ded08dac5bca5c9"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs/fmpy/ParameterCapture_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ParameterCapture-cs/fmpy",
+      "log": "ParameterCapture-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "0794033c0e8e4f7478235d078a893f5a778eba88e80a370cebf03afe372190b4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-native",
+      "log": "ResetLocalStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "411b1a755f33e504315ca1abb2363c77e2022bbb0bbcfbcfb76f6387bb0b2678"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-me",
+      "log": "ResetLocalStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "97c870b3c797d2f59d03732873d94753a3fa885c1d13056cfd67c0e7df51a4cb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs",
+      "log": "ResetLocalStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "28e1a0e3dd5e6a538abf5aad3386f00d2e0dd1538c99732ba782668a3b29d244"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs/fmpy/ResetLocalStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetLocalStamp-cs/fmpy",
+      "log": "ResetLocalStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "8b25de8449a1d5869fdcc2dd82ed669e8a49f8a767fb187ebc103cb8cdb83adf"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-native",
+      "log": "ResetOutputStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "f6b7be1c9d2fa6cbf893f853f6f90f908d90caf6c6f1a2574424e463de340785"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-me",
+      "log": "ResetOutputStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "2f39a70cc5abeba44ebf48389a75674bbaa513f35c21a5c4b1dbfec67481dbf8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs",
+      "log": "ResetOutputStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "c860e72bdbeb3568cef2041c802feded0e150195cd87e03d61ca88132b0a6c4c"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs/fmpy/ResetOutputStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs/fmpy",
+      "log": "ResetOutputStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "577a01cc717731ccb20686d21574a220d6c019e32b97c2cc72baa2d4e8b98c06"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-native",
+      "log": "ResetStateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "67556243028d92227fbc1ccf143522e992425874bf4c3650dec0fc7eedb14638"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-me",
+      "log": "ResetStateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "d2b3049abb92932dffe845e439165c5a8627444440b97ba23491191b2329e91b"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs",
+      "log": "ResetStateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "f3a61320a48faeb25eb29fa08be4dd72d60b78fc728694a41f064785351455e0"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs/fmpy/ResetStateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetStateStamp-cs/fmpy",
+      "log": "ResetStateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "60f4e56dd52de352e4e1b0838282586b0d5186ead68fa8aeac0ed9f643b02b3a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-native",
+      "log": "ScheduledResetCS-native/compiler.log",
+      "exit": 0,
+      "sha256": "6f47caff2bd43f1c07cbcb93456646261790386d0e0383ef649ddf3422c68c49"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-me",
+      "log": "ScheduledResetCS-me/compiler.log",
+      "exit": 0,
+      "sha256": "77079085e1ec88f490122aa1a5080890cd554360c304ff30321fb9795fd120a8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs",
+      "log": "ScheduledResetCS-cs/compiler.log",
+      "exit": 0,
+      "sha256": "12cd631a22f8df54b25ecb7b213474da2c2047ea7baeed335c23e7fb1e2b9ba3"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/fmpy/ScheduledResetCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/fmpy",
+      "log": "ScheduledResetCS-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "73beaad532f0e66d4b8d7602a511815ac67e9135c4b23ac711d8704ced324986"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-native",
+      "log": "StateInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "d449e41f0316eafcf62c367f70a159baa24da29c760821a878b8fd54b2bc05dc"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-me",
+      "log": "StateInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "9bf409817bee74cead386833a395a3dfae869c4d6c95b030181cd6ebf5697af3"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs",
+      "log": "StateInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "699d2a06d4ab7a4462aead8eaa4518dc48681dda87cf7f9b786f5e3fb345a2a6"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/fmpy/StateInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/fmpy",
+      "log": "StateInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "ee0e024267b251192814d8d31b45c7fe1f1bd28ba2a98e37c214d0ed67414542"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-native",
+      "log": "StateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "7b95c0a4a2adee922043ef70c0a7c57bf846acd982e2cef223cfce87d64efddd"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-me",
+      "log": "StateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "ca0df0084568f6c5dda0c26d9e6ad0a7360ade23a227fea5d83d6ba7b72284be"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs",
+      "log": "StateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "0d961cca6ab80b176b7059fc21fd0dd154211a4b2ea9026612f1995ff5fc9164"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs/fmpy/StateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateStamp-cs/fmpy",
+      "log": "StateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "284315f056db30cd6ee1ffcb3b47d52ce758cbdf3c341a90108acd97a9caa754"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat",
+      "log": "ResetOutputStamp-cs-repeat/compiler.log",
+      "exit": 0,
+      "sha256": "0ba05e86c40764236b8aab66094e1ed4196ab9c83c3f9846b00cf89b60b8fa15"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-full-build-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy/ResetOutputStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy",
+      "log": "ResetOutputStamp-cs-repeat/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "de91527cce3ed2d7bd5d09a792971b4548997bd624faace9efff51023a8cff40"
+    }
+  ]
+}

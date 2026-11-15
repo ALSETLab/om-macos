@@ -1,0 +1,90 @@
+dyld[35877]: <C2C9E963-83C5-3DEC-B17E-B22581DE2325> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc
+dyld[35877]: <42F24A9D-8729-30BF-B844-8C1EFDFDB98D> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib
+dyld[35877]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[35877]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+true
+""
+true
+""
+true
+""
+
+Linear iteration variables with predefined start attributes that are unrelevant in NLSJac0. (4)
+========================================
+1: twoWindingTransformer2.vs.im:VARIABLE(start = B2.v_0 * sin(B2.angle_0) )  "Imaginary part of complex number" type: Real
+2: twoWindingTransformer2.vs.re:VARIABLE(start = B2.v_0 * cos(B2.angle_0) )  "Real part of complex number" type: Real
+3: gen1.gen.vq:VARIABLE(start = gen1.gen.vq0 unit = "1" )  "q-axis voltage" type: Real
+4: gen1.gen.iq:VARIABLE(start = gen1.gen.iq0 unit = "1" )  "q-axis current" type: Real
+
+Info: Only non-linear iteration variables in non-linear eqation systems require start values. All other start values have no influence on convergence and are ignored. Use "-d=dumpLoops" to show all loops. In OMEdit Tools->Options->Simulation->Additional Translation Flags, in OMNotebook call setCommandLineOptions("-d=dumpLoops")
+
+
+Nonlinear iteration variables with predefined start attribute in NLSJac2. (10)
+========================================
+1: lOADPQ.p.ir:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Real part of the current" type: Real
+2: PQ1.p.ii:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Imaginary part of the current" type: Real
+3: PQ1.p.ir:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Real part of the current" type: Real
+4: lOADPQ1.p.ii:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Imaginary part of the current" type: Real
+5: pwLine2Openings.vr.im:VARIABLE(start = lOADPQ1.v_0 * sin(lOADPQ1.angle_0) )  "Imaginary part of complex number" type: Real
+6: pwLine2Openings.vr.re:VARIABLE(start = lOADPQ1.v_0 * cos(lOADPQ1.angle_0) )  "Real part of complex number" type: Real
+7: line_9_6.vs.im:VARIABLE(start = PQ1.v_0 * sin(PQ1.angle_0) )  "Imaginary part of complex number" type: Real
+8: line_9_6.vs.re:VARIABLE(start = PQ1.v_0 * cos(PQ1.angle_0) )  "Real part of complex number" type: Real
+9: line_5_7.vs.im:VARIABLE(start = lOADPQ.v_0 * sin(lOADPQ.angle_0) )  "Imaginary part of complex number" type: Real
+10: line_5_7.vs.re:VARIABLE(start = lOADPQ.v_0 * cos(lOADPQ.angle_0) )  "Real part of complex number" type: Real
+
+
+Linear iteration variables with predefined start attributes that are unrelevant in NLSJac2. (42)
+========================================
+1: lOADPQ.p.ii:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Imaginary part of the current" type: Real
+2: line_4_5.is.re:VARIABLE(start = 1e-15 )  "Real part of complex number" type: Real
+3: line_9_6.is.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+4: line_6_4.is.re:VARIABLE(start = 1e-15 )  "Real part of complex number" type: Real
+5: pwFault2.p.ir:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Real part of the current" type: Real
+6: pwFault2.p.ii:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Imaginary part of the current" type: Real
+7: line_8_9.ir.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+8: lOADPQ1.p.ir:VARIABLE(flow=true start = 1e-15 unit = "1" )  "Real part of the current" type: Real
+9: twoWindingTransformer1.ir.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+10: line_4_5.ir.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+11: line_6_4.ir.re:VARIABLE(start = 1e-15 )  "Real part of complex number" type: Real
+12: twoWindingTransformer.ir.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+13: line_5_7.ir.re:VARIABLE(start = 1e-15 )  "Real part of complex number" type: Real
+14: pwLine2Openings.is.im:VARIABLE(start = 1e-15 )  "Imaginary part of complex number" type: Real
+15: line_4_5.vr.im:VARIABLE(start = B4.v_0 * sin(B4.angle_0) )  "Imaginary part of complex number" type: Real
+16: twoWindingTransformer.vs.im:VARIABLE(start = B1.v_0 * sin(B1.angle_0) )  "Imaginary part of complex number" type: Real
+17: line_4_5.vr.re:VARIABLE(start = B4.v_0 * cos(B4.angle_0) )  "Real part of complex number" type: Real
+18: twoWindingTransformer.vs.re:VARIABLE(start = B1.v_0 * cos(B1.angle_0) )  "Real part of complex number" type: Real
+19: gen3.gen.vq:VARIABLE(start = gen3.gen.vq0 unit = "1" )  "q-axis voltage" type: Real
+20: gen3.gen.e1q:VARIABLE(start = gen3.gen.e1q0 unit = "1" )  "q-axis transient voltage" type: Real
+21: twoWindingTransformer.is.im:VARIABLE(start = -gen3.gen.ii0 )  "Imaginary part of complex number" type: Real
+22: twoWindingTransformer.is.re:VARIABLE(start = -gen3.gen.ir0 )  "Real part of complex number" type: Real
+23: twoWindingTransformer1.vr.re:VARIABLE(start = B9.v_0 * cos(B9.angle_0) )  "Real part of complex number" type: Real
+24: twoWindingTransformer1.vs.re:VARIABLE(start = B3.v_0 * cos(B3.angle_0) )  "Real part of complex number" type: Real
+25: twoWindingTransformer1.vr.im:VARIABLE(start = B9.v_0 * sin(B9.angle_0) )  "Imaginary part of complex number" type: Real
+26: twoWindingTransformer1.vs.im:VARIABLE(start = B3.v_0 * sin(B3.angle_0) )  "Imaginary part of complex number" type: Real
+27: gen2.gen.vq:VARIABLE(start = gen2.gen.vq0 unit = "1" )  "q-axis voltage" type: Real
+28: gen2.gen.e1q:VARIABLE(start = gen2.gen.e1q0 unit = "1" )  "q-axis transient voltage" type: Real
+29: twoWindingTransformer1.is.im:VARIABLE(start = -gen2.gen.ii0 )  "Imaginary part of complex number" type: Real
+30: twoWindingTransformer1.is.re:VARIABLE(start = -gen2.gen.ir0 )  "Real part of complex number" type: Real
+31: lOADPQ1.P:VARIABLE(start = lOADPQ1.P_0 / lOADPQ1.S_b unit = "1" )  "Active power" type: Real
+32: lOADPQ1.Q:VARIABLE(start = lOADPQ1.Q_0 / lOADPQ1.S_b unit = "1" )  "Reactive power" type: Real
+33: lOADPQ1.a:VARIABLE(start = 1.0 protected = true )  "Auxiliary variable, voltage division" type: Real
+34: PQ1.Q:VARIABLE(start = PQ1.Q_0 / PQ1.S_b unit = "1" )  "Reactive power" type: Real
+35: PQ1.P:VARIABLE(start = PQ1.P_0 / PQ1.S_b unit = "1" )  "Active power" type: Real
+36: PQ1.a:VARIABLE(start = 1.0 protected = true )  "Auxiliary variable, voltage division" type: Real
+37: lOADPQ.Q:VARIABLE(start = lOADPQ.Q_0 / lOADPQ.S_b unit = "1" )  "Reactive power" type: Real
+38: lOADPQ.P:VARIABLE(start = lOADPQ.P_0 / lOADPQ.S_b unit = "1" )  "Active power" type: Real
+39: lOADPQ.a:VARIABLE(start = 1.0 protected = true )  "Auxiliary variable, voltage division" type: Real
+40: lOADPQ1.v:VARIABLE(start = lOADPQ1.v_0 unit = "1" )  "Voltage magnitude" type: Real
+41: PQ1.v:VARIABLE(start = PQ1.v_0 unit = "1" )  "Voltage magnitude" type: Real
+42: lOADPQ.v:VARIABLE(start = lOADPQ.v_0 unit = "1" )  "Voltage magnitude" type: Real
+
+Info: Only non-linear iteration variables in non-linear eqation systems require start values. All other start values have no influence on convergence and are ignored. Use "-d=dumpLoops" to show all loops. In OMEdit Tools->Options->Simulation->Additional Translation Flags, in OMNotebook call setCommandLineOptions("-d=dumpLoops")
+
+{"/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/IEEE9", "IEEE9_init.xml"}
+"Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: Assuming fixed start value for the following 3 variables:
+         gen1.gen.e1q:VARIABLE(start = gen1.gen.e1q0 unit = \"1\" fixed = true )  \"q-axis transient voltage\" type: Real
+         gen1.gen.e1d:VARIABLE(start = gen1.gen.e1d0 unit = \"1\" fixed = true )  \"d-axis transient voltage\" type: Real
+         gen1.AVR.firstOrder2.y:VARIABLE(flow=false start = gen1.AVR.firstOrder2.y_start fixed = true )  \"Connector of Real output signal\" type: Real
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+"

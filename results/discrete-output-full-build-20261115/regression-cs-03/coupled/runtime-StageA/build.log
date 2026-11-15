@@ -1,0 +1,409 @@
+[1/1] cd /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/runtime-StageA/unpacked && /opt/homebrew/bin/cmake --build /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/runtime-StageA/build --target install && /opt/homebrew/bin/cmake -E tar cfv ../StageA.fmu --format=zip binaries/ resources/ sources/ modelDescription.xml
+[1/112] Building C object CMakeFiles/695.dir/external_solvers/dgetf2.c.o
+[2/112] Building C object CMakeFiles/695.dir/external_solvers/dgesv.c.o
+[3/112] Building C object CMakeFiles/695.dir/external_solvers/dgetrs.c.o
+[4/112] Building C object CMakeFiles/695.dir/external_solvers/dgetrf.c.o
+[5/112] Building C object CMakeFiles/695.dir/external_solvers/dger.c.o
+[6/112] Building C object CMakeFiles/695.dir/external_solvers/F77_aloc.c.o
+[7/112] Building C object CMakeFiles/695.dir/external_solvers/dgetri.c.o
+[8/112] Building C object CMakeFiles/695.dir/external_solvers/dlaswp.c.o
+[9/112] Building C object CMakeFiles/695.dir/external_solvers/dgemv.c.o
+[10/112] Building C object CMakeFiles/695.dir/external_solvers/dpmpar_.c.o
+[11/112] Building C object CMakeFiles/695.dir/external_solvers/dogleg_.c.o
+[12/112] Building C object CMakeFiles/695.dir/external_solvers/dgemm.c.o
+[13/112] Building C object CMakeFiles/695.dir/external_solvers/dswap.c.o
+[14/112] Building C object CMakeFiles/695.dir/external_solvers/dscal.c.o
+[15/112] Building C object CMakeFiles/695.dir/external_solvers/dlamch.c.o
+[16/112] Building C object CMakeFiles/695.dir/external_solvers/enorm_.c.o
+[17/112] Building C object CMakeFiles/695.dir/external_solvers/dtrti2.c.o
+[18/112] Building C object CMakeFiles/695.dir/external_solvers/dtrmv.c.o
+[19/112] Building C object CMakeFiles/695.dir/external_solvers/dtrtri.c.o
+[20/112] Building C object CMakeFiles/695.dir/external_solvers/ieeeck.c.o
+[21/112] Building C object CMakeFiles/695.dir/external_solvers/i_nint.c.o
+[22/112] Building C object CMakeFiles/695.dir/external_solvers/idamax.c.o
+[23/112] Building C object CMakeFiles/695.dir/external_solvers/exit_.c.o
+[24/112] Building C object CMakeFiles/695.dir/external_solvers/ilaenv.c.o
+[25/112] Building C object CMakeFiles/695.dir/external_solvers/lsame.c.o
+[26/112] Building C object CMakeFiles/695.dir/external_solvers/iparmq.c.o
+[27/112] Building C object CMakeFiles/695.dir/external_solvers/pow_di.c.o
+[28/112] Building C object CMakeFiles/695.dir/external_solvers/r1mpyq_.c.o
+[29/112] Building C object CMakeFiles/695.dir/external_solvers/qrfac_.c.o
+[30/112] Building C object CMakeFiles/695.dir/external_solvers/s_cat.c.o
+[31/112] Building C object CMakeFiles/695.dir/external_solvers/s_cmp.c.o
+[32/112] Building C object CMakeFiles/695.dir/external_solvers/r1updt_.c.o
+[33/112] Building C object CMakeFiles/695.dir/external_solvers/xerbla.c.o
+[34/112] Building C object CMakeFiles/695.dir/external_solvers/qform_.c.o
+[35/112] Building C object CMakeFiles/695.dir/external_solvers/hybrj_.c.o
+[36/112] Building C object CMakeFiles/695.dir/external_solvers/s_copy.c.o
+[37/112] Building C object CMakeFiles/695.dir/external_solvers/dtrsm.c.o
+[38/112] Building C object CMakeFiles/695.dir/meta/meta_modelica_catch.c.o
+[39/112] Building C object CMakeFiles/695.dir/math-support/pivot.c.o
+[40/112] Building C object CMakeFiles/695.dir/gc/omc_gc.c.o
+[41/112] Building C object CMakeFiles/695.dir/gc/memory_pool.c.o
+[42/112] Building C object CMakeFiles/695.dir/simulation/omc_simulation_util.c.o
+[43/112] Building C object CMakeFiles/695.dir/fmi-export/fmu_read_flags.c.o
+[44/112] Building C object CMakeFiles/695.dir/simulation/options.c.o
+[45/112] Building C object CMakeFiles/695.dir/simulation/simulation_omc_assert.c.o
+[46/112] Building C object CMakeFiles/695.dir/simulation/solver/delay.c.o
+[47/112] Building C object CMakeFiles/695.dir/simulation/jacobian_util.c.o
+[48/112] Building C object CMakeFiles/695.dir/external_solvers/dtrmm.c.o
+[49/112] Building C object CMakeFiles/695.dir/simulation/solver/cvode_solver.c.o
+[50/112] Building C object CMakeFiles/695.dir/simulation/eval_dep.c.o
+[51/112] Building C object CMakeFiles/695.dir/simulation/solver/discrete_changes.c.o
+[52/112] Building C object CMakeFiles/695.dir/simulation/solver/initialization/initialization.c.o
+[53/112] Building C object CMakeFiles/695.dir/simulation/arrayIndex.c.o
+[54/112] Building C object CMakeFiles/695.dir/simulation/simulation_info_json.c.o
+[55/112] Building C object CMakeFiles/695.dir/simulation/solver/sundials_error.c.o
+[56/112] Building C object CMakeFiles/695.dir/util/ModelicaUtilities.c.o
+[57/112] Building C object CMakeFiles/695.dir/simulation/solver/stateset.c.o
+[58/112] Building C object CMakeFiles/695.dir/simulation/solver/synchronous.c.o
+[59/112] Building C object CMakeFiles/695.dir/util/division.c.o
+[60/112] Building C object CMakeFiles/695.dir/util/base_array.c.o
+[61/112] Building C object CMakeFiles/695.dir/simulation/solver/spatialDistribution.c.o
+[62/112] Building C object CMakeFiles/695.dir/util/context.c.o
+[63/112] Building C object CMakeFiles/695.dir/util/doubleEndedList.c.o
+[64/112] Building C object CMakeFiles/695.dir/simulation/solver/omc_math.c.o
+[65/112] Building C object CMakeFiles/695.dir/util/generic_array.c.o
+[66/112] Building C object CMakeFiles/695.dir/util/index_spec.c.o
+[67/112] Building C object CMakeFiles/695.dir/util/omc_init.c.o
+[68/112] Building C object CMakeFiles/695.dir/util/omc_file.c.o
+[69/112] Building C object CMakeFiles/695.dir/simulation/solver/model_help.c.o
+[70/112] Building C object CMakeFiles/695.dir/util/modelica_string_lit.c.o
+[71/112] Building C object CMakeFiles/695.dir/util/modelica_string.c.o
+[72/112] Building C object CMakeFiles/695.dir/util/list.c.o
+[73/112] Building C object CMakeFiles/695.dir/util/omc_error.c.o
+[74/112] Building C object CMakeFiles/695.dir/util/omc_msvc.c.o
+[75/112] Building C object CMakeFiles/695.dir/util/omc_mmap.c.o
+[76/112] Building C object CMakeFiles/695.dir/util/omc_numbers.c.o
+[77/112] Building C object CMakeFiles/695.dir/util/parallel_helper.c.o
+[78/112] Building C object CMakeFiles/695.dir/util/simulation_options.c.o
+[79/112] Building C object CMakeFiles/695.dir/fmi-export/fmu2_model_interface.c.o
+[80/112] Building C object CMakeFiles/695.dir/util/rational.c.o
+[81/112] Building C object CMakeFiles/695.dir/util/ringbuffer.c.o
+[82/112] Building C object CMakeFiles/695.dir/util/varinfo.c.o
+[83/112] Building C object CMakeFiles/695.dir/StageA_01exo.c.o
+[84/112] Building C object CMakeFiles/695.dir/StageA_02nls.c.o
+[85/112] Building C object CMakeFiles/695.dir/StageA_03lsy.c.o
+[86/112] Building C object CMakeFiles/695.dir/StageA.c.o
+[87/112] Building C object CMakeFiles/695.dir/StageA_04set.c.o
+[88/112] Building C object CMakeFiles/695.dir/util/utility.c.o
+[89/112] Building C object CMakeFiles/695.dir/StageA_07dly.c.o
+[90/112] Building C object CMakeFiles/695.dir/StageA_05evt.c.o
+[91/112] Building C object CMakeFiles/695.dir/StageA_06inz.c.o
+[92/112] Building C object CMakeFiles/695.dir/StageA_08bnd.c.o
+[93/112] Building C object CMakeFiles/695.dir/StageA_11mix.c.o
+[94/112] Building C object CMakeFiles/695.dir/StageA_09alg.c.o
+[95/112] Building C object CMakeFiles/695.dir/StageA_10asr.c.o
+[96/112] Building C object CMakeFiles/695.dir/util/boolean_array.c.o
+[97/112] Building C object CMakeFiles/695.dir/StageA_13opt.c.o
+[98/112] Building C object CMakeFiles/695.dir/StageA_12jac.c.o
+[99/112] Building C object CMakeFiles/695.dir/StageA_14lnz.c.o
+[100/112] Building C object CMakeFiles/695.dir/StageA_15syn.c.o
+[101/112] Building C object CMakeFiles/695.dir/StageA_16dae.c.o
+[102/112] Building C object CMakeFiles/695.dir/StageA_18spd.c.o
+[103/112] Building C object CMakeFiles/695.dir/StageA_FMU.c.o
+[104/112] Building C object CMakeFiles/695.dir/util/string_array.c.o
+[105/112] Building C object CMakeFiles/695.dir/StageA_17inl.c.o
+[106/112] Building C object CMakeFiles/695.dir/StageA_functions.c.o
+[107/112] Building C object CMakeFiles/695.dir/StageA_records.c.o
+[108/112] Building C object CMakeFiles/695.dir/StageA_init_fmu.c.o
+[109/112] Building C object CMakeFiles/695.dir/util/real_array.c.o
+[110/112] Building C object CMakeFiles/695.dir/util/integer_array.c.o
+[111/112] Linking C shared library StageA.dylib
+[111/112] Install the project...
+-- Install configuration: "Release"
+-- Installing: /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/runtime-StageA/unpacked/sources/../binaries/darwin64/StageA.dylib
+binaries
+binaries/darwin64
+binaries/darwin64/StageA.dylib
+resources
+resources/StageA_flags.json
+resources/StageA_JacA.bin
+sources
+sources/StageA_05evt.c
+sources/omc_inline.h
+sources/StageA_18spd.c
+sources/dataReconciliation
+sources/dataReconciliation/dataReconciliation.h
+sources/StageA_06inz.c
+sources/StageA_13opt.c
+sources/StageA.makefile
+sources/install-sh
+sources/configure.ac
+sources/CMakeLists.txt.in
+sources/StageA_09alg.c
+sources/CMakeLists.txt
+sources/StageA_functions.h
+sources/omc_simulation_settings.h
+sources/StageA_FMU.h
+sources/openmodelica_types.h
+sources/StageA.c
+sources/util
+sources/util/boolean_array.h
+sources/util/read_matlab4.h
+sources/util/modelica_string_lit.h
+sources/util/omc_spinlock.h
+sources/util/list.c
+sources/util/string_array.c
+sources/util/omc_error.c
+sources/util/omc_file.h
+sources/util/modelica_string.c
+sources/util/read_write.h
+sources/util/libcsv.h
+sources/util/rational.h
+sources/util/omc_mmap.c
+sources/util/omc_init.c
+sources/util/utility.c
+sources/util/base_array.c
+sources/util/modelica.h
+sources/util/simulation_options.h
+sources/util/real_array.c
+sources/util/parallel_helper.c
+sources/util/index_spec.h
+sources/util/context.h
+sources/util/doubleEndedList.c
+sources/util/generic_array.h
+sources/util/ringbuffer.c
+sources/util/integer_array.c
+sources/util/ModelicaUtilities.c
+sources/util/division.c
+sources/util/omc_numbers.c
+sources/util/uthash.h
+sources/util/omc_strdup.h
+sources/util/varinfo.c
+sources/util/omc_msvc.c
+sources/util/string_array.h
+sources/util/modelica_string_lit.c
+sources/util/list.h
+sources/util/read_csv.h
+sources/util/boolean_array.c
+sources/util/omc_mmap.h
+sources/util/rational.c
+sources/util/omc_init.h
+sources/util/omc_file.c
+sources/util/omc_error.h
+sources/util/modelica_string.h
+sources/util/generic_array.c
+sources/util/context.c
+sources/util/doubleEndedList.h
+sources/util/java_interface.h
+sources/util/index_spec.c
+sources/util/parallel_helper.h
+sources/util/real_array.h
+sources/util/utility.h
+sources/util/simulation_options.c
+sources/util/base_array.h
+sources/util/omc_numbers.h
+sources/util/varinfo.h
+sources/util/omc_msvc.h
+sources/util/integer_array.h
+sources/util/ringbuffer.h
+sources/util/division.h
+sources/util/rtclock.h
+sources/configure
+sources/openmodelica.h
+sources/StageA_02nls.c
+sources/StageA_12jac.c
+sources/StageA_17inl.c
+sources/StageA_04set.c
+sources/StageA_07dly.c
+sources/include
+sources/StageA_init_fmu.c
+sources/fmi
+sources/fmi/fmi2FunctionTypes.h
+sources/fmi/fmi2Functions.h
+sources/fmi/fmiModelFunctions.h
+sources/fmi/fmi2TypesPlatform.h
+sources/fmi/fmiModelTypes.h
+sources/sundials
+sources/sundials/sunnonlinsol
+sources/sundials/sunnonlinsol/sunnonlinsol_fixedpoint.h
+sources/sundials/sunlinsol
+sources/sundials/sunlinsol/sunlinsol_dense.h
+sources/sundials/cvode
+sources/sundials/cvode/cvode_proj.h
+sources/sundials/cvode/cvode_ls.h
+sources/sundials/cvode/cvode.h
+sources/sundials/sunmatrix
+sources/sundials/sunmatrix/sunmatrix_dense.h
+sources/sundials/sundials
+sources/sundials/sundials/sundials_nvector.h
+sources/sundials/sundials/sundials_nonlinearsolver.h
+sources/sundials/sundials/sundials_dense.h
+sources/sundials/sundials/sundials_direct.h
+sources/sundials/sundials/sundials_iterative.h
+sources/sundials/sundials/sundials_linearsolver.h
+sources/sundials/sundials/sundials_config.h
+sources/sundials/sundials/sundials_types.h
+sources/sundials/sundials/sundials_matrix.h
+sources/sundials/nvector
+sources/sundials/nvector/nvector_serial.h
+sources/isfmi2
+sources/StageA_includes.h
+sources/meta
+sources/meta/meta_modelica_data.h
+sources/meta/meta_modelica_catch.c
+sources/meta/meta_modelica_builtin_boxptr.h
+sources/meta/meta_modelica_builtin.h
+sources/meta/meta_modelica_segv.h
+sources/meta/meta_modelica_builtin_boxvar.h
+sources/meta/meta_modelica.h
+sources/meta/meta_modelica_mk_box.h
+sources/simulation
+sources/simulation/eval_dep.c
+sources/simulation/omc_simulation_util.c
+sources/simulation/simulation_info_json.h
+sources/simulation/arrayIndex.h
+sources/simulation/jacobian_util.c
+sources/simulation/simulation_omc_assert.h
+sources/simulation/solver
+sources/simulation/solver/mixedSearchSolver.h
+sources/simulation/solver/mixedSystem.h
+sources/simulation/solver/linearSystem.h
+sources/simulation/solver/cvode_solver.h
+sources/simulation/solver/model_help.h
+sources/simulation/solver/linearSolverTotalPivot.h
+sources/simulation/solver/nonlinearValuesList.h
+sources/simulation/solver/nonlinearSolverHomotopy.h
+sources/simulation/solver/stateset.h
+sources/simulation/solver/discrete_changes.h
+sources/simulation/solver/perform_simulation.c.inc
+sources/simulation/solver/spatialDistribution.h
+sources/simulation/solver/dae_mode.h
+sources/simulation/solver/linearSolverLapack.h
+sources/simulation/solver/omc_math.c
+sources/simulation/solver/events.h
+sources/simulation/solver/solver_main.h
+sources/simulation/solver/delay.c
+sources/simulation/solver/embedded_server.h
+sources/simulation/solver/synchronous.h
+sources/simulation/solver/sundials_error.c
+sources/simulation/solver/initialization
+sources/simulation/solver/initialization/initialization.c
+sources/simulation/solver/initialization/initialization.h
+sources/simulation/solver/real_time_sync.h
+sources/simulation/solver/model_help.c
+sources/simulation/solver/perform_qss_simulation.c.inc
+sources/simulation/solver/cvode_solver.c
+sources/simulation/solver/epsilon.h
+sources/simulation/solver/dassl.h
+sources/simulation/solver/spatialDistribution.c
+sources/simulation/solver/nonlinearSystem.h
+sources/simulation/solver/discrete_changes.c
+sources/simulation/solver/stateset.c
+sources/simulation/solver/nonlinearSolverHybrd.h
+sources/simulation/solver/delay.h
+sources/simulation/solver/omc_math.h
+sources/simulation/solver/sundials_util.h
+sources/simulation/solver/external_input.h
+sources/simulation/solver/sundials_error.h
+sources/simulation/solver/synchronous.c
+sources/simulation/solver/ida_solver.h
+sources/simulation/options.h
+sources/simulation/eval_dep.h
+sources/simulation/results
+sources/simulation/results/simulation_result.h
+sources/simulation/modelinfo.h
+sources/simulation/simulation_info_json.c
+sources/simulation/simulation_input_xml.h
+sources/simulation/simulation_runtime.h
+sources/simulation/omc_simulation_util.h
+sources/simulation/arrayIndex.c
+sources/simulation/options.c
+sources/simulation/jacobian_util.h
+sources/simulation/simulation_omc_assert.c
+sources/StageA_11mix.c
+sources/config.guess
+sources/math-support
+sources/math-support/pivot.c
+sources/linearization
+sources/linearization/linearize.h
+sources/StageA_10asr.c
+sources/StageA_13opt.h
+sources/config.sub
+sources/StageA.def
+sources/external_solvers
+sources/external_solvers/dtrti2.c
+sources/external_solvers/dgemv.c
+sources/external_solvers/dgetri.c
+sources/external_solvers/dtrtri.c
+sources/external_solvers/s_cat.c
+sources/external_solvers/blaswrap.h
+sources/external_solvers/dswap.c
+sources/external_solvers/f2c.h
+sources/external_solvers/iparmq.c
+sources/external_solvers/lsame.c
+sources/external_solvers/dtrmm.c
+sources/external_solvers/qform_.c
+sources/external_solvers/s_copy.c
+sources/external_solvers/r1mpyq_.c
+sources/external_solvers/dscal.c
+sources/external_solvers/F77_aloc.c
+sources/external_solvers/hybrj_.c
+sources/external_solvers/dtrmv.c
+sources/external_solvers/minpackP.h
+sources/external_solvers/qrfac_.c
+sources/external_solvers/dgetf2.c
+sources/external_solvers/pow_di.c
+sources/external_solvers/dgemm.c
+sources/external_solvers/clapack.h
+sources/external_solvers/cminpack.h
+sources/external_solvers/dlamch.c
+sources/external_solvers/r1updt_.c
+sources/external_solvers/s_cmp.c
+sources/external_solvers/ieeeck.c
+sources/external_solvers/dogleg_.c
+sources/external_solvers/i_nint.c
+sources/external_solvers/idamax.c
+sources/external_solvers/dgetrs.c
+sources/external_solvers/dpmpar_.c
+sources/external_solvers/minpack.h
+sources/external_solvers/dger.c
+sources/external_solvers/dgesv.c
+sources/external_solvers/dgetrf.c
+sources/external_solvers/ilaenv.c
+sources/external_solvers/exit_.c
+sources/external_solvers/xerbla.c
+sources/external_solvers/dlaswp.c
+sources/external_solvers/dtrsm.c
+sources/external_solvers/enorm_.c
+sources/StageA_15syn.c
+sources/StageA_16dae.c
+sources/StageA_08bnd.c
+sources/StageA_records.c
+sources/StageA_01exo.c
+sources/StageA_functions.c
+sources/StageA_FMU.c
+sources/gc
+sources/gc/memory_pool.h
+sources/gc/omc_gc.c
+sources/gc/memory_pool.c
+sources/gc/omc_gc.h
+sources/StageA_14lnz.c
+sources/simulation_data.h
+sources/StageA_12jac.h
+sources/StageA_03lsy.c
+sources/Makefile.in
+sources/ModelicaExternalC
+sources/ModelicaExternalC/ModelicaMatIO.h
+sources/ModelicaExternalC/safe-math.h
+sources/ModelicaExternalC/ModelicaIO.c
+sources/ModelicaExternalC/ModelicaStandardTables.h
+sources/ModelicaExternalC/ModelicaMatIO.c
+sources/ModelicaExternalC/snprintf.c
+sources/ModelicaExternalC/ModelicaIO.h
+sources/ModelicaExternalC/ModelicaStandardTables.c
+sources/ModelicaExternalC/read_data_impl.h
+sources/ModelicaExternalC/ModelicaStandardTablesDummyUsertab.c
+sources/StageA_model.h
+sources/StageA_literals.h
+sources/fmi-export
+sources/fmi-export/fmu2_model_interface.h
+sources/fmi-export/fmu_read_flags.h
+sources/fmi-export/fmu2_model_interface.c
+sources/fmi-export/fmu_read_flags.c
+sources/StageA_11mix.h
+sources/ModelicaUtilities.h
+sources/openmodelica_func.h
+sources/StageA_FMU.libs
+modelDescription.xml

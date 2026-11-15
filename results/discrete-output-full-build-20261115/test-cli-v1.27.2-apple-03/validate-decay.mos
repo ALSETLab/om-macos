@@ -1,0 +1,9 @@
+// Authorized CLI acceptance: run in a fresh directory containing Decay.mo.
+getVersion();
+setCommandLineOptions("--simCodeTarget=C");
+setCompiler("/usr/bin/clang");
+setCXXCompiler("/usr/bin/clang++");
+loadFile("Decay.mo");
+getErrorString();
+simulate(Decay, stopTime=1.0, tolerance=1e-8, numberOfIntervals=100, outputFormat="csv");
+getErrorString();

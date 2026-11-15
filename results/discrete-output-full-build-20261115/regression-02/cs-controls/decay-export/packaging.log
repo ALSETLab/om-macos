@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/cs-controls/decay-export/DecayCS.fmu",
+  "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/cs-controls/DecayCS_ARM64.fmu",
+  "source_sha256": "635aa8123d95f812d20d69c5a512a05d31527f1d9324e9f48c134e5ed3e5c918",
+  "destination_sha256": "1750e92e83eec24d578ec5ffbd6eec71159c2287e901947767e7c4b1ae117387",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

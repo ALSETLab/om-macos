@@ -1,0 +1,8 @@
+{
+  "git_head": "021511b142f89a1e2f65b2e93687f3455e92fde0",
+  "files": {
+    "scripts/run-full-compiler-focused.py": "3d21e4bda5134028ab2da6d43763add5eb1c3c7f5c9b7df620dd411401ede832",
+    "scripts/verify-full-compiler-focused.py": "9db16cf31c150b3fe16ad396d6afbd0ea17b4575e47d2bc4d75ee2bebd3e56b9",
+    "scripts/run-full-compiler-regression.py": "755c5b5ab734e77c961079effe31bd4457c9cfffaa075a4ef153fe555b5f8645"
+  }
+}

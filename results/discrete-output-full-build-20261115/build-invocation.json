@@ -1,0 +1,20 @@
+{
+  "recipe_sha256": {
+    "scripts/run-cli-trial.sh": "1780b34c6e3ed1c4f22c664816a5869c73bd4f1206905d0c4c6960c18945d203",
+    "scripts/prepare-full-compiler-source.py": "f80e9c5cde12712096b51987df9e20193a1f4ecde197ea4dbf5f6ab3ecae36c1",
+    "research/DISCRETE-OUTPUT-FULL-BUILD.json": "9eee6b11d9888e89e1ed593039a76e9f1bbaef0239f4714674925320f2aadd2d",
+    "research/SOURCE-PINS-v1.27.2.json": "03de486c5f9ea9aa41c6dbf57f8c4c69755254195e4743b22afcf42f75d8ad98",
+    "research/discrete-output-candidate.patch": "30f48ec774bbb285a3c566b34b96ae4693d6cfe4b710783a105b0e99fceb28e2"
+  },
+  "environment": {
+    "OM_BUILD_ROOT": "/Users/USER/Developer/om-macos-full-build-run-20261115-01",
+    "CCACHE_DISABLE": "1"
+  },
+  "source_patch_sha256": "a1ce7a9887b6a299108c43a21c94f2a3b0c0b1b0fd32e571fa36fb22f6eddfa5",
+  "build_command": [
+    "bash",
+    "scripts/run-cli-trial.sh",
+    "build"
+  ],
+  "scope": "Normal fresh CMake/Ninja CLI build; no prior generated files/objects/cache reused"
+}

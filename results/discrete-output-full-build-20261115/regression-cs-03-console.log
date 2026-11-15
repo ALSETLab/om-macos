@@ -1,0 +1,5 @@
+cs-build: PASS
+cs-repeat: PASS
+cs-only: PASS
+coupled: PASS
+PASS: all six broader regression stages

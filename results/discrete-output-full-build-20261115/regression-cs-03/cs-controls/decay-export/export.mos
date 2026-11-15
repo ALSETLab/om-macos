@@ -1,0 +1,4 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadFile("DecayCS.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode"); getErrorString();
+buildModelFMU(DecayCS,version="2.0",fmuType="cs",fileNamePrefix="DecayCS",platforms={"static"}); getErrorString();

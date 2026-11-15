@@ -1,0 +1,489 @@
+{
+  "status": "PASS",
+  "library": {
+    "convertFromVersion": [
+      "0.8.0",
+      "0.8.1",
+      "1.0.0",
+      "1.5.0",
+      "2.0.0"
+    ],
+    "path": "OpenIPSL",
+    "provides": [
+      "3.0.0",
+      "3.0.1"
+    ],
+    "sha": "9a595ebfe42696650108dbaa47b112cf7afb24e1",
+    "support": "noSupport",
+    "uses": {
+      "Complex": "4.0.0",
+      "Modelica": "4.0.0"
+    },
+    "version": "3.2.0-dev",
+    "zipfile": "https://github.com/OpenIPSL/OpenIPSL/archive/9a595ebfe42696650108dbaa47b112cf7afb24e1.zip"
+  },
+  "compiler": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+  "compiler_sha256": "d354ff253075bcd43e5f58bafca1c4c598fa4309e2b9fce24a1dd2e1c03a919c",
+  "initial_screen": false,
+  "criterion": "max absolute difference / max(1, peak absolute tighter result) <= 1e-3, away from event windows",
+  "scope": "Same-compiler tolerance consistency; not independent reference verification. SMIB is intentionally unstable.",
+  "cases": [
+    {
+      "name": "SMIB",
+      "model": "OpenIPSL.Examples.KundurSMIB.SMIB",
+      "stop_time": 10,
+      "signals": [
+        "B1.v",
+        "G1.machine.delta"
+      ],
+      "tolerances": [
+        "1e-8",
+        "1e-10"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 2.393,
+        "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/SMIB",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/base",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.183,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/base/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 0.7455932813189566,
+            "G1.machine.delta": 1773.139949302137
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/SMIB",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/tight",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-10",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.109,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/tight/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 0.745592776940796,
+            "G1.machine.delta": 1773.139951746773
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 995,
+        "event_times_excluded_with_one_interval_margin": [
+          0.5000000000000306,
+          0.5000000000015072,
+          0.5700000000000186,
+          0.5700000000015715
+        ],
+        "signals": {
+          "B1.v": {
+            "max_abs_difference": 1.1963498626199609e-05,
+            "rms_difference": 5.459295484757222e-06,
+            "normalizing_scale": 1.0,
+            "max_normalized_difference": 1.1963498626199609e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "G1.machine.delta": {
+            "max_abs_difference": 4.938071799642785e-05,
+            "rms_difference": 3.2513703481764736e-05,
+            "normalizing_scale": 1773.139951746773,
+            "max_normalized_difference": 2.784930650723956e-08,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "IEEE9",
+      "model": "OpenIPSL.Examples.IEEE9.IEEE_9_Buses",
+      "stop_time": 20,
+      "signals": [
+        "B7.v",
+        "B8.v",
+        "B9.v"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-8"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 3.717,
+        "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/IEEE9",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/base",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=20",
+            "-stepSize=0.02",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.313,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/base/runtime.log",
+          "rows": 1008,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 20.0,
+            "B7.v": 1.025271716709466,
+            "B8.v": 1.015443407657696,
+            "B9.v": 1.032015338229081
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/IEEE9",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/tight",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=20",
+            "-stepSize=0.02",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.386,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE9/tight/runtime.log",
+          "rows": 1008,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 20.0,
+            "B7.v": 1.025254699343676,
+            "B8.v": 1.015428136029225,
+            "B9.v": 1.032002763556448
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 992,
+        "event_times_excluded_with_one_interval_margin": [
+          2.000000000004009,
+          2.000000000400013,
+          3.00000000000603,
+          3.000000000600022,
+          3.100000000006209,
+          3.100000000620049
+        ],
+        "signals": {
+          "B7.v": {
+            "max_abs_difference": 1.882532889307953e-05,
+            "rms_difference": 4.9747668060308425e-06,
+            "normalizing_scale": 1.066030335552548,
+            "max_normalized_difference": 1.765928066514348e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B8.v": {
+            "max_abs_difference": 1.6894290816971136e-05,
+            "rms_difference": 4.477336872059239e-06,
+            "normalizing_scale": 1.05610493270359,
+            "max_normalized_difference": 1.5996791884801036e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B9.v": {
+            "max_abs_difference": 1.4002033506876899e-05,
+            "rms_difference": 3.7467287434327794e-06,
+            "normalizing_scale": 1.073480590758324,
+            "max_normalized_difference": 1.3043583300360965e-05,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "IEEE14",
+      "model": "OpenIPSL.Examples.IEEE14.IEEE_14_Buses",
+      "stop_time": 10,
+      "signals": [
+        "B1.v",
+        "B2.v",
+        "B3.v",
+        "B6.v",
+        "B8.v"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-8"
+      ],
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 5.761,
+        "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/IEEE14",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/base",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.79,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/base/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 1.060196405249282,
+            "B2.v": 1.045171831972473,
+            "B3.v": 1.010219655330516,
+            "B6.v": 1.07013569583776,
+            "B8.v": 1.090106310475203
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/IEEE14",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/tight",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-8",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.97,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/tight/runtime.log",
+          "rows": 1006,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "B1.v": 1.060196855051641,
+            "B2.v": 1.045172198045615,
+            "B3.v": 1.01021991475063,
+            "B6.v": 1.070135985243886,
+            "B8.v": 1.090106543128815
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 995,
+        "event_times_excluded_with_one_interval_margin": [
+          1.000000000002004,
+          1.000000000200007,
+          1.200000000002402,
+          1.200000000240018
+        ],
+        "signals": {
+          "B1.v": {
+            "max_abs_difference": 2.0247526283379003e-06,
+            "rms_difference": 5.846859585606932e-07,
+            "normalizing_scale": 1.166724185528431,
+            "max_normalized_difference": 1.7354166935528574e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B2.v": {
+            "max_abs_difference": 1.7648956082139122e-06,
+            "rms_difference": 4.800185203317217e-07,
+            "normalizing_scale": 1.128504849348282,
+            "max_normalized_difference": 1.5639238140918484e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B3.v": {
+            "max_abs_difference": 1.93403199766351e-06,
+            "rms_difference": 3.912814843590051e-07,
+            "normalizing_scale": 1.067562054420838,
+            "max_normalized_difference": 1.8116342648697268e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B6.v": {
+            "max_abs_difference": 2.0132897445290787e-06,
+            "rms_difference": 4.0548691852659763e-07,
+            "normalizing_scale": 1.13568453895204,
+            "max_normalized_difference": 1.7727543833491423e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "B8.v": {
+            "max_abs_difference": 2.1581784812041427e-06,
+            "rms_difference": 3.497121114326428e-07,
+            "normalizing_scale": 1.149007849378146,
+            "max_normalized_difference": 1.8782974218776396e-06,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "Nordic44",
+      "model": "OpenIPSL.Examples.N44.Original.Nordic44_Original_Case",
+      "stop_time": 10,
+      "signals": [
+        "bus_7020.v",
+        "G1_bus6500.gENSAL.SPEED"
+      ],
+      "tolerances": [
+        "1e-6",
+        "1e-7"
+      ],
+      "fixture": {
+        "source_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+        "rendered_sha256": "8a259eaef7f710265771a06808dd3cb9246d1625ca27f0d4bdde75ced576ebd9",
+        "openipsl_version": "3.2.0-dev"
+      },
+      "build": {
+        "command": [
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc",
+          "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/build.mos"
+        ],
+        "exit_code": 0,
+        "seconds": 123.406,
+        "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/build.log"
+      },
+      "runs": [
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/Nordic44_MinimalTearing",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/base",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/base/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-6",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 1.311,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/base/runtime.log",
+          "rows": 1004,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "bus_7020.v": 1.000011212789923,
+            "G1_bus6500.gENSAL.SPEED": -1.449644537320607e-05
+          }
+        },
+        {
+          "command": [
+            "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/Nordic44_MinimalTearing",
+            "-inputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44",
+            "-outputPath=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/tight",
+            "-r=/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/tight/result.csv",
+            "-outputFormat=csv",
+            "-startTime=0",
+            "-stopTime=10",
+            "-stepSize=0.01",
+            "-tolerance=1e-7",
+            "-lv=LOG_STATS"
+          ],
+          "exit_code": 0,
+          "seconds": 0.757,
+          "log": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/tight/runtime.log",
+          "rows": 1004,
+          "all_values_finite": true,
+          "final_values": {
+            "time": 10.0,
+            "bus_7020.v": 1.00001107999531,
+            "G1_bus6500.gENSAL.SPEED": -1.446997367199933e-05
+          }
+        }
+      ],
+      "comparison": {
+        "grid_points": 1001,
+        "compared_points": 998,
+        "event_times_excluded_with_one_interval_margin": [
+          2.000000000040019,
+          2.000000000400044
+        ],
+        "signals": {
+          "bus_7020.v": {
+            "max_abs_difference": 2.4553807898008984e-07,
+            "rms_difference": 9.384891088040537e-08,
+            "normalizing_scale": 1.000725317926813,
+            "max_normalized_difference": 2.453601148902351e-07,
+            "screening_limit": 0.001,
+            "pass": true
+          },
+          "G1_bus6500.gENSAL.SPEED": {
+            "max_abs_difference": 4.6699677578589897e-08,
+            "rms_difference": 1.6851317288380445e-08,
+            "normalizing_scale": 1.0,
+            "max_normalized_difference": 4.6699677578589897e-08,
+            "screening_limit": 0.001,
+            "pass": true
+          }
+        },
+        "pass": true
+      },
+      "status": "PASS"
+    }
+  ]
+}
