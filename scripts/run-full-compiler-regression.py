@@ -18,6 +18,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for name in ['root','install','libraries','modelica-fmi','app','base']:
         parser.add_argument('--'+name,type=Path,required=True)
+    parser.add_argument('--continue-after-me',type=Path,help='Preserve verified models/ME stages from a previous attempt with the exact same compiler')
     args=parser.parse_args()
     root=args.root.resolve();prefix=args.install.resolve();libraries=args.libraries.resolve();package=args.modelica_fmi.resolve();app=args.app.resolve()
     if root.exists() or 'Dropbox' in root.parts:
@@ -41,8 +42,24 @@ def main():
     common=['--install',prefix,'--libraries',libraries]
     reference=root/'me-export/native/result.csv'
     try:
-        run('models','check-openipsl.py',['--root',root/'models',*common],root/'models/summary.json')
-        run('me-export','run-fmi-validation.py',['--root',root/'me-export',*common],root/'me-export/summary.json')
+        if args.continue_after_me:
+            previous=args.continue_after_me.resolve()
+            prior=json.loads((previous/'summary.json').read_text())
+            if prior['compiler_sha256']!=report['compiler_sha256'] or prior['omc_sha256']!=report['omc_sha256']:
+                raise ValueError('Continuation compiler differs')
+            report['continuation']=dict(directory=str(previous),summary_sha256=sha(previous/'summary.json'),scope='Reuse completed models/ME evidence only; rerun all CS stages in fresh outputs with selected standalone Modelica-FMI dependency')
+            for name in ['models','me-export']:
+                stage=next(s for s in prior['stages'] if s['name']==name)
+                summary=previous/stage['summary']
+                if stage.get('status')!='PASS' or stage['exit']!=0 or sha(summary)!=stage['summary_sha256'] or sha(previous/(name+'.log'))!=stage['log_sha256']:
+                    raise ValueError('Prior stage not a bound pass: '+name)
+                report['stages'].append(dict(stage,summary=str(summary),preserved_completed_stage=True))
+            reference=previous/'me-export/native/result.csv'
+            report['continuation']['reference_sha256']=sha(reference)
+            save()
+        else:
+            run('models','check-openipsl.py',['--root',root/'models',*common],root/'models/summary.json')
+            run('me-export','run-fmi-validation.py',['--root',root/'me-export',*common],root/'me-export/summary.json')
         run('cs-build','build-cs-controls.py',['--root',root/'cs-controls','--modelica-fmi',package,*common],root/'cs-controls/summary.json')
         run('cs-repeat','check-cs-repairs.py',['--root',root/'cs-controls','--reference',reference,'--output',root/'cs-repeat'],root/'cs-repeat/summary.json')
         run('cs-only','run-cs-only-acceptance.py',['--base',args.base,'--root',root/'cs-only','--modelica-fmi',package,'--reference',reference,*common],root/'cs-only/summary.json')
