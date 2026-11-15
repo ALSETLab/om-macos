@@ -1,0 +1,11 @@
+dyld[207]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of StateInput completed successfully.
+Class StateInput has 3 equation(s) and 3 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/StateInput-me/StateInput.fmu"
+""

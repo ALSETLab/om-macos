@@ -1,0 +1,69 @@
+dyld[86435]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ScheduledResetCS completed successfully.
+Class ScheduledResetCS has 6 equation(s) and 6 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+unmatched equations: 4, 10, 13
+
+Index Reduction neccessary!
+MSS subsets:
+ 13
+ 10
+ 4
+
+##############--MSSS--##############
+Indices of constraint equations: 4
+
+------------------4------------------
+Constraint equation to be differentiated:
+$outputAlias_y = $outputAlias_x + 0.25 * u
+Differentiated equation:
+$y_der = $x_der
+
+Update Adjacency Matrix: 4
+
+##############--MSSS--##############
+Indices of constraint equations: 10
+
+------------------10------------------
+Constraint equation to be differentiated:
+when $whenCondition1 then
+  $outputAlias_eventStamp := time;
+end when;
+Differentiated equation:
+when $whenCondition1 then
+  $eventStamp_der := 1.0;
+end when;
+
+Update Adjacency Matrix: 10
+
+##############--MSSS--##############
+Indices of constraint equations: 13
+
+------------------13------------------
+Constraint equation to be differentiated:
+when $whenCondition1 then
+  $outputAlias_eventInput := u;
+end when;
+Differentiated equation:
+when $whenCondition1 then
+  $eventInput_der := 0.0;
+end when;
+
+Update Adjacency Matrix: 13
+
+########################### STATE SELECTION ###########################
+State Order: (4)
+=============
+$outputAlias_x ---d/dt---> $x_der
+$outputAlias_y ---d/dt---> $y_der
+$outputAlias_eventStamp ---d/dt---> $eventStamp_der
+$outputAlias_eventInput ---d/dt---> $eventInput_der
+
+""
+"Error: Internal error - IndexReduction.dynamicStateSelectionWork failed!
+"

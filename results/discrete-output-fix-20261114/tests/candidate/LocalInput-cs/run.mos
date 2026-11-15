@@ -1,0 +1,4 @@
+loadFile("LocalInput.mo"); getErrorString();
+checkModel(LocalInput); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+buildModelFMU(LocalInput,version="2.0",fmuType="cs",fileNamePrefix="LocalInput",platforms={"static"}); getErrorString();

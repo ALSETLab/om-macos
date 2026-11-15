@@ -1,0 +1,34 @@
+dyld[88318]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ContinuousOutput completed successfully.
+Class ContinuousOutput has 1 equation(s) and 1 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+unmatched equations: 2
+
+Index Reduction neccessary!
+MSS subsets:
+ 2
+
+##############--MSSS--##############
+Indices of constraint equations: 2
+
+------------------2------------------
+Constraint equation to be differentiated:
+$outputAlias_y = time
+Differentiated equation:
+$y_der = 1.0
+
+Update Adjacency Matrix: 2
+
+########################### STATE SELECTION ###########################
+
+No state selection needed for following equations: (1)
+========================================
+1/1 (1): $outputAlias_y = time   [dynamic |0|0|0|0|]
+
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/ContinuousOutput-cs/ContinuousOutput.fmu"
+""

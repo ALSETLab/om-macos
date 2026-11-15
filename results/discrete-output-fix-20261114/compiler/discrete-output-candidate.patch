@@ -1,0 +1,78 @@
+--- a/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
++++ b/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
+@@ -1855,7 +1855,7 @@
+   daeVarsLst := {};
+   newEqnlst := {};
+   for var in BackendVariable.varList(currentSystem.orderedVars) loop
+-    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) then
++    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) and not BackendVariable.isVarDiscrete(var) then
+       newCref := ComponentReference.appendStringLastIdent("_der", var.varName); // append _der
+       newCref := ComponentReference.prependStringCref("$", newCref); // prepend $
+       daeVarsLst := BackendVariable.makeVar(newCref) :: daeVarsLst;
+--- a/OMCompiler/Compiler/Template/CodegenFMU.tpl
++++ b/OMCompiler/Compiler/Template/CodegenFMU.tpl
+@@ -1285,7 +1285,7 @@
+     /* function maps output references to an internal output Real derivatives */
+     fmi2ValueReference mapOutputReference2RealOutputDerivatives(const fmi2ValueReference vr) {
+         switch (vr) {
+-          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL()) then
++          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL(), isDiscrete=false) then
+           'case <%lookupVR(name, simCode)%>: return <%lookupVRForRealOutputDerivative(name, simCode, FMUType)%>; break;' ;separator="\n"%>
+           default:
+             return -1;
+--- a/OMCompiler/Compiler/Template/CodegenFMU.mo
++++ b/OMCompiler/Compiler/Template/CodegenFMU.mo
+@@ -2692,7 +2692,7 @@
+         txt_0 = Tpl.writeTok(Tpl.emptyTxt, Tpl.ST_STRING("Unknown type for initValDefault: "));
+         ret_0 = TypesDump.unparseType(i_var_type__);
+         txt_0 = Tpl.writeStr(txt_0, ret_0);
+-        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/source/Template/CodegenFMU.tpl", 626, 22), Tpl.textString(txt_0));
++        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/source/Template/CodegenFMU.tpl", 626, 22), Tpl.textString(txt_0));
+       then txt;
+   end match;
+ end fun_114;
+@@ -2864,7 +2864,7 @@
+         txt_1 = Tpl.writeTok(Tpl.emptyTxt, Tpl.ST_STRING("initial value of unknown type: "));
+         ret_1 = ExpressionBasics.printExpStr(i_initialValue);
+         txt_1 = Tpl.writeStr(txt_1, ret_1);
+-        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/source/Template/CodegenFMU.tpl", 637, 14), Tpl.textString(txt_1));
++        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/source/Template/CodegenFMU.tpl", 637, 14), Tpl.textString(txt_1));
+       then txt;
+   end match;
+ end initVal;
+@@ -4852,7 +4852,7 @@
+            SimCodeVar.NOALIAS(),
+            _ )
+       equation
+-        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/source/Template/CodegenFMU.tpl", 922, 31), "aliasSetVR expected an alias");
++        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/source/Template/CodegenFMU.tpl", 922, 31), "aliasSetVR expected an alias");
+       then txt;
+ 
+     case ( txt,
+@@ -7381,7 +7381,7 @@
+       Integer ret_0;
+ 
+     case ( txt,
+-           SimCodeVar.SIMVAR(name = i_name, type_ = DAE.T_REAL(varLst = _)),
++           SimCodeVar.SIMVAR(name = i_name, type_ = DAE.T_REAL(varLst = _), isDiscrete = false),
+            a_FMUType,
+            a_simCode )
+       equation
+@@ -9099,7 +9099,7 @@
+         txt_0 = Tpl.writeTok(Tpl.emptyTxt, Tpl.ST_STRING("target "));
+         txt_0 = Tpl.writeStr(txt_0, a_target);
+         txt_0 = Tpl.writeTok(txt_0, Tpl.ST_STRING(" is not handled!"));
+-        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/source/Template/CodegenFMU.tpl", 1542, 11), Tpl.textString(txt_0));
++        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/source/Template/CodegenFMU.tpl", 1542, 11), Tpl.textString(txt_0));
+       then txt;
+   end match;
+ end fun_281;
+@@ -24341,7 +24341,7 @@
+         txt_3 = Tpl.writeTok(Tpl.emptyTxt, Tpl.ST_STRING("ScalarVariableTypeFMU: "));
+         ret_3 = TypesDump.unparseType(i_type__);
+         txt_3 = Tpl.writeStr(txt_3, ret_3);
+-        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/source/Template/CodegenFMU.tpl", 3423, 16), Tpl.textString(txt_3));
++        txt = CodegenUtil.error(txt, Tpl.sourceInfo("/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/source/Template/CodegenFMU.tpl", 3423, 16), Tpl.textString(txt_3));
+       then txt;
+   end match;
+ end fun_649;

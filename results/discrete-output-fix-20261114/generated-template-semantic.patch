@@ -1,0 +1,11 @@
+--- control/CodegenFMU.mo
++++ candidate/CodegenFMU.mo
+@@ -7381,7 +7381,7 @@
+       Integer ret_0;
+ 
+     case ( txt,
+-           SimCodeVar.SIMVAR(name = i_name, type_ = DAE.T_REAL(varLst = _)),
++           SimCodeVar.SIMVAR(name = i_name, type_ = DAE.T_REAL(varLst = _), isDiscrete = false),
+            a_FMUType,
+            a_simCode )
+       equation

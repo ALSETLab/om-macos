@@ -1,0 +1,24 @@
+dyld[90051]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of DiscreteStamp completed successfully.
+Class DiscreteStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/DiscreteStamp-native/DiscreteStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'DiscreteStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 7.00485e-4,
+    timeBackend = 0.005354313,
+    timeSimCode = 0.002106006,
+    timeTemplates = 0.0021538530000000003,
+    timeCompile = 0.37708479,
+    timeSimulation = 0.087631022,
+    timeTotal = 0.47514125100000004
+end SimulationResult;
+""

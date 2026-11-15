@@ -1,0 +1,24 @@
+dyld[158]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of StateInput completed successfully.
+Class StateInput has 3 equation(s) and 3 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/StateInput-native/StateInput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'StateInput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 7.269710000000001e-4,
+    timeBackend = 0.0062556980000000005,
+    timeSimCode = 0.0023315470000000002,
+    timeTemplates = 0.00227755,
+    timeCompile = 0.372087259,
+    timeSimulation = 0.088751511,
+    timeTotal = 0.47255132200000005
+end SimulationResult;
+""

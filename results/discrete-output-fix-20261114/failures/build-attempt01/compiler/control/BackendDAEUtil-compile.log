@@ -1,0 +1,15 @@
+In file included from /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/c_files/BackendDAEUtil.c:1799:
+/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/c_files/BackendDAEUtil_includes.h:44:10: warning: non-portable path to file '"errorext.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   44 | #include "ErrorExt.h"
+      |          ^~~~~~~~~~~~
+      |          "errorext.h"
+/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/c_files/BackendDAEUtil_includes.h:63:10: warning: non-portable path to file '"list.h"'; specified path differs in case from file name on disk [-Wnonportable-include-path]
+   63 | #include "List.h"
+      |          ^~~~~~~~
+      |          "list.h"
+In file included from /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/c_files/BackendDAEUtil.c:1799:
+In file included from /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-01/compiler/control/c_files/BackendDAEUtil_includes.h:78:
+/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/FrontEndCpp/Util.h:39:10: fatal error: 'cstdint' file not found
+   39 | #include <cstdint>
+      |          ^~~~~~~~~
+2 warnings and 1 error generated.

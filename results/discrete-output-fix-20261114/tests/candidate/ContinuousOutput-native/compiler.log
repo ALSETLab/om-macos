@@ -1,0 +1,24 @@
+dyld[87944]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ContinuousOutput completed successfully.
+Class ContinuousOutput has 1 equation(s) and 1 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/ContinuousOutput-native/ContinuousOutput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ContinuousOutput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 6.18362e-4,
+    timeBackend = 0.005851192000000001,
+    timeSimCode = 0.002270006,
+    timeTemplates = 0.002256845,
+    timeCompile = 0.459921723,
+    timeSimulation = 0.44416972800000004,
+    timeTotal = 0.9152436970000001
+end SimulationResult;
+""

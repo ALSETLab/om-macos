@@ -1,0 +1,1405 @@
+{
+  "status": "CANDIDATE_PASS",
+  "script_sha256": "038cf3258f7f497e663150ee31d24bf32100d920fc23bc2621d0ad1348514ef4",
+  "reference_script_sha256": "679b6d4add4474f41cd5e7caddb3477c32efa86aa6ad3dc566e69cb733fe6434",
+  "cases": [
+    {
+      "folder": "control/ContinuousOutput-native",
+      "classification": "artifact",
+      "points": 16,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/ContinuousOutput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        0
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        0
+      ]
+    },
+    {
+      "folder": "control/ContinuousOutput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/DiscreteConstant-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/DiscreteConstant-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": [
+        1
+      ]
+    },
+    {
+      "folder": "control/DiscreteConstant-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/DiscreteInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/DiscreteInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": [
+        2
+      ]
+    },
+    {
+      "folder": "control/DiscreteInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "control/DiscreteStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/DiscreteStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": [
+        1
+      ]
+    },
+    {
+      "folder": "control/DiscreteStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/ImplicitInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/ImplicitInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": [
+        2
+      ]
+    },
+    {
+      "folder": "control/ImplicitInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "control/ImplicitStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/ImplicitStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": [
+        1
+      ]
+    },
+    {
+      "folder": "control/ImplicitStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/IntegerCounter-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/IntegerCounter-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/IntegerCounter-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/LocalInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/LocalInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/LocalInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/LocalStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/LocalStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/LocalStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "control/OutputStateConstant-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "control/OutputStateConstant-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "folder": "control/OutputStateConstant-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        6
+      ],
+      "discrete_output_refs": [
+        7
+      ],
+      "mapped_refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "folder": "control/OutputStateInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/OutputStateInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "folder": "control/OutputStateInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        7
+      ],
+      "discrete_output_refs": [
+        8
+      ],
+      "mapped_refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "folder": "control/OutputStateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "control/OutputStateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "folder": "control/OutputStateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        6
+      ],
+      "discrete_output_refs": [
+        7
+      ],
+      "mapped_refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "folder": "control/ParameterCapture-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/ParameterCapture-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": [
+        1
+      ]
+    },
+    {
+      "folder": "control/ParameterCapture-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/ResetLocalStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "control/ResetLocalStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        2
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        2
+      ]
+    },
+    {
+      "folder": "control/ResetLocalStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/ResetOutputStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "control/ResetOutputStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "folder": "control/ResetOutputStamp-cs",
+      "classification": "preserved_control_failure"
+    },
+    {
+      "folder": "control/ResetStateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "control/ResetStateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/ResetStateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        5
+      ]
+    },
+    {
+      "folder": "control/ScheduledResetCS-native",
+      "classification": "artifact",
+      "points": 17,
+      "max_abs": "1.729453023798255797935704161439215533073625E-11"
+    },
+    {
+      "folder": "control/ScheduledResetCS-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        5,
+        6
+      ],
+      "discrete_output_refs": [
+        7,
+        8
+      ],
+      "mapped_refs": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "folder": "control/ScheduledResetCS-cs",
+      "classification": "preserved_control_failure"
+    },
+    {
+      "folder": "control/StateInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "control/StateInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "control/StateInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        6
+      ],
+      "mapped_refs": [
+        6
+      ]
+    },
+    {
+      "folder": "control/StateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "control/StateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "control/StateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        5
+      ]
+    },
+    {
+      "folder": "control/ResetOutputStamp-cs-repeat",
+      "classification": "preserved_control_failure"
+    },
+    {
+      "folder": "candidate/ContinuousOutput-native",
+      "classification": "artifact",
+      "points": 16,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/ContinuousOutput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        0
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        0
+      ]
+    },
+    {
+      "folder": "candidate/ContinuousOutput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "candidate/DiscreteConstant-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/DiscreteConstant-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/DiscreteConstant-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/DiscreteInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/DiscreteInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/DiscreteInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/DiscreteStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/DiscreteStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/DiscreteStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ImplicitInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/ImplicitInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ImplicitInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        2
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ImplicitStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/ImplicitStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ImplicitStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/IntegerCounter-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/IntegerCounter-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/IntegerCounter-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/LocalInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/LocalInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/LocalInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/LocalStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/LocalStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/LocalStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/OutputStateConstant-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "candidate/OutputStateConstant-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "candidate/OutputStateConstant-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "candidate/OutputStateInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/OutputStateInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "candidate/OutputStateInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        5
+      ],
+      "discrete_output_refs": [
+        6
+      ],
+      "mapped_refs": [
+        5
+      ]
+    },
+    {
+      "folder": "candidate/OutputStateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "candidate/OutputStateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "candidate/OutputStateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "candidate/ParameterCapture-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/ParameterCapture-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ParameterCapture-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        1
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ResetLocalStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "candidate/ResetLocalStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        2
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        2
+      ]
+    },
+    {
+      "folder": "candidate/ResetLocalStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        3
+      ],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": [
+        3
+      ]
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4
+      ]
+    },
+    {
+      "folder": "candidate/ResetStateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16"
+    },
+    {
+      "folder": "candidate/ResetStateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ResetStateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ScheduledResetCS-native",
+      "classification": "artifact",
+      "points": 17,
+      "max_abs": "1.729453023798255797935704161439215533073625E-11"
+    },
+    {
+      "folder": "candidate/ScheduledResetCS-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        5,
+        6
+      ],
+      "discrete_output_refs": [
+        7,
+        8
+      ],
+      "mapped_refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "folder": "candidate/ScheduledResetCS-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        9,
+        10
+      ],
+      "discrete_output_refs": [
+        11,
+        12
+      ],
+      "mapped_refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "folder": "candidate/StateInput-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "0"
+    },
+    {
+      "folder": "candidate/StateInput-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/StateInput-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        4
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/StateStamp-native",
+      "classification": "artifact",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16"
+    },
+    {
+      "folder": "candidate/StateStamp-me",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/StateStamp-cs",
+      "classification": "artifact",
+      "continuous_derivative_refs": [],
+      "discrete_output_refs": [
+        3
+      ],
+      "mapped_refs": []
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-cs-repeat",
+      "classification": "artifact",
+      "continuous_derivative_refs": [
+        4
+      ],
+      "discrete_output_refs": [
+        5
+      ],
+      "mapped_refs": [
+        4
+      ]
+    }
+  ],
+  "workers": [
+    {
+      "folder": "control/ContinuousOutput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ContinuousOutput.dylib"
+    },
+    {
+      "folder": "control/DiscreteConstant-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteConstant.dylib"
+    },
+    {
+      "folder": "control/DiscreteInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteInput.dylib"
+    },
+    {
+      "folder": "control/DiscreteStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteStamp.dylib"
+    },
+    {
+      "folder": "control/ImplicitInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitInput.dylib"
+    },
+    {
+      "folder": "control/ImplicitStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitStamp.dylib"
+    },
+    {
+      "folder": "control/IntegerCounter-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/IntegerCounter.dylib"
+    },
+    {
+      "folder": "control/LocalInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalInput.dylib"
+    },
+    {
+      "folder": "control/LocalStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalStamp.dylib"
+    },
+    {
+      "folder": "control/OutputStateConstant-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateConstant.dylib"
+    },
+    {
+      "folder": "control/OutputStateInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateInput.dylib"
+    },
+    {
+      "folder": "control/OutputStateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateStamp.dylib"
+    },
+    {
+      "folder": "control/ParameterCapture-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ParameterCapture.dylib"
+    },
+    {
+      "folder": "control/ResetLocalStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetLocalStamp.dylib"
+    },
+    {
+      "folder": "control/ResetOutputStamp-cs",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "control/ResetStateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetStateStamp.dylib"
+    },
+    {
+      "folder": "control/ScheduledResetCS-cs",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "control/StateInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateInput.dylib"
+    },
+    {
+      "folder": "control/StateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateStamp.dylib"
+    },
+    {
+      "folder": "control/ResetOutputStamp-cs-repeat",
+      "status": "SKIPPED_MISSING_FMU"
+    },
+    {
+      "folder": "candidate/ContinuousOutput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ContinuousOutput.dylib"
+    },
+    {
+      "folder": "candidate/DiscreteConstant-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteConstant.dylib"
+    },
+    {
+      "folder": "candidate/DiscreteInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteInput.dylib"
+    },
+    {
+      "folder": "candidate/DiscreteStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteStamp.dylib"
+    },
+    {
+      "folder": "candidate/ImplicitInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitInput.dylib"
+    },
+    {
+      "folder": "candidate/ImplicitStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitStamp.dylib"
+    },
+    {
+      "folder": "candidate/IntegerCounter-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/IntegerCounter.dylib"
+    },
+    {
+      "folder": "candidate/LocalInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalInput.dylib"
+    },
+    {
+      "folder": "candidate/LocalStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalStamp.dylib"
+    },
+    {
+      "folder": "candidate/OutputStateConstant-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateConstant.dylib"
+    },
+    {
+      "folder": "candidate/OutputStateInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateInput.dylib"
+    },
+    {
+      "folder": "candidate/OutputStateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateStamp.dylib"
+    },
+    {
+      "folder": "candidate/ParameterCapture-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ParameterCapture.dylib"
+    },
+    {
+      "folder": "candidate/ResetLocalStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetLocalStamp.dylib"
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetOutputStamp.dylib"
+    },
+    {
+      "folder": "candidate/ResetStateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetStateStamp.dylib"
+    },
+    {
+      "folder": "candidate/ScheduledResetCS-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.501560069874885037217530888520151276991625E-11",
+      "derivative_points": 10,
+      "max_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+      "loaded_binary": "binaries/darwin64/ScheduledResetCS.dylib"
+    },
+    {
+      "folder": "candidate/StateInput-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateInput.dylib"
+    },
+    {
+      "folder": "candidate/StateStamp-cs",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateStamp.dylib"
+    },
+    {
+      "folder": "candidate/ResetOutputStamp-cs-repeat",
+      "status": "PASS",
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetOutputStamp.dylib"
+    }
+  ],
+  "candidate_artifacts": 58,
+  "control_artifacts": 55,
+  "preserved_control_failures": 3,
+  "native_points": 678,
+  "worker_points": 185,
+  "derivative_points": 70,
+  "max_state_output_abs": "1.729453023798255797935704161439215533073625E-11",
+  "max_output_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+  "candidate_mapping_checks": 39,
+  "workers_pass": 37,
+  "workers_skipped": 3,
+  "candidate_repeat_identity": true,
+  "protected_files_unchanged": 7,
+  "original_build_files_unchanged": 947
+}

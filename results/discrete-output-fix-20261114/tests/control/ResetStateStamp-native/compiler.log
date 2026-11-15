@@ -1,0 +1,28 @@
+dyld[85314]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ResetStateStamp completed successfully.
+Class ResetStateStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/ResetStateStamp-native/ResetStateStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ResetStateStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 7.054050000000001e-4,
+    timeBackend = 0.006079644,
+    timeSimCode = 0.002174558,
+    timeTemplates = 0.0023037080000000002,
+    timeCompile = 0.378560257,
+    timeSimulation = 0.14898018300000002,
+    timeTotal = 0.538921302
+end SimulationResult;
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+"

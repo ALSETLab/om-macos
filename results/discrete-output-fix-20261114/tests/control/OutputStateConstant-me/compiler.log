@@ -1,0 +1,15 @@
+dyld[81391]: <3FCE3920-D90A-32F4-BC3F-2702EDFF1BF6> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/control/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of OutputStateConstant completed successfully.
+Class OutputStateConstant has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/control/OutputStateConstant-me/OutputStateConstant.fmu"
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der($outputAlias_x) = 1.0\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der($outputAlias_x) = 1.0\" w.r.t. \"$outputAlias_x\"
+"

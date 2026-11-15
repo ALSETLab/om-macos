@@ -1,0 +1,4 @@
+loadFile("LocalStamp.mo"); getErrorString();
+checkModel(LocalStamp); getErrorString();
+setCommandLineOptions("--numProcs=4 --fmuCMakeBuild=true --fmuRuntimeDepends=modelica --fmiFlags=s:cvode -d=bltdump,failtrace"); getErrorString();
+simulate(LocalStamp,startTime=0,stopTime=1.75,numberOfIntervals=14,tolerance=1e-12,outputFormat="csv"); getErrorString();

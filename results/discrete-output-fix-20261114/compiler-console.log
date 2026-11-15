@@ -1,0 +1,32 @@
+control/template.log
+control/BackendDAEUtil-generate.log
+control/BackendDAEUtil-compile.log
+control/BackendDAEUtil_records-compile.log
+control/CodegenFMU-generate.log
+control/CodegenFMU-compile.log
+control/CodegenFMU_records-compile.log
+control/copy-prefix.log
+control/link.log
+control/relocate.log
+control/adhoc-library.log
+control/linkage.log
+control/loaded-version.log
+candidate/template.log
+candidate/BackendDAEUtil-generate.log
+candidate/BackendDAEUtil-compile.log
+candidate/BackendDAEUtil_records-compile.log
+candidate/CodegenFMU-generate.log
+candidate/CodegenFMU-compile.log
+candidate/CodegenFMU_records-compile.log
+candidate/copy-prefix.log
+candidate/link.log
+candidate/relocate.log
+candidate/adhoc-library.log
+candidate/linkage.log
+candidate/loaded-version.log
+{
+  "status": "BUILT_PAIRED_MODULES",
+  "module_headers_identical": true,
+  "original_link_inputs_unchanged": true,
+  "protected_unchanged": true
+}

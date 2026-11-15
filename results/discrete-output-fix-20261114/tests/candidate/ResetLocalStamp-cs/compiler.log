@@ -1,0 +1,16 @@
+dyld[97593]: <1E0DEA65-E355-3570-9E75-863E23202FA5> /Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/compiler/candidate/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+true
+""
+"Check of ResetLocalStamp completed successfully.
+Class ResetLocalStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/ResetLocalStamp-cs/ResetLocalStamp.fmu"
+"[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der($outputAlias_x) - 1.0\" w.r.t. \"$outputAlias_x\" is non-existent.
+[/Users/USER/Developer/om-macos-rebuild-20261102-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"1.0 = der($outputAlias_x)\" w.r.t. \"$outputAlias_x\"
+[/Users/USER/Developer/om-macos-discrete-output-fix-build-20261114-02/tests/candidate/ResetLocalStamp-cs/ResetLocalStamp.mo:4:3-4:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+"
