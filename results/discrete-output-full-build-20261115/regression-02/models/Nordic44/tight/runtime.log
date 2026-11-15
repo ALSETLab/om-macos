@@ -1,0 +1,38 @@
+dyld[44489]: <162F2DEB-9FB7-30FA-83FC-67829003EF92> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/Nordic44/Nordic44_MinimalTearing
+dyld[44489]: <EF5CE0CC-47DA-37C6-9D6F-6F7DFBF02834> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib
+dyld[44489]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[44489]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 0 (8781),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 1 (20993),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | The maximum density and the minimal system size for using sparse solvers can be
+|                 | |       | specified using the runtime flags '<-nlssMaxDensity=value>' and '<-nlssMinSize=value>'.
+LOG_STDOUT        | warning | Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.
+LOG_SUCCESS       | info    | The initialization finished successfully with 3 homotopy steps.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |     0.271982s          reading init.xml
+|                 | |       | | |    0.0407415s          reading info.xml
+|                 | |       | | |   0.00279169s [  0.7%] pre-initialization
+|                 | |       | | |    0.0327519s [  8.0%] initialization
+|                 | |       | | |  0.000356946s [  0.1%] steps
+|                 | |       | | |    0.0859456s [ 21.0%] solver (excl. callbacks)
+|                 | |       | | |    0.0131156s [  3.2%] creating output-file
+|                 | |       | | |    0.0189529s [  4.6%] event-handling
+|                 | |       | | |   0.00191035s [  0.5%] overhead
+|                 | |       | | |     0.253898s [ 62.0%] simulation
+|                 | |       | | |     0.409723s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     1 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: ida
+|                 | |       | | |   436 steps taken
+|                 | |       | | |   465 calls of functionODE
+|                 | |       | | |    31 evaluations of jacobian
+|                 | |       | | |     0 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.098631s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

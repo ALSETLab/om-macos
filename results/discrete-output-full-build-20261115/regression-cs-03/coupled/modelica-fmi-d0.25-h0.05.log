@@ -1,0 +1,33 @@
+dyld[48388]: <69326614-12D2-3492-84B5-8033189B1730> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/import/CoupledFMU
+dyld[48388]: <964252E2-4B44-32E1-9F3D-15967160DB56> /Users/USER/Developer/om-macos-rebuild-20261102-01/cs-repair-20261101-01/install-modelica-fmi/FMI/Resources/Library/darwin64/libModelicaFMI.dylib
+dyld[48388]: <EF5CE0CC-47DA-37C6-9D6F-6F7DFBF02834> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib
+dyld[48388]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[48388]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+dyld[48388]: <71336FD6-B98E-3434-BC08-C555646B7BB0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/import/Resources/FMUs/a8ca175/binaries/aarch64-darwin/StageB.dylib
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+dyld[48388]: <172AF20E-7A9C-3D5C-9360-A6E169A8A929> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled/import/Resources/FMUs/20fd27e/binaries/aarch64-darwin/StageA.dylib
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-12
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.

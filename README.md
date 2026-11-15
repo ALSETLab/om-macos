@@ -122,3 +122,7 @@ The [exporter reduction](docs/DISCRETE-OUTPUT-EXPORT.md) isolates a two-variable
 ## Discrete-output compiler candidate, 2026-11-14
 
 The [isolated repair](docs/DISCRETE-OUTPUT-CANDIDATE.md) passes all 58 candidate compiler cases, restoring the minimal and original CS exports while preserving continuous-output derivatives. The matched control retains three expected failures. All 37 runnable FMI workers pass; three missing-control-FMU workers remain skipped. [Evidence](results/discrete-output-fix-20261114/README.md) binds the paired module rebuild, numerical checks and unchanged installation. A fresh normal compiler build and wider regression remain before promotion.
+
+## Fresh full compiler candidate, 2026-11-15
+
+The [normal full CLI build](docs/DISCRETE-OUTPUT-FULL-BUILD.md) now passes with the exporter repair, including fresh bootstrap/compiler generation and runtime compilation. All58 focused cases and the broader native/ME/CS/coupled regressions pass; focused CSVs match the incremental candidate exactly. [Evidence](results/discrete-output-full-build-20261115/README.md) preserves both dependency-layout setup failures and the successful continuation. Existing dependencies and the working app remain unchanged. GUI preview integration and package acceptance are next before promotion.

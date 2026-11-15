@@ -1,0 +1,29 @@
+dyld[35825]: <C393A44D-9F0B-3D78-AE6B-736CEF021099> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/SMIB/SMIB
+dyld[35825]: <EF5CE0CC-47DA-37C6-9D6F-6F7DFBF02834> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib
+dyld[35825]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[35825]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |   0.00231133s          reading init.xml
+|                 | |       | | |  0.000319472s          reading info.xml
+|                 | |       | | |  0.000142024s [  0.3%] pre-initialization
+|                 | |       | | |   0.00127248s [  2.8%] initialization
+|                 | |       | | |   7.0561e-05s [  0.2%] steps
+|                 | |       | | |   0.00800427s [ 17.6%] solver (excl. callbacks)
+|                 | |       | | |   0.00108219s [  2.4%] creating output-file
+|                 | |       | | |  0.000805814s [  1.8%] event-handling
+|                 | |       | | |  0.000634393s [  1.4%] overhead
+|                 | |       | | |     0.033515s [ 73.6%] simulation
+|                 | |       | | |    0.0455267s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     2 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: dassl
+|                 | |       | | | 16279 steps taken
+|                 | |       | | | 18326 calls of functionODE
+|                 | |       | | |    62 evaluations of jacobian
+|                 | |       | | |     4 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.000414633s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

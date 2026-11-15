@@ -1,0 +1,38 @@
+Running export.log
+Running configure.log
+Running build.log
+Running StageA-import.log
+Running configure.log
+Running build.log
+Running StageB-import.log
+Running build.log
+Running native-0.0.log
+Running fmpy-d0.0-h0.1.log
+Running modelica-fmi-d0.0-h0.1.log
+Running fmpy-d0.0-h0.05.log
+Running modelica-fmi-d0.0-h0.05.log
+Running fmpy-d0.0-h0.025.log
+Running modelica-fmi-d0.0-h0.025.log
+Running fmpy-d0.0-h0.0125.log
+Running modelica-fmi-d0.0-h0.0125.log
+Running native-0.25.log
+Running fmpy-d0.25-h0.1.log
+Running modelica-fmi-d0.25-h0.1.log
+Running fmpy-d0.25-h0.05.log
+Running modelica-fmi-d0.25-h0.05.log
+Running fmpy-d0.25-h0.025.log
+Running modelica-fmi-d0.25-h0.025.log
+Running fmpy-d0.25-h0.0125.log
+Running modelica-fmi-d0.25-h0.0125.log
+Running fmpy-d0.0-repeat2.log
+Running fmpy-d0.0-repeat3.log
+Running modelica-fmi-d0.0-repeat2.log
+Running modelica-fmi-d0.0-repeat3.log
+Running fmpy-d0.25-repeat2.log
+Running fmpy-d0.25-repeat3.log
+Running modelica-fmi-d0.25-repeat2.log
+Running modelica-fmi-d0.25-repeat3.log
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/coupled"
+}

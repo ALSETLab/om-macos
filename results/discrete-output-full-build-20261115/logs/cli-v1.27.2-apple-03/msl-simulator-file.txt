@@ -1,0 +1,1 @@
+/Users/USER/Developer/om-macos-full-build-run-20261115-01/test-msl-cli-v1.27.2-apple-03/Chua: Mach-O 64-bit executable arm64

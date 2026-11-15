@@ -1,0 +1,31 @@
+dyld[40044]: <C2C9E963-83C5-3DEC-B17E-B22581DE2325> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc
+dyld[40044]: <42F24A9D-8729-30BF-B844-8C1EFDFDB98D> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib
+dyld[40044]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[40044]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+true
+""
+"Check of ResetOutputStamp completed successfully.
+Class ResetOutputStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ResetOutputStamp-native/ResetOutputStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ResetOutputStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 8.36523e-4,
+    timeBackend = 0.006555654,
+    timeSimCode = 0.0023007970000000003,
+    timeTemplates = 0.0023290050000000003,
+    timeCompile = 0.382519504,
+    timeSimulation = 0.08096368400000001,
+    timeTotal = 0.475665846
+end SimulationResult;
+"[/Users/USER/Developer/om-macos-full-build-run-20261115-01/source-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-full-build-run-20261115-01/source-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+[/Users/USER/Developer/om-macos-full-build-run-20261115-01/source-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-full-build-run-20261115-01/source-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+"

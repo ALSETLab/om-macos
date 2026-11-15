@@ -1,0 +1,87 @@
+dyld[41957]: <C2C9E963-83C5-3DEC-B17E-B22581DE2325> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc
+dyld[41957]: <42F24A9D-8729-30BF-B844-8C1EFDFDB98D> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib
+dyld[41957]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[41957]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+true
+""
+"Check of ScheduledResetCS completed successfully.
+Class ScheduledResetCS has 6 equation(s) and 6 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+unmatched equations: 4
+
+Index Reduction neccessary!
+MSS subsets:
+ 4
+
+##############--MSSS--##############
+Indices of constraint equations: 4
+
+------------------4------------------
+Constraint equation to be differentiated:
+$outputAlias_y = $outputAlias_x + 0.25 * u
+Differentiated equation:
+$y_der = $x_der
+
+Update Adjacency Matrix: 4
+
+########################### STATE SELECTION ###########################
+State Order: (2)
+=============
+$outputAlias_x ---d/dt---> $x_der
+$outputAlias_y ---d/dt---> $y_der
+
+########## Try static state selection ##########
+Try to select dummy vars with natural matching (newer)
+Select 1 dummy states from 2 candidates.
+
+Highest order derivatives (state candidates): (2)
+========================================
+1: $outputAlias_y:STATE(1,$y_der)(stateSelect=StateSelect.avoid )  type: Real
+2: $outputAlias_x:STATE(1,$x_der)(start = 0.5 fixed = true stateSelect=StateSelect.avoid )  type: Real
+
+
+Constraint equations: (1)
+========================================
+1/1 (1): $outputAlias_y = $outputAlias_x + 0.25 * u   [dynamic |0|0|0|0|]
+
+Adjacency Matrix Enhanced (row == equation)
+====================================
+number of rows: 1
+1:(-1,solved) (-2,constone) 
+
+Transpose Adjacency Matrix Enhanced (row == var)
+=====================================
+number of rows: 2
+1:(-1,solved) 
+2:(-1,constone) 
+
+
+Matching
+========================================
+2 variables
+var 1 is solved in eqn 1
+var 2 is solved in eqn -1
+
+
+Matching
+========================================
+1 equations
+eqn 1 is solved for var 1
+Perfect Matching, no dynamic index reduction needed! There are no unassigned equations.
+
+
+Selected dummy states: (1)
+========================================
+1: $outputAlias_y:STATE(1,$y_der)(stateSelect=StateSelect.avoid )  type: Real
+
+
+Selected continuous states: (1)
+========================================
+1: $outputAlias_x:STATE(1,$x_der)(start = 0.5 fixed = true stateSelect=StateSelect.avoid )  type: Real
+
+"/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/ScheduledResetCS.fmu"
+"[/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/ScheduledResetCS-cs/ScheduledResetCS.mo:6:3-6:39:writable] Warning: Variable x has attribute stateSelect=StateSelect.always, but can't be selected as a state.
+"

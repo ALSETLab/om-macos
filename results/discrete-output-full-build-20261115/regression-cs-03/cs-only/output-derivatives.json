@@ -1,0 +1,183 @@
+{
+  "pass": true,
+  "points": [
+    {
+      "time": 0.1,
+      "derivatives": {
+        "voltage": 2.7889481872759935e-12,
+        "rotorAngle": 8.370884395220716e-12,
+        "speed": 1.627111144232783e-13
+      },
+      "central_difference": {
+        "voltage": 3.3306690738754696e-12,
+        "rotorAngle": 8.881784197001252e-12,
+        "speed": 0.0
+      },
+      "absolute_errors": {
+        "voltage": 5.417208865994761e-13,
+        "rotorAngle": 5.108998017805362e-13,
+        "speed": 1.627111144232783e-13
+      },
+      "absolute_limits": {
+        "voltage": 0.00010000000000333067,
+        "rotorAngle": 0.00010000000000888179,
+        "speed": 0.0001
+      },
+      "rotor_angle_equation_error": 0.0,
+      "pass": true
+    },
+    {
+      "time": 0.25,
+      "derivatives": {
+        "voltage": -1.5548173722210412e-12,
+        "rotorAngle": 7.784922487555266e-12,
+        "speed": -1.4180720090247892e-13
+      },
+      "central_difference": {
+        "voltage": -1.6653345369377348e-12,
+        "rotorAngle": 8.881784197001252e-12,
+        "speed": 0.0
+      },
+      "absolute_errors": {
+        "voltage": 1.1051716471669359e-13,
+        "rotorAngle": 1.0968617094459866e-12,
+        "speed": 1.4180720090247892e-13
+      },
+      "absolute_limits": {
+        "voltage": 0.00010000000000166534,
+        "rotorAngle": 0.00010000000000888179,
+        "speed": 0.0001
+      },
+      "rotor_angle_equation_error": 0.0,
+      "pass": true
+    },
+    {
+      "time": 0.75,
+      "derivatives": {
+        "voltage": -0.25630008707300883,
+        "rotorAngle": 2.0490775261140346,
+        "speed": -0.03747302493076178
+      },
+      "central_difference": {
+        "voltage": -0.25629997642773183,
+        "rotorAngle": 2.049077461960813,
+        "speed": -0.03747302280365794
+      },
+      "absolute_errors": {
+        "voltage": 1.1064527699611304e-07,
+        "rotorAngle": 6.415322140185253e-08,
+        "speed": 2.127103840288136e-09
+      },
+      "absolute_limits": {
+        "voltage": 0.0003562999764277318,
+        "rotorAngle": 0.002149077461960813,
+        "speed": 0.00013747302280365793
+      },
+      "rotor_angle_equation_error": 2.509104035652854e-13,
+      "pass": true
+    },
+    {
+      "time": 1.0,
+      "derivatives": {
+        "voltage": 0.15284514616407743,
+        "rotorAngle": -2.088617955306901,
+        "speed": -0.043629532554009774
+      },
+      "central_difference": {
+        "voltage": 0.1528455323590583,
+        "rotorAngle": -2.088617866643494,
+        "speed": -0.04362952772674067
+      },
+      "absolute_errors": {
+        "voltage": 3.8619498085590287e-07,
+        "rotorAngle": 8.86634068386627e-08,
+        "speed": 4.827269105278642e-09
+      },
+      "absolute_limits": {
+        "voltage": 0.0002528455323590583,
+        "rotorAngle": 0.002188617866643494,
+        "speed": 0.00014362952772674066
+      },
+      "rotor_angle_equation_error": 1.5485390747471683e-12,
+      "pass": true
+    },
+    {
+      "time": 2.0,
+      "derivatives": {
+        "voltage": 0.05091968866447851,
+        "rotorAngle": -1.2873738900963372,
+        "speed": -0.015525999195708897
+      },
+      "central_difference": {
+        "voltage": 0.05091968543036174,
+        "rotorAngle": -1.2873737923613238,
+        "speed": -0.015525997985599282
+      },
+      "absolute_errors": {
+        "voltage": 3.234116772998785e-09,
+        "rotorAngle": 9.773501341570068e-08,
+        "speed": 1.2101096149436108e-09
+      },
+      "absolute_limits": {
+        "voltage": 0.00015091968543036173,
+        "rotorAngle": 0.0013873737923613238,
+        "speed": 0.00011552599798559929
+      },
+      "rotor_angle_equation_error": 2.511324481702104e-13,
+      "pass": true
+    },
+    {
+      "time": 5.0,
+      "derivatives": {
+        "voltage": 0.006605932740246035,
+        "rotorAngle": -0.08061466896518103,
+        "speed": -0.0002960339350209784
+      },
+      "central_difference": {
+        "voltage": 0.006605931976433332,
+        "rotorAngle": -0.08061466304387643,
+        "speed": -0.000296033960123232
+      },
+      "absolute_errors": {
+        "voltage": 7.638127023229524e-10,
+        "rotorAngle": 5.9213045994210844e-09,
+        "speed": 2.5102253609077252e-11
+      },
+      "absolute_limits": {
+        "voltage": 0.00010660593197643334,
+        "rotorAngle": 0.00018061466304387642,
+        "speed": 0.00010029603396012324
+      },
+      "rotor_angle_equation_error": 7.533834667228234e-13,
+      "pass": true
+    },
+    {
+      "time": 9.0,
+      "derivatives": {
+        "voltage": 0.00021605688210003747,
+        "rotorAngle": -0.0016167103093263848,
+        "speed": 5.925578287602207e-06
+      },
+      "central_difference": {
+        "voltage": 0.000216056863511227,
+        "rotorAngle": -0.0016167102134811984,
+        "speed": 5.925577251097991e-06
+      },
+      "absolute_errors": {
+        "voltage": 1.858881047678805e-11,
+        "rotorAngle": 9.584518638819373e-11,
+        "speed": 1.0365042157900461e-12
+      },
+      "absolute_limits": {
+        "voltage": 0.00010021605686351123,
+        "rotorAngle": 0.0001016167102134812,
+        "speed": 0.0001000059255772511
+      },
+      "rotor_angle_equation_error": 0.0,
+      "pass": true
+    }
+  ],
+  "h": 0.0001,
+  "criterion": "central difference max error <= 1e-4 + 1e-3*abs(reference); rotor angle derivative identity error <= 1e-10",
+  "scope": "First derivatives at seven smooth times; fault discontinuities and input interpolation are not tested."
+}

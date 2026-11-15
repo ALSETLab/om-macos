@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/cs-controls/smibcs-export/SMIB_DUAL.fmu",
+  "destination": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/cs-controls/SMIB_DUAL_ARM64.fmu",
+  "source_sha256": "41cb68aa0546f304e5a59dffcac979c5ff1e0fdf80e6a430ad95e42b9f80edc2",
+  "destination_sha256": "57bd6a3c76d7b72db215dddcf77e49b8e0aecf3186b7dc92cfbe1bad024a0d88",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

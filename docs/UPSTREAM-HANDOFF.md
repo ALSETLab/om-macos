@@ -77,3 +77,7 @@ The [minimal exporter report](DISCRETE-OUTPUT-EXPORT.md) supplies a library-free
 ## Isolated discrete-output compiler candidate, 2026-11-14
 
 The [repair candidate](DISCRETE-OUTPUT-CANDIDATE.md) aligns the Real-output derivative predicate with generated derivative-reference eligibility. The pinned SimCode constructors use the same discreteness predicate. A paired regeneration/compilation/relink of the two modules restores all 58 candidate exports/simulations, preserves all negative controls and passes37 runnable FMI workers plus 70 continuous derivative checks. [Source/build/numerical evidence](../results/discrete-output-fix-20261114/README.md) includes the portable two-file patch and exact build scope. Accepted installations remain unchanged; a fresh normal compiler build and wider regression are still required before promotion. No upstream submission/contact occurred.
+
+## Fresh complete compiler validation, 2026-11-15
+
+The [full build and regression report](DISCRETE-OUTPUT-FULL-BUILD.md) now verifies the two-line exporter repair through the normal fresh bootstrap/compiler/runtime build, not reused module objects. All58 focused artifacts and broader native/FMI acceptance pass, with independent numerical and actual-loader evidence. [The archive](../results/discrete-output-full-build-20261115/README.md) binds source pins, build stages,97 exact CSVs and preserved setup failures. This provides a reproducible CLI candidate for later review; GUI preview integration and release gates remain. No upstream contact or submission occurred.

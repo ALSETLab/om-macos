@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-cs-03/cs-controls",
+  "identical_within_each_case": {
+    "decay": true,
+    "smibcs": true
+  }
+}

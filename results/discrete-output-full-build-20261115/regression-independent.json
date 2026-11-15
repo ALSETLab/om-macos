@@ -1,0 +1,344 @@
+{
+  "status": "PASS",
+  "verifier_sha256": "ebb39a1b2a18b2887d509ecf4552c210a27c1c5e2d52dee3f5f6d7f613768233",
+  "stages": [
+    {
+      "name": "models",
+      "summary_sha256": "dc8ef85fe651eeecdb297137290ad7c69a55f909fa67380b7f5709cf30c7d88c",
+      "status": "PASS"
+    },
+    {
+      "name": "me-export",
+      "summary_sha256": "ec967ef17efbb52a43257ceafdc09c7d62287c8b1c5563968aac504995178cb3",
+      "status": "PASS"
+    },
+    {
+      "name": "cs-build",
+      "summary_sha256": "81d1aa591e8c29b09c14614fee4066b91ab9c51b8ee2b31e1cee35508ac9ce51",
+      "status": "PASS"
+    },
+    {
+      "name": "cs-repeat",
+      "summary_sha256": "142dc48651cdc919958823bc96017225508cad8636fd693def505545e7066313",
+      "status": "PASS"
+    },
+    {
+      "name": "cs-only",
+      "summary_sha256": "7ee241a4031aaa5381985390669af3702fb6d69342b9121b88007b2deff49abf",
+      "status": "PASS"
+    },
+    {
+      "name": "coupled",
+      "summary_sha256": "aeff0c32380a272dc80f595983774714b55eb1804eed81191dff470380d811c1",
+      "status": "PASS"
+    }
+  ],
+  "compiler_loads": {
+    "regression-02/me-export/export.log": {
+      "sha256": "77dfc5d2b1ac4fb0721e3ccc982716d0f20e9737183dd564b61ce5d082475c0d",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/me-export/compiler-version.log": {
+      "sha256": "411bca51c8bd4a257752f83129db6693361290eb57482ff6829f0c7273cff81c",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/cs-controls/decay-export/export.log": {
+      "sha256": "a36a26e03134bfb40ffa7288b6ecd98e6414ea1cd63b241fed7e3d0aecfd6662",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/cs-controls/accepted-decay/build.log": {
+      "sha256": "193ec4fa680e5bd72a0bca6a3339de95b5e98d4cdf16050c29db1ceba4a59450",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/models/SMIB/build.log": {
+      "sha256": "2116ededdb7e7624aeb323c662a0b58b8ddab1febdbc22f89f18aee279b6b9a8",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/models/IEEE14/build.log": {
+      "sha256": "e5ba21af683ac97a189a381fc23f0e09d587921c5a2cf61f32a98ef46dda4ad2",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/models/Nordic44/build.log": {
+      "sha256": "fc08094b539a5d92867f2512dad5e7119d70b8c777ad26cf20112b4030de8153",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-02/models/IEEE9/build.log": {
+      "sha256": "b4b1a59b214aedfccbe45b3fabebcc986efe0cbdfe77a69e0afefa0f6ecb06d0",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-controls/smibcs-export/export.log": {
+      "sha256": "5b38a0ec73654a1de9dfd504fda93d5381a01a9aa5b638743982faa1397cb4b6",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-controls/decay-export/export.log": {
+      "sha256": "c3d5b08d0b18510bf5a6d898cd4f7f5c7d4fb454544a76fdff2ffecb17a2ce91",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-controls/accepted-decay/build.log": {
+      "sha256": "1f3d3d94ef97d221eaac7ed7fc555f842ed8f32e28c7b7b6e4412e540359afa8",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-controls/accepted-smibcs/build.log": {
+      "sha256": "4e642f61560a336f52651255c5d96edb4e7720e0095c6904f00580be1dcafd9a",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/coupled/export/export.log": {
+      "sha256": "44cf41eb60be0f44b9ebaed86ec16b6277eb8969c4c23f52391a83f6269afcb5",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/coupled/import/build.log": {
+      "sha256": "09fd0123618911e8f5177a1959c3e8693da2a7b9e996cecb3a43eba2f30e8c72",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-only/export/export.log": {
+      "sha256": "24943bdcd90c19993c9de08e12b558f49f5ad10bebbfecf8280f7b7eeeb53459",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    },
+    "regression-cs-03/cs-only/import/build.log": {
+      "sha256": "c27f9676de26da3b9e171e370622197ed1de2d8f3f4d7da4288b956764236c4c",
+      "loaded": [
+        "/Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib"
+      ]
+    }
+  },
+  "coupled": [
+    {
+      "host": "fmpy",
+      "gain": 0.0,
+      "step": 0.1,
+      "points": 51,
+      "errors": {
+        "x": 9.924522472602104e-11,
+        "z": 7.935100218638616e-11,
+        "y": 9.924522472602104e-11
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.0,
+      "step": 0.1,
+      "points": 51,
+      "errors": {
+        "x": 9.924783375012891e-11,
+        "z": 7.935172383135217e-11,
+        "y": 9.924783375012891e-11
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.0,
+      "step": 0.05,
+      "points": 101,
+      "errors": {
+        "x": 1.0547570762477496e-10,
+        "z": 5.074384845379665e-11,
+        "y": 1.0547570762477496e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.0,
+      "step": 0.05,
+      "points": 101,
+      "errors": {
+        "x": 1.054755966024725e-10,
+        "z": 5.074365416476734e-11,
+        "y": 1.054755966024725e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.0,
+      "step": 0.025,
+      "points": 201,
+      "errors": {
+        "x": 2.4484557698391523e-10,
+        "z": 1.686993498685961e-10,
+        "y": 2.4484557698391523e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.0,
+      "step": 0.025,
+      "points": 201,
+      "errors": {
+        "x": 2.448467982292423e-10,
+        "z": 1.6869855883469105e-10,
+        "y": 2.448467982292423e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.0,
+      "step": 0.0125,
+      "points": 401,
+      "errors": {
+        "x": 2.784037876282872e-10,
+        "z": 1.5676900386509944e-10,
+        "y": 2.784037876282872e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.0,
+      "step": 0.0125,
+      "points": 401,
+      "errors": {
+        "x": 2.7840423171749704e-10,
+        "z": 1.5676922590970437e-10,
+        "y": 2.7840423171749704e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.25,
+      "step": 0.1,
+      "points": 51,
+      "errors": {
+        "x": 1.1961876302660473e-10,
+        "z": 1.0654765153550305e-10,
+        "y": 1.4479554626392912e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.25,
+      "step": 0.1,
+      "points": 51,
+      "errors": {
+        "x": 1.1961731973667271e-10,
+        "z": 1.065465135569028e-10,
+        "y": 1.4479393644054341e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.25,
+      "step": 0.05,
+      "points": 101,
+      "errors": {
+        "x": 9.113374721368925e-11,
+        "z": 5.4293893944475003e-11,
+        "y": 1.0408474643869338e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.25,
+      "step": 0.05,
+      "points": 101,
+      "errors": {
+        "x": 9.113297005757201e-11,
+        "z": 5.4293699655445694e-11,
+        "y": 1.0408383050469806e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.25,
+      "step": 0.025,
+      "points": 201,
+      "errors": {
+        "x": 2.5976375946314633e-10,
+        "z": 2.057799836075302e-10,
+        "y": 3.1082470206575197e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.25,
+      "step": 0.025,
+      "points": 201,
+      "errors": {
+        "x": 2.5976642399840543e-10,
+        "z": 2.0578178771994522e-10,
+        "y": 3.108277829346453e-10
+      }
+    },
+    {
+      "host": "fmpy",
+      "gain": 0.25,
+      "step": 0.0125,
+      "points": 401,
+      "errors": {
+        "x": 3.170823564295243e-10,
+        "z": 2.629397963193446e-10,
+        "y": 3.7810314376542117e-10
+      }
+    },
+    {
+      "host": "modelica-fmi",
+      "gain": 0.25,
+      "step": 0.0125,
+      "points": 401,
+      "errors": {
+        "x": 3.170813017176509e-10,
+        "z": 2.6294112858697414e-10,
+        "y": 3.781025331427576e-10
+      }
+    }
+  ],
+  "native_models": [
+    {
+      "name": "SMIB",
+      "runs": 2,
+      "compared_points": 995
+    },
+    {
+      "name": "IEEE9",
+      "runs": 2,
+      "compared_points": 992
+    },
+    {
+      "name": "IEEE14",
+      "runs": 2,
+      "compared_points": 995
+    },
+    {
+      "name": "Nordic44",
+      "runs": 2,
+      "compared_points": 998
+    }
+  ],
+  "native_runs": 8,
+  "coupled_points": 7026,
+  "coupled_max_sampled": 3.7810314376542117e-10,
+  "coupled_max_native": 5.730577675217667e-10,
+  "coupled_max_host": 2.5590640717609858e-14,
+  "coupled_repeat_identities": 8,
+  "modelica_fmi_actual_loads": 27,
+  "coupled_actual_fmu_loads": 24,
+  "smib_derivative_values": 21,
+  "protected_original_files": 7
+}

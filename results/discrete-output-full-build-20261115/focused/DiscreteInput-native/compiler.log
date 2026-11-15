@@ -1,0 +1,27 @@
+dyld[30928]: <C2C9E963-83C5-3DEC-B17E-B22581DE2325> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc
+dyld[30928]: <42F24A9D-8729-30BF-B844-8C1EFDFDB98D> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib
+dyld[30928]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[30928]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+true
+""
+"Check of DiscreteInput completed successfully.
+Class DiscreteInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/DiscreteInput-native/DiscreteInput_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'DiscreteInput', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 7.57229e-4,
+    timeBackend = 0.0054200360000000005,
+    timeSimCode = 0.0021067440000000002,
+    timeTemplates = 0.0019351180000000002,
+    timeCompile = 0.37608549700000005,
+    timeSimulation = 0.10094159000000001,
+    timeTotal = 0.48737278100000003
+end SimulationResult;
+""

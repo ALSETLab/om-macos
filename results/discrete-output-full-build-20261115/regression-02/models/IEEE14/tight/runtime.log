@@ -1,0 +1,35 @@
+dyld[37242]: <76769B1A-CB2C-30A3-9775-0452C10A08CA> /Users/USER/Developer/om-macos-full-build-run-20261115-01/regression-02/models/IEEE14/IEEE14
+dyld[37242]: <EF5CE0CC-47DA-37C6-9D6F-6F7DFBF02834> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libSimulationRuntimeC.dylib
+dyld[37242]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[37242]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 0 (711),
+|                 | |       | because density of 0.07 remains under threshold of 0.10.
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 6 (1546),
+|                 | |       | because density of 0.06 remains under threshold of 0.10.
+LOG_STDOUT        | info    | The maximum density for using sparse solvers can be specified
+|                 | |       | using the runtime flag '<-nlssMaxDensity=value>'.
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |    0.0139848s          reading init.xml
+|                 | |       | | |   0.00220847s          reading info.xml
+|                 | |       | | |  0.000290649s [  0.0%] pre-initialization
+|                 | |       | | |   0.00061254s [  0.1%] initialization
+|                 | |       | | |  0.000173881s [  0.0%] steps
+|                 | |       | | |    0.0132353s [  1.4%] solver (excl. callbacks)
+|                 | |       | | |   0.00329333s [  0.4%] creating output-file
+|                 | |       | | |    0.0155338s [  1.7%] event-handling
+|                 | |       | | |  0.000890807s [  0.1%] overhead
+|                 | |       | | |      0.88697s [ 96.3%] simulation
+|                 | |       | | |     0.921001s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     2 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: dassl
+|                 | |       | | |  2237 steps taken
+|                 | |       | | |  3057 calls of functionODE
+|                 | |       | | |   552 evaluations of jacobian
+|                 | |       | | |    99 error test failures
+|                 | |       | | |    83 convergence test failures
+|                 | |       | | | 0.59808s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

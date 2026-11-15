@@ -1,0 +1,5 @@
+ M OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
+ M OMCompiler/Compiler/Template/CodegenFMU.tpl
+ M OMCompiler/SimulationRuntime/CMakeLists.txt
+ M OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
+ M cmake/omc_target_info.cmake

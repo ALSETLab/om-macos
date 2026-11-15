@@ -101,3 +101,9 @@ Next prepare an isolated compiler candidate that handles discrete output eligibi
 The [two-guard compiler candidate](DISCRETE-OUTPUT-CANDIDATE.md) completes the preceding isolated repair gate. All 58 candidate artifacts pass, while the matched control preserves the original/minimal/repeat CS failures. All 37 runnable CS workers and 70 continuous-output derivative observations pass; 39 candidate derivative maps omit discrete outputs. [Evidence](../results/discrete-output-fix-20261114/README.md) preserves the control, rebuild corrections and unchanged installed files.
 
 Next run the portable patch through the normal fresh source/CMake compiler build and broaden compiler/FMI regressions before considering installation or release integration. The present result regenerates and compiles two modules plus records and relinks against preserved original inputs; it is not a clean full compiler build. Keep prior root/clock failures and accepted packages intact. Planned testing/private review remains authorized; upstream contact, access changes and release signing remain separate.
+
+## Fresh compiler build and broader regression complete, 2026-11-15
+
+The [full CLI build](DISCRETE-OUTPUT-FULL-BUILD.md) closes the preceding compiler-build gap. A new source/build/install/cache tree passes normal bootstrap/compiler/runtime compilation and all focused/broader planned tests. [Evidence](../results/discrete-output-full-build-20261115/README.md) includes exact trajectories, actual loader checks and preserved setup failures. No existing app was replaced.
+
+Next build a separate full GUI preview with the experimental compiler patch and the explicit accepted GUI/packaging repairs. Revalidate visible Documentation, simulation/plotting/result-tree behavior and package relocation with its new bytes before considering app promotion. Keep the older root/clock gates open and their experiments opt-in. Upstream contact, access changes and release signing remain separate.

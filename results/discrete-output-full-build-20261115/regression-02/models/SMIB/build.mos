@@ -1,0 +1,4 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadModel(OpenIPSL,{"3.2.0-dev"}); getErrorString();
+setCommandLineOptions("--numProcs=4 -d=initialization"); getErrorString();
+buildModel(OpenIPSL.Examples.KundurSMIB.SMIB,startTime=0,stopTime=10,numberOfIntervals=1000,tolerance=1e-6,method="dassl",outputFormat="csv",fileNamePrefix="SMIB",variableFilter="B1.v|G1.machine.delta"); getErrorString();

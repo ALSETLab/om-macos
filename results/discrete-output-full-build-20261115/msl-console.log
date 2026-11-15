@@ -1,0 +1,41 @@
+Cloning into '/Users/USER/Developer/om-macos-full-build-run-20261115-01/MSL-4.0.0'...
+warning: refs/tags/v4.0.0 f1138440e53ccfe3ab203fe584718f1081667dd6 is not a commit!
+HEAD is now at 6626538 Update the README to point to v4.0.0
+true
+true
+true
+true
+true
+true
+"4.0.0"
+"/Users/USER/Developer/om-macos-full-build-run-20261115-01/MSL-4.0.0/Modelica/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-full-build-run-20261115-01/MSL-4.0.0/ModelicaServices/package.mo"
+"4.0.0"
+"/Users/USER/Developer/om-macos-full-build-run-20261115-01/MSL-4.0.0/Complex.mo"
+"Warning: This version of ModelicaServices does not appear to be patched for use with OpenModelica, consider using a version distributed by OpenModelica instead to avoid compatibility issues.
+"
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-full-build-run-20261115-01/test-msl-cli-v1.27.2-apple-03/Chua_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 100.0, numberOfIntervals = 1000, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'Chua', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0033662640000000003,
+    timeBackend = 0.021962593000000002,
+    timeSimCode = 0.006587675,
+    timeTemplates = 0.0034590470000000002,
+    timeCompile = 0.274251624,
+    timeSimulation = 0.108559103,
+    timeTotal = 0.418330503
+end SimulationResult;
+""
+/Users/USER/Developer/om-macos-full-build-run-20261115-01/test-msl-cli-v1.27.2-apple-03/Chua: Mach-O 64-bit executable arm64
+arm64
+{
+  "model": "msl",
+  "rows": 1002,
+  "final_time": 100.0,
+  "scope": "MSL functionality/finite-trajectory check, not a reference solution for chaotic dynamics",
+  "status": "PASS"
+}

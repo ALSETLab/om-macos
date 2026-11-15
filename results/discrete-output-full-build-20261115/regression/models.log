@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/check-openipsl.py", line 199, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/check-openipsl.py", line 119, in main
+    pins = validate_libraries(libraries, args.openipsl_version)
+  File "/Users/USER/Developer/om-macos-full-build-20261115/scripts/modelica_profiles.py", line 20, in validate_libraries
+    metadata[name] = json.loads((directory/name/"openmodelica.metadata.json").read_text())
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 986, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 970, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/USER/Developer/om-macos-release-build-20261108-01/final-preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/OpenIPSL 3.2.0-dev/openmodelica.metadata.json'

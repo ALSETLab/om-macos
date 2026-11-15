@@ -1,0 +1,14 @@
+dyld[42807]: <C2C9E963-83C5-3DEC-B17E-B22581DE2325> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/bin/omc
+dyld[42807]: <42F24A9D-8729-30BF-B844-8C1EFDFDB98D> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaCompiler.dylib
+dyld[42807]: <279C6346-0A6A-337D-96D4-2E18D2410594> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[42807]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-full-build-run-20261115-01/install-cli-v1.27.2-apple-03/lib/omc/libomcgc.dylib
+true
+""
+"Check of StateInput completed successfully.
+Class StateInput has 3 equation(s) and 3 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-full-build-run-20261115-01/focused/StateInput-cs/StateInput.fmu"
+""
