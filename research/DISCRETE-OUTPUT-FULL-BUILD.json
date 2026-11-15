@@ -1,0 +1,35 @@
+{
+  "description": "Fresh complete CLI compiler/runtime build of the experimental discrete-output patch through the accepted CMake/Ninja recipe, followed by focused and broader existing regression.",
+  "base_repository_commit": "d6083750a3d575f3e956390661c62a63eb5cae3a",
+  "source_pins": "research/SOURCE-PINS-v1.27.2.json",
+  "build": [
+    "Fresh local Git clones from preserved source repositories, detached at all nine recorded commits; no working files or generated objects copied. Verify clean recursive source pins before patches.",
+    "Unchanged run-cli-trial.sh inventory, verify, patch, configure, build, install, smoke and msl stages. Apply research/discrete-output-candidate.patch explicitly after the three accepted CLI patches.",
+    "Fresh cache with CCACHE_DISABLE=1, Release arm64 and four jobs; rebuild bootstrap/compiler/runtime through the normal Ninja graph. Existing Xcode/Homebrew/Java are reused. No GUI rebuild or pristine-machine claim.",
+    "Record complete stage logs/exits, source diff, toolchain/cache and installed hashes. Audit installed Mach-O dependencies against all preserved previous build prefixes; independent FFI loads."
+  ],
+  "focused": [
+    "All 58 candidate cases from DISCRETE-OUTPUT-REPAIR.json: 19 native, 19 ME exports, 19 CS exports plus minimal CS repeat. No candidate skips.",
+    "Reuse exact frozen fixtures, numerical limits, endpoints and independent 50-digit reference functions. Run all 20 CS workers and verify outputs, all continuous-output derivative APIs, generated reference maps and actual loaded compiler/FMU identities.",
+    "Compare native and CS numerical CSVs against PR22 candidate evidence; record identities/differences without relaxing numerical criteria. ME is export/metadata coverage here."
+  ],
+  "broader": [
+    "Accepted CLI decay and pinned vanilla MSL Chua tests, Mach-O and FFI checks.",
+    "check-openipsl.py: four freshly compiled models and two accepted tolerance runs per model, including fresh Nordic44 minimal-tearing build.",
+    "run-fmi-validation.py: fresh OpenIPSL SMIB native reference, ME export and independent FMPy numerical comparison.",
+    "build-cs-controls.py and check-cs-repairs.py: fresh decay/dual-interface SMIB exports and wrappers with existing repaired Modelica-FMI package.",
+    "run-cs-only-acceptance.py: fresh genuine CS-only export, both hosts with five repeats and output derivative checks.",
+    "run-coupled-cs.py --restart-input-solver: established two-FMU regression using the existing explicitly scoped FMU-local changed-input helper; no elapsed-clock/tiny-step patch."
+  ],
+  "acceptance": [
+    "Require successful full build/install, artifact checks and all existing frozen numerical criteria; process exit zero alone is insufficient.",
+    "All seven original protected installed file hashes unchanged. Preserve original source/build/results and any new failed attempt.",
+    "Bind source/compiler/actual loaded modules/CSV evidence and archive logs, reports, models/scripts and exact numerical CSVs. No binaries/build trees in Git."
+  ],
+  "limits": [
+    "Experimental CLI installation only; no replacement of accepted app or GUI/release acceptance.",
+    "Broader regression reuses recorded Modelica libraries, existing FMPy environment and repaired Modelica-FMI importer/runtime; no new build of those dependencies.",
+    "Native tolerance comparison is consistency screening, not independent accuracy. Earlier clock/root failures remain open.",
+    "No upstream contact, repository access changes, Developer ID/notarization/enrollment."
+  ]
+}
