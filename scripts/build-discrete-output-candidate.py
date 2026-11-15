@@ -51,7 +51,7 @@ def main():
                 execute([bomc,'-g=MetaModelica','-n=1',mos],folder,folder/(module+'-generate.log'))
                 for stem in [module,module+'_records']:
                     key='OMCompiler/Compiler/CMakeFiles/OpenModelicaCompiler.dir/c_files/'+stem+'.c.o';match=re.search(r'^build '+re.escape(key)+r':[^\n]*\n((?:  [^\n]*\n)+)',ninja,re.M);require(match is not None,'Compile stanza missing');fields=dict(line.strip().split(' = ',1) for line in match.group(1).splitlines() if ' = ' in line)
-                    argv=['/usr/bin/clang',*shlex.split(fields['DEFINES']),*shlex.split(fields['FLAGS']),*shlex.split(fields['INCLUDES']),'-I'+str(compiler/'c_files'),'-o',objects/(stem+'.c.o'),'-c',cfiles/(stem+'.c')]
+                    argv=['/usr/bin/clang',*shlex.split(fields['DEFINES']),*shlex.split(fields['FLAGS']),*shlex.split(fields['INCLUDES']),'-iquote',str(compiler/'c_files'),'-o',objects/(stem+'.c.o'),'-c',cfiles/(stem+'.c')]
                     execute(argv,folder,folder/(stem+'-compile.log'))
             prefix=folder/'Contents/Resources/omc';prefix.parent.mkdir(parents=True);execute(['/bin/cp','-cR',oldprefix,prefix],folder,folder/'copy-prefix.log');(folder/'Contents/Frameworks').symlink_to(app/'Contents/Frameworks',target_is_directory=True)
             output=prefix/'lib/omc/libOpenModelicaCompiler.dylib';rebuilt=folder/'libOpenModelicaCompiler-unadjusted.dylib';argv=[]
