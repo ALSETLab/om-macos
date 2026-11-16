@@ -1,0 +1,7 @@
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/test-msl-gui-v1.27.2-apple-04/Chua:
+	@rpath/libSimulationRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)
+	@rpath/libOpenModelicaRuntimeC.dylib (compatibility version 0.0.0, current version 0.0.0)
+	@rpath/libomcgc.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libLAPACK.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)

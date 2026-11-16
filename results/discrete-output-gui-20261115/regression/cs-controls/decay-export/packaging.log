@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/decay-export/DecayCS.fmu",
+  "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/DecayCS_ARM64.fmu",
+  "source_sha256": "e0b67c1cbd54f8c88ca4228cc560b108d15d36da725ccf2f0143b8c0752964b8",
+  "destination_sha256": "d83e3337c82f1ee4ae5eff7cf50a9b03884e20c3bc92001f82ccad2e3341a0a3",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

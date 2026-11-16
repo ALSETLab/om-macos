@@ -81,3 +81,7 @@ The [repair candidate](DISCRETE-OUTPUT-CANDIDATE.md) aligns the Real-output deri
 ## Fresh complete compiler validation, 2026-11-15
 
 The [full build and regression report](DISCRETE-OUTPUT-FULL-BUILD.md) now verifies the two-line exporter repair through the normal fresh bootstrap/compiler/runtime build, not reused module objects. All58 focused artifacts and broader native/FMI acceptance pass, with independent numerical and actual-loader evidence. [The archive](../results/discrete-output-full-build-20261115/README.md) binds source pins, build stages,97 exact CSVs and preserved setup failures. This provides a reproducible CLI candidate for later review; GUI preview integration and release gates remain. No upstream contact or submission occurred.
+
+## Complete GUI candidate and GUI FMU export, 2026-11-15–16
+
+The [fresh GUI preview report](DISCRETE-OUTPUT-GUI.md) adds normal full GUI/compiler and Cocoa builds to the preceding CLI evidence. All58 focused artifacts and broad packaged FMI acceptance pass; direct OMEdit export of ResetOutputStamp produces a valid CS-only FMU with independently verified values, derivative mapping and actual binary loading. Original app/configuration remains unchanged. [Archive](../results/discrete-output-gui-20261115/README.md) binds exact sources/builds,134 CSVs and GUI observations; warnings and scope limits remain explicit. This is a private review checkpoint, not a default patch promotion or upstream submission.

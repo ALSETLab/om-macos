@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/smibcs-export/SMIB_DUAL.fmu",
+  "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/SMIB_DUAL_ARM64.fmu",
+  "source_sha256": "75fc3d1dc5f0a67808484e0e780ac86cd423312b95587428d682b99836c2ecc2",
+  "destination_sha256": "8e8870d20b9e6b132f50cae79d740d126b33f4a3a9a32e47644245d0c8fddcff",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

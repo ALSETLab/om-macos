@@ -1,0 +1,5 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadFile("/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/package.mo"); getErrorString();
+loadFile("ImportedStageA.mo"); loadFile("ImportedStageB.mo"); loadFile("CoupledFMU.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4");
+buildModel(CoupledFMU,startTime=0,stopTime=5,numberOfIntervals=400,tolerance=1e-10,method="dassl",outputFormat="csv",variableFilter="x|z|y"); getErrorString();

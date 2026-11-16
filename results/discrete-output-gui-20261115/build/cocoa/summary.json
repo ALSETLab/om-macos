@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "qtbase-everywhere-src-6.12.0.tar.xz": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+    "b74d6cb3c5e8418602494ae549b60839d88ef858.patch": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+    "qt-6.12.0-accessibility-destroy-event.patch": "7dcaa11387eb4ab9383dddba4f3c787ae1b7b4398654142e369a9d0e62b9b146",
+    "CMakeLists.txt": "22e0df5aa94029e5b23737b1fd415379ddb3c74f41d1c75818eba2f69fccafd1"
+  },
+  "installed_build_dependencies": {
+    "qtbase": "6.12.0_2",
+    "molten-vk": "1.4.2",
+    "vulkan-headers": "1.4.363.0"
+  },
+  "developer_dir": "/Applications/Xcode.app/Contents/Developer",
+  "commands": [
+    {
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/prepare-qt-cocoa-fix.py"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "git",
+        "apply",
+        "--check",
+        "/Users/USER/Developer/om-macos-gui-20261115/patches/qt-6.12.0-accessibility-destroy-event.patch"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "git",
+        "apply",
+        "/Users/USER/Developer/om-macos-gui-20261115/patches/qt-6.12.0-accessibility-destroy-event.patch"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/cocoa/qt-cocoa-6.12.0-fix01",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/cocoa/qt-cocoa-6.12.0-fix01/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_MAKE_PROGRAM=/opt/homebrew/bin/ninja",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qtbase",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2"
+      ],
+      "exit": 0
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/cocoa/qt-cocoa-6.12.0-fix01/build",
+        "--parallel",
+        "4"
+      ],
+      "exit": 0
+    }
+  ],
+  "plugin": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/cocoa/qt-cocoa-6.12.0-fix01/build/plugins/platforms/libqcocoa.dylib",
+  "plugin_sha256": "59acc85cdc03c2e5dd1331f94a39e3f186c8cb2b8102eb75e888432e27377c98",
+  "scope": "Both accepted Cocoa fixes only; installed Qt libraries unchanged"
+}

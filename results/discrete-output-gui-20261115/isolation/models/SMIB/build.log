@@ -1,0 +1,13 @@
+true
+""
+true
+""
+true
+""
+{"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/models/SMIB/SMIB", "SMIB_init.xml"}
+"Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+Warning: Assuming fixed start value for the following 2 variables:
+         G1.machine.w:VARIABLE(flow=false start = 1.0 fixed = true )  \"Rotor speed [pu]\" type: Real
+         G1.machine.delta:VARIABLE(flow=false start = G1.machine.delta0 unit = \"rad\" fixed = true )  \"Rotor angle\" type: Real
+Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+"

@@ -1,0 +1,5 @@
+{"mode": "tree", "exit": 0, "started": true, "expected_plugin_loaded": true, "single_bundled_qt_runtime": true, "destroy_events": 2404, "positive_accessibility_check": true, "pass_marker": true, "expected_outcome": true}
+{"mode": "root", "exit": 0, "started": true, "expected_plugin_loaded": true, "single_bundled_qt_runtime": true, "destroy_events": 6, "positive_accessibility_check": true, "pass_marker": true, "expected_outcome": true}
+{"mode": "materialized", "exit": 0, "started": true, "expected_plugin_loaded": true, "single_bundled_qt_runtime": true, "destroy_events": 2404, "positive_accessibility_check": true, "pass_marker": true, "expected_outcome": true}
+{"mode": "stale-destroy-unmaterialized", "exit": 0, "started": true, "expected_plugin_loaded": true, "single_bundled_qt_runtime": true, "destroy_events": 5, "positive_accessibility_check": true, "pass_marker": true, "expected_outcome": true}
+{"mode": "stale-destroy-materialized", "exit": 0, "started": true, "expected_plugin_loaded": true, "single_bundled_qt_runtime": true, "destroy_events": 5, "positive_accessibility_check": true, "pass_marker": true, "expected_outcome": true}

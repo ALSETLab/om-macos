@@ -1,0 +1,7 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+getVersion(OpenIPSL);
+getSourceFile(OpenIPSL);
+setCommandLineOptions("--numProcs=4 --daeMode --tearingMethod=minimalTearing --matchingAlgorithm=PFPlusExt --indexReductionMethod=dynamicStateSelection -d=initialization,NLSanalyticJacobian"); getErrorString();
+getCommandLineOptions();
+buildModel(OpenIPSL.Examples.N44.Original.Nordic44_Original_Case,startTime=0,stopTime=10,numberOfIntervals=500,tolerance=1e-6,method="ida",outputFormat="csv",fileNamePrefix="Nordic44_MinimalTearing",variableFilter="bus_7020.v|G1_bus6500.gENSAL.SPEED"); getErrorString();

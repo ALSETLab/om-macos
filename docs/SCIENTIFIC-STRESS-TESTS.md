@@ -66,3 +66,7 @@ The [paired compiler candidate](DISCRETE-OUTPUT-CANDIDATE.md) passes 58/58 candi
 ## Fresh compiler regression, 2026-11-15
 
 The [complete CLI compiler rebuild](DISCRETE-OUTPUT-FULL-BUILD.md) with the discrete-output eligibility repair passes58 focused artifacts and the established broader numerical scope. All39 focused native/CS CSVs match PR22; the full build does not change their trajectories. Four-model tolerance screens, SMIB ME/FMPy, decay/dual-CS and CS-only repeat/derivative checks pass. Independent coupled verification covers7,026 points; only that established case uses its FMU-local input-restart helper. [Results](../results/discrete-output-full-build-20261115/README.md) retain the two dependency setup failures and completed-stage continuation. No root/clock failure is cleared, runtime experiment promoted or wider event coupling added. Next GUI/package integration is separate from those scientific limitations.
+
+## Rebuilt GUI exporter regression, 2026-11-15–16
+
+The [complete GUI candidate](DISCRETE-OUTPUT-GUI.md) repeats the58-case exporter matrix with packaged build tools and reproduces every PR22/23 native/CS CSV exactly. The existing coupled50-digit/load checks pass, and GUI-native/GUI-exported ResetOutputStamp trajectories match the focused CLI artifacts. [Evidence](../results/discrete-output-gui-20261115/README.md) keeps this compiler repair separate from the still-unaccepted clock/root experiments. No new event-rich coupling or generic runtime promotion is implied.

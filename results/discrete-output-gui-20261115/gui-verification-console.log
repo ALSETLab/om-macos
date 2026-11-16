@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "script_sha256": "457ea2bf9d7fc66f2c9c04a276725378134d0a2b78209c3f5b2a4502ad0d30db",
+  "gui_observations": "Recorded separately from direct computer use; this script checks artifacts, not UI appearance.",
+  "original_app_entries": 15623,
+  "original_profile_entries": 1,
+  "original_app_profile_unchanged": true,
+  "candidate_entries": 15623,
+  "candidate_unchanged": true,
+  "native_reset_points": 18,
+  "native_reset_focused_identical": true
+}

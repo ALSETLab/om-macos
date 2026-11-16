@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "script_sha256": "457ea2bf9d7fc66f2c9c04a276725378134d0a2b78209c3f5b2a4502ad0d30db",
+  "numerical": [
+    {
+      "file": "PreviewDecay_gui1.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "identical_to_first": true
+    },
+    {
+      "file": "PreviewDecay_gui2.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "identical_to_first": true
+    },
+    {
+      "file": "PreviewDecay_gui3.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "identical_to_first": true
+    },
+    {
+      "file": "PreviewDecay_cold.csv",
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "identical_to_first": true
+    }
+  ],
+  "gui_observations": "Recorded separately from direct computer use; this script checks artifacts, not UI appearance.",
+  "fmu": {
+    "source": "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-discrete-output-20261115/work/ResetOutputStamp.fmu",
+    "sha256": "591ce3a60cd87f5d63f7c37275981a78d7610001d2388e9a2b09c29453520f09",
+    "default_experiment": {
+      "startTime": "0.0",
+      "stopTime": "1.0",
+      "tolerance": "1e-6",
+      "stepSize": "0.002"
+    },
+    "interface": {
+      "modelIdentifier": "ResetOutputStamp",
+      "needsExecutionTool": "false",
+      "canHandleVariableCommunicationStepSize": "true",
+      "canInterpolateInputs": "true",
+      "maxOutputDerivativeOrder": "1",
+      "canRunAsynchronuously": "false",
+      "canBeInstantiatedOnlyOncePerProcess": "false",
+      "canNotUseMemoryManagementFunctions": "false",
+      "canGetAndSetFMUstate": "false",
+      "canSerializeFMUstate": "false",
+      "providesDirectionalDerivative": "false"
+    },
+    "derivative_map": {
+      "4": 3
+    },
+    "flags": {
+      "s": "cvode"
+    },
+    "alias": {
+      "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/gui-verified/ResetOutputStamp.fmu",
+      "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/gui-verified/fmpy/ResetOutputStamp_ARM64.fmu",
+      "source_sha256": "591ce3a60cd87f5d63f7c37275981a78d7610001d2388e9a2b09c29453520f09",
+      "destination_sha256": "1eadc9b437321a52e888a0df7552bc4668e3b8b86fa77f26792f4d4d43760bf2",
+      "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+    },
+    "worker_command": [
+      "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+      "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+      "--worker",
+      "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/gui-verified/fmpy/ResetOutputStamp_ARM64.fmu",
+      "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/gui-verified/fmpy"
+    ],
+    "independent_points": 5,
+    "max_abs": "1.1102230246251565404236316680908203125E-16",
+    "derivative_values": 5,
+    "loaded_binary": "binaries/darwin64/ResetOutputStamp.dylib",
+    "focused_csv_identical": true
+  },
+  "loaded_sessions": [
+    {
+      "log": "gui-loaded-first.log",
+      "pid": "17420",
+      "image_sha256": {
+        "Contents/MacOS/OMEdit.bin": "f4ab86354e86896de8e1c76fc20d34e99520349722345a490e401d58fb0e3b9b",
+        "Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib": "51217bd32a3e8c8cba3bf3642560cc058f27985ef0163b2a79e4e9d12eef719d",
+        "Contents/PlugIns/platforms/libqcocoa.dylib": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+        "Contents/Frameworks/QtCore.framework/Versions/A/QtCore": "ad0bb4d1c1b9fffc8d0d889ea4a9deb82238ec2d1f5e11a3eb19fe93bccf77b9"
+      },
+      "bundled_qt_images": 29
+    },
+    {
+      "log": "gui-loaded-cold.log",
+      "pid": "17575",
+      "image_sha256": {
+        "Contents/MacOS/OMEdit.bin": "f4ab86354e86896de8e1c76fc20d34e99520349722345a490e401d58fb0e3b9b",
+        "Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib": "51217bd32a3e8c8cba3bf3642560cc058f27985ef0163b2a79e4e9d12eef719d",
+        "Contents/PlugIns/platforms/libqcocoa.dylib": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+        "Contents/Frameworks/QtCore.framework/Versions/A/QtCore": "ad0bb4d1c1b9fffc8d0d889ea4a9deb82238ec2d1f5e11a3eb19fe93bccf77b9"
+      },
+      "bundled_qt_images": 29
+    }
+  ],
+  "original_app_entries": 15623,
+  "original_profile_entries": 1,
+  "original_app_profile_unchanged": true,
+  "candidate_entries": 15623,
+  "candidate_unchanged": true,
+  "native_reset_points": 18,
+  "native_reset_focused_identical": true
+}

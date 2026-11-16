@@ -1,0 +1,4 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+setCommandLineOptions("--numProcs=4 -d=initialization"); getErrorString();
+buildModel(OpenIPSL.Examples.IEEE9.IEEE_9_Buses,startTime=0,stopTime=20,numberOfIntervals=1000,tolerance=1e-6,method="dassl",outputFormat="csv",fileNamePrefix="IEEE9",variableFilter="B7.v|B8.v|B9.v"); getErrorString();

@@ -37,7 +37,14 @@ def main():
     parser.add_argument("--cocoa-manifest", type=Path, required=True,
                         help="PASS manifest from build-cocoa-plugin.py with both accepted repairs")
     parser.add_argument("--developer-dir", type=Path, default=Path("/Applications/Xcode.app/Contents/Developer"))
+    parser.add_argument("--profile-name", default="OpenModelica-1.27.2-preview",
+                        help="Separate GUI settings/work directory name below ALSETLab")
+    parser.add_argument("--bundle-identifier", default="org.alsetlab.openmodelica.preview")
     args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", args.profile_name):
+        parser.error("--profile-name must be a simple directory name")
+    if not re.fullmatch(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", args.bundle_identifier):
+        parser.error("--bundle-identifier must be a reverse-DNS identifier")
     base, root, libraries = args.base.resolve(), args.root.resolve(), args.libraries.resolve()
     pins = validate_libraries(libraries, args.openipsl_version)
     cocoa = json.loads(args.cocoa_manifest.read_text())
@@ -61,6 +68,7 @@ def main():
     app = root/"OpenModelica 1.27.2 Preview.app"
     prefix = app/"Contents/Resources/omc"
     report = {"status": "RUNNING", "app": str(app), "library_metadata": pins, "commands": [],
+              "profile_name": args.profile_name, "bundle_identifier": args.bundle_identifier,
               "scope": "Developer preview; ad-hoc signing only; Xcode/CLT required; GUI, relocation and numerical acceptance are separate"}
     env = dict(os.environ, DEVELOPER_DIR=str(args.developer_dir.resolve()),
                HOMEBREW_NO_AUTO_UPDATE="1", HOMEBREW_NO_ANALYTICS="1")
@@ -171,13 +179,13 @@ def main():
         (app/"Contents/Resources/qt.conf").write_text("[Paths]\nPrefix = .\nLibraries = Frameworks\nPlugins = PlugIns\nQmlImports = Resources/qml\nTranslations = Resources/translations\n")
         info_path = app/"Contents/Info.plist"
         info = plistlib.loads(info_path.read_bytes())
-        info.update(CFBundleIdentifier="org.alsetlab.openmodelica.preview", CFBundleName="OpenModelica 1.27.2 Preview", LSMinimumSystemVersion="27.2")
+        info.update(CFBundleIdentifier=args.bundle_identifier, CFBundleName="OpenModelica 1.27.2 Preview", LSMinimumSystemVersion="27.2")
         info.pop("CFBundleDocumentTypes", None)  # Do not take over .mo associations.
         info_path.write_bytes(plistlib.dumps(info))
         binary = app/"Contents/MacOS/OMEdit"
         binary.rename(binary.with_name("OMEdit.bin"))
         cli = binary.with_name("omc")
-        run(['/usr/bin/clang', '-O2', '-Wall', '-Wextra', '-DOM_LAUNCH_GUI=1', project/'native/om-launch.c', '-o', binary], 'build-gui-launcher')
+        run(['/usr/bin/clang', '-O2', '-Wall', '-Wextra', '-DOM_LAUNCH_GUI=1', '-DOM_PROFILE_NAME="'+args.profile_name+'"', project/'native/om-launch.c', '-o', binary], 'build-gui-launcher')
         run(['/usr/bin/clang', '-O2', '-Wall', '-Wextra', project/'native/om-launch.c', '-o', cli], 'build-cli-launcher')
         notices = app/"Contents/Resources/Notices"
         shutil.copytree(project/"LICENSES", notices/"LICENSES")

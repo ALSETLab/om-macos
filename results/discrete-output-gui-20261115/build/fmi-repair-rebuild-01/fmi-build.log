@@ -1,0 +1,32 @@
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.c:32:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.h:31:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMICommon.h:34:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/fmilib.h:27:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI/fmi_import_context.h:29:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI1/fmi1_types.h:44:
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI1/fmiPlatformTypes.h:13:14: warning: invalid UTF-8 in comment [-Winvalid-utf8]
+   13 |    Copyright <A9> 2008-2010, MODELISAR consortium. All rights reserved.
+      |              ^
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.c:32:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.h:31:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMICommon.h:34:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/fmilib.h:27:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI/fmi_import_context.h:31:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI2/fmi2_types.h:49:
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI2/fmi2TypesPlatform.h:41:14: warning: invalid UTF-8 in comment [-Winvalid-utf8]
+   41 |    Copyright <A9> 2008-2011 MODELISAR consortium,
+      |              ^
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.c:32:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.h:31:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMICommon.h:34:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/fmilib.h:29:
+In file included from /Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI2/fmi2_import.h:31:
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI2/fmi2_functions.h:112:53: warning: a function declaration without a prototype is deprecated in all versions of C [-Wstrict-prototypes]
+  112 |    typedef const char* (*fmi2_get_types_platform_ft)();
+      |                                                     ^
+      |                                                      void
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include/FMI2/fmi2_functions.h:113:46: warning: a function declaration without a prototype is deprecated in all versions of C [-Wstrict-prototypes]
+  113 |    typedef const char* (*fmi2_get_version_ft)();
+      |                                              ^
+      |                                               void
+4 warnings generated.

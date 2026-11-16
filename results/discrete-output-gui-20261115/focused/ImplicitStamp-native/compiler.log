@@ -1,0 +1,28 @@
+dyld[92150]: <AD9E40E8-EF99-3481-A4D0-FEEBCC65EB16> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc
+dyld[92150]: <5F61ADEE-69B5-38EB-85B8-84551F3C6AC2> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+dyld[92150]: <7CE8DE60-343F-3C58-8E99-A84F3D863D79> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libintl.8.dylib
+dyld[92150]: <0FADF22F-CAB1-3CB0-8C2D-C1512546AB4E> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[92150]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libomcgc.dylib
+true
+""
+"Check of ImplicitStamp completed successfully.
+Class ImplicitStamp has 1 equation(s) and 1 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+record SimulationResult
+    resultFile = "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-native/ImplicitStamp_res.csv",
+    simulationOptions = "startTime = 0.0, stopTime = 1.75, numberOfIntervals = 14, tolerance = 1e-12, method = 'dassl', fileNamePrefix = 'ImplicitStamp', options = '', outputFormat = 'csv', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 8.32177e-4,
+    timeBackend = 0.005927206,
+    timeSimCode = 0.0023344990000000003,
+    timeTemplates = 0.0025764810000000003,
+    timeCompile = 0.486115024,
+    timeSimulation = 0.14332017400000002,
+    timeTotal = 0.6412347110000001
+end SimulationResult;
+""

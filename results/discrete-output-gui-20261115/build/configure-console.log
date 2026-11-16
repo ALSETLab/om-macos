@@ -1,0 +1,827 @@
+-- The C compiler identification is AppleClang 21.0.0.21000401
+-- The CXX compiler identification is AppleClang 21.0.0.21000401
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- OMC_TARGET_ARCH="arm64"
+-- Found Git: /usr/bin/git (found version "2.54.0 (Apple Git-157)")
+-- SOURCE_REVISION="v1.27.2-cmake"
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- CMAKE_VERSION="4.4.5"
+-- CMAKE_C_COMPILER_ID="AppleClang"
+-- CMAKE_CXX_COMPILER_ID="AppleClang"
+-- CMAKE_Fortran_COMPILER_ID=""
+-- CMAKE_LIBRARY_ARCHITECTURE=""
+-- OM_ENABLE_GUI_CLIENTS="ON"
+-- OM_MACOS_APP_BUNDLE="ON"
+-- OM_ENABLE_ENCRYPTION="OFF"
+-- OM_OMOPTIM_ENABLE="OFF"
+-- OM_USE_CCACHE="ON"
+-- CMAKE_BUILD_TYPE="Release"
+-- Found ccache. It will be used for compilation C/C++ sources
+-- CCACHE_PROGRAM="/opt/homebrew/bin/ccache"
+-- CMAKE_INSTALL_PREFIX="/Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04"
+-- CMAKE_INSTALL_LIBDIR: lib/omc
+-- CMAKE_INSTALL_INCLUDEDIR: include/omc
+-- [OMCompiler] OM_OMC_ENABLE_FORTRAN="OFF"
+-- [OMCompiler] OM_OMC_ENABLE_MOO="OFF"
+-- [OMCompiler] OM_OMC_ENABLE_OPTIMIZATION="OFF"
+-- [OMCompiler] OM_OMC_ENABLE_PRIMME="OFF"
+-- [OMCompiler] OM_OMC_ENABLE_COLPACK="OFF"
+-- [OMCompiler] OM_OMC_ENABLE_CPP_RUNTIME="OFF"
+-- [OMCompiler] OM_OMC_USE_CORBA="OFF"
+-- [OMCompiler] OM_OMC_USE_LAPACK="ON"
+-- [OMCompiler.3rdParty.zlib] Looking for unistd.h
+-- [OMCompiler.3rdParty.zlib] Looking for unistd.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for accept
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for accept - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memmove
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memmove - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memset
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memset - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for strdup
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for strdup - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for arpa/nameser.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for arpa/nameser.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for ctype.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for ctype.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for dlfcn.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for dlfcn.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for inttypes.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for inttypes.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for malloc.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for malloc.h - not found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memory.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for memory.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netdb.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netdb.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netinet/in.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netinet/in.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netinet/tcp.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for netinet/tcp.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for resolv.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for resolv.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for socket.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for socket.h - not found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdarg.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdarg.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdint.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdint.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdlib.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stdlib.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for strings.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for strings.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for string.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for string.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/malloc.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/malloc.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/socket.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/socket.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/stat.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/stat.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/types.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for sys/types.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for 4 include files stdlib.h, ..., float.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for 4 include files stdlib.h, ..., float.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stddef.h
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Looking for stddef.h - found
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Check size of intptr_t
+-- [OMCompiler.3rdParty.antlr.3.2/libantlr3c-3.2] Check size of intptr_t - done
+-- [OMCompiler.3rdParty.CMinpack] Check size of double
+-- [OMCompiler.3rdParty.CMinpack] Check size of double - done
+-- [OMCompiler.3rdParty.CMinpack] Check size of long double
+-- [OMCompiler.3rdParty.CMinpack] Check size of long double - done
+-- [OMCompiler.3rdParty.CMinpack] Building for single precision (float) and double precision (double).
+-- [OMCompiler.3rdParty.CMinpack] Building static libraries.
+-- [OMCompiler.3rdParty.CMinpack] Looking for sqrt
+-- [OMCompiler.3rdParty.CMinpack] Looking for sqrt - found
+-- [OMCompiler.3rdParty.FMIL] Looking for va_copy
+-- [OMCompiler.3rdParty.FMIL] Looking for va_copy - found
+-- [OMCompiler.3rdParty.FMIL] Looking for __va_copy
+-- [OMCompiler.3rdParty.FMIL] Looking for __va_copy - found
+-- [OMCompiler.3rdParty.FMIL] Looking for vsnprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for vsnprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for vsnprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for vsnprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for include file locale.h
+-- [OMCompiler.3rdParty.FMIL] Looking for include file locale.h - found
+-- [OMCompiler.3rdParty.FMIL] Looking for snprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for snprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for vasprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for vasprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for asprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for asprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for snprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for snprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for vasprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for vasprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for asprintf
+-- [OMCompiler.3rdParty.FMIL] Looking for asprintf - found
+-- [OMCompiler.3rdParty.FMIL] Looking for localeconv
+-- [OMCompiler.3rdParty.FMIL] Looking for localeconv - found
+-- [OMCompiler.3rdParty.FMIL] Check size of long double
+-- [OMCompiler.3rdParty.FMIL] Check size of long double - done
+-- [OMCompiler.3rdParty.FMIL] Check size of long long int
+-- [OMCompiler.3rdParty.FMIL] Check size of long long int - done
+-- [OMCompiler.3rdParty.FMIL] Check size of unsigned long long int
+-- [OMCompiler.3rdParty.FMIL] Check size of unsigned long long int - done
+-- [OMCompiler.3rdParty.FMIL] Check size of struct lconv
+-- [OMCompiler.3rdParty.FMIL] Check size of struct lconv - done
+-- [OMCompiler.3rdParty.FMIL] Performing Test HAVE_LCONV_DECIMAL_POINT
+-- [OMCompiler.3rdParty.FMIL] Performing Test HAVE_LCONV_DECIMAL_POINT - Success
+-- [OMCompiler.3rdParty.FMIL] Performing Test HAVE_LCONV_THOUSANDS_SEP
+-- [OMCompiler.3rdParty.FMIL] Performing Test HAVE_LCONV_THOUSANDS_SEP - Success
+-- [OMCompiler.3rdParty.FMIL] Check size of intmax_t
+-- [OMCompiler.3rdParty.FMIL] Check size of intmax_t - done
+-- [OMCompiler.3rdParty.FMIL] Check size of uintmax_t
+-- [OMCompiler.3rdParty.FMIL] Check size of uintmax_t - done
+-- [OMCompiler.3rdParty.FMIL] Check size of uintptr_t
+-- [OMCompiler.3rdParty.FMIL] Check size of uintptr_t - done
+-- [OMCompiler.3rdParty.FMIL] Check size of ptrdiff_t
+-- [OMCompiler.3rdParty.FMIL] Check size of ptrdiff_t - done
+-- [OMCompiler.3rdParty.FMIL] Looking for fcntl.h
+-- [OMCompiler.3rdParty.FMIL] Looking for fcntl.h - found
+-- [OMCompiler.3rdParty.FMIL] Looking for getpagesize
+-- [OMCompiler.3rdParty.FMIL] Looking for getpagesize - found
+-- [OMCompiler.3rdParty.FMIL] Looking for bcopy
+-- [OMCompiler.3rdParty.FMIL] Looking for bcopy - found
+-- [OMCompiler.3rdParty.FMIL] Looking for mmap
+-- [OMCompiler.3rdParty.FMIL] Looking for mmap - found
+-- [OMCompiler.3rdParty.FMIL] Looking for off_t
+-- [OMCompiler.3rdParty.FMIL] Looking for off_t - not found
+-- [OMCompiler.3rdParty.FMIL] Looking for size_t
+-- [OMCompiler.3rdParty.FMIL] Looking for size_t - not found
+-- [OMCompiler.3rdParty.FMIL] will be merging $<TARGET_FILE:fmiimport>;$<TARGET_FILE:jmutils>;$<TARGET_FILE:fmixml>;$<TARGET_FILE:fmizip>;$<TARGET_FILE:fmicapi>;$<TARGET_FILE:expat>;$<TARGET_FILE:minizip>;$<TARGET_FILE:c99snprintf>
+-- [OMCompiler.3rdParty.gc] TARGET = arm64-unknown-darwin-27.2.0
+-- [OMCompiler.3rdParty.gc] Thread library: 
+-- [OMCompiler.3rdParty.gc] Explicit GC_INIT() calls may be required.
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_WERROR
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_WERROR - Success
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_F_VISIBILITY_HIDDEN
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_F_VISIBILITY_HIDDEN - Success
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_F_NO_STRICT_ALIASING
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_FLAG_F_NO_STRICT_ALIASING - Success
+-- [OMCompiler.3rdParty.gc] Looking for execinfo.h
+-- [OMCompiler.3rdParty.gc] Looking for execinfo.h - found
+-- [OMCompiler.3rdParty.gc] Looking for getcontext
+-- [OMCompiler.3rdParty.gc] Looking for getcontext - found
+-- [OMCompiler.3rdParty.gc] Looking for dl_iterate_phdr
+-- [OMCompiler.3rdParty.gc] Looking for dl_iterate_phdr - not found
+-- [OMCompiler.3rdParty.gc] Looking for sigsetjmp
+-- [OMCompiler.3rdParty.gc] Looking for sigsetjmp - found
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_PTHREAD_SETNAME_NP_WITHOUT_TID
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_PTHREAD_SETNAME_NP_WITHOUT_TID - Success
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_DLADDR
+-- [OMCompiler.3rdParty.gc] Performing Test HAVE_DLADDR - Success
+-- [OMCompiler.3rdParty.libffi] Building for TARGET_PLATFORM: AARCH64
+-- [OMCompiler.3rdParty.libffi] Check size of size_t
+-- [OMCompiler.3rdParty.libffi] Check size of size_t - done
+-- [OMCompiler.3rdParty.libffi] The ASM compiler identification is AppleClang
+-- [OMCompiler.3rdParty.libffi] Found assembler: /usr/bin/clang
+-- [OMCompiler.3rdParty.libffi] Looking for alloca
+-- [OMCompiler.3rdParty.libffi] Looking for alloca - not found
+-- [OMCompiler.3rdParty.libffi] Looking for MAP_ANON
+-- [OMCompiler.3rdParty.libffi] Looking for MAP_ANON - found
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_MMAP_DEV_ZERO
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_MMAP_DEV_ZERO - Failed
+-- [OMCompiler.3rdParty.libffi] Looking for alloca.h
+-- [OMCompiler.3rdParty.libffi] Looking for alloca.h - found
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_ALLOCA
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_ALLOCA - Success
+-- [OMCompiler.3rdParty.libffi] Looking for sys/mman.h
+-- [OMCompiler.3rdParty.libffi] Looking for sys/mman.h - found
+-- [OMCompiler.3rdParty.libffi] Looking for memcpy
+-- [OMCompiler.3rdParty.libffi] Looking for memcpy - found
+-- [OMCompiler.3rdParty.libffi] Looking for mkostemp
+-- [OMCompiler.3rdParty.libffi] Looking for mkostemp - not found
+-- [OMCompiler.3rdParty.libffi] Checking if .eh_frame section is read-only - no
+-- [OMCompiler.3rdParty.libffi] Checking HAVE_AS_X86_PCREL - yes
+-- [OMCompiler.3rdParty.libffi] Checking HAVE_AS_X86_64_UNWIND_SECTION_TYPE - no
+-- [OMCompiler.3rdParty.libffi] Checking HAVE_HIDDEN_VISIBILITY_ATTRIBUTE - no
+-- [OMCompiler.3rdParty.libffi] Checking if symbols are underscored - yes
+CMake Warning (policy) at OMCompiler/3rdParty/libffi/.cmake/configure_options.cmake:305 (check_c_source_compiles):
+  Policy CMP0219 is not set: Macro invocations preserve backslashes in
+  arguments.  Run "cmake --help-policy CMP0219" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  Command "CHECK_C_SOURCE_COMPILES" called with arguments containing
+  backslashes.
+
+  Since the policy is not set, backslashes in the arguments:
+
+   "
+      asm (".cfi_sections\\n\\t.cfi_startproc\\n\\t.cfi_endproc");
+      int main(void)
+      {
+          return 0;
+      }
+      "
+
+  will be interpreted as escape sequences for compatibility.
+
+  Set the policy to NEW to instead pass
+
+   "
+      asm (".cfi_sections\\\\n\\\\t.cfi_startproc\\\\n\\\\t.cfi_endproc");
+      int main(void)
+      {
+          return 0;
+      }
+      "
+
+  so that argument parsing will preserve the original values.
+Call Stack (most recent call first):
+  OMCompiler/3rdParty/libffi/CMakeLists.txt:37 (include)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_AS_CFI_PSEUDO_OP
+-- [OMCompiler.3rdParty.libffi] Performing Test HAVE_AS_CFI_PSEUDO_OP - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test COMPILER_SUPPORTS_CXX11
+-- [OMCompiler.3rdParty.libzmq] Performing Test COMPILER_SUPPORTS_CXX11 - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test COMPILER_SUPPORTS_C11
+-- [OMCompiler.3rdParty.libzmq] Performing Test COMPILER_SUPPORTS_C11 - Success
+-- [OMCompiler.3rdParty.libzmq] Using tweetnacl for CURVE security
+-- [OMCompiler.3rdParty.libzmq] Looking for kqueue
+-- [OMCompiler.3rdParty.libzmq] Looking for kqueue - found
+-- [OMCompiler.3rdParty.libzmq] Detected kqueue polling method
+-- [OMCompiler.3rdParty.libzmq] Detected ZMQ Version - 4.2.3
+-- [OMCompiler.3rdParty.libzmq] Looking for include file ifaddrs.h
+-- [OMCompiler.3rdParty.libzmq] Looking for include file ifaddrs.h - found
+-- [OMCompiler.3rdParty.libzmq] Looking for include file windows.h
+-- [OMCompiler.3rdParty.libzmq] Looking for include file windows.h - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for include file sys/uio.h
+-- [OMCompiler.3rdParty.libzmq] Looking for include file sys/uio.h - found
+-- [OMCompiler.3rdParty.libzmq] Looking for include file sys/eventfd.h
+-- [OMCompiler.3rdParty.libzmq] Looking for include file sys/eventfd.h - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in ws2_32
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in ws2_32 - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in ws2
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in ws2 - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in rpcrt4
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in rpcrt4 - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in iphlpapi
+-- [OMCompiler.3rdParty.libzmq] Looking for fopen in iphlpapi - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for SO_PEERCRED
+-- [OMCompiler.3rdParty.libzmq] Looking for SO_PEERCRED - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for LOCAL_PEERCRED
+-- [OMCompiler.3rdParty.libzmq] Looking for LOCAL_PEERCRED - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for clock_gettime
+-- [OMCompiler.3rdParty.libzmq] Looking for clock_gettime - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for fork
+-- [OMCompiler.3rdParty.libzmq] Looking for fork - found
+-- [OMCompiler.3rdParty.libzmq] Looking for gethrtime
+-- [OMCompiler.3rdParty.libzmq] Looking for gethrtime - not found
+-- [OMCompiler.3rdParty.libzmq] Looking for mkdtemp
+-- [OMCompiler.3rdParty.libzmq] Looking for mkdtemp - found
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wall
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wall - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wextra
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wextra - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wno-long-long
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wno-long-long - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wno-uninitialized
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-Wno-uninitialized - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-pedantic
+-- [OMCompiler.3rdParty.libzmq] Performing Test HAVE_FLAG_-pedantic - Success
+-- [OMCompiler.3rdParty.libzmq] Checking whether SOCK_CLOEXEC is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_SOCK_CLOEXEC
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_SOCK_CLOEXEC - Failed
+-- [OMCompiler.3rdParty.libzmq] Checking whether SO_KEEPALIVE is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_SO_KEEPALIVE
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_SO_KEEPALIVE - Success
+-- [OMCompiler.3rdParty.libzmq] Checking whether TCP_KEEPCNT is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPCNT
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPCNT - Success
+-- [OMCompiler.3rdParty.libzmq] Checking whether TCP_KEEPIDLE is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPIDLE
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPIDLE - Failed
+-- [OMCompiler.3rdParty.libzmq] Checking whether TCP_KEEPINTVL is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPINTVL
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPINTVL - Success
+-- [OMCompiler.3rdParty.libzmq] Checking whether TCP_KEEPALIVE is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPALIVE
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TCP_KEEPALIVE - Success
+-- [OMCompiler.3rdParty.libzmq] Checking whether TIPC is supported
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TIPC
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_TIPC - Failed
+-- [OMCompiler.3rdParty.libzmq] Checking pthread_setname signature
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_1
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_1 - Success
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_2
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_2 - Failed
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_3
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SETNAME_3 - Failed
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SET_NAME
+-- [OMCompiler.3rdParty.libzmq] Performing Test ZMQ_HAVE_PTHREAD_SET_NAME - Failed
+-- [OMCompiler.3rdParty.libzmq] Could NOT find Python2 (missing: Python2_EXECUTABLE Interpreter) 
+-- [OMCompiler.3rdParty.libzmq] Could NOT find AsciiDoc (missing: ASCIIDOC_EXECUTABLE) 
+-- [OMCompiler.3rdParty.simdjson] Looking for fork
+-- [OMCompiler.3rdParty.simdjson] Looking for fork - found
+-- [OMCompiler.3rdParty.simdjson] Looking for wait
+-- [OMCompiler.3rdParty.simdjson] Looking for wait - found
+-- [OMCompiler.3rdParty.simdjson] Adding -Og to compile flag
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of float
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of float - done
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of int
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of int - done
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of long
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of long - done
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of long long
+-- [OMCompiler.3rdParty.lis-1.4.12] Check size of long long - done
+-- [OMCompiler.3rdParty.lis-1.4.12] Looking for sys/time.h
+-- [OMCompiler.3rdParty.lis-1.4.12] Looking for sys/time.h - found
+-- [OMCompiler.3rdParty.lis-1.4.12] Looking for sys/mount.h
+-- [OMCompiler.3rdParty.lis-1.4.12] Looking for sys/mount.h - found
+-- [OMCompiler.3rdParty.metis-5.1.0] Looking for getline
+-- [OMCompiler.3rdParty.metis-5.1.0] Looking for getline - found
+-- [OMCompiler.3rdParty.metis-5.1.0] checking for thread-local storage - found
+CMake Warning (deprecated) at OMCompiler/3rdParty/oneTBB/CMakeLists.txt:43 (cmake_policy):
+  The OLD behavior for policy CMP0148 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning at OMCompiler/3rdParty/oneTBB/CMakeLists.txt:161 (message):
+  You are building oneTBB as a static library.  This is highly discouraged
+  and such configuration is not supported.  Consider building a dynamic
+  library to avoid unforeseen issues.
+
+
+-- [OMCompiler.3rdParty.oneTBB] Checking for one of the modules 'hwloc'
+-- [OMCompiler.3rdParty.oneTBB] Looking for getcontext
+-- [OMCompiler.3rdParty.oneTBB] Looking for getcontext - found
+-- [OMCompiler.3rdParty.oneTBB] TBBBind build targets are disabled due to unsupported environment
+-- [OMCompiler.3rdParty.sundials-5.4.0] SUNDIALS_BUILD_STATIC_LIBS: ON
+-- [OMCompiler.3rdParty.sundials-5.4.0] SUNDIALS_BUILD_SHARED_LIBS: OFF
+-- [OMCompiler.3rdParty.sundials-5.4.0] Appending C release flags
+-- [OMCompiler.3rdParty.sundials-5.4.0] Check size of int64_t
+-- [OMCompiler.3rdParty.sundials-5.4.0] Check size of int64_t - done
+-- [OMCompiler.3rdParty.sundials-5.4.0] Using int64_t for indices
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for _POSIX_TIMERS
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for _POSIX_TIMERS - not found
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for dgemm_
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for dgemm_ - found
+-- [OMCompiler.3rdParty.sundials-5.4.0] Found BLAS: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for cheev_
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for cheev_ - found
+-- [OMCompiler.3rdParty.sundials-5.4.0] Found LAPACK: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework
+-- [OMCompiler.3rdParty.sundials-5.4.0] Looking for LAPACK libraries... OK
+-- [OMCompiler.3rdParty.sundials-5.4.0] Checking if LAPACK works... OK
+-- [OMCompiler.3rdParty.sundials-5.4.0] KLU LIBS: klu amd colamd btf suitesparseconfig
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added NVECTOR_SERIAL module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added NVECTOR_MANYVECTOR module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNMATRIX_BAND module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNMATRIX_DENSE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNMATRIX_SPARSE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_BAND module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_DENSE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_PCG module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_SPBCGS module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_SPFGMR module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_SPGMR module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_SPTFQMR module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_KLU module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_LAPACKBAND module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNLINSOL_LAPACKDENSE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNNONLINSOL_NEWTON module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added SUNNONLINSOL_FIXEDPOINT module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added ARKODE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added CVODE module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added CVODES module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added IDA module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added IDAS module
+-- [OMCompiler.3rdParty.sundials-5.4.0] Added KINSOL module
+-- [OMCompiler.SimulationRuntime.OMSI] Compiling with C flags: 
+-- [OMCompiler.SimulationRuntime.OMSI] Libs will be installed in /Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/lib/omc/omsi
+-- [OMCompiler.SimulationRuntime.OMSI] Lapack Libraries: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/Accelerate.framework
+-- [OMCompiler.SimulationRuntime.OMSIC] Compiling with C flags: 
+-- [OMCompiler.SimulationRuntime.OMSIC] Libs will be installed in /Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/lib/omc/omsi
+-- [OMCompiler.SimulationRuntime.ParModelica] Required OpenCL libraries not found for ParModExp. Disabling ParModExp.
+-- [OMCompiler.Parser] Found Java: /Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/bin/java (found version "11.0.22") found components: Runtime
+-- [OMCompiler.Parser] Found Intl: /opt/homebrew/opt/gettext/lib/libintl.dylib (found version "1.0.0")
+-- [OMCompiler.Parser] added antrl (BaseModelica_Lexer dependent) target /Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04/OMCompiler/Parser/generated/Modelica_3_Lexer
+-- [OMCompiler.Parser] added antrl (BaseModelica_Lexer dependent) target /Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04/OMCompiler/Parser/generated/ParModelica_Lexer
+-- [OMCompiler.Parser] added antrl (BaseModelica_Lexer dependent) target /Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04/OMCompiler/Parser/generated/MetaModelica_Lexer
+-- [OMCompiler.Parser] added antrl target /Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04/OMCompiler/Parser/generated/ModelicaParser
+-- [OMCompiler.Compiler.runtime] Found CURL: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libcurl.tbd (found version "8.7.1")
+-- [OMCompiler.Compiler.runtime] Found Iconv: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libiconv.tbd
+-- [OMCompiler.Compiler.runtime] Looking for LAPACK. This can be slow sometimes. Hang tight!
+-- [OMCompiler.Compiler.runtime] Looking for dgeqpf_
+-- [OMCompiler.Compiler.runtime] Looking for dgeqpf_ - found
+-- [OMCompiler.Compiler.runtime] Looking for time.h
+-- [OMCompiler.Compiler.runtime] Looking for time.h - found
+-- [OMCompiler.Compiler.runtime] Looking for ctime_s
+-- [OMCompiler.Compiler.runtime] Looking for ctime_s - not found
+-- [OMCompiler.Compiler.runtime] Looking for ctime_r
+-- [OMCompiler.Compiler.runtime] Looking for ctime_r - found
+-- [OMCompiler.Compiler.runtime] OMC_TARGET_SYSTEM_NAME="darwin"
+-- [OMCompiler.Compiler.runtime] Performing Test BSTATIC_INT
+-- [OMCompiler.Compiler.runtime] Performing Test BSTATIC_INT - Success
+-- [OMParser.3rdParty/antlr4/runtime/Cpp] Building without demo. To enable demo build use: -DWITH_DEMO=True
+-- [OMPlot] Performing Test HAVE_STDATOMIC
+-- [OMPlot] Performing Test HAVE_STDATOMIC - Success
+-- [OMPlot] Found WrapAtomic: TRUE
+-- [OMPlot] Found OpenGL: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/System/Library/Frameworks/OpenGL.framework
+-- [OMPlot] Found WrapOpenGL: TRUE
+-- [OMPlot] Found WrapVulkanHeaders: /opt/homebrew/include
+-- [OMPlot] Found Cups: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/lib/libcups.tbd (found version "2.3.4")
+[OMSimulator] cmake version is: 4.4.5
+-- [OMSimulator] OMSimulator version string: v2.1.3.post17-g81bd489
+-- [OMSimulator] Platform string: mac
+-- [OMSimulator] Check size of off64_t
+-- [OMSimulator] Check size of off64_t - failed
+-- [OMSimulator] Looking for fseeko
+-- [OMSimulator] Looking for fseeko - found
+-- [OMSimulator] Performing Test HAVE___ATTR__VIS_HIDDEN
+-- [OMSimulator] Performing Test HAVE___ATTR__VIS_HIDDEN - Success
+-- [OMSimulator] Using external MINIZIP: oms::3rd::minizip
+-- [OMSimulator] Configuring Apache Xerces-C++ version 3.2.3
+-- [OMSimulator] Performing Test CXX_FLAG_Wall
+-- [OMSimulator] Performing Test CXX_FLAG_Wall - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wcast_align
+-- [OMSimulator] Performing Test CXX_FLAG_Wcast_align - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wcast_qual
+-- [OMSimulator] Performing Test CXX_FLAG_Wcast_qual - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wctor_dtor_privacy
+-- [OMSimulator] Performing Test CXX_FLAG_Wctor_dtor_privacy - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wextra
+-- [OMSimulator] Performing Test CXX_FLAG_Wextra - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wformat_2
+-- [OMSimulator] Performing Test CXX_FLAG_Wformat_2 - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wimplicit_atomic_properties
+-- [OMSimulator] Performing Test CXX_FLAG_Wimplicit_atomic_properties - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wmissing_declarations
+-- [OMSimulator] Performing Test CXX_FLAG_Wmissing_declarations - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wno_long_long
+-- [OMSimulator] Performing Test CXX_FLAG_Wno_long_long - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Woverlength_strings
+-- [OMSimulator] Performing Test CXX_FLAG_Woverlength_strings - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Woverloaded_virtual
+-- [OMSimulator] Performing Test CXX_FLAG_Woverloaded_virtual - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wredundant_decls
+-- [OMSimulator] Performing Test CXX_FLAG_Wredundant_decls - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wreorder
+-- [OMSimulator] Performing Test CXX_FLAG_Wreorder - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wswitch_default
+-- [OMSimulator] Performing Test CXX_FLAG_Wswitch_default - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wunused_variable
+-- [OMSimulator] Performing Test CXX_FLAG_Wunused_variable - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wwrite_strings
+-- [OMSimulator] Performing Test CXX_FLAG_Wwrite_strings - Success
+-- [OMSimulator] Performing Test CXX_FLAG_Wno_variadic_macros
+-- [OMSimulator] Performing Test CXX_FLAG_Wno_variadic_macros - Success
+-- [OMSimulator] Performing Test CXX_FLAG_fstrict_aliasing
+-- [OMSimulator] Performing Test CXX_FLAG_fstrict_aliasing - Success
+-- [OMSimulator] Looking for C++ include arpa/inet.h
+-- [OMSimulator] Looking for C++ include arpa/inet.h - found
+-- [OMSimulator] Looking for C++ include float.h
+-- [OMSimulator] Looking for C++ include float.h - found
+-- [OMSimulator] Looking for C++ include langinfo.h
+-- [OMSimulator] Looking for C++ include langinfo.h - found
+-- [OMSimulator] Looking for C++ include limits.h
+-- [OMSimulator] Looking for C++ include limits.h - found
+-- [OMSimulator] Looking for C++ include nl_types.h
+-- [OMSimulator] Looking for C++ include nl_types.h - found
+-- [OMSimulator] Looking for C++ include stdbool.h
+-- [OMSimulator] Looking for C++ include stdbool.h - found
+-- [OMSimulator] Looking for C++ include sys/param.h
+-- [OMSimulator] Looking for C++ include sys/param.h - found
+-- [OMSimulator] Looking for C++ include sys/timeb.h
+-- [OMSimulator] Looking for C++ include sys/timeb.h - found
+-- [OMSimulator] Looking for C++ include wchar.h
+-- [OMSimulator] Looking for C++ include wchar.h - found
+-- [OMSimulator] Looking for C++ include wctype.h
+-- [OMSimulator] Looking for C++ include wctype.h - found
+-- [OMSimulator] Looking for C++ include endian.h
+-- [OMSimulator] Looking for C++ include endian.h - not found
+-- [OMSimulator] Looking for C++ include machine/endian.h
+-- [OMSimulator] Looking for C++ include machine/endian.h - found
+-- [OMSimulator] Looking for C++ include arpa/nameser_compat.h
+-- [OMSimulator] Looking for C++ include arpa/nameser_compat.h - found
+-- [OMSimulator] Looking for getcwd
+-- [OMSimulator] Looking for getcwd - found
+-- [OMSimulator] Looking for pathconf
+-- [OMSimulator] Looking for pathconf - found
+-- [OMSimulator] Looking for realpath
+-- [OMSimulator] Looking for realpath - found
+-- [OMSimulator] Looking for getaddrinfo
+-- [OMSimulator] Looking for getaddrinfo - found
+-- [OMSimulator] Looking for gethostbyaddr
+-- [OMSimulator] Looking for gethostbyaddr - found
+-- [OMSimulator] Looking for gethostbyname
+-- [OMSimulator] Looking for gethostbyname - found
+-- [OMSimulator] Looking for socket
+-- [OMSimulator] Looking for socket - found
+-- [OMSimulator] Looking for ftime
+-- [OMSimulator] Looking for ftime - found
+-- [OMSimulator] Looking for gettimeofday
+-- [OMSimulator] Looking for gettimeofday - found
+-- [OMSimulator] Looking for gmtime_r
+-- [OMSimulator] Looking for gmtime_r - found
+-- [OMSimulator] Looking for nl_langinfo
+-- [OMSimulator] Looking for nl_langinfo - found
+-- [OMSimulator] Looking for setlocale
+-- [OMSimulator] Looking for setlocale - found
+-- [OMSimulator] Looking for snprintf
+-- [OMSimulator] Looking for snprintf - found
+-- [OMSimulator] Looking for strcasecmp
+-- [OMSimulator] Looking for strcasecmp - found
+-- [OMSimulator] Looking for strncasecmp
+-- [OMSimulator] Looking for strncasecmp - found
+-- [OMSimulator] Looking for stricmp
+-- [OMSimulator] Looking for stricmp - not found
+-- [OMSimulator] Looking for strnicmp
+-- [OMSimulator] Looking for strnicmp - not found
+-- [OMSimulator] Looking for strchr
+-- [OMSimulator] Looking for strchr - found
+-- [OMSimulator] Looking for strrchr
+-- [OMSimulator] Looking for strrchr - found
+-- [OMSimulator] Looking for strstr
+-- [OMSimulator] Looking for strstr - found
+-- [OMSimulator] Looking for strtol
+-- [OMSimulator] Looking for strtol - found
+-- [OMSimulator] Looking for strtoul
+-- [OMSimulator] Looking for strtoul - found
+-- [OMSimulator] Looking for timegm
+-- [OMSimulator] Looking for timegm - found
+-- [OMSimulator] Looking for towupper
+-- [OMSimulator] Looking for towupper - found
+-- [OMSimulator] Looking for towlower
+-- [OMSimulator] Looking for towlower - found
+-- [OMSimulator] Looking for mblen
+-- [OMSimulator] Looking for mblen - found
+-- [OMSimulator] Looking for wcsupr
+-- [OMSimulator] Looking for wcsupr - not found
+-- [OMSimulator] Looking for wcslwr
+-- [OMSimulator] Looking for wcslwr - not found
+-- [OMSimulator] Looking for wcsnicmp
+-- [OMSimulator] Looking for wcsnicmp - not found
+-- [OMSimulator] Looking for wcsicmp
+-- [OMSimulator] Looking for wcsicmp - not found
+-- [OMSimulator] Looking for C++ include cstdint
+-- [OMSimulator] Looking for C++ include cstdint - found
+-- [OMSimulator] Performing Test CSTDINT_FUNCTIONAL
+-- [OMSimulator] Performing Test CSTDINT_FUNCTIONAL - Success
+-- [OMSimulator] Check size of off_t
+-- [OMSimulator] Check size of off_t - done
+-- [OMSimulator] Check size of ssize_t
+-- [OMSimulator] Check size of ssize_t - done
+-- [OMSimulator] Check size of wchar_t
+-- [OMSimulator] Check size of wchar_t - done
+-- [OMSimulator] Check size of signed short
+-- [OMSimulator] Check size of signed short - done
+-- [OMSimulator] Check size of unsigned short
+-- [OMSimulator] Check size of unsigned short - done
+-- [OMSimulator] Check size of unsigned int
+-- [OMSimulator] Check size of unsigned int - done
+-- [OMSimulator] Check size of unsigned long
+-- [OMSimulator] Check size of unsigned long - done
+-- [OMSimulator] Check size of unsigned long long
+-- [OMSimulator] Check size of unsigned long long - done
+-- [OMSimulator] Check size of __int64
+-- [OMSimulator] Check size of __int64 - failed
+-- [OMSimulator] Check size of unsigned __int64
+-- [OMSimulator] Check size of unsigned __int64 - failed
+-- [OMSimulator] Check size of unsigned char *
+-- [OMSimulator] Check size of unsigned char * - done
+-- [OMSimulator] The following ICU libraries were not found:
+-- [OMSimulator]   uc (required)
+-- [OMSimulator]   data (required)
+-- [OMSimulator] Failed to find all ICU components (missing: ICU_LIBRARY _ICU_REQUIRED_LIBS_FOUND) (found version "78.1")
+-- [OMSimulator] Performing Test XERCES_HAVE_STD_THREAD
+-- [OMSimulator] Performing Test XERCES_HAVE_STD_THREAD - Success
+-- [OMSimulator] Looking for C++ include CoreServices/CoreServices.h
+-- [OMSimulator] Looking for C++ include CoreServices/CoreServices.h - found
+-- [OMSimulator] Looking for C++ include nl_types.h
+-- [OMSimulator] Looking for C++ include nl_types.h - found
+-- [OMSimulator] Looking for catopen
+-- [OMSimulator] Looking for catopen - found
+-- [OMSimulator] Looking for catclose
+-- [OMSimulator] Looking for catclose - found
+-- [OMSimulator] Looking for catgets
+-- [OMSimulator] Looking for catgets - found
+-- [OMSimulator] Looking for C++ include iconv.h
+-- [OMSimulator] Looking for C++ include iconv.h - found
+-- [OMSimulator] Looking for C++ include stdio.h
+-- [OMSimulator] Looking for C++ include stdio.h - found
+-- [OMSimulator] Looking for C++ include errno.h
+-- [OMSimulator] Looking for C++ include errno.h - found
+-- [OMSimulator] Looking for iconv_open
+-- [OMSimulator] Looking for iconv_open - not found
+-- [OMSimulator] Looking for iconv_close
+-- [OMSimulator] Looking for iconv_close - not found
+-- [OMSimulator] Looking for iconv
+-- [OMSimulator] Looking for iconv - not found
+-- [OMSimulator] Looking for wcstombs
+-- [OMSimulator] Looking for wcstombs - found
+-- [OMSimulator] Looking for mbstowcs
+-- [OMSimulator] Looking for mbstowcs - found
+-- [OMSimulator] Performing Test HAVE_STD_char16_t
+-- [OMSimulator] Performing Test HAVE_STD_char16_t - Success
+-- [OMSimulator] Check size of char16_t
+-- [OMSimulator] Check size of char16_t - done
+-- [OMSimulator] Performing Test CXX_matching-delete-operator
+-- [OMSimulator] Performing Test CXX_matching-delete-operator - Success
+-- [OMSimulator] Performing Test HAVE_BOOL
+-- [OMSimulator] Performing Test HAVE_BOOL - Success
+-- [OMSimulator] Performing Test HAVE_CONST
+-- [OMSimulator] Performing Test HAVE_CONST - Success
+-- [OMSimulator] Performing Test CXX_HAS_inline
+-- [OMSimulator] Performing Test CXX_HAS_inline - Success
+-- [OMSimulator] Performing Test HAVE_VOLATILE
+-- [OMSimulator] Performing Test HAVE_VOLATILE - Success
+-- [OMSimulator] Performing Test HAVE_LSTRING
+-- [OMSimulator] Performing Test HAVE_LSTRING - Success
+-- [OMSimulator] Performing Test HAVE_NAMESPACES
+-- [OMSimulator] Performing Test HAVE_NAMESPACES - Success
+-- [OMSimulator] Performing Test HAVE_STD_LIBS
+-- [OMSimulator] Performing Test HAVE_STD_LIBS - Success
+-- [OMSimulator] Performing Test HAVE_STD_NAMESPACE
+-- [OMSimulator] Performing Test HAVE_STD_NAMESPACE - Success
+-- [OMSimulator] Performing Test CXX_NEEDS_msse2
+-- [OMSimulator] Performing Test CXX_NEEDS_msse2 - Failed
+-- [OMSimulator] Performing Test XERCES_HAVE_INTRIN_H
+-- [OMSimulator] Performing Test XERCES_HAVE_INTRIN_H - Failed
+-- [OMSimulator] Performing Test XERCES_HAVE_EMMINTRIN_H
+-- [OMSimulator] Performing Test XERCES_HAVE_EMMINTRIN_H - Failed
+-- [OMSimulator] Performing Test HAVE_CPUID_H
+-- [OMSimulator] Performing Test HAVE_CPUID_H - Failed
+-- [OMSimulator] Performing Test XERCES_HAVE_CPUID_INTRINSIC
+-- [OMSimulator] Performing Test XERCES_HAVE_CPUID_INTRINSIC - Failed
+-- [OMSimulator] Performing Test XERCES_HAVE_GETCPUID
+-- [OMSimulator] Performing Test XERCES_HAVE_GETCPUID - Failed
+-- [OMSimulator] Performing Test XERCES_HAVE_SSE2_INTRINSIC
+-- [OMSimulator] Performing Test XERCES_HAVE_SSE2_INTRINSIC - Failed
+-- [OMSimulator] Performing Test HAVE_PATH_MAX
+-- [OMSimulator] Performing Test HAVE_PATH_MAX - Success
+-- [OMSimulator] Performing Test HAVE_MBRLEN
+-- [OMSimulator] Performing Test HAVE_MBRLEN - Success
+-- [OMSimulator] Performing Test HAVE_WCSRTOMBS
+-- [OMSimulator] Performing Test HAVE_WCSRTOMBS - Success
+-- [OMSimulator] Performing Test HAVE_MBSRTOWCS
+-- [OMSimulator] Performing Test HAVE_MBSRTOWCS - Success
+-- [OMSimulator] Performing Test ICONV_USES_CONST_POINTER
+-- [OMSimulator] Performing Test ICONV_USES_CONST_POINTER - Failed
+-- [OMSimulator] 
+-- [OMSimulator] Xerces-C++ configuration summary
+-- [OMSimulator] --------------------------------
+-- [OMSimulator] 
+-- [OMSimulator]   Version:                   3.2.3
+-- [OMSimulator]   Library interface version: 3.2
+-- [OMSimulator] 
+-- [OMSimulator]   Installation directory:    /Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04
+-- [OMSimulator]   C compiler:                /usr/bin/clang
+-- [OMSimulator]   C++ compiler:              /usr/bin/clang++
+-- [OMSimulator] 
+-- [OMSimulator]   Build shared libraries:    OFF
+-- [OMSimulator]   Path delimiters:           "/"
+-- [OMSimulator]   File Manager:              POSIX
+-- [OMSimulator]   Mutex Manager:             standard
+-- [OMSimulator]   Transcoder:                macosunicodeconverter
+-- [OMSimulator]   NetAccessor:               curl
+-- [OMSimulator]   Message Loader:            inmemory
+-- [OMSimulator]   XMLCh type:                char16_t
+-- [OMSimulator] Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- [OMSimulator] Could NOT find Sphinx (missing: Sphinx-build_EXECUTABLE Sphinx-apidoc_EXECUTABLE) 
+-- [OMSimulator] Doxygen not found. Doxygen based documentation generation will NOT be available.
+-- [OMSimulator] Sphinx not found. Sphinx based documentation generation will NOT be available.
+-- [OMEdit] OM_OMEDIT_INSTALL_RUNTIME_DLLS="ON"
+-- [OMEdit] OM_OMEDIT_ENABLE_TESTS="OFF"
+-- Could NOT find Qt6HttpServer (missing: Qt6HttpServer_DIR)
+CMake Warning at /opt/homebrew/opt/qtbase/lib/cmake/Qt6/Qt6Config.cmake:314 (message):
+  Failed to find optional Qt component "HttpServer".
+
+  Expected Config file at
+  "/opt/homebrew/opt/qtbase/lib/cmake/Qt6HttpServer/Qt6HttpServerConfig.cmake"
+  does NOT exist
+
+Call Stack (most recent call first):
+  OMEdit/CMakeLists.txt:20 (find_package)
+
+
+-- [OMEdit] Found osg: /opt/homebrew/opt/open-scene-graph/lib/libosg.dylib
+-- [OMEdit] Found osgViewer: /opt/homebrew/opt/open-scene-graph/lib/libosgViewer.dylib
+-- [OMEdit] Found osgUtil: /opt/homebrew/opt/open-scene-graph/lib/libosgUtil.dylib
+-- [OMEdit] Found osgDB: /opt/homebrew/opt/open-scene-graph/lib/libosgDB.dylib
+-- [OMEdit] Found osgGA: /opt/homebrew/opt/open-scene-graph/lib/libosgGA.dylib
+-- [OMEdit] Found OpenThreads: /opt/homebrew/opt/open-scene-graph/lib/libOpenThreads.dylib
+-- [OMEdit] Found OpenSceneGraph: /opt/homebrew/opt/open-scene-graph/lib/libosg.dylib;/opt/homebrew/opt/open-scene-graph/lib/libosgViewer.dylib;/opt/homebrew/opt/open-scene-graph/lib/libosgUtil.dylib;/opt/homebrew/opt/open-scene-graph/lib/libosgDB.dylib;/opt/homebrew/opt/open-scene-graph/lib/libosgGA.dylib;/opt/homebrew/opt/open-scene-graph/lib/libOpenThreads.dylib (found version "3.6.5")
+-- [testsuite.difftool] Found FLEX: /usr/bin/flex (found version "2.6.4")
+-- --------------------------------------------------------------------------
+-- --------------------------------------------------------------------------
+-- The following features have been enabled:
+
+ * OMC_TARGET_ARCH, arm64
+ * SOURCE_REVISION, v1.27.2-cmake
+ * CMAKE_VERSION, 4.4.5
+ * CMAKE_C_COMPILER_ID, AppleClang
+ * CMAKE_CXX_COMPILER_ID, AppleClang
+ * OM_ENABLE_GUI_CLIENTS, ON
+ * OM_MACOS_APP_BUNDLE, ON
+ * OM_USE_CCACHE, ON
+ * CMAKE_BUILD_TYPE, Release
+ * CCACHE_PROGRAM, /opt/homebrew/bin/ccache
+ * CMAKE_INSTALL_PREFIX, /Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04
+ * OM_OMC_USE_LAPACK, ON
+ * OMC_TARGET_SYSTEM_NAME, darwin
+ * OM_OMEDIT_INSTALL_RUNTIME_DLLS, ON
+
+-- The following OPTIONAL packages have been found:
+
+ * Git
+ * Qt6Concurrent
+ * Qt6PrintSupport
+ * Qt6Xml
+ * Qt6OpenGL
+ * Qt6Network
+ * Qt6Svg
+ * Qt6WebEngineCoreTools (required version >= 6.12.0)
+ * Qt6QuickTools (required version >= 6.12.0)
+ * Qt6QmlTools (required version >= 6.12.0)
+ * Qt6WebEngineWidgets
+ * Qt6OpenGLWidgets
+ * Qt6Core5Compat
+ * osg
+ * osgViewer
+ * osgUtil
+ * osgDB
+ * osgGA
+ * OpenThreads
+ * Qt6LinguistTools
+ * Qt6Core
+ * WrapVulkanHeaders
+ * Qt6DBusTools (required version >= 6.12.0)
+ * Qt6Gui
+ * Qt6CoreTools (required version >= 6.12.0)
+ * Qt6GuiTools (required version >= 6.12.0)
+ * Qt6WidgetsTools (required version >= 6.12.0)
+ * Qt6Widgets
+ * FLEX
+
+-- The following REQUIRED packages have been found:
+
+ * boost_math_tr1 (required version == 1.92.0)
+ * boost_random (required version == 1.92.0)
+ * boost_atomic (required version == 1.92.0)
+ * boost_container (required version == 1.92.0)
+ * boost_date_time (required version == 1.92.0)
+ * boost_exception (required version == 1.92.0)
+ * boost_serialization (required version == 1.92.0)
+ * boost_thread (required version == 1.92.0)
+ * boost_headers (required version == 1.92.0)
+ * boost_graph (required version == 1.92.0)
+ * boost_chrono (required version == 1.92.0)
+ * Boost
+ * Intl
+ * Iconv
+ * BLAS
+ * LAPACK
+ * Java
+ * CURL
+ * OpenSceneGraph
+ * Threads
+ * OpenGL
+ * Qt6
+
+-- The following features have been disabled:
+
+ * CMAKE_Fortran_COMPILER_ID
+ * CMAKE_LIBRARY_ARCHITECTURE
+ * OM_ENABLE_ENCRYPTION
+ * OM_OMOPTIM_ENABLE
+ * OM_OMC_ENABLE_FORTRAN
+ * OM_OMC_ENABLE_MOO
+ * OM_OMC_ENABLE_OPTIMIZATION
+ * OM_OMC_ENABLE_PRIMME
+ * OM_OMC_ENABLE_COLPACK
+ * OM_OMC_ENABLE_CPP_RUNTIME
+ * OM_OMC_USE_CORBA
+ * OM_OMEDIT_ENABLE_TESTS
+
+-- The following OPTIONAL packages have not been found:
+
+ * Python2
+ * AsciiDoc
+ * ICU
+ * Doxygen
+ * Sphinx
+ * Qt6HttpServer
+
+-- Configuring done (32.1s)
+-- Generating done (1.1s)
+-- Build files have been written to: /Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04

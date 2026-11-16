@@ -1,0 +1,34 @@
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 0 (8781),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | Using sparse solver kinsol for nonlinear system 1 (20993),
+|                 | |       | because density of 0.00 remains under threshold of 0.10
+|                 | |       | and size of 2813 exceeds threshold of 1000.
+LOG_STDOUT        | info    | The maximum density and the minimal system size for using sparse solvers can be
+|                 | |       | specified using the runtime flags '<-nlssMaxDensity=value>' and '<-nlssMinSize=value>'.
+LOG_STDOUT        | warning | Internal Numerical Jacobians without coloring are currently not supported by IDA with KLU. Colored numerical Jacobian will be used.
+LOG_SUCCESS       | info    | The initialization finished successfully with 3 homotopy steps.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |     0.288033s          reading init.xml
+|                 | |       | | |    0.0878742s          reading info.xml
+|                 | |       | | |   0.00282039s [  0.7%] pre-initialization
+|                 | |       | | |    0.0486927s [ 12.3%] initialization
+|                 | |       | | |  0.000138539s [  0.0%] steps
+|                 | |       | | |    0.0800906s [ 20.3%] solver (excl. callbacks)
+|                 | |       | | |    0.0132441s [  3.4%] creating output-file
+|                 | |       | | |    0.0173792s [  4.4%] event-handling
+|                 | |       | | |   0.00190179s [  0.5%] overhead
+|                 | |       | | |     0.230177s [ 58.4%] simulation
+|                 | |       | | |     0.394444s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     1 state events
+|                 | |       | | |     0 time events
+|                 | |       | | solver: ida
+|                 | |       | | |   277 steps taken
+|                 | |       | | |   334 calls of functionODE
+|                 | |       | | |    29 evaluations of jacobian
+|                 | |       | | |     1 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0.0975044s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

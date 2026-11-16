@@ -1,0 +1,1 @@
+/Users/USER/Developer/om-macos-gui-build-run-20261115-01/test-gui-v1.27.2-apple-04/Decay: Mach-O 64-bit executable arm64

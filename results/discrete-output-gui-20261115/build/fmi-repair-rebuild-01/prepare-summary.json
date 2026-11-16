@@ -1,0 +1,157 @@
+{
+  "status": "BUILT_NOT_YET_VALIDATED",
+  "commands": [
+    {
+      "name": "patch-loader",
+      "command": [
+        "/usr/bin/patch",
+        "-p1",
+        "-i",
+        "/Users/USER/Developer/om-macos-gui-20261115/patches/oms-fmi4c-apple-arm64.patch"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-oms",
+      "exit_code": 0,
+      "seconds": 0.01
+    },
+    {
+      "name": "oms-configure",
+      "command": [
+        "/opt/homebrew/bin/cmake",
+        "-S",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-oms",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/build-oms",
+        "-G",
+        "Ninja",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_OSX_ARCHITECTURES=arm64",
+        "-DCMAKE_OSX_DEPLOYMENT_TARGET=27.2",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_INSTALL_PREFIX=/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/install-oms",
+        "-DCMAKE_C_COMPILER=/usr/bin/clang",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DOM_OMS_ENABLE_TESTSUITE=OFF",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+        "-DCMAKE_C_COMPILER_LAUNCHER=",
+        "-DCMAKE_CXX_COMPILER_LAUNCHER="
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 18.194
+    },
+    {
+      "name": "oms-build",
+      "command": [
+        "/opt/homebrew/bin/cmake",
+        "--build",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/build-oms",
+        "--target",
+        "OMSimulatorLib",
+        "-j4"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 20.569
+    },
+    {
+      "name": "patch-python",
+      "command": [
+        "/usr/bin/patch",
+        "-p1",
+        "-i",
+        "/Users/USER/Developer/om-macos-gui-20261115/patches/oms-python-gettime-signature.patch"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/install-test/lib/omc/OMSimulator",
+      "exit_code": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "patch-boolean",
+      "command": [
+        "/usr/bin/patch",
+        "-p5",
+        "-i",
+        "/Users/USER/Developer/om-macos-gui-20261115/patches/v1.27.2-fmi2-boolean-abi.patch"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime",
+      "exit_code": 0,
+      "seconds": 0.003
+    },
+    {
+      "name": "fmi-build",
+      "command": [
+        "/usr/bin/clang",
+        "-I/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/3rdParty/FMIL/include",
+        "-O3",
+        "-arch",
+        "arm64",
+        "-isysroot",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-mmacosx-version-min=27.2",
+        "-fPIC",
+        "-Werror=implicit-function-declaration",
+        "-Werror=incompatible-pointer-types",
+        "-Werror=vla",
+        "-Wpedantic",
+        "-pedantic-errors",
+        "-Werror=c++20-extensions",
+        "-Werror=c23-extensions",
+        "-Werror=c++23-extensions",
+        "-c",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/source-fmi-runtime/FMI2Common.c",
+        "-o",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/FMI2Common.c.o"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 0.07
+    },
+    {
+      "name": "fmi-archive",
+      "command": [
+        "/usr/bin/ar",
+        "-r",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/install-test/lib/omc/libOpenModelicaFMIRuntimeC.a",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/FMI2Common.c.o"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 0.015
+    },
+    {
+      "name": "fmi-index",
+      "command": [
+        "/usr/bin/ranlib",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/install-test/lib/omc/libOpenModelicaFMIRuntimeC.a"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 0.01
+    },
+    {
+      "name": "fmil-zlib",
+      "command": [
+        "/usr/bin/libtool",
+        "-static",
+        "-o",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/libfmilib-with-zlib.a",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/lib/omc/libfmilib.a",
+        "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/build-gui-v1.27.2-apple-04/OMCompiler/3rdParty/zlib/libzlib.a"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01",
+      "exit_code": 0,
+      "seconds": 0.486
+    }
+  ],
+  "base": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "artifacts": {
+    "lib/omc/libOMSimulator.dylib": "4e389dc415dd414d6f0a7bedd3e5014c70ec1f871dd032b319eef9e362722ac7",
+    "lib/omc/OMSimulator/capi.py": "922d6c82043bce39ff1bc550b5e7a78fb0be6c971aa8285925e663e914526058",
+    "lib/omc/libOpenModelicaFMIRuntimeC.a": "d4f785d3f5be5a117d2978e2f7bb29d19678c1df4915418752bdc59ebccda1bb",
+    "lib/omc/libfmilib.a": "cb1bdcb45478a3560cbb8d99c29190c540d890faed029681cd4620a0797b2e86"
+  },
+  "install": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/fmi-repair-rebuild-01/install-test",
+  "event_runtime_changes": false,
+  "packages_installed": []
+}

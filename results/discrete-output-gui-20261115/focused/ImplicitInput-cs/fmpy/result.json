@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETED",
+  "fmu_sha256": "c6b6da74df52d41f275b7ec1c46fee8c871255e2c29feee6e2e92b649d8cdf84",
+  "fmpy_version": "0.3.32",
+  "derivatives": [],
+  "variables": [
+    {
+      "name": "y",
+      "reference": 2,
+      "type": "Real",
+      "causality": "output",
+      "variability": "discrete"
+    },
+    {
+      "name": "u",
+      "reference": 1,
+      "type": "Real",
+      "causality": "input",
+      "variability": "continuous"
+    }
+  ],
+  "continuous_outputs": [],
+  "maxOutputDerivativeOrder": 1,
+  "csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Fresh GUI/compiler plus Cocoa rebuild; separate relocated owner-account preview acceptance, including actual GUI FMU export. Existing Qt/toolchain reused; original preview not replaced.",
+  "reports": {
+    "build-audit.json": "56a32ba62e6236ea11b38bbd8a2a14189bcb9a5f4262dcadf30ad438f25d225f",
+    "focused-independent.json": "051d04adf7bf3466d32fbd061b6792b0fac7bef2fbebf9da0321794ee121c2fb",
+    "coupled-independent.json": "1b28810b06e5147301a59c67f026165dc5ce6fb2fd98e95f77699f145c94e144",
+    "gui-verified-portable/summary.json": "1e07f6ed3b34c2d590230ffde49e41deda57abef34b8666d767e2387591f0ae9",
+    "gui-observations.json": "52686d0eac2299dae799ca7a7c7249db73883eb9c5a04070bf85de212c357dfb",
+    "isolation/summary.json": "0d4d3354523ff056756148742ff64553bef2106303fd4cd75b82ca24d5495fe7",
+    "regression/summary.json": "d5284ffecf6cc45f715885cb5bcf75909991485ea57c5ef6525509899100832a",
+    "qt-probe/summary.json": "0bb0b6a8d820a4b7a9a2107c729bb1df811421c3fd43f065b059f800997f9ddc",
+    "relocation.json": "3f60f665c0e6fc9531fe66807cad7c587cfe1be4f59d4a1ec03c70a466adb71a",
+    "macho-audit.json": "21426a97a2e19ecc6773f741695bb92eba1b3482a076f364a3a46cd12914584d",
+    "access-audit.json": "06afe0fd0517551c41c907db5d8b20c8e42898994a20765d7e4657b7f39c6733"
+  },
+  "previous_cli_csv_comparison": "839d0b72d701a236347c2e0da9aa48d805241b01817e162efcab5253eb45590b",
+  "source_commit": "4f2b2b1d9475214ff7fdcf234133226e426c3fb9",
+  "predeclared_commit": "3413fddb4e39693a774fcdfda3ef5aec30444c52",
+  "limits": [
+    "Experimental discrete-output patch only; accepted default source patch lists unchanged.",
+    "Prior elapsed-clock/root failures remain open; no solver experiments promoted.",
+    "No full Qt rebuild, pristine-machine/new-account/second-host/generic FMI claim.",
+    "Ad-hoc local preview; Developer ID/notarization, source/terms coverage and external distribution remain separate.",
+    "No upstream contact or repository access change."
+  ]
+}

@@ -1,0 +1,11 @@
+true
+""
+true
+""
+true
+""
+true
+""
+"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-controls/smibcs-export/SMIB_DUAL.fmu"
+"Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+"

@@ -1,0 +1,3 @@
+(version 1)
+(allow default)
+(deny file-read* file-write* (subpath "/opt/homebrew") (subpath "/Users/USER/Developer/om-macos-gui-build-run-20261115-01") (subpath "/Users/USER/.openmodelica") (subpath "/Users/USER/.config/openmodelica") (subpath "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview") (subpath "/Users/USER/Developer/om-macos-rebuild-20261102-01") (subpath "/Users/USER/Developer/om-macos-release-build-20261108-01") (subpath "/Users/USER/Developer/om-macos-full-build-run-20261115-01") (subpath "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/denial-control.txt"))

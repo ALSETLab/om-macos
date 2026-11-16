@@ -1,0 +1,8 @@
+compiler-version: PASS (4.073 s)
+export: PASS (8.738 s)
+architecture: PASS (0.005 s)
+dependencies: PASS (0.013 s)
+deployment: PASS (0.01 s)
+native: PASS (0.166 s)
+fmpy: PASS (1.049 s)
+PASS: /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/me-export/summary.json

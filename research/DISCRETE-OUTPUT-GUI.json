@@ -1,0 +1,27 @@
+{
+  "description": "Fresh GUI/compiler candidate incorporating the validated discrete-output exporter repair, followed by separate packaging, relocation, numerical and visible GUI acceptance.",
+  "base_commit": "0f26973020385ca73d0fbc1b3e1f03f108a0b8ab",
+  "source_pins": "research/SOURCE-PINS-v1.27.2.json",
+  "build": [
+    "New independent pinned checkout and empty build/install/cache directories. Five explicit accepted GUI source patches plus research/discrete-output-candidate.patch; normal run-gui-trial.sh configure/build/install/smoke/msl stages, four jobs, CCACHE_DISABLE=1.",
+    "Rebuild the two-patch Cocoa plugin against the unchanged recorded Qt private ABI. Existing Homebrew Qt frameworks/toolchain reused; not a full Qt rebuild.",
+    "Rebuild existing accepted ME/OMSimulator repair artifacts from this new GUI source/build using prepare-fmi-repairs.py. Copy the preserved standalone Modelica-FMI package into the new base with all file hashes bound; no Rust/library algorithm change.",
+    "Package with the established native builder; add optional isolated profile and bundle identifiers with unchanged defaults. Candidate uses its own new settings/work profile. Existing preview bytes/settings are protected.",
+    "Retain notices/source inputs and recorded release limitations. Local ad-hoc signatures only. Move the candidate into a separate path containing spaces outside the build root."
+  ],
+  "checks": [
+    "All build stages and decay/pinned MSL numerical smoke pass; verify fresh compiler and OMEdit identities and the two eligibility guards.",
+    "Moved app: strict deep signature, full Mach-O dependency audit rejecting new build, earlier builds and Homebrew, readable package/access modes, five Cocoa accessibility probes.",
+    "Packaged native isolation with fresh HOME and denied old dependency roots, including four OpenIPSL models and repaired ME/OMSimulator/CS routes. Existing numerical limits unchanged.",
+    "Packaged independent FMI suite (ME, re-import, CS controls, CS-only, coupled) with explicit packaged tools and OpenIPSL3.1.0; coupled retains only its established FMU-local restart helper.",
+    "All58 focused exporter artifacts and20 CS workers with the packaged compiler; independent50-digit checks, derivative maps and actual binary loads; compare to PR22/23 trajectories.",
+    "Visible GUI: full-path candidate launch, exact loaded OMEdit/Qt/Cocoa/compiler identity, Documentation rendered; dedicated Decay edit/save plus three CSV simulations, plotting, filter/clear/collapse/expand, normal quit and cold-launch repeat.",
+    "Open the minimal ResetOutputStamp model in the GUI, simulate and export an FMI2 CS FMU using explicit GUI options; inspect metadata and verify its trajectory independently. Preserve any GUI/export limitation or failed output.",
+    "Recheck protected original app/profile hashes and final candidate signature after tests. No accepted app replacement."
+  ],
+  "limits": [
+    "Owner-account local preview integration only, not a new-account/second-host, pristine-machine, all-Qt or generic FMI acceptance.",
+    "Do not clear earlier clock/root failures or promote their runtime experiments.",
+    "No upstream contact, repository visibility/access change, Developer ID/notarization/enrollment or external binary distribution."
+  ]
+}

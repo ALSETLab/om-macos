@@ -1,0 +1,15 @@
+dyld[91276]: <AD9E40E8-EF99-3481-A4D0-FEEBCC65EB16> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc
+dyld[91276]: <5F61ADEE-69B5-38EB-85B8-84551F3C6AC2> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+dyld[91276]: <7CE8DE60-343F-3C58-8E99-A84F3D863D79> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libintl.8.dylib
+dyld[91276]: <0FADF22F-CAB1-3CB0-8C2D-C1512546AB4E> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[91276]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libomcgc.dylib
+true
+""
+"Check of ImplicitInput completed successfully.
+Class ImplicitInput has 2 equation(s) and 2 variable(s).
+0 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-me/ImplicitInput.fmu"
+""

@@ -7,6 +7,10 @@
 #include <string.h>
 #include <unistd.h>
 
+#ifndef OM_PROFILE_NAME
+#define OM_PROFILE_NAME "OpenModelica-1.27.2-preview"
+#endif
+
 static void fail(const char *message) { perror(message); exit(1); }
 
 int main(int argc, char **argv)
@@ -29,8 +33,8 @@ int main(int argc, char **argv)
     if (setenv("DEVELOPER_DIR", "/Applications/Xcode.app/Contents/Developer", 1)) fail("Xcode selection");
 #ifdef OM_LAUNCH_GUI
   char config[PATH_MAX], work[PATH_MAX], helper[PATH_MAX];
-  if (snprintf(config, sizeof(config), "%s/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview/config", home) >= sizeof(config) ||
-      snprintf(work, sizeof(work), "%s/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview/work", home) >= sizeof(work) ||
+  if (snprintf(config, sizeof(config), "%s/Library/Application Support/ALSETLab/%s/config", home, OM_PROFILE_NAME) >= sizeof(config) ||
+      snprintf(work, sizeof(work), "%s/Library/Application Support/ALSETLab/%s/work", home, OM_PROFILE_NAME) >= sizeof(work) ||
       snprintf(helper, sizeof(helper), "%s/MacOS/configure-profile", contents) >= sizeof(helper)) return 1;
   if (setenv("XDG_CONFIG_HOME", config, 1)) fail("Private settings");
   unsetenv("QT_PLUGIN_PATH");

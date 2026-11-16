@@ -1,0 +1,1933 @@
+{
+  "status": "COLLECTED",
+  "prefix": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+  "compiler_sha256": "51217bd32a3e8c8cba3bf3642560cc058f27985ef0163b2a79e4e9d12eef719d",
+  "omc_sha256": "14d438ea7b80ca4044dfaf3837a5c137f8f19f32d38ee3874a5f0d5781dd7218",
+  "inputs": {
+    "scripts/run-full-compiler-focused.py": "ca999884d2a188c02ee059a9ae0a1aa3e452e229d8368b9c33def05fceb4abf4",
+    "research/DISCRETE-OUTPUT-REPAIR.json": "9e92c8c64cc1523cacf5bb17750a2b832551807b0249a57764d05beb4f8b4265",
+    "scripts/run-discrete-output-repair.py": "db1270d8a261edb715e857dcda8511c81b54d2e0ca4690d702f6967c277d9640",
+    "scripts/prepare-arm64-fmu.py": "2e5a4934a2d4dd510634fb91dcd83ef8c425c0305ef3a631c7ccae9b59acedf0",
+    "models/discrete-output/ContinuousOutput.mo": "d576d3e3a3720b649fdbe12f198b84e305653ef22ae7382215d0df39ebec5a16",
+    "models/discrete-output/DiscreteConstant.mo": "7216842a0f7d1483ce501b8243a968f1332290e1c35cfc26c30d646552dbc58c",
+    "models/discrete-output/DiscreteInput.mo": "1031081867695d0e594c0fa9945100c203a442ecd05f8579a759a0d34ea11b2b",
+    "models/discrete-output/DiscreteStamp.mo": "95e43349b99fdf3414b06dc7a7bb9600925ed4815c19fee8637cd63ad282e6b3",
+    "models/discrete-output/ImplicitInput.mo": "e694593134f7c380dc2ecad95fa8675a8eb4010246d085cdb64a36222e424f83",
+    "models/discrete-output/ImplicitStamp.mo": "787fac5befaa9b721c4d8b6cd8c49598061418df2841a9a51933c0aad8f37879",
+    "models/discrete-output/IntegerCounter.mo": "a94e247013afb312db76a7ce6083cc071887b1b25ed883f5b824e5c6ff724597",
+    "models/discrete-output/LocalInput.mo": "5335fd669ecea12db48b721f25afd3fb81e514caf586e1477f1e0dd06356365c",
+    "models/discrete-output/LocalStamp.mo": "0e7fa0bca502b8b3266529a00a1967590dbf2cb7e890ac7de0c7c7eb21243bc4",
+    "models/discrete-output/OutputStateConstant.mo": "3381ccbe15e3fc9ba078b283bc99ad3ddebfcafd415f57874a495004d523c0e7",
+    "models/discrete-output/OutputStateInput.mo": "a0811c2076416141360f4af86ed37b3866407bb90ef60f33fda3b4ca79066213",
+    "models/discrete-output/OutputStateStamp.mo": "3ce6b9d8b0692754b1931b0b9ab23ae3169efd0480108f0121024fca2917fc16",
+    "models/discrete-output/ParameterCapture.mo": "024ee4a65218fa80fa7e00963046ffd7e5402a9ea812d8e9ecdb19c4c7595ed2",
+    "models/discrete-output/ResetLocalStamp.mo": "9ec6b92229f0bcb5b70cbe1369f9e8aa62207a4adca0319b519019eb66089d85",
+    "models/discrete-output/ResetOutputStamp.mo": "8ab268938613876667a35deb41e82e655f37e1bfca7f26b5d6d0d9409084c095",
+    "models/discrete-output/ResetStateStamp.mo": "d8024b43e295ad86c3a9fc5a727cd049d7912cd543cbf37bbdc797d0cdf8d9da",
+    "models/discrete-output/ScheduledResetCS.mo": "a572ba5b9c4c2a2e7399326ec80c35c5c4d626a9050890cf8b9625a4955341bf",
+    "models/discrete-output/StateInput.mo": "3d16e07c1243de85739abde4f5fa4dab9cc287713029831e229e08df32e5e651",
+    "models/discrete-output/StateStamp.mo": "b5d5e52fd127b9201985c96fc804c1285e3d4439b88061b46660b0ad8fe6fd2f"
+  },
+  "cases": [
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-native",
+      "artifact": "ContinuousOutput-native/ContinuousOutput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "d860043525a5c6552292bdeb44f8e7b2446674f7c4d2c5970f4feefa1804945a"
+    },
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-me",
+      "artifact": "ContinuousOutput-me/ContinuousOutput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "44feeadb0034ac9384e7014e25d4d992af795bded6547542f9a1c93aa07a1f04",
+      "generated": {
+        "ContinuousOutput_FMU.c": "248267b8f67b5a25a320ca75cb5e9e25eca7a5418f290cdce7bf21e7e23d594d",
+        "modelDescription.xml": "2bb6da9e8fb5c9399c02ee15f6b6b135df40d954e9f27486598db147e490caeb",
+        "ContinuousOutput_05evt.c": "0d0607c4623742101690769d2e7ebccc357131d1ab50e33383ce90b33bd10b21",
+        "ContinuousOutput_model.h": "ad3b4fd2c57119b3f5f371c22560194bfd0b22a0ec561bd2534835aedd431c52"
+      }
+    },
+    {
+      "case": {
+        "model": "ContinuousOutput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ContinuousOutput-cs",
+      "artifact": "ContinuousOutput-cs/ContinuousOutput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "50920ae19dedb6f0c61cd06ac544112fbd43513a06b78a29e2103ea9c016c50b",
+      "generated": {
+        "ContinuousOutput_FMU.c": "336185fa5881e98e9d6942e373d6179b484bf38f40ee90eee26fa75d461792a7",
+        "modelDescription.xml": "ae6aee038f23a72a5c1ba71ce0ff2b63d470e2782eb3abcf85cf22941f286ee0",
+        "ContinuousOutput_05evt.c": "0d0607c4623742101690769d2e7ebccc357131d1ab50e33383ce90b33bd10b21",
+        "ContinuousOutput_model.h": "ad3b4fd2c57119b3f5f371c22560194bfd0b22a0ec561bd2534835aedd431c52"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/ContinuousOutput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy/ContinuousOutput_ARM64.fmu",
+        "source_sha256": "50920ae19dedb6f0c61cd06ac544112fbd43513a06b78a29e2103ea9c016c50b",
+        "destination_sha256": "18db3a0f5e0a448351092aa2d291817cf3e92b3029daa471f828d71991296be6",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "11ab434861c0c88c8932356460892c07ef4f1c9a209d706abe36506f5999985f",
+      "worker_csv_sha256": "f5a20d047730a671167a33bf2d57114e5afb10c24fb73b5e163d261c82e8107c"
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-native",
+      "artifact": "DiscreteConstant-native/DiscreteConstant_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "2702e52e3385f9ca01ebf25244cbcbfbccbcd903329f748b269533e9e2cf06d9"
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-me",
+      "artifact": "DiscreteConstant-me/DiscreteConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "8be6fe4f5292a7148e62676577dc03f46ac07210452748df4206b525c85fa055",
+      "generated": {
+        "DiscreteConstant_model.h": "16588d8e1416fb3cfa26544f2d458e02d04bef8cb0a0f7b4023ab82b1cada0a5",
+        "DiscreteConstant_FMU.c": "2cea79d2da879c2c7560b0b6804e39abdd46bb388e1b5d72b67235365c8b7d67",
+        "modelDescription.xml": "5b0e8b33d2af486f572ef23230f43e3d1796943d4255003a4e5fcbcc15981968",
+        "DiscreteConstant_05evt.c": "39ca7b78a551bbdee1c64f615296ed504d11679961a44ef5d233e31ff28a7107"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteConstant",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteConstant-cs",
+      "artifact": "DiscreteConstant-cs/DiscreteConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "1d956fa0c8e68e33aa1f5b44a049bb6dcce3a22a9b352064592e0d9382f064f1",
+      "generated": {
+        "DiscreteConstant_model.h": "16588d8e1416fb3cfa26544f2d458e02d04bef8cb0a0f7b4023ab82b1cada0a5",
+        "DiscreteConstant_FMU.c": "2cea79d2da879c2c7560b0b6804e39abdd46bb388e1b5d72b67235365c8b7d67",
+        "modelDescription.xml": "1c9430451224f6bd5b1c07e134af9e0cb8c0f6d311e41ce31f577c357325a5d3",
+        "DiscreteConstant_05evt.c": "39ca7b78a551bbdee1c64f615296ed504d11679961a44ef5d233e31ff28a7107"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs/DiscreteConstant.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs/fmpy/DiscreteConstant_ARM64.fmu",
+        "source_sha256": "1d956fa0c8e68e33aa1f5b44a049bb6dcce3a22a9b352064592e0d9382f064f1",
+        "destination_sha256": "0d3c721f6bc7bc362a6e8d3ee9407c7a18521bae00ec9708dc05ba0765c2ca30",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "580492159dd24301a10f14c53685b68e0b872324a8b39a7594f391c24e38b7a4",
+      "worker_csv_sha256": "f75fc428f833b222b1a5db2eeab9b175e290b73337651fbad5a09d1517e3ec4f"
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-native",
+      "artifact": "DiscreteInput-native/DiscreteInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-me",
+      "artifact": "DiscreteInput-me/DiscreteInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "9649feb6c7d8b54dc8b4e942f43f385b501d3b3b10f3465cadf4f692232e659b",
+      "generated": {
+        "modelDescription.xml": "e1f0d4301f076e546287a96b8e9d54a78c3696c6db440145d9c889bb3677a281",
+        "DiscreteInput_FMU.c": "e59bafccb6b1a6ff430a3da0b47511c1e8c0c41b741957f74d30d0e8bc5d09ce",
+        "DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteInput-cs",
+      "artifact": "DiscreteInput-cs/DiscreteInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "a6f0ca3f4a459914ea6344b3abcf2f08970c54bec9ff8ec48242423dfa4e4b5e",
+      "generated": {
+        "modelDescription.xml": "f51a7e00551b8abe322c0ce3ab1c950ea617a2a914d6304a6bfd043f0879985a",
+        "DiscreteInput_FMU.c": "e59bafccb6b1a6ff430a3da0b47511c1e8c0c41b741957f74d30d0e8bc5d09ce",
+        "DiscreteInput_model.h": "c6839cc8eed5d76d5db12455685e937054dcb1bb09b4f24c621c48c394dea92a",
+        "DiscreteInput_05evt.c": "a1b2b604364fa77032fb99640f5b11ef9d4e987f8c1ee74cd48d9722e924b68a"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs/DiscreteInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs/fmpy/DiscreteInput_ARM64.fmu",
+        "source_sha256": "a6f0ca3f4a459914ea6344b3abcf2f08970c54bec9ff8ec48242423dfa4e4b5e",
+        "destination_sha256": "1d355b82c6522b9e480a951b43e00ecf10cb6c9957ce510c32045184b2cc110e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "fe5bfaa5a3034f00d3195adb9b8629902452de08968d257ea872f1cddaa4f10b",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-native",
+      "artifact": "DiscreteStamp-native/DiscreteStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-me",
+      "artifact": "DiscreteStamp-me/DiscreteStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "659f9a48b102cc71cfe541cc8b1a0d8e3eb899bfd3fdb3d1c9624f3360d5d58e",
+      "generated": {
+        "DiscreteStamp_05evt.c": "02e4f320fad4ae547ef6f7768511632237be24b4e4bca053f7896fe6a451557d",
+        "modelDescription.xml": "5159047d82db45fdc43e75c803fcb71017367a1b1622f16a53e7539b379f48e9",
+        "DiscreteStamp_FMU.c": "a4e69db16bf33eecebc91d63de1edf34bb9d78ae93ef83cb50e35535105ee180",
+        "DiscreteStamp_model.h": "621a74d9f963999d62d630d88e5eb36a0ed80df554405f4ebbb53d5b1e897864"
+      }
+    },
+    {
+      "case": {
+        "model": "DiscreteStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "DiscreteStamp-cs",
+      "artifact": "DiscreteStamp-cs/DiscreteStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "2a79cc71609ee3e05c2d518b1286074444602dd2758db64cb2d1dc3c817f933b",
+      "generated": {
+        "DiscreteStamp_05evt.c": "02e4f320fad4ae547ef6f7768511632237be24b4e4bca053f7896fe6a451557d",
+        "modelDescription.xml": "ec93c316df0d7d8ba2b93e7a85876bc7767fbc0ad60350dd9b3030635cac0083",
+        "DiscreteStamp_FMU.c": "a4e69db16bf33eecebc91d63de1edf34bb9d78ae93ef83cb50e35535105ee180",
+        "DiscreteStamp_model.h": "621a74d9f963999d62d630d88e5eb36a0ed80df554405f4ebbb53d5b1e897864"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs/DiscreteStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs/fmpy/DiscreteStamp_ARM64.fmu",
+        "source_sha256": "2a79cc71609ee3e05c2d518b1286074444602dd2758db64cb2d1dc3c817f933b",
+        "destination_sha256": "d1d2d85dfde497834742fe1060934e51b4879a3a9ee185b0e4eb01c5d5ac0e79",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "878a6aea04c5c1c1539412639815352876cffd160f19134ed14596469b3df7ca",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-native",
+      "artifact": "ImplicitInput-native/ImplicitInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-me",
+      "artifact": "ImplicitInput-me/ImplicitInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "068c8cb1eb0dfa41dad5955a54360513a53a699a2b57a688b69860c2881d2dfd",
+      "generated": {
+        "modelDescription.xml": "42145fabc0134e825bb4d01d8b3e0a996bd7b8561b776b7a1559ce1c4d4a46ec",
+        "ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "ImplicitInput_model.h": "9f127deb3bb7e9d0b890ff35bad2755d2064da3ac507e6ad923d994965a51656",
+        "ImplicitInput_FMU.c": "ef200ca4db9e9dc5cdd341708a15ede9a1370f7ece620e7a8bcbda15f970d3da"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ImplicitInput-cs",
+      "artifact": "ImplicitInput-cs/ImplicitInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "829809fc07f73735222b2f98eba7e06a57d7d417537e14c9d69b09e63fabd4db",
+      "generated": {
+        "modelDescription.xml": "f1c5755611578af70e309827d2f5600cce9abbb6c9de6c275768baa953d588f6",
+        "ImplicitInput_05evt.c": "72146a2481a8b00c5a462daf11dcf1964fd66982ee84893d5df880436d5cfbb7",
+        "ImplicitInput_model.h": "9f127deb3bb7e9d0b890ff35bad2755d2064da3ac507e6ad923d994965a51656",
+        "ImplicitInput_FMU.c": "ef200ca4db9e9dc5cdd341708a15ede9a1370f7ece620e7a8bcbda15f970d3da"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs/ImplicitInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs/fmpy/ImplicitInput_ARM64.fmu",
+        "source_sha256": "829809fc07f73735222b2f98eba7e06a57d7d417537e14c9d69b09e63fabd4db",
+        "destination_sha256": "c6b6da74df52d41f275b7ec1c46fee8c871255e2c29feee6e2e92b649d8cdf84",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "ec2ffb90d2093e71a130af36e0e17f075bccb4a7ee681229e96360db46576ab8",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-native",
+      "artifact": "ImplicitStamp-native/ImplicitStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-me",
+      "artifact": "ImplicitStamp-me/ImplicitStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "363d6355cbb09fae1d1a0aaf6f872f6b522e9432c9282a4857d097254bbd93d0",
+      "generated": {
+        "modelDescription.xml": "ca132f94d7de272ea426d0a93c92caa2b2f3cd9c4d6b0811cb593601b75b748a",
+        "ImplicitStamp_model.h": "a61855ce88913d9df8efecf9e27139c3b6cf9959ffaa627ce24feb8b63bff569",
+        "ImplicitStamp_FMU.c": "7b92a0366785a5244620e7203d4cf3edc03d18a53371bd56e6bcbb5d8a56cc0b",
+        "ImplicitStamp_05evt.c": "6c9dac37c65df68491fca1f4a96900ffd7bcc47caa37efc3ddb7664b1486e4b3"
+      }
+    },
+    {
+      "case": {
+        "model": "ImplicitStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ImplicitStamp-cs",
+      "artifact": "ImplicitStamp-cs/ImplicitStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "add37dad263b254ac8696f00c9483a56f47e9605e5b41409b58a79eb1c4c5f2f",
+      "generated": {
+        "modelDescription.xml": "fe6af7be6650ffad6d0fac8a4a7e42f8d8762ea19e974f059a5908b613ea1e07",
+        "ImplicitStamp_model.h": "a61855ce88913d9df8efecf9e27139c3b6cf9959ffaa627ce24feb8b63bff569",
+        "ImplicitStamp_FMU.c": "7b92a0366785a5244620e7203d4cf3edc03d18a53371bd56e6bcbb5d8a56cc0b",
+        "ImplicitStamp_05evt.c": "6c9dac37c65df68491fca1f4a96900ffd7bcc47caa37efc3ddb7664b1486e4b3"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs/ImplicitStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs/fmpy/ImplicitStamp_ARM64.fmu",
+        "source_sha256": "add37dad263b254ac8696f00c9483a56f47e9605e5b41409b58a79eb1c4c5f2f",
+        "destination_sha256": "77897ea858e0b4270f338ff7391389d9cf1b04dd23711318858988e617ec0e1c",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "9552829542926846f74dd06ae46a793ef371b8fe6a47d3d9781edb777f919c79",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-native",
+      "artifact": "IntegerCounter-native/IntegerCounter_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "a45155d4bf67f308da5545ba92585729c85e8a46a4cd0cc41aa3c0d86be86486"
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-me",
+      "artifact": "IntegerCounter-me/IntegerCounter.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "898f9df7cd84f8879de0e484d0a3d90ffd65213387a696c997d319ecc605bd7a",
+      "generated": {
+        "modelDescription.xml": "0b1c7367273159f873407174460aa175765f9614af8322ac63273ef8bcbbd1f0",
+        "IntegerCounter_FMU.c": "0dd60a96834c43c6df0577e9b88d1fb3052e3afb14f3d53cc56a91a541ae654e",
+        "IntegerCounter_05evt.c": "1668a29e1ed0cfc99833ac7635b744d9e5954b9299b1d5874374e26c5fdfa178",
+        "IntegerCounter_model.h": "5ce61ddc677facdc2799e4a2287b872bd4352d0388400fd03c72cfaad53b6d39"
+      }
+    },
+    {
+      "case": {
+        "model": "IntegerCounter",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "IntegerCounter-cs",
+      "artifact": "IntegerCounter-cs/IntegerCounter.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "33345d91324f8a53d2034f7dff07458a125203b41313c83a56c0f1200b5449a0",
+      "generated": {
+        "modelDescription.xml": "92442cdea3cd587318fae2ee186b3812a84f7285ea0b22693b1413438f7a8172",
+        "IntegerCounter_FMU.c": "0dd60a96834c43c6df0577e9b88d1fb3052e3afb14f3d53cc56a91a541ae654e",
+        "IntegerCounter_05evt.c": "1668a29e1ed0cfc99833ac7635b744d9e5954b9299b1d5874374e26c5fdfa178",
+        "IntegerCounter_model.h": "5ce61ddc677facdc2799e4a2287b872bd4352d0388400fd03c72cfaad53b6d39"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs/IntegerCounter.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs/fmpy/IntegerCounter_ARM64.fmu",
+        "source_sha256": "33345d91324f8a53d2034f7dff07458a125203b41313c83a56c0f1200b5449a0",
+        "destination_sha256": "4ab9959e33ab2d160bb8bda4cb0b545c4b269d004f0dc58516af83a2e2897962",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "d069108aeda9862e63e7b4b97120c0704c04449623f763754e7dc716968e218a",
+      "worker_csv_sha256": "b446f6f7a8690fc7c9a23d79554d3394cf4ca20945f9ab4efdb330138e9b620a"
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "LocalInput-native",
+      "artifact": "LocalInput-native/LocalInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "LocalInput-me",
+      "artifact": "LocalInput-me/LocalInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "7afe3fa6fa9341f7b9f1a169a6a4f5061f5fe311bcd8ecd5cdfe1d0e090ef8bd",
+      "generated": {
+        "LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "modelDescription.xml": "b274312a1dfc20a6d5c0471a36aaa8c8ef7cb067595fc4cf2efa2bfeba603546",
+        "LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "LocalInput-cs",
+      "artifact": "LocalInput-cs/LocalInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "58dad7d5d7110a83ce019887c2bd99393bf42741207c398fcd34aa983a0710f8",
+      "generated": {
+        "LocalInput_model.h": "2e131deb19486cb0d5a66b4736d895bede8e420eb825616b14340cab84c302ae",
+        "modelDescription.xml": "51575e8890172ff0a67d371b65bb424f0ac462f7296d9ff6212089632ac16e69",
+        "LocalInput_FMU.c": "3077551fb1f9e20c9ca296cb052dbb8616c2e340d52ba9877a2536d9248a2be1",
+        "LocalInput_05evt.c": "c1f60ca2b56d8f740ce8525d11c8c552328099fc28a7d70e2e6996dac9e93fee"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs/LocalInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs/fmpy/LocalInput_ARM64.fmu",
+        "source_sha256": "58dad7d5d7110a83ce019887c2bd99393bf42741207c398fcd34aa983a0710f8",
+        "destination_sha256": "eb75b128983721f3545ccc235e64309064440408eed9f4287681b38dc5247a5f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "2080327f86815a051674f4c1315c91084d7a1731e1c2a7d840b227fc85957fa3",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "LocalStamp-native",
+      "artifact": "LocalStamp-native/LocalStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "LocalStamp-me",
+      "artifact": "LocalStamp-me/LocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "29779aaee287776f35cffc2998b2be43cdde4382a53ff0d3d59148cbdab73845",
+      "generated": {
+        "LocalStamp_FMU.c": "ad8741190a5eccb835e295e3e003aef963f96b1ab3fd2b4fd62dddcd1230491a",
+        "modelDescription.xml": "f9eb880676e3d2857c875543237888c88ee3023f00c2b8924b644b99cafa265b",
+        "LocalStamp_05evt.c": "48ae66287194a7ad3eb4cd4cd4bfe939d685439806d3ea2c034866ffbfcdceeb",
+        "LocalStamp_model.h": "41cefd7644fc329ff3ec43acf1ce407ef7bc3419f6bb53a7711d2c9fc95fb47b"
+      }
+    },
+    {
+      "case": {
+        "model": "LocalStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "LocalStamp-cs",
+      "artifact": "LocalStamp-cs/LocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "803b67b3087b1a387b1674086bc1c35be1551175d84432fce10c42d3eedfe962",
+      "generated": {
+        "LocalStamp_FMU.c": "ad8741190a5eccb835e295e3e003aef963f96b1ab3fd2b4fd62dddcd1230491a",
+        "modelDescription.xml": "473602954ea5ad54b208b29515b2787c14b7a8d7b09880713a97f9280d9f0acc",
+        "LocalStamp_05evt.c": "48ae66287194a7ad3eb4cd4cd4bfe939d685439806d3ea2c034866ffbfcdceeb",
+        "LocalStamp_model.h": "41cefd7644fc329ff3ec43acf1ce407ef7bc3419f6bb53a7711d2c9fc95fb47b"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs/LocalStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs/fmpy/LocalStamp_ARM64.fmu",
+        "source_sha256": "803b67b3087b1a387b1674086bc1c35be1551175d84432fce10c42d3eedfe962",
+        "destination_sha256": "de58cdbd6232fbcb1f4996e019e8bd42eb18b5ecbb8b6983d3234c6230a6bb84",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "82b36bca37fe4140c5a1ca903d8afc2ad8a470dfd19f8d9c3078d04b965df4a4",
+      "worker_csv_sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-native",
+      "artifact": "OutputStateConstant-native/OutputStateConstant_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "8b4444a9163eee55192ccd0d143975da222a8820243775e02290df362eeba9e4"
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-me",
+      "artifact": "OutputStateConstant-me/OutputStateConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "319d607cb7adc6dbbf863e1a84af6c7a647f90044d4bb1ed7f9b1f72c52ad9ee",
+      "generated": {
+        "modelDescription.xml": "5b1a516651bc1a08b27e8051d639f373a932e9009248f7cd0f40cb7b5a08df02",
+        "OutputStateConstant_FMU.c": "a59d457093f2016d65f2b72e5bc4d3ac632811dde109f8e38cf7f3468fa3a2cb",
+        "OutputStateConstant_05evt.c": "4a7512d08d44413d970328dde4e1ba5cb77edf559ed69bb00c5df24e490ef56e",
+        "OutputStateConstant_model.h": "f64cc15cdd1788cd6d3e73e9ccccac3d72a5ebde2a9999ef312eb95abf1a2c99"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateConstant",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateConstant-cs",
+      "artifact": "OutputStateConstant-cs/OutputStateConstant.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "9f2c66dd7b7ced5fa2a8f704439362701025563699ffcf2d63c984cb02ad1917",
+      "generated": {
+        "modelDescription.xml": "a541706570508860927901b95b6a5b0c1e9121db10b33d52af8f5c8559f3b6c1",
+        "OutputStateConstant_FMU.c": "8cddbc7a8879495752c28c50068f72e8a8b7ea45e9a0a2d3488193e4a2823163",
+        "OutputStateConstant_05evt.c": "4a7512d08d44413d970328dde4e1ba5cb77edf559ed69bb00c5df24e490ef56e",
+        "OutputStateConstant_model.h": "f64cc15cdd1788cd6d3e73e9ccccac3d72a5ebde2a9999ef312eb95abf1a2c99"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs/OutputStateConstant.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs/fmpy/OutputStateConstant_ARM64.fmu",
+        "source_sha256": "9f2c66dd7b7ced5fa2a8f704439362701025563699ffcf2d63c984cb02ad1917",
+        "destination_sha256": "e64c3abb8f295bec4b9586495bddb29543c7ae991534f8d2de9c62d98af94ba6",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "45ed71062933ed2d08f0bd803fcd7cde3c2f1f3ec51da74e55ef4cf25407297b",
+      "worker_csv_sha256": "05934d24b3d4ea787262bf9a598ff6321a67732d2ddd02d23b29fefef221b632"
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-native",
+      "artifact": "OutputStateInput-native/OutputStateInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-me",
+      "artifact": "OutputStateInput-me/OutputStateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "8b7d039f8dadbc36cf17b9db6b440ce9df7c2e8e39f0774210ff9913a771f926",
+      "generated": {
+        "modelDescription.xml": "9e5ecaa73c6780c5a50c679ae0d25b02348e67bbd9f9f500c04f43a36c310a3e",
+        "OutputStateInput_05evt.c": "f82847d370680ccf9037665dc49108f6bb43b3e8f0405d60eaabe3e25933c559",
+        "OutputStateInput_FMU.c": "f749757f75684c62ffde3bcb78441b92e282fe78d8c70474ed581f71e3612f0d",
+        "OutputStateInput_model.h": "7da70c146062336ef8fd686be7aed04c728364a28a42e5a168279bcd70e98029"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateInput-cs",
+      "artifact": "OutputStateInput-cs/OutputStateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "fb71cd1019dd1583e38f93a67febe096194fadb4bcc639645c0ce32b5f5e8f33",
+      "generated": {
+        "modelDescription.xml": "f0ba2510c40e4dd089042b9ae32983ea3d58da1aa9ebe98ce0346d350391ec3b",
+        "OutputStateInput_05evt.c": "f82847d370680ccf9037665dc49108f6bb43b3e8f0405d60eaabe3e25933c559",
+        "OutputStateInput_FMU.c": "9cbecab165b8bd0b9cde5ecaabde094f1a0fc54271b577bd19322aacc74ae68d",
+        "OutputStateInput_model.h": "7da70c146062336ef8fd686be7aed04c728364a28a42e5a168279bcd70e98029"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs/OutputStateInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs/fmpy/OutputStateInput_ARM64.fmu",
+        "source_sha256": "fb71cd1019dd1583e38f93a67febe096194fadb4bcc639645c0ce32b5f5e8f33",
+        "destination_sha256": "46724fff0d24b71acc49aa9f8d635e8723bd4832cc13495d84ace4cf7133a6ac",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "325f605a4060c49e4dc3391855c7aa8f4132e4f20c5ea54d4154b211614de0ee",
+      "worker_csv_sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-native",
+      "artifact": "OutputStateStamp-native/OutputStateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-me",
+      "artifact": "OutputStateStamp-me/OutputStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "1763925368eaaddaaeac6e8261a788f1c5da3d3847c5f06e2c2a02f26d125ab6",
+      "generated": {
+        "OutputStateStamp_FMU.c": "a3e7093b743620f07ee8e2623042fda46a1052ca52ccae80c3393cbfe2ba95d9",
+        "modelDescription.xml": "2aab8725dfdc40acb94f6a55ee12408d59f7e8a32ff1ad55e50ea685b420e457",
+        "OutputStateStamp_model.h": "dc7d31deba6daf30b99b9aecaadeadd3559b7bf2fa78248d326abd4e8b1704f8",
+        "OutputStateStamp_05evt.c": "6e138b584aa8bca2fb7ffddcbc8f7cec4ee72b311a81337266b820e78780a9a4"
+      }
+    },
+    {
+      "case": {
+        "model": "OutputStateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "OutputStateStamp-cs",
+      "artifact": "OutputStateStamp-cs/OutputStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "5bc30b68063e260c0ac9facc0a9c169091b969ac3b2cea0b6870d75fd58d5c3a",
+      "generated": {
+        "OutputStateStamp_FMU.c": "cecb5ce9dcd26ee8fca19d432d6dabfd9baecb9bad7770b86fd757d20d841702",
+        "modelDescription.xml": "a76cba330a255b8698f3c64ca64accda1c5de4add451064e4f725b12a24d331f",
+        "OutputStateStamp_model.h": "dc7d31deba6daf30b99b9aecaadeadd3559b7bf2fa78248d326abd4e8b1704f8",
+        "OutputStateStamp_05evt.c": "6e138b584aa8bca2fb7ffddcbc8f7cec4ee72b311a81337266b820e78780a9a4"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs/OutputStateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs/fmpy/OutputStateStamp_ARM64.fmu",
+        "source_sha256": "5bc30b68063e260c0ac9facc0a9c169091b969ac3b2cea0b6870d75fd58d5c3a",
+        "destination_sha256": "c866110a45761a318155e5f7e4d5808212236c08575f7fe9d2cc57a19aad4073",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "55a744eb669766dab12363fb2b4843f59b1e412d452b6043c86b2716e8295bc5",
+      "worker_csv_sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-native",
+      "artifact": "ParameterCapture-native/ParameterCapture_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "68346184c606c281f7709264f89c6beba3d5cc80ea0ff166c386d3cbf4bb914a"
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-me",
+      "artifact": "ParameterCapture-me/ParameterCapture.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "54b974353c0a6b9deb9212a7625e41f75d3845e87584319f21a10b92347046f3",
+      "generated": {
+        "modelDescription.xml": "2482120e22078fc56607f077a103ae52259c05c1620350c4410d22994bcea2c7",
+        "ParameterCapture_model.h": "80bacb35f1ac2a8200376b3fc6f9aaa322e13fa8687da17f5bd39f6100642217",
+        "ParameterCapture_FMU.c": "341c91aee30754f0837fdcf8f0a130f8376fd74ea806d73959afb8a0ecb5fb6e",
+        "ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a"
+      }
+    },
+    {
+      "case": {
+        "model": "ParameterCapture",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ParameterCapture-cs",
+      "artifact": "ParameterCapture-cs/ParameterCapture.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "22083933b31492912329f227cf1587b8c1d3c01a1d64d8118ca175041e2c3012",
+      "generated": {
+        "modelDescription.xml": "8199ed438586e05e53dbf3594c4b6709583b6ff0c87143d37c536785f1cf268d",
+        "ParameterCapture_model.h": "80bacb35f1ac2a8200376b3fc6f9aaa322e13fa8687da17f5bd39f6100642217",
+        "ParameterCapture_FMU.c": "341c91aee30754f0837fdcf8f0a130f8376fd74ea806d73959afb8a0ecb5fb6e",
+        "ParameterCapture_05evt.c": "e2a1c274c3fed6a5a20dffdee647abfead763427196f00ae0742d7555d53ef6a"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs/ParameterCapture.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs/fmpy/ParameterCapture_ARM64.fmu",
+        "source_sha256": "22083933b31492912329f227cf1587b8c1d3c01a1d64d8118ca175041e2c3012",
+        "destination_sha256": "92d87a489060a98a5e049c5bf47c0003852a4aaee1936ce92a9d7de33ab0176f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "cd48373470011c4efcedcb479fc2b3bbe385a4c69627577531a97a45c34fd829",
+      "worker_csv_sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-native",
+      "artifact": "ResetLocalStamp-native/ResetLocalStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-me",
+      "artifact": "ResetLocalStamp-me/ResetLocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "e79aa9c2aac3311329963af16a1fd2bf824f4505fe099099dc05509af7ce6ed0",
+      "generated": {
+        "modelDescription.xml": "79f29cfbe9570506e0a8367b3019aaef24d3fc2684c159724dfaccb7b29a0949",
+        "ResetLocalStamp_model.h": "1cd852fabc4be2712942ca624b026cbb855bf543aee92b7ac34fde52a8d8764c",
+        "ResetLocalStamp_05evt.c": "d2ff9c6ccb788cbf305fd7591da47f2fcdfbb9f3c4e574368244909dd6dbce7a",
+        "ResetLocalStamp_FMU.c": "592145efb45840659e16d1ce468d48699e2d85fd6743c6e74a2f4bb0480248f1"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetLocalStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetLocalStamp-cs",
+      "artifact": "ResetLocalStamp-cs/ResetLocalStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "a44f98ffdb3a517190f3934a3b0ec2f357b5f92fa68f6fe15cf19b55bca7e4d3",
+      "generated": {
+        "modelDescription.xml": "790f8469ebf1190f91450643756db41d1d8c1047f8dcf5096078166a2bec02b9",
+        "ResetLocalStamp_model.h": "1cd852fabc4be2712942ca624b026cbb855bf543aee92b7ac34fde52a8d8764c",
+        "ResetLocalStamp_05evt.c": "d2ff9c6ccb788cbf305fd7591da47f2fcdfbb9f3c4e574368244909dd6dbce7a",
+        "ResetLocalStamp_FMU.c": "3aaa420bf6ee91e3f56d8a81e30d869717f45eb2a92598348aa0e64c3b3ada81"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs/ResetLocalStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs/fmpy/ResetLocalStamp_ARM64.fmu",
+        "source_sha256": "a44f98ffdb3a517190f3934a3b0ec2f357b5f92fa68f6fe15cf19b55bca7e4d3",
+        "destination_sha256": "c7b24391958616a2ad5c730d387afaa21433237cddd850b194f17c68611fcc65",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "90ba69f33cb8ab85eafc397c359a0ba383025408142cafb798c8f38c05007714",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-native",
+      "artifact": "ResetOutputStamp-native/ResetOutputStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-me",
+      "artifact": "ResetOutputStamp-me/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "ef8a9b1aa28ec3a2350182874cbc4acf3600cab4dd93c57fd086391e8087e8af",
+      "generated": {
+        "modelDescription.xml": "2ffdc262937a7c6f0d6b40d057d9b962c731df74e5e64e64931d6ddaedef2ec1",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "ada9fa204d7539b276a410cb08f9e84a695a167d16d234026fe31386207a8d8a"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetOutputStamp-cs",
+      "artifact": "ResetOutputStamp-cs/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "b37d5ff5907da769fb3f2d3dbe6a059cb34ec6847b901eef70d67f3207a19c2e",
+      "generated": {
+        "modelDescription.xml": "fd938a5be43fffdb52bfd1b14e719aa8a9a5f5c4f57e45d95b248c93dffe7419",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "96c2d08fe5b04e728a5b4bc3f33380c46f66c07833191b28f77eac5ab9af8ca0"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs/ResetOutputStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs/fmpy/ResetOutputStamp_ARM64.fmu",
+        "source_sha256": "b37d5ff5907da769fb3f2d3dbe6a059cb34ec6847b901eef70d67f3207a19c2e",
+        "destination_sha256": "a0c2ff7286dbc801039c5a2a9d033228d8c46a4071b3f2e8a8741b778257fa0e",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "bdc2d719aad38f3de44833485c12708c3de37588b39ea27d63a2a0d0e0d7a0c8",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-native",
+      "artifact": "ResetStateStamp-native/ResetStateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-me",
+      "artifact": "ResetStateStamp-me/ResetStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "5265e2f153c704b0e29a38be6c86849c055154a8fb11350ff40e745ee9f9d2c3",
+      "generated": {
+        "modelDescription.xml": "52c27982a02aeee7cdca6d90a71ae47225109d7d9100fe8beee6c88273a371ad",
+        "ResetStateStamp_05evt.c": "719b3ac65462fc74952b15e93fa20c90931cfd3ef59aaa8eb4d6e362ae0d9316",
+        "ResetStateStamp_FMU.c": "767bb5e1fd8416bd746fcd8579ffe58e90eb4d91bfb45bf179a6f33868193b02",
+        "ResetStateStamp_model.h": "eb27793a692570623ba48bcd12dd4581933f7136df76675b74ad1ec70f48ddbe"
+      }
+    },
+    {
+      "case": {
+        "model": "ResetStateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ResetStateStamp-cs",
+      "artifact": "ResetStateStamp-cs/ResetStateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "6bbe8fe466b66f4e7312ab6f2edc2409ceeb178328a59b750bd9cbdb8e68f3b4",
+      "generated": {
+        "modelDescription.xml": "eaf5644340750b975fc0f4d50bca1f0c8828b0335d7738023b5ad18614517401",
+        "ResetStateStamp_05evt.c": "719b3ac65462fc74952b15e93fa20c90931cfd3ef59aaa8eb4d6e362ae0d9316",
+        "ResetStateStamp_FMU.c": "767bb5e1fd8416bd746fcd8579ffe58e90eb4d91bfb45bf179a6f33868193b02",
+        "ResetStateStamp_model.h": "eb27793a692570623ba48bcd12dd4581933f7136df76675b74ad1ec70f48ddbe"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs/ResetStateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs/fmpy/ResetStateStamp_ARM64.fmu",
+        "source_sha256": "6bbe8fe466b66f4e7312ab6f2edc2409ceeb178328a59b750bd9cbdb8e68f3b4",
+        "destination_sha256": "dc7c2b8af252c04edc642472d864b4f15e52adb18748d493b6908ae9f255bccc",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "c3ed156d12926a4f0ad15c39a10d0fdde18f65d9a578796e25adf3afd971222a",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-native",
+      "artifact": "ScheduledResetCS-native/ScheduledResetCS_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "423903c88b9b2fa5307e36e181cc85936eca575afc6fdf9326ca4e37984c120f"
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-me",
+      "artifact": "ScheduledResetCS-me/ScheduledResetCS.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "18781f227194b3f5ae9f495bd2ad610fc49a55d70a8e89d8f58d69600a0d8586",
+      "generated": {
+        "modelDescription.xml": "6cbdbc4655f8d8c353d49ef0a39d1d4ec4e62853a3d0cee46497c487abae496d",
+        "ScheduledResetCS_model.h": "0bf71f1c764944518170357efa663da7108c0f5d7f7daa0a31f2a8a6d49e4616",
+        "ScheduledResetCS_05evt.c": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+        "ScheduledResetCS_FMU.c": "7e2861507c2cfcedd82a9d0fd6cef7864bcafaeec9bf867e102f309c1ffc9a04"
+      }
+    },
+    {
+      "case": {
+        "model": "ScheduledResetCS",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "ScheduledResetCS-cs",
+      "artifact": "ScheduledResetCS-cs/ScheduledResetCS.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "ae3765c4f09b7300186c1d83b9c17495f0b11153910025adab132bd2b47c143a",
+      "generated": {
+        "modelDescription.xml": "97c049b48c79d1d60bf7d1a09a3b8f1a2fefd39535a54f890eaa5306a4a0e11c",
+        "ScheduledResetCS_model.h": "0bf71f1c764944518170357efa663da7108c0f5d7f7daa0a31f2a8a6d49e4616",
+        "ScheduledResetCS_05evt.c": "5c695ec38447a4a778f22b16c7f32bca51ff1bf53f01d65d947d2765756afcd7",
+        "ScheduledResetCS_FMU.c": "003546c4cc4d8837bc4611f27bd373571e6afa198f2488f0d0ad4282a60f6a85"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs/ScheduledResetCS.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs/fmpy/ScheduledResetCS_ARM64.fmu",
+        "source_sha256": "ae3765c4f09b7300186c1d83b9c17495f0b11153910025adab132bd2b47c143a",
+        "destination_sha256": "679a466433487a6f72ace125044f13cecd4f9701c2e8727ae6cb95c5c4efda2f",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "566933c9c8f71a4fe6b9260d09d70d2fb14c9ef9029d115d76bb3d802bba7116",
+      "worker_csv_sha256": "31f8659f2cd7ff88f253d78fb9184a5843dc5b04c0ba6a9565ec68818b905d52"
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "StateInput-native",
+      "artifact": "StateInput-native/StateInput_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "StateInput-me",
+      "artifact": "StateInput-me/StateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "2ee26f4cd016b065db348a54314ed71cfa9844d688985be61031406d744efdaf",
+      "generated": {
+        "modelDescription.xml": "9f908f6d19b77e4d03f4ef7e74267560db1cee93d0ac9423f26c6656ac226df1",
+        "StateInput_FMU.c": "63ef1e1d2aa8f504b7f4bdf37811b7364d5387c47fd4077d076b71c13024b545",
+        "StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "StateInput_model.h": "3eb1f52386e383b817af9ad441fb5971f7eabdfecb0ba66982d180d4357ef052"
+      }
+    },
+    {
+      "case": {
+        "model": "StateInput",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "StateInput-cs",
+      "artifact": "StateInput-cs/StateInput.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "21e21ec9981b68a88802ccaabe663d5f7fb3067410ffc3790524cbdd15c8b13d",
+      "generated": {
+        "modelDescription.xml": "bbedf4995b62683594ce79394ea8f288dcef7a061b5676477963ac3bd18d1131",
+        "StateInput_FMU.c": "63ef1e1d2aa8f504b7f4bdf37811b7364d5387c47fd4077d076b71c13024b545",
+        "StateInput_05evt.c": "984d41e9afb9bc23e7ffe988b4e6a83e9d86394a2018761744d8465ed1da73ec",
+        "StateInput_model.h": "3eb1f52386e383b817af9ad441fb5971f7eabdfecb0ba66982d180d4357ef052"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs/StateInput.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs/fmpy/StateInput_ARM64.fmu",
+        "source_sha256": "21e21ec9981b68a88802ccaabe663d5f7fb3067410ffc3790524cbdd15c8b13d",
+        "destination_sha256": "e0268f028d6659a5c241ac5895a26d18052bcae0fb23a28731e61b9ff3ebd8c4",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "45e340b8a6f0874e98d4296d6ad62fcb04ca1d1e67d664d64accaeadfb8854bd",
+      "worker_csv_sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "native",
+        "repeat": false
+      },
+      "folder": "StateStamp-native",
+      "artifact": "StateStamp-native/StateStamp_res.csv",
+      "artifact_exists": true,
+      "artifact_sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "me",
+        "repeat": false
+      },
+      "folder": "StateStamp-me",
+      "artifact": "StateStamp-me/StateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "c8674ea13f3e68c49c606691094058a4831a04110f36ef88f8fc63bb67f92008",
+      "generated": {
+        "StateStamp_model.h": "fe00de1655486c9a64a26710b954ac9cf440a32365cca31a939a3dfce5ed4c08",
+        "modelDescription.xml": "3fbc4c5cb95be8db0f00688bbd76111decb0d3bef2bee571531093bfb61df8a7",
+        "StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "StateStamp_FMU.c": "d765d2e61ed1e16b975b992cd9e5defabb6cfeb8d3e6a46a8999fef5169ca86d"
+      }
+    },
+    {
+      "case": {
+        "model": "StateStamp",
+        "route": "cs",
+        "repeat": false
+      },
+      "folder": "StateStamp-cs",
+      "artifact": "StateStamp-cs/StateStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "517dc9b77abc799209e12179d98dcc6f086995858c22337c8f49c2f5ec661621",
+      "generated": {
+        "StateStamp_model.h": "fe00de1655486c9a64a26710b954ac9cf440a32365cca31a939a3dfce5ed4c08",
+        "modelDescription.xml": "f0131381280cd3724f93dd8655cb970a9531cb2275bb7b9023510e40b6f41fc9",
+        "StateStamp_05evt.c": "0c7eefae8f04a07e2332c7fbbc001be25ddf17c6db66eb3e57cac28577da0021",
+        "StateStamp_FMU.c": "d765d2e61ed1e16b975b992cd9e5defabb6cfeb8d3e6a46a8999fef5169ca86d"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs/StateStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs/fmpy/StateStamp_ARM64.fmu",
+        "source_sha256": "517dc9b77abc799209e12179d98dcc6f086995858c22337c8f49c2f5ec661621",
+        "destination_sha256": "436a16042376f9cc654a1ccdc70f7ce0b6e7dc55bd05b581adc9d448e043c3dc",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "33e5f5283e57297df282abafdc7fe771ad896443e3caa89e9bf97be4f3320e1f",
+      "worker_csv_sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "case": {
+        "model": "ResetOutputStamp",
+        "route": "cs",
+        "repeat": true
+      },
+      "folder": "ResetOutputStamp-cs-repeat",
+      "artifact": "ResetOutputStamp-cs-repeat/ResetOutputStamp.fmu",
+      "artifact_exists": true,
+      "artifact_sha256": "10b40be30bc762dc0030fbefff49fd8f7e907b5e8ab634ca3f2cc84b34cee126",
+      "generated": {
+        "modelDescription.xml": "aa1610727925f8851f34c7f95e0c758b2c7451e3da460934aa1a6c1abda24c6e",
+        "ResetOutputStamp_model.h": "63d0d74e16ab0cd0e707b31138d51f661099e6265175e1e96fded0856dc9768a",
+        "ResetOutputStamp_05evt.c": "adc4dca31d7000b97b08fad9efc71344fc14a8089b5fb5f1330ea58d74ec6d7e",
+        "ResetOutputStamp_FMU.c": "96c2d08fe5b04e728a5b4bc3f33380c46f66c07833191b28f77eac5ab9af8ca0"
+      },
+      "alias": {
+        "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat/ResetOutputStamp.fmu",
+        "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy/ResetOutputStamp_ARM64.fmu",
+        "source_sha256": "10b40be30bc762dc0030fbefff49fd8f7e907b5e8ab634ca3f2cc84b34cee126",
+        "destination_sha256": "f9b7bedef18e86cf8365d018f81200cc09b4b568f01507aab643b9fd4d0e097d",
+        "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+      },
+      "worker_report_sha256": "c99030332cc694dcc6457091ddb4be56f8dfcf3e5c9dd7125d1cbe61810421cf",
+      "worker_csv_sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-native",
+      "log": "ContinuousOutput-native/compiler.log",
+      "exit": 0,
+      "sha256": "7e323261179b4d9c700a79c600052c8a9d036b6ae66d67aa164e8a5a86e3e702"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-me",
+      "log": "ContinuousOutput-me/compiler.log",
+      "exit": 0,
+      "sha256": "e61aa1e79f19bd608a07f951390e4e9c9e1ed309a57d6fe0889efa10ea158b41"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs",
+      "log": "ContinuousOutput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "80a7365a245237a3570025888a2fe41853e03d65fdb788dd44f5647f66bbb329"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy/ContinuousOutput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy",
+      "log": "ContinuousOutput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "79635a67c81eae35ea454c168f7840514cf409b8d54761a8aeb563b0e2981dff"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-native",
+      "log": "DiscreteConstant-native/compiler.log",
+      "exit": 0,
+      "sha256": "cd8b5ae22f53fca10ad1e8e15e4aac728ca66132c2e4ffbcc5fc3d76a26addfd"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-me",
+      "log": "DiscreteConstant-me/compiler.log",
+      "exit": 0,
+      "sha256": "08aed8b2b1b5b66f838b63e5a0c45bf4ecc822f833cbefc86dbd0991329ab940"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs",
+      "log": "DiscreteConstant-cs/compiler.log",
+      "exit": 0,
+      "sha256": "8aa22f70587185e995eebf68d283357bac1785359ddab01fb7ebf5b4f83bb981"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs/fmpy/DiscreteConstant_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteConstant-cs/fmpy",
+      "log": "DiscreteConstant-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "7fe1f1f91ce045732dc87b288e5715eefce38a66168931bac83bc188f5ffe58d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-native",
+      "log": "DiscreteInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "3990fc2980eb6e7bc1f0aa2598ed8c9c5a07d32c3c29702e9594deafc5bd78ed"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-me",
+      "log": "DiscreteInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "450d8075c5b1b2f2380d4b271356bb3e46e9571912bc25c33d7a474e628aa512"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs",
+      "log": "DiscreteInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "9f5261313242a80891e0a1587acaa4875a3b2681af3a76943e8d77c1c8dc7a17"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs/fmpy/DiscreteInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteInput-cs/fmpy",
+      "log": "DiscreteInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "b5e096b93dddd31885bc7e5cf10f40caef722a19f31e7e66597aebae4b68ddc2"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-native",
+      "log": "DiscreteStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "35b4bfb203e89733f8770bde06cf2229d900eb2dee12df7a414726eec016c241"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-me",
+      "log": "DiscreteStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "98e8d71f82d59d978c8ce106b0e70c7c4517673adf0c50530ff33f22a2392371"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs",
+      "log": "DiscreteStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "ecbfdeeb9b1c3d12715e81792dced8770aa3903ba8063b62a052e4b3c772980c"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs/fmpy/DiscreteStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/DiscreteStamp-cs/fmpy",
+      "log": "DiscreteStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "1198c5e29a1cf98d89da1143431165986b0cb0d95306df2a138190c2b17a4563"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-native",
+      "log": "ImplicitInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "75971f20f91a9bb066c5de0f9852cf730b933d9a105b57e8731d3cd39c37cf4f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-me",
+      "log": "ImplicitInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "1571feda0f8432b806e869130a0beae84a23f040fcacc631e5f1c7a081a3a871"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs",
+      "log": "ImplicitInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "f3fca53eaf326d456ec28aa5bb2ce5da73e5d6ba5aea0881b3639289f7df091d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs/fmpy/ImplicitInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitInput-cs/fmpy",
+      "log": "ImplicitInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "0bb897c60daae19c3aafbf0bc1319506f39ec52a98dad686dd8df9354daf8a1d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-native",
+      "log": "ImplicitStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "af5e0ec0863c47b70165f7f005c61b56e2c82d2232e60aeff3d59b94f80232b0"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-me",
+      "log": "ImplicitStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "4860dcf38aad3d4023ed4fd92d80790a6107ec5d1d00c4041fd00546a18d17b8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs",
+      "log": "ImplicitStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "0ade48afe3822810ee172e4916224d5a08831b649de7e4bc50d85ca602b9375d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs/fmpy/ImplicitStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ImplicitStamp-cs/fmpy",
+      "log": "ImplicitStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "5b65668f3f997bd5be0c10473970b07d4aab73a52107e7eb8a5042d015b1f523"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-native",
+      "log": "IntegerCounter-native/compiler.log",
+      "exit": 0,
+      "sha256": "3dd3831056273f8cd6b483b7c2abf3073a42d80f4f817337a29232be4fa85312"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-me",
+      "log": "IntegerCounter-me/compiler.log",
+      "exit": 0,
+      "sha256": "ed601ff3e44d6ca2d2fe64a32393698e02e686fc4cf85ef48c76e1f5da866f91"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs",
+      "log": "IntegerCounter-cs/compiler.log",
+      "exit": 0,
+      "sha256": "ae2b26dd3b50933cdfc27ef7c1250a7ffaa005531bda4737f322347fb10592a9"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs/fmpy/IntegerCounter_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/IntegerCounter-cs/fmpy",
+      "log": "IntegerCounter-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "510ad7c0bbc6626484a37b12f0772cbd6a125a8c31763840afc919e5a8054959"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-native",
+      "log": "LocalInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "e6d5e9a08c8fe5b2fe48bda4b51581c8bcd29ff4a8a9b047da2a8c765287ca27"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-me",
+      "log": "LocalInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "53578e0a2e53dc50360a60980cd122c4b2678ab89f3fff10d720b93bf76875e4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs",
+      "log": "LocalInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "b7d178e99d438e38e35958f88f3a391b4174b2b76f284989ed36b78311c048f4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs/fmpy/LocalInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalInput-cs/fmpy",
+      "log": "LocalInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "5791544ae95dbc0dcc0b9bc4f510df41f0fdae36cfbe7db275b550624c3fa158"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-native",
+      "log": "LocalStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "55989805eddfe37a4736f9574cc3b79b3daba562e075217c70ee884428934b48"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-me",
+      "log": "LocalStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "663ba8e3626e59c2d2722a72e51f563b2a297935908b877b7b5bb1e1c266d3d4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs",
+      "log": "LocalStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "a2c962efb01bf4c90d0324bd3a6a9fd5dd9faaeb92f196207f86be50ccad72c4"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs/fmpy/LocalStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/LocalStamp-cs/fmpy",
+      "log": "LocalStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "bfbd3a26961640a2647b25e301ad5c1da8f6db6a591c0beaacb9a807d519888d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-native",
+      "log": "OutputStateConstant-native/compiler.log",
+      "exit": 0,
+      "sha256": "b208e2f576ae53b9914f76700498148eb7e7b73cbba3640f4b4c339307721434"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-me",
+      "log": "OutputStateConstant-me/compiler.log",
+      "exit": 0,
+      "sha256": "51187175f14697c44f46c1dd7607e033e484af521a79952594df7ac2e3b0b25f"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs",
+      "log": "OutputStateConstant-cs/compiler.log",
+      "exit": 0,
+      "sha256": "dd35f356ff8c0c2959df611851f45e2e1f2ae2cfeefe3e725c7a458fda6d4d81"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs/fmpy/OutputStateConstant_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateConstant-cs/fmpy",
+      "log": "OutputStateConstant-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "400aa35ebe4711ae122348f3a3ee760eff2857df484c345c51ea7ab66f07a873"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-native",
+      "log": "OutputStateInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "b64082adafa435da92db813c9fbd91ad4d598653561947a417a89f9a9f23c588"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-me",
+      "log": "OutputStateInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "e07142ae5098f0dd61ba13ee1788050e2a86820eaa8b1c407441b61136730ebc"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs",
+      "log": "OutputStateInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "6f92c09e7efe53dd3756545fbc69ed5d96efb1c1a47a7e4ba299917c27437625"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs/fmpy/OutputStateInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateInput-cs/fmpy",
+      "log": "OutputStateInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "7ce9c6c4418e373e3df58043d2d0e4bd529a2c4688c332e922e01c4fa069aa68"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-native",
+      "log": "OutputStateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "a121620c9dad33fa3bca6f4a633656e1c55bd60f823a590d7ba513aed41145d0"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-me",
+      "log": "OutputStateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "6dff2989b064a193f45832fabce3e2cd7b9d1738ca0eb2b65c8d93465e55dc20"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs",
+      "log": "OutputStateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "e79776c47d6478d99d63d5ce9edb7efa9d99e9905b2e6aaf5af56094ee67fc3b"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs/fmpy/OutputStateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/OutputStateStamp-cs/fmpy",
+      "log": "OutputStateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "0e89516c89ae91245dfb51706a4dddc6cf4a2dcb1e863ca98c0ed9fbdaca8ca2"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-native",
+      "log": "ParameterCapture-native/compiler.log",
+      "exit": 0,
+      "sha256": "74961408825788f0de5905e734cb75268eaa524ca58d267bb4da6b94a7041be8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-me",
+      "log": "ParameterCapture-me/compiler.log",
+      "exit": 0,
+      "sha256": "77feeb0df136789ff85c510f092236c03f333ca417ae472b7f204e4433cc8ea2"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs",
+      "log": "ParameterCapture-cs/compiler.log",
+      "exit": 0,
+      "sha256": "837285a10df4c0c014c5bdd494a94c0b5fdc481af727273ebeec2475c6056b55"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs/fmpy/ParameterCapture_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ParameterCapture-cs/fmpy",
+      "log": "ParameterCapture-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "7fdef0b1ed7faefe9ca64196e4f8e3f7937594c9188893646bfc4beb5dad00d8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-native",
+      "log": "ResetLocalStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "0d0325073557db8bee3bed8074a6dfd02a799f10775918b6dc2e964ac2060337"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-me",
+      "log": "ResetLocalStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "aa26db367b008c20f60444c2e929cf7028e400d25dda2d381d29acd75f41feed"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs",
+      "log": "ResetLocalStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "264ef5f30cbb7ccfc79e74324df42dd01cc0c411818eac85728abecbf237d5e8"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs/fmpy/ResetLocalStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetLocalStamp-cs/fmpy",
+      "log": "ResetLocalStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "e572355dbfb9d42a01ebda6d3245da007a6c7e91450055f79db74b2bba733d8a"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-native",
+      "log": "ResetOutputStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "f41f9ce2fdeafdf539e627e1f6e5090901f58b7cffb2d237302a578c8d4b5928"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-me",
+      "log": "ResetOutputStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "52591fe53c01e845d29d99268daf811620cc2b4909e7494fd4175f30a258b874"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs",
+      "log": "ResetOutputStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "b052a3a381dbd935a5d2de4ae2b299d3c2717e7c42f691ea10539d9fbb1d61ec"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs/fmpy/ResetOutputStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs/fmpy",
+      "log": "ResetOutputStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "eac002ef47ead1c28374f342d1d0963a513f6a72b671400a6882bb05d37cae62"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-native",
+      "log": "ResetStateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "97d878c68277d52c4c32aec86f11dd0eee1c3cc160c72cd5456b3befe0f39072"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-me",
+      "log": "ResetStateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "1ded713be6624b9870467d0e9a24481005dfbed3911121a2aa8d8e3221d8781b"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs",
+      "log": "ResetStateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "ce5437d3b697a458800ec50557ab6fead79c46a050e50f1fc661f271bab0e880"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs/fmpy/ResetStateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetStateStamp-cs/fmpy",
+      "log": "ResetStateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "d8c09cc8ec518e44c57b6bd8aa966cc9a8c160774bb04950fbe446653dbac953"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-native",
+      "log": "ScheduledResetCS-native/compiler.log",
+      "exit": 0,
+      "sha256": "e0c751d054d0980d4791a65fad76ffceacb887f2fe6e9cbfd39e8cb87845edee"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-me",
+      "log": "ScheduledResetCS-me/compiler.log",
+      "exit": 0,
+      "sha256": "ed8715e9a4df04a2d8501524ddff7e5f7cb68e7d34ab0744f30cb2bd2bb7ad52"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs",
+      "log": "ScheduledResetCS-cs/compiler.log",
+      "exit": 0,
+      "sha256": "b513179da20ae75f384813b9279b844185845231a27ad5a633021aef30634b72"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs/fmpy/ScheduledResetCS_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ScheduledResetCS-cs/fmpy",
+      "log": "ScheduledResetCS-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "8bcbf37318ad247912cef622fbac162f88a858323b92e88df65ffd78884cbe77"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-native",
+      "log": "StateInput-native/compiler.log",
+      "exit": 0,
+      "sha256": "5471e4eff0657f581c1c799411fc85e5d4c05391099ff1700741cc17c2ef4a5e"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-me",
+      "log": "StateInput-me/compiler.log",
+      "exit": 0,
+      "sha256": "94fac6be39083539f91d2d0d926ee29887134854e0e6b0042c93f7694249ec3d"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs",
+      "log": "StateInput-cs/compiler.log",
+      "exit": 0,
+      "sha256": "e452219fca56ba961f9a172f6cb22390f62d4c6aad96465ebcf2e753d0ca14cc"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs/fmpy/StateInput_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateInput-cs/fmpy",
+      "log": "StateInput-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "44d772b088fe2a70ba77f02e41bca3a73ed3bc97cd904ae92db4bda8d3c2a9c1"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-native",
+      "log": "StateStamp-native/compiler.log",
+      "exit": 0,
+      "sha256": "bc1c2aa2827561edcdb29e19a4d95ccffe332479693bc916ff49493ddca592bb"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-me",
+      "log": "StateStamp-me/compiler.log",
+      "exit": 0,
+      "sha256": "ebee49b2ac33c3264dca6bda1212c1c5ff88e6a73cd03bfa90f1b008ed84a03e"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs",
+      "log": "StateStamp-cs/compiler.log",
+      "exit": 0,
+      "sha256": "ce1ffee14af924451456989a6b82b26ca9ff07fa9cd6a96bc209bc5b77280499"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs/fmpy/StateStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-cs/fmpy",
+      "log": "StateStamp-cs/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "e94f580fd281eac4d9f17ea2ccff37e581d7fed9faddd1074f1abcce9888cdf2"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "run.mos"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat",
+      "log": "ResetOutputStamp-cs-repeat/compiler.log",
+      "exit": 0,
+      "sha256": "357a6001dbbfda2befcfb3a175d2846a190afb34fe54f0502e9b12ba76869c9c"
+    },
+    {
+      "argv": [
+        "/Users/USER/Developer/om-macos-rebuild-20261102-01/fmi-acceptance-20261101-01/fmpy-venv/bin/python",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/run-discrete-output-repair.py",
+        "--worker",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy/ResetOutputStamp_ARM64.fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy"
+      ],
+      "cwd": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ResetOutputStamp-cs-repeat/fmpy",
+      "log": "ResetOutputStamp-cs-repeat/fmpy/worker.log",
+      "exit": 0,
+      "sha256": "0991f2eb1b8ac4abb76fb2820c1e422da3ea0946bd80d62758354825c747bc9e"
+    }
+  ],
+  "validation_environment": {
+    "PATH": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "OM_VALIDATION_PATH": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "DEVELOPER_DIR": "/Applications/Xcode.app/Contents/Developer",
+    "CMAKE_GENERATOR": "Ninja"
+  }
+}

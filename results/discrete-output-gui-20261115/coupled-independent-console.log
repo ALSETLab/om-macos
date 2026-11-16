@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "compared_grid_points": 7026,
+  "worst_sampled_error": 3.7810314376542117e-10,
+  "worst_native_error": 5.730577675217667e-10,
+  "worst_cross_host_error": 2.5590640717609858e-14,
+  "worst_float_report_difference": 6.773985650840427e-16,
+  "identical_repeats": 8,
+  "effective_solver_tolerance_instances": 48
+}

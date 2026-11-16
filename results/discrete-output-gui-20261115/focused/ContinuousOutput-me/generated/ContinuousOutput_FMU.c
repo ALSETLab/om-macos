@@ -1,0 +1,170 @@
+#include "ContinuousOutput_FMU.h"
+
+// include fmu header files, typedefs and macros
+#include <stdio.h>
+#include <string.h>
+#include <assert.h>
+#include "openmodelica.h"
+#include "openmodelica_func.h"
+#include "util/omc_error.h"
+#include "ContinuousOutput_functions.h"
+
+#include "simulation/solver/events.h"
+
+// Set values for all variables that define a start value
+OMC_DISABLE_OPT
+void setDefaultStartValues(ModelInstance *comp) {
+  put_real_element(0.0, 0, &comp->fmuData->modelData->realVarsData[0].attribute.start);
+}
+// Set values for all variables that define a start value
+OMC_DISABLE_OPT
+void setStartValues(ModelInstance *comp) {
+  put_real_element(comp->fmuData->localData[0]->realVars[0], 0, &comp->fmuData->modelData->realVarsData[0].attribute.start);
+}
+
+
+// implementation of the Model Exchange functions
+// Used to set the next time event, if any.
+void eventUpdate(ModelInstance* comp, fmi2EventInfo* eventInfo) {
+}
+
+static const int realAliasIndexes[1] = {
+  0
+};
+
+fmi2Real getReal(ModelInstance* comp, const fmi2ValueReference vr) {
+  if (vr < 1) {
+    return comp->fmuData->localData[0]->realVars[vr];
+  }
+  if (vr < 1) {
+    return comp->fmuData->simulationInfo->realParameter[vr-1];
+  }
+  if (vr < 2) {
+    int ix = realAliasIndexes[vr-1];
+    return ix>=0 ? getReal(comp, ix) : -getReal(comp, -(ix+1));
+  }
+  return NAN;
+}
+
+fmi2Status setReal(ModelInstance* comp, const fmi2ValueReference vr, const fmi2Real value) {
+  // set start value attribute for all variable that has start value, till initialization mode
+  if (vr < 1 && (comp->state == model_state_instantiated || comp->state == model_state_initialization_mode)) {
+    put_real_element(value, 0, &comp->fmuData->modelData->realVarsData[vr].attribute.start);
+  }
+  if (vr < 1) {
+    comp->fmuData->localData[0]->realVars[vr] = value;
+    return fmi2OK;
+  }
+  if (vr < 1) {
+    comp->fmuData->simulationInfo->realParameter[vr-1] = value;
+    return fmi2OK;
+  }
+  if (vr < 2) {
+    int ix = realAliasIndexes[vr-1];
+    return ix >= 0 ? setReal(comp, ix, value) : setReal(comp, -(ix+1), -value);
+  }
+  return fmi2Error;
+}
+
+fmi2Integer getInteger(ModelInstance* comp, const fmi2ValueReference vr) {
+  if (vr < 0) {
+    return comp->fmuData->localData[0]->integerVars[vr];
+  }
+  if (vr < 0) {
+    return comp->fmuData->simulationInfo->integerParameter[vr-0];
+  }
+  return 0;
+}
+
+fmi2Status setInteger(ModelInstance* comp, const fmi2ValueReference vr, const fmi2Integer value) {
+  // set start value attribute for all variable that has start value, till initialization mode
+  if (vr < 0 && (comp->state == model_state_instantiated || comp->state == model_state_initialization_mode)) {
+    comp->fmuData->modelData->integerVarsData[vr].attribute.start = value;
+  }
+  if (vr < 0) {
+    comp->fmuData->localData[0]->integerVars[vr] = value;
+    return fmi2OK;
+  }
+  if (vr < 0) {
+    comp->fmuData->simulationInfo->integerParameter[vr-0] = value;
+    return fmi2OK;
+  }
+  return fmi2Error;
+}
+fmi2Boolean getBoolean(ModelInstance* comp, const fmi2ValueReference vr) {
+  switch (vr) {
+    default:
+      return fmi2False;
+  }
+}
+
+fmi2Status setBoolean(ModelInstance* comp, const fmi2ValueReference vr, const fmi2Boolean value) {
+  switch (vr) {
+    default:
+      return fmi2Error;
+  }
+  return fmi2OK;
+}
+
+fmi2String getString(ModelInstance* comp, const fmi2ValueReference vr) {
+  switch (vr) {
+    default:
+      return "";
+  }
+}
+
+fmi2Status setString(ModelInstance* comp, const fmi2ValueReference vr, fmi2String value) {
+  switch (vr) {
+    default:
+      return fmi2Error;
+  }
+  return fmi2OK;
+}
+
+fmi2Status setExternalFunction(ModelInstance* c, const fmi2ValueReference vr, const void* value){
+  switch (vr) {
+    default:
+      return fmi2Error;
+  }
+  return fmi2OK;
+}
+
+/* function maps input references to a input index used in partialDerivatives */
+fmi2ValueReference mapInputReference2InputNumber(const fmi2ValueReference vr) {
+    switch (vr) {
+      default:
+        return -1;
+    }
+}
+/* function maps output references to a input index used in partialDerivatives */
+fmi2ValueReference mapOutputReference2OutputNumber(const fmi2ValueReference vr) {
+    switch (vr) {
+      case 0: return 0; break;
+      default:
+        return -1;
+    }
+}
+/* function maps output references to an internal output Real derivatives */
+fmi2ValueReference mapOutputReference2RealOutputDerivatives(const fmi2ValueReference vr) {
+    switch (vr) {
+      case 0: return -1; break;
+      default:
+        return -1;
+    }
+}
+/* function maps initialUnknowns UnknownVars ValueReferences to an internal partial derivatives index */
+fmi2ValueReference mapInitialUnknownsdependentIndex(const fmi2ValueReference vr) {
+    switch (vr) {
+      case 0: return 0; break;
+      default:
+        return -1;
+    }
+}
+/* function maps initialUnknowns knownVars ValueReferences to an internal partial derivatives index */
+fmi2ValueReference mapInitialUnknownsIndependentIndex(const fmi2ValueReference vr) {
+    switch (vr) {
+      default:
+        return -1;
+    }
+}
+

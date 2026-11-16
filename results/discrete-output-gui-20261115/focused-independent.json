@@ -1,0 +1,669 @@
+{
+  "status": "PASS",
+  "script_sha256": "9db16cf31c150b3fe16ad396d6afbd0ea17b4575e47d2bc4d75ee2bebd3e56b9",
+  "reference_sha256": "679b6d4add4474f41cd5e7caddb3477c32efa86aa6ad3dc566e69cb733fe6434",
+  "summary_sha256": "4b8364856c2e550e4a1f10bda702fd15434fd9e428a27cb508b36b250c3031de",
+  "cases": [
+    {
+      "folder": "ContinuousOutput-native",
+      "status": "PASS",
+      "points": 16,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ContinuousOutput-me",
+      "status": "PASS",
+      "continuous_refs": [
+        0
+      ],
+      "discrete_refs": [],
+      "mapping": {
+        "0": -1
+      }
+    },
+    {
+      "folder": "ContinuousOutput-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        3
+      ],
+      "discrete_refs": [],
+      "mapping": {
+        "3": 2
+      },
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ContinuousOutput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteConstant-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteConstant-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "DiscreteConstant-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteConstant.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteInput-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteInput-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        2
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "DiscreteInput-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        2
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteInput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "DiscreteStamp-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "DiscreteStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/DiscreteStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ImplicitInput-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ImplicitInput-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        2
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "ImplicitInput-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        2
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitInput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ImplicitStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ImplicitStamp-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "ImplicitStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ImplicitStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "IntegerCounter-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "IntegerCounter-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {}
+    },
+    {
+      "folder": "IntegerCounter-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/IntegerCounter.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "LocalInput-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "LocalInput-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {}
+    },
+    {
+      "folder": "LocalInput-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalInput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "LocalStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "LocalStamp-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {}
+    },
+    {
+      "folder": "LocalStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/LocalStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateConstant-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateConstant-me",
+      "status": "PASS",
+      "continuous_refs": [
+        3
+      ],
+      "discrete_refs": [
+        4
+      ],
+      "mapping": {
+        "3": -1
+      }
+    },
+    {
+      "folder": "OutputStateConstant-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        4
+      ],
+      "discrete_refs": [
+        5
+      ],
+      "mapping": {
+        "4": 3
+      },
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateConstant.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateInput-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateInput-me",
+      "status": "PASS",
+      "continuous_refs": [
+        4
+      ],
+      "discrete_refs": [
+        5
+      ],
+      "mapping": {
+        "4": -1
+      }
+    },
+    {
+      "folder": "OutputStateInput-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        5
+      ],
+      "discrete_refs": [
+        6
+      ],
+      "mapping": {
+        "5": 3
+      },
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateInput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "OutputStateStamp-me",
+      "status": "PASS",
+      "continuous_refs": [
+        3
+      ],
+      "discrete_refs": [
+        4
+      ],
+      "mapping": {
+        "3": -1
+      }
+    },
+    {
+      "folder": "OutputStateStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        4
+      ],
+      "discrete_refs": [
+        5
+      ],
+      "mapping": {
+        "4": 3
+      },
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/OutputStateStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ParameterCapture-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ParameterCapture-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "ParameterCapture-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        1
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ParameterCapture.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetLocalStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetLocalStamp-me",
+      "status": "PASS",
+      "continuous_refs": [
+        2
+      ],
+      "discrete_refs": [],
+      "mapping": {
+        "2": -1
+      }
+    },
+    {
+      "folder": "ResetLocalStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        3
+      ],
+      "discrete_refs": [],
+      "mapping": {
+        "3": 2
+      },
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetLocalStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetOutputStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetOutputStamp-me",
+      "status": "PASS",
+      "continuous_refs": [
+        3
+      ],
+      "discrete_refs": [
+        4
+      ],
+      "mapping": {
+        "3": -1
+      }
+    },
+    {
+      "folder": "ResetOutputStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        4
+      ],
+      "discrete_refs": [
+        5
+      ],
+      "mapping": {
+        "4": 3
+      },
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetOutputStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetStateStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "2.220446049250313080847263336181640625E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetStateStamp-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        3
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "ResetStateStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        3
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetStateStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ScheduledResetCS-native",
+      "status": "PASS",
+      "points": 17,
+      "max_abs": "1.729453023798255797935704161439215533073625E-11",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ScheduledResetCS-me",
+      "status": "PASS",
+      "continuous_refs": [
+        5,
+        6
+      ],
+      "discrete_refs": [
+        7,
+        8
+      ],
+      "mapping": {
+        "5": -1,
+        "6": -1
+      }
+    },
+    {
+      "folder": "ScheduledResetCS-cs",
+      "status": "PASS",
+      "continuous_refs": [
+        9,
+        10
+      ],
+      "discrete_refs": [
+        11,
+        12
+      ],
+      "mapping": {
+        "9": 6,
+        "10": 7
+      },
+      "points": 5,
+      "max_abs": "1.501560069874885037217530888520151276991625E-11",
+      "derivative_points": 10,
+      "max_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+      "loaded_binary": "binaries/darwin64/ScheduledResetCS.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "StateInput-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "0",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "StateInput-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        4
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "StateInput-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        4
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "0",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateInput.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "StateStamp-native",
+      "status": "PASS",
+      "points": 18,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "StateStamp-me",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        3
+      ],
+      "mapping": {}
+    },
+    {
+      "folder": "StateStamp-cs",
+      "status": "PASS",
+      "continuous_refs": [],
+      "discrete_refs": [
+        3
+      ],
+      "mapping": {},
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 0,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/StateStamp.dylib",
+      "pr22_csv_identical": true
+    },
+    {
+      "folder": "ResetOutputStamp-cs-repeat",
+      "status": "PASS",
+      "continuous_refs": [
+        4
+      ],
+      "discrete_refs": [
+        5
+      ],
+      "mapping": {
+        "4": 3
+      },
+      "points": 5,
+      "max_abs": "1.1102230246251565404236316680908203125E-16",
+      "derivative_points": 5,
+      "max_derivative_abs": "0",
+      "loaded_binary": "binaries/darwin64/ResetOutputStamp.dylib",
+      "pr22_csv_identical": true
+    }
+  ],
+  "artifacts": 58,
+  "native_points": 339,
+  "fmi_points": 100,
+  "derivative_points": 45,
+  "mapping_checks": 39,
+  "workers": 20,
+  "max_abs": "1.729453023798255797935704161439215533073625E-11",
+  "max_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+  "pr22_native_identities": 19,
+  "pr22_cs_identities": 20,
+  "candidate_repeat_identity": true
+}
