@@ -1,0 +1,20 @@
+{
+  "environment": {
+    "OM_BUILD_ROOT": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01",
+    "CCACHE_DISABLE": "1"
+  },
+  "recipe_sha256": {
+    "scripts/run-gui-trial.sh": "0a174b3e318b3d5824b4b027b5967f4262eff1fd19eb5e3da39b133590663010",
+    "scripts/build-cocoa-plugin.py": "e2c40fd723270913b3432d0fa6a4da4641eef608b248bcc10b8df47e2c93cde3",
+    "scripts/prepare-full-compiler-source.py": "f80e9c5cde12712096b51987df9e20193a1f4ecde197ea4dbf5f6ab3ecae36c1",
+    "scripts/stage-gui-candidate-source.py": "eda22465dca25237205e4ed672c8c259c19317c3871430094dd854cfdf09b5cd",
+    "research/DISCRETE-OUTPUT-GUI.json": "08e424a1a194dc606bc89a1b0ff2c1e074cada596cf7591f6a7227af32be3d7b",
+    "research/discrete-output-candidate.patch": "30f48ec774bbb285a3c566b34b96ae4693d6cfe4b710783a105b0e99fceb28e2"
+  },
+  "command": [
+    "bash",
+    "scripts/run-gui-trial.sh",
+    "build"
+  ],
+  "scope": "Normal complete fresh GUI/compiler build with existing pinned Homebrew Qt dependencies"
+}

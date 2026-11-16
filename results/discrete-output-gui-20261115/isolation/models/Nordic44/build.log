@@ -1,0 +1,12 @@
+true
+""
+true
+""
+"3.1.0"
+"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/OpenIPSL 3.1.0/package.mo"
+true
+""
+{"-d=initialization", "--daeMode=true", "--tearingMethod=minimalTearing", "-n=4", "--std=3.4"}
+{"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/models/Nordic44/Nordic44_MinimalTearing", "Nordic44_MinimalTearing_init.xml"}
+"Warning: The model contains alias variables with redundant start and/or conflicting nominal values. It is recommended to resolve the conflicts, because otherwise the system could be hard to solve. To print the conflicting alias sets and the chosen candidates please use -d=aliasConflicts.
+"

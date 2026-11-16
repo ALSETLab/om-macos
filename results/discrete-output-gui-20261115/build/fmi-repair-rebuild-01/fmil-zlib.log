@@ -1,0 +1,2 @@
+libtool: warning: 'libfmilib.a(xmltok_impl.c.o)' has no symbols
+libtool: warning: 'libfmilib.a(xmltok_ns.c.o)' has no symbols

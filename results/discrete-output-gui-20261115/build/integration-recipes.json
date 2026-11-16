@@ -1,0 +1,13 @@
+{
+  "files": {
+    "native/om-launch.c": "6772c1156690a8ebeb80bbe48d479ca7113fb467856f4db813dbe0d33a501bd9",
+    "native/configure-profile.cpp": "c07707a830712d0ce6b76319420834892f22ee3d42f1edff2993650b0ca590ef",
+    "scripts/build-native-package.py": "551fc62220745110eff897cbac24e08c95513a182d392763c63c4d43902adf29",
+    "scripts/check-package-isolation.py": "dae7d194b73df7a3825028420825d445e095ce313e647a8a275ebedacc260cb3",
+    "scripts/stage-gui-preview-inputs.py": "38bbd07b76941c1a11b4f612f56a1f20aa2f16360faf85870e4f37d7f2be1905",
+    "models/PreviewDecay.mo": "5ca341db3f730e11b60477028fb740cadbf248d562229d1120a5078cf1423948"
+  },
+  "profile_name": "OpenModelica-1.27.2-discrete-output-20261115",
+  "bundle_identifier": "org.alsetlab.openmodelica.preview.discreteoutput20261115",
+  "scope": "Recorded before packaging/GUI execution; baseline default profile identifiers retained in source"
+}

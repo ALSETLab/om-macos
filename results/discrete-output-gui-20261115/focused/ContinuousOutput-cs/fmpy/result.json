@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETED",
+  "fmu_sha256": "18db3a0f5e0a448351092aa2d291817cf3e92b3029daa471f828d71991296be6",
+  "fmpy_version": "0.3.32",
+  "derivatives": [
+    {
+      "time": 0.0,
+      "name": "y",
+      "value": 1.0
+    },
+    {
+      "time": 0.25,
+      "name": "y",
+      "value": 1.0
+    },
+    {
+      "time": 0.75,
+      "name": "y",
+      "value": 1.0
+    },
+    {
+      "time": 1.25,
+      "name": "y",
+      "value": 1.0
+    },
+    {
+      "time": 1.75,
+      "name": "y",
+      "value": 1.0
+    }
+  ],
+  "variables": [
+    {
+      "name": "y",
+      "reference": 3,
+      "type": "Real",
+      "causality": "output",
+      "variability": "continuous"
+    }
+  ],
+  "continuous_outputs": [
+    "y"
+  ],
+  "maxOutputDerivativeOrder": 1,
+  "csv_sha256": "f5a20d047730a671167a33bf2d57114e5afb10c24fb73b5e163d261c82e8107c"
+}

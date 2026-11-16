@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "source": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/final-preview/OpenModelica 1.27.2 Preview.app",
+  "app": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app",
+  "entries": 15623,
+  "payload_symlinks_modes_identical": true,
+  "fresh_build_machine_code": [
+    {
+      "source": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/Applications/OMEdit.app/Contents/MacOS/OMEdit",
+      "packaged": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/OMEdit.bin",
+      "source_sha256": "48e1ad66f1fa269d11c91171e91541bb5842c17d28585e1a0e4b71ee61b44419",
+      "packaged_sha256": "f4ab86354e86896de8e1c76fc20d34e99520349722345a490e401d58fb0e3b9b",
+      "text_sha256": "9a3aac927fba5d4e5b7b78f2f42cdf8483f3dd071f97aef1398b97876feb1cca",
+      "unchanged_machine_code": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/lib/omc/libOpenModelicaCompiler.dylib",
+      "packaged": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib",
+      "source_sha256": "98876d9fae73861e94ee2befd432b233b1facee9a40aee5543e5955152614672",
+      "packaged_sha256": "51217bd32a3e8c8cba3bf3642560cc058f27985ef0163b2a79e4e9d12eef719d",
+      "text_sha256": "4b636955fc353bc6ff991ef1cf5fcd2655add848c96cf2012257bf2619d82138",
+      "unchanged_machine_code": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/install-gui-v1.27.2-apple-04/bin/omc",
+      "packaged": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+      "source_sha256": "64d69a8a113da8da7adc3cfc0951c3531d3503bc4febe4c9245c4df87013fbdd",
+      "packaged_sha256": "14d438ea7b80ca4044dfaf3837a5c137f8f19f32d38ee3874a5f0d5781dd7218",
+      "text_sha256": "cbfc0a1860a532024efd82c2c49ff9986bc9b49f1280f6d87e5c8bee908a4e6e",
+      "unchanged_machine_code": true
+    },
+    {
+      "source": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/cocoa/qt-cocoa-6.12.0-fix01/build/plugins/platforms/libqcocoa.dylib",
+      "packaged": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/PlugIns/platforms/libqcocoa.dylib",
+      "source_sha256": "59acc85cdc03c2e5dd1331f94a39e3f186c8cb2b8102eb75e888432e27377c98",
+      "packaged_sha256": "8626969c84a719d7928c48db447b0b996a3a37e848842c7c02f6eb017116ce53",
+      "text_sha256": "2c24ca2bea21c072b2b5a3eaf08ade5c291923dcf1f1f4b409aff8694132618a",
+      "unchanged_machine_code": true
+    }
+  ]
+}

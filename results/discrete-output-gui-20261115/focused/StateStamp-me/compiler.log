@@ -1,0 +1,19 @@
+dyld[4078]: <AD9E40E8-EF99-3481-A4D0-FEEBCC65EB16> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc
+dyld[4078]: <5F61ADEE-69B5-38EB-85B8-84551F3C6AC2> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaCompiler.dylib
+dyld[4078]: <7CE8DE60-343F-3C58-8E99-A84F3D863D79> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libintl.8.dylib
+dyld[4078]: <0FADF22F-CAB1-3CB0-8C2D-C1512546AB4E> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libOpenModelicaRuntimeC.dylib
+dyld[4078]: <81B5C9D2-AFA6-3790-88A7-29B9ACADE5E0> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/lib/omc/libomcgc.dylib
+true
+""
+"Check of StateStamp completed successfully.
+Class StateStamp has 2 equation(s) and 2 variable(s).
+1 of these are trivial equation(s)."
+""
+true
+""
+"/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/StateStamp-me/StateStamp.fmu"
+"[/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+[/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/Differentiate.mo:210:7-210:149:writable] Error: Derivative of expression \"der(x) - 1.0\" w.r.t. \"x\" is non-existent.
+[/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMCompiler/Compiler/BackEnd/ExpressionSolve.mo:195:9-195:216:writable] Error: Internal error Failed to solve \"der(x) = 1.0\" w.r.t. \"x\"
+"

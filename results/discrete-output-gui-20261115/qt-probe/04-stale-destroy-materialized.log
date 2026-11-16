@@ -1,0 +1,37 @@
+dyld[88111]: <1AD35387-967C-340D-B15C-58385FED4653> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtWidgets.framework/Versions/A/QtWidgets
+dyld[88111]: <6826808D-D114-3B5A-9766-4A3E266EE17D> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtGui.framework/Versions/A/QtGui
+dyld[88111]: <305A2291-8413-398E-BA69-F20BE98B4A60> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtCore.framework/Versions/A/QtCore
+dyld[88111]: <27D1BA34-5D60-3DE0-8F3B-00BCF5E09139> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libglib-2.0.0.dylib
+dyld[88111]: <CCC6BCC5-B721-3B46-851B-10C935E15AB9> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/QtDBus.framework/Versions/A/QtDBus
+dyld[88111]: <4CC26026-4CD3-3266-8F77-BA6679FA1D42> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libpng16.16.dylib
+dyld[88111]: <1B09A439-3CC1-32FF-B220-D7DF73A78B9A> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libharfbuzz.0.dylib
+dyld[88111]: <8BB854D7-9D6F-3641-8D0B-53A4D9CB6B0A> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libmd4c.0.dylib
+dyld[88111]: <B780F53E-4D94-3E1D-8761-DDFA7A0BAB30> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libfreetype.6.dylib
+dyld[88111]: <740CADD9-F507-3416-8F43-2D3BF3F08FE4> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libgthread-2.0.0.dylib
+dyld[88111]: <7CE8DE60-343F-3C58-8E99-A84F3D863D79> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libintl.8.dylib
+dyld[88111]: <D5E8721E-717E-33FA-AFC2-43784CD7EE3A> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libpcre2-8.0.dylib
+dyld[88111]: <47CEC117-9C3D-3DF5-B74C-48AEEE2B3E57> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libdbus-1.3.dylib
+dyld[88111]: <1455D47E-0419-347A-AF90-765B66EB038E> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libicui18n.79.dylib
+dyld[88111]: <4822CDDA-60E2-3A04-B79E-45E83489ECF3> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libicuuc.79.dylib
+dyld[88111]: <1112AFA9-67B3-35DE-AD21-66BF414AA55E> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libicudata.79.dylib
+dyld[88111]: <76522CA0-8B07-3A98-9154-36E06EE5E753> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libdouble-conversion.3.dylib
+dyld[88111]: <90618C40-89AC-3A43-936F-32F636755D8F> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libb2.1.dylib
+dyld[88111]: <A8AF7D9B-BE00-3296-9EC7-F4229EC1021D> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libpcre2-16.0.dylib
+dyld[88111]: <E1D52CC5-62D0-3DB1-A12F-E96B7882ED71> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libssl.4.dylib
+dyld[88111]: <D90EA590-E67C-3FC0-90B1-FB1E1AA31BCD> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libcrypto.4.dylib
+dyld[88111]: <8CE47816-6271-3BEB-AACC-7BDBBD9F27E4> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libzstd.1.dylib
+dyld[88111]: <41812DFC-D14E-3976-BA44-0AAB69211B41> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libgraphite2.3.dylib
+dyld[88111]: <F335EF0F-0AEE-3443-B346-CACAC596AF2B> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libbrotlidec.1.dylib
+dyld[88111]: <F055F233-8F52-3485-8D00-0A51B6EBB2C1> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Frameworks/libbrotlicommon.1.dylib
+dyld[88111]: <9721E5F9-BD61-3562-9280-9F9BA9B06930> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/qt-probe/plugins/platforms/libqcocoa.dylib
+ACTIVE: real Qt tree accessibility; no FMUs or OMEdit
+STALE_PRECONDITION: rows=0 cellRow=0 valid=1
+DESTROY: id=2147483649 valid=1 row=0 column=0
+CLEANUP: Qt interface and native peer both absent
+POSITIVE: live native peer, focus, selection action, checkable state and accessibility active
+DESTROYED_COUNT: 1 active=1
+PASS: completed row-change scenario with accessibility active
+DESTROY: id=2147483648 valid=0 row=-99 column=-99
+DESTROY: id=2147483651 valid=0 row=-1 column=-1
+DESTROY: id=2147483652 valid=0 row=-99 column=-99
+DESTROY: id=2147483650 valid=0 row=-99 column=-99

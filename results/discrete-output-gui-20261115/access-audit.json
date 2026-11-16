@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "entries_checked": 20987,
+  "mode_manifest_sha256": "bcebe5f5288cc2dadf82b7f99c4787eae44467cb39b725ce6871568713137e65",
+  "acl_entries": 0,
+  "issues": [],
+  "scope": "Static non-owner read/traverse/execute and ACL audit; not an actual user login/runtime test"
+}

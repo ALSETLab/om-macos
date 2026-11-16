@@ -1,0 +1,5 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadFile("/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI/package.mo"); getErrorString();
+setCommandLineOptions("--numProcs=4");
+loadFile("ImportedSMIBCS.mo"); loadFile("TestSMIBCS.mo"); getErrorString();
+buildModel(TestSMIBCS,startTime=0,stopTime=10,numberOfIntervals=10000,tolerance=1e-8,method="dassl",outputFormat="csv",variableFilter="voltage|rotorAngle|speed"); getErrorString();

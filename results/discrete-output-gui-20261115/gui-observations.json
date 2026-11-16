@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "performed_local_date": "2026-11-16",
+  "build_started": "2026-11-15",
+  "method": "Direct native computer-use AX observations and screenshots; screenshots remain uncommitted.",
+  "app": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app",
+  "first_pid": 17420,
+  "cold_pid": 17575,
+  "checks": {
+    "documentation_visibly_rendered": true,
+    "model_edited_and_saved": true,
+    "three_csv_runs_and_overlaid_decay_plots": true,
+    "filter_x_and_clear": true,
+    "three_result_trees_collapse_expand": true,
+    "normal_quit_and_cold_launch": true,
+    "cold_csv_and_plot": true,
+    "minimal_native_csv": true,
+    "gui_fmi2_cs_cvode_export": true,
+    "final_normal_quit": true
+  },
+  "observed_limits": [
+    "Qt table-cache row bounds warnings remain; no crash in exercised interactions.",
+    "Initial Documentation screenshot was blank during paint; subsequent screenshot showed the full text.",
+    "Several AX text clicks did not activate Qt controls; screenshot-based clicks did. The first file-picker paste retained an old selection; corrected before opening a file.",
+    "A processor control was off-screen; scrolled and used keyboard entry for the reset test. Decay worker count was not asserted; numerical settings and outputs were verified.",
+    "Owner-account integration only; no new-account, second-host or full accessibility-suite acceptance."
+  ]
+}

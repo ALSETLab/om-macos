@@ -1,0 +1,5 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+setCommandLineOptions("--numProcs=4 --allowNonStandardModelica=reinitInAlgorithms");
+f := importFMU("/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/OpenIPSL_SMIB_FMU.fmu",workdir="/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-import/model-exchange",fullPath=true,modelName=ImportedSMIB); getErrorString();
+loadFile(f); getErrorString();
+buildModel(ImportedSMIB,startTime=0,stopTime=10,numberOfIntervals=10000,tolerance=1e-8,method="dassl",outputFormat="csv",fileNamePrefix="SMIB_imported",variableFilter="voltage|rotorAngle|speed"); getErrorString();

@@ -1,0 +1,7 @@
+{
+  "source": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-controls/smibcs-export/SMIB_DUAL.fmu",
+  "destination": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-controls/SMIB_DUAL_ARM64.fmu",
+  "source_sha256": "82cef027e54e131abc24e444cbcb968287da30995a93319dc9b5a19896205bfe",
+  "destination_sha256": "1d1f12834cc24ebc3c74cd59715f26b3a8e7f24999701200813b49378709c2cb",
+  "platform_note": "Both directories contain the same ARM64 binary; no x86_64 support is implied."
+}

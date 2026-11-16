@@ -126,3 +126,7 @@ The [isolated repair](docs/DISCRETE-OUTPUT-CANDIDATE.md) passes all 58 candidate
 ## Fresh full compiler candidate, 2026-11-15
 
 The [normal full CLI build](docs/DISCRETE-OUTPUT-FULL-BUILD.md) now passes with the exporter repair, including fresh bootstrap/compiler generation and runtime compilation. All58 focused cases and the broader native/ME/CS/coupled regressions pass; focused CSVs match the incremental candidate exactly. [Evidence](results/discrete-output-full-build-20261115/README.md) preserves both dependency-layout setup failures and the successful continuation. Existing dependencies and the working app remain unchanged. GUI preview integration and package acceptance are next before promotion.
+
+## Fresh GUI/compiler candidate, 2026-11-15–16
+
+The [separate rebuilt preview](docs/DISCRETE-OUTPUT-GUI.md) now passes relocation, dependency isolation, all58 focused exporter artifacts, broader FMI regression and visible GUI acceptance, including actual ResetOutputStamp CS export. Its original/relocated machine code and loaded components are bound. [Evidence](results/discrete-output-gui-20261115/README.md) preserves134 exact CSVs, source/build receipts and original app/config integrity. The existing working preview is unchanged; candidate promotion, other-account/host acceptance and release/upstream gates remain separate.

@@ -1,0 +1,3 @@
+rm -f 433.fmutmp/sources/SMIB_CS_ONLY_init.xml
+cp -a "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/share/omc/runtime/c/fmi/buildproject/"* 433.fmutmp/sources
+cp -a SMIB_CS_ONLY_FMU.libs 433.fmutmp/sources/

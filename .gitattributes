@@ -52,3 +52,12 @@ results/discrete-output-full-build-20261115/**/generated/* whitespace=-blank-at-
 results/discrete-output-full-build-20261115/**/*.csv whitespace=cr-at-eol
 results/discrete-output-full-build-20261115/logs/**/CMakeCache*.txt whitespace=-blank-at-eol,-blank-at-eof
 results/discrete-output-full-build-20261115/test-cli-v1.27.2-apple-03/Decay.mo whitespace=-blank-at-eof
+
+# Preserve fresh GUI build/test evidence formatting.
+results/discrete-output-gui-20261115/**/*.patch whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-gui-20261115/**/*.log whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-gui-20261115/**/generated/* whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-gui-20261115/**/*.csv whitespace=cr-at-eol
+results/discrete-output-gui-20261115/build/logs/**/CMakeCache*.txt whitespace=-blank-at-eol,-blank-at-eof
+results/discrete-output-gui-20261115/isolation/me-import/model-exchange/ImportedSMIB.mo whitespace=-blank-at-eol
+results/discrete-output-gui-20261115/regression/me-import/model-exchange/ImportedSMIB.mo whitespace=-blank-at-eol

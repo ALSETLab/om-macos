@@ -1,0 +1,177 @@
+diff --git a/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo b/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
+index c105a31a9c..3c7b8533e0 100644
+--- a/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
++++ b/OMCompiler/Compiler/BackEnd/BackendDAEUtil.mo
+@@ -1855,7 +1855,7 @@ algorithm
+   daeVarsLst := {};
+   newEqnlst := {};
+   for var in BackendVariable.varList(currentSystem.orderedVars) loop
+-    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) then
++    if BackendVariable.isOutputVar(var) and BackendVariable.isRealVar(var) and not BackendVariable.isVarDiscrete(var) then
+       newCref := ComponentReference.appendStringLastIdent("_der", var.varName); // append _der
+       newCref := ComponentReference.prependStringCref("$", newCref); // prepend $
+       daeVarsLst := BackendVariable.makeVar(newCref) :: daeVarsLst;
+diff --git a/OMCompiler/Compiler/Template/CodegenFMU.tpl b/OMCompiler/Compiler/Template/CodegenFMU.tpl
+index a5daece476..5fa6b8bbe3 100644
+--- a/OMCompiler/Compiler/Template/CodegenFMU.tpl
++++ b/OMCompiler/Compiler/Template/CodegenFMU.tpl
+@@ -1285,7 +1285,7 @@ case SIMCODE(modelInfo=MODELINFO(vars=SIMVARS(outputVars=outputVars))) then
+     /* function maps output references to an internal output Real derivatives */
+     fmi2ValueReference mapOutputReference2RealOutputDerivatives(const fmi2ValueReference vr) {
+         switch (vr) {
+-          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL()) then
++          <%outputVars |> var =>  match var case SIMVAR(name=name, type_=T_REAL(), isDiscrete=false) then
+           'case <%lookupVR(name, simCode)%>: return <%lookupVRForRealOutputDerivative(name, simCode, FMUType)%>; break;' ;separator="\n"%>
+           default:
+             return -1;
+diff --git a/OMCompiler/SimulationRuntime/CMakeLists.txt b/OMCompiler/SimulationRuntime/CMakeLists.txt
+index fa2c0f051d..60a1c8b53c 100644
+--- a/OMCompiler/SimulationRuntime/CMakeLists.txt
++++ b/OMCompiler/SimulationRuntime/CMakeLists.txt
+@@ -22,7 +22,9 @@ if(NOT DEFINED PLATFORM AND NOT DEFINED CACHE{PLATFORM})
+ endif()
+ omc_add_subdirectory(OMSI)
+ omc_add_subdirectory(OMSIC)
+-omc_add_subdirectory(OMSICpp)
++if(OM_OMC_ENABLE_CPP_RUNTIME)
++  omc_add_subdirectory(OMSICpp)
++endif()
+ 
+ # omc_add_subdirectory(opc)
+ 
+diff --git a/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt b/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
+index d4ecc0dd4b..df31d98084 100644
+--- a/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
++++ b/OMCompiler/SimulationRuntime/ModelicaExternalC/CMakeLists.txt
+@@ -171,6 +171,16 @@ install(TARGETS ModelicaExternalC
+        )
+ 
+ # Install the shared libs to a directory 'ffi' within the lib dir.
++# The FFI libraries load sibling libraries and the runtime in their parent.
++# The global executable-oriented install RPATH does not cover this directory.
++if(APPLE)
++  set_target_properties(ModelicaExternalC_shared
++                        ModelicaMatIO_shared
++                        ModelicaIO_shared
++                        ModelicaStandardTables_shared
++                        PROPERTIES INSTALL_RPATH "@loader_path;@loader_path/..")
++endif()
++
+ # This is so that they are not on the normal link path of simulation executables.
+ # We do not want to have them for anything other than FFI based for constant
+ # evaluation by omc (They are only loaded never linked)
+diff --git a/OMEdit/OMEditGUI/CMakeLists.txt b/OMEdit/OMEditGUI/CMakeLists.txt
+index 7278c272ff..3637c02bbe 100644
+--- a/OMEdit/OMEditGUI/CMakeLists.txt
++++ b/OMEdit/OMEditGUI/CMakeLists.txt
+@@ -15,7 +15,15 @@ add_executable(OMEdit WIN32 main.cpp rc_omedit.rc ${app_icon_macos})
+ target_link_libraries(OMEdit PRIVATE OMEditLib)
+ 
+ if(APPLE)
+-  set_target_properties(OMEdit PROPERTIES MACOSX_BUNDLE_INFO_PLIST ${CMAKE_CURRENT_SOURCE_DIR}/Info.plist)
++  # The QMake template uses @EXECUTABLE@ and @ICON@, which CMake leaves empty.
++  string(REGEX MATCH "[0-9]+[.][0-9]+[.][0-9]+" omedit_bundle_version "${SOURCE_REVISION}")
++  set_target_properties(OMEdit PROPERTIES
++    MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Info.cmake.plist.in"
++    MACOSX_BUNDLE_BUNDLE_NAME "OMEdit"
++    MACOSX_BUNDLE_GUI_IDENTIFIER "org.openmodelica.OMEdit"
++    MACOSX_BUNDLE_ICON_FILE "omedit.icns"
++    MACOSX_BUNDLE_BUNDLE_VERSION "${omedit_bundle_version}"
++    MACOSX_BUNDLE_SHORT_VERSION_STRING "${omedit_bundle_version}")
+ endif()
+ 
+ if(OM_OMEDIT_INSTALL_RUNTIME_DLLS AND MINGW)
+diff --git a/OMEdit/OMEditGUI/main.cpp b/OMEdit/OMEditGUI/main.cpp
+index f81f92671d..7b4fc9d9ed 100644
+--- a/OMEdit/OMEditGUI/main.cpp
++++ b/OMEdit/OMEditGUI/main.cpp
+@@ -222,6 +222,11 @@ int main(int argc, char *argv[])
+   // Set this before creating QApplication. Avoids web engine switch to Direct3DSurface. See issue #15822.
+   qputenv("QSG_RHI_BACKEND", "opengl");
+ #endif // #ifdef Q_OS_WIN
++#if defined(Q_OS_MACOS) && QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
++  // MainWindow contains QOpenGLWidget children. Qt Quick/WebEngine must use
++  // the same graphics API for composition within that top-level window.
++  qputenv("QSG_RHI_BACKEND", "opengl");
++#endif
+ #ifdef Q_OS_LINUX
+   qputenv("EGL_LOG_LEVEL", "fatal");
+ #endif // #ifdef Q_OS_LINUX
+diff --git a/cmake/omc_target_info.cmake b/cmake/omc_target_info.cmake
+index ef54fb424b..100a8e8f22 100644
+--- a/cmake/omc_target_info.cmake
++++ b/cmake/omc_target_info.cmake
+@@ -33,6 +33,8 @@ set(archdetect_c_code "
+     #else
+         #error cmake_ARCH arm
+     #endif
++#elif defined(__aarch64__) || defined(__arm64__) || defined(_M_ARM64)
++    #error cmake_ARCH arm64
+ #elif defined(__i386) || defined(__i386__) || defined(_M_IX86)
+     #error cmake_ARCH i386
+ #elif defined(__x86_64) || defined(__x86_64__) || defined(__amd64) || defined(_M_X64)
+@@ -75,6 +77,8 @@ function(target_architecture output_var)
+                 set(osx_arch_i386 TRUE)
+             elseif("${osx_arch}" STREQUAL "x86_64")
+                 set(osx_arch_x86_64 TRUE)
++            elseif("${osx_arch}" STREQUAL "arm64")
++                set(osx_arch_arm64 TRUE)
+             elseif("${osx_arch}" STREQUAL "ppc64" AND ppc_support)
+                 set(osx_arch_ppc64 TRUE)
+             else()
+@@ -95,6 +99,10 @@ function(target_architecture output_var)
+             list(APPEND ARCH x86_64)
+         endif()
+ 
++        if(osx_arch_arm64)
++            list(APPEND ARCH arm64)
++        endif()
++
+         if(osx_arch_ppc64)
+             list(APPEND ARCH ppc64)
+         endif()
+diff --git a/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMEdit/OMEditGUI/Info.cmake.plist.in b/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMEdit/OMEditGUI/Info.cmake.plist.in
+new file mode 100644
+index 0000000..4c897dd
+--- /dev/null
++++ b/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2/OMEdit/OMEditGUI/Info.cmake.plist.in
+@@ -0,0 +1,39 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
++<plist version="1.0">
++<dict>
++  <key>CFBundleExecutable</key>
++  <string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>
++  <key>CFBundleIdentifier</key>
++  <string>${MACOSX_BUNDLE_GUI_IDENTIFIER}</string>
++  <key>CFBundleName</key>
++  <string>${MACOSX_BUNDLE_BUNDLE_NAME}</string>
++  <key>CFBundleIconFile</key>
++  <string>${MACOSX_BUNDLE_ICON_FILE}</string>
++  <key>CFBundlePackageType</key>
++  <string>APPL</string>
++  <key>CFBundleInfoDictionaryVersion</key>
++  <string>6.0</string>
++  <key>CFBundleVersion</key>
++  <string>${MACOSX_BUNDLE_BUNDLE_VERSION}</string>
++  <key>CFBundleShortVersionString</key>
++  <string>${MACOSX_BUNDLE_SHORT_VERSION_STRING}</string>
++  <key>NSPrincipalClass</key>
++  <string>NSApplication</string>
++  <key>CFBundleDocumentTypes</key>
++  <array>
++    <dict>
++      <key>CFBundleTypeExtensions</key>
++      <array><string>mo</string></array>
++      <key>CFBundleTypeIconFile</key>
++      <string>${MACOSX_BUNDLE_ICON_FILE}</string>
++      <key>CFBundleTypeName</key>
++      <string>Modelica Model</string>
++      <key>CFBundleTypeRole</key>
++      <string>Editor</string>
++      <key>LSIsAppleDefaultForType</key>
++      <true/>
++    </dict>
++  </array>
++</dict>
++</plist>

@@ -1,0 +1,37 @@
+LOG_SOLVER        | info    | CVODE linear multistep method CV_BDF
+LOG_SOLVER        | info    | CVODE maximum integration order CV_ITER_NEWTON
+LOG_SOLVER        | info    | CVODE use equidistant time grid YES
+LOG_SOLVER        | info    | CVODE Using relative error tolerance 1.000000e-08
+LOG_SOLVER        | info    | CVODE Using dense internal linear solver SUNLinSol_Dense.
+LOG_SOLVER        | info    | CVODE Use internal dense numeric jacobian method.
+LOG_SOLVER        | info    | CVODE uses internal root finding method NO
+LOG_SOLVER        | info    | CVODE maximum absolut step size 0
+LOG_SOLVER        | info    | CVODE initial step size is set automatically
+LOG_SOLVER        | info    | CVODE maximum integration order 5
+LOG_SOLVER        | info    | CVODE maximum number of nonlinear convergence failures permitted during one step 10
+LOG_SOLVER        | info    | CVODE BDF stability limit detection algorithm OFF
+LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_STATS         | info    | ### STATISTICS ###
+|                 | |       | | timer
+|                 | |       | | |  0.000238333s          reading init.xml
+|                 | |       | | |   4.8216e-05s          reading info.xml
+|                 | |       | | |  0.000102336s [  1.7%] pre-initialization
+|                 | |       | | |  0.000868913s [ 14.0%] initialization
+|                 | |       | | |    2.706e-06s [  0.0%] steps
+|                 | |       | | |    6.396e-06s [  0.1%] solver (excl. callbacks)
+|                 | |       | | |   0.00121987s [ 19.7%] creating output-file
+|                 | |       | | |     0.002017s [ 32.6%] event-handling
+|                 | |       | | |   0.00108019s [ 17.4%] overhead
+|                 | |       | | |  0.000897695s [ 14.5%] simulation
+|                 | |       | | |    0.0061951s [100.0%] total
+|                 | |       | | events
+|                 | |       | | |     0 state events
+|                 | |       | | |  1001 time events
+|                 | |       | | solver: euler
+|                 | |       | | | 502502 steps taken
+|                 | |       | | | 502502 calls of functionODE
+|                 | |       | | |     0 evaluations of jacobian
+|                 | |       | | |     0 error test failures
+|                 | |       | | |     0 convergence test failures
+|                 | |       | | | 0s time of jacobian evaluation
+LOG_SUCCESS       | info    | The simulation finished successfully.

@@ -107,3 +107,9 @@ Next run the portable patch through the normal fresh source/CMake compiler build
 The [full CLI build](DISCRETE-OUTPUT-FULL-BUILD.md) closes the preceding compiler-build gap. A new source/build/install/cache tree passes normal bootstrap/compiler/runtime compilation and all focused/broader planned tests. [Evidence](../results/discrete-output-full-build-20261115/README.md) includes exact trajectories, actual loader checks and preserved setup failures. No existing app was replaced.
 
 Next build a separate full GUI preview with the experimental compiler patch and the explicit accepted GUI/packaging repairs. Revalidate visible Documentation, simulation/plotting/result-tree behavior and package relocation with its new bytes before considering app promotion. Keep the older root/clock gates open and their experiments opt-in. Upstream contact, access changes and release signing remain separate.
+
+## Separate rebuilt GUI preview accepted, 2026-11-15–16
+
+The [GUI/compiler continuation](DISCRETE-OUTPUT-GUI.md) completes the preceding build/integration gate. The relocated candidate passes native dependency isolation, independent FMI/coupled acceptance, all58 focused artifacts and visible GUI checks, including GUI export of the previously failing minimal model. Original app/configuration and candidate integrity are unchanged; [evidence](../results/discrete-output-gui-20261115/README.md) binds the exact tested bytes.
+
+The planned integration tests are complete. Next consider a versioned candidate promotion/transfer while retaining the current working preview, or prepare the bounded compiler repair for later maintainer review. A new host/account must test these new app bytes explicitly. The two-line patch remains opt-in; earlier solver-clock/root failures and release/source/signing gates stay open. Upstream contact and repository access changes remain on hold.

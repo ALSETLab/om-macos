@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "renamed_fresh_checkout": {
+    "from": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-v1.27.2",
+    "to": "/Users/USER/Developer/om-macos-gui-build-run-20261115-01/source-gui-v1.27.2"
+  },
+  "checkout_report_sha256": "c37dac4c82dbeb04c3493f29c8696f4edd0a0844b6a0db45849370f6819ee0be",
+  "script_sha256": "eda22465dca25237205e4ed672c8c259c19317c3871430094dd854cfdf09b5cd",
+  "patches": {
+    "patches/v1.27.2-guard-omsicpp.patch": "31a0d4a7c9bd1ab6d216c159b2866cbb2b9197eafc3c5a4fabd05f45cece96a7",
+    "patches/v1.27.2-arm64-target-detection.patch": "4516bbe092b06576590f19d067298314a23f37b2fde24a392249102feaaa4a3a",
+    "patches/v1.27.2-macos-ffi-rpath.patch": "43045e8a946af339f791939b6870f93a280005a60ac283b1d043b146488915c5",
+    "patches/v1.27.2-omedit-cmake-bundle.patch": "7df8c91fe907878a328eb909dc6d080d144e21425d3b99ad7ea6810a5f7ec347",
+    "patches/v1.27.2-omedit-macos-rhi.patch": "26a774a6ea2bf8da5819dce2e5defd2d31824fcbae332fe87975b83475df9480",
+    "research/discrete-output-candidate.patch": "30f48ec774bbb285a3c566b34b96ae4693d6cfe4b710783a105b0e99fceb28e2"
+  },
+  "source_diff_sha256": "7c19782705195c61387ff247786654ed57cef020e0964cd263940af95c48ef1b",
+  "added_plist_sha256": "240ae95a4505cd4cb43c6600b6012622c07ca6611086e303e9e1cca5f305ea7e"
+}

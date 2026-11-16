@@ -1,0 +1,9 @@
+loadModel(Modelica,{"4.0.0"}); getErrorString();
+loadModel(OpenIPSL,{"3.1.0"}); getErrorString();
+loadFile("OpenIPSL_SMIB_FMU.mo"); getErrorString();
+getVersion(OpenIPSL);
+getSourceFile(OpenIPSL);
+setCommandLineOptions("--numProcs=4 -d=initialization --fmuCMakeBuild=true --fmuRuntimeDepends=modelica"); getErrorString();
+getCommandLineOptions();
+buildModel(OpenIPSL_SMIB_FMU,startTime=0,stopTime=10,numberOfIntervals=10000,tolerance=1e-8,method="dassl",outputFormat="csv",fileNamePrefix="SMIB_native",variableFilter="voltage|rotorAngle|speed"); getErrorString();
+buildModelFMU(OpenIPSL_SMIB_FMU,version="2.0",fmuType="me",fileNamePrefix="OpenIPSL_SMIB_FMU",platforms={"static"}); getErrorString();

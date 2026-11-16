@@ -1,0 +1,294 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls",
+  "cases": {
+    "decay": [
+      {
+        "pass": true,
+        "max_abs_error": 1.9577377718960065e-08,
+        "criterion": "max error against exp(-t) <= 1e-6",
+        "raw_rows": 2004,
+        "post_sample_rows": 1001,
+        "result_sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-decay/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/decay-1.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "max_abs_error": 1.9577377718960065e-08,
+        "criterion": "max error against exp(-t) <= 1e-6",
+        "raw_rows": 2004,
+        "post_sample_rows": 1001,
+        "result_sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-decay/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/decay-2.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "max_abs_error": 1.9577377718960065e-08,
+        "criterion": "max error against exp(-t) <= 1e-6",
+        "raw_rows": 2004,
+        "post_sample_rows": 1001,
+        "result_sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-decay/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/decay-3.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "max_abs_error": 1.9577377718960065e-08,
+        "criterion": "max error against exp(-t) <= 1e-6",
+        "raw_rows": 2004,
+        "post_sample_rows": 1001,
+        "result_sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-decay/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/decay-4.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "max_abs_error": 1.9577377718960065e-08,
+        "criterion": "max error against exp(-t) <= 1e-6",
+        "raw_rows": 2004,
+        "post_sample_rows": 1001,
+        "result_sha256": "da5d39659b0771f962be8c8311d19b69bfa63b205344525a2b6b53c98bd6dce6",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-decay/TestDecay",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/decay-5.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      }
+    ],
+    "smibcs": [
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 9.091120911630668e-08,
+            "rms_error": 1.9017208567242835e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.8914555905146244e-07,
+            "rms_error": 9.632480794043267e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 6.03935801368749e-09,
+            "rms_error": 1.6558082100882552e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-smibcs/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/smibcs-1.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 9.091120911630668e-08,
+            "rms_error": 1.9017208567242835e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.8914555905146244e-07,
+            "rms_error": 9.632480794043267e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 6.03935801368749e-09,
+            "rms_error": 1.6558082100882552e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-smibcs/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/smibcs-2.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 9.091120911630668e-08,
+            "rms_error": 1.9017208567242835e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.8914555905146244e-07,
+            "rms_error": 9.632480794043267e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 6.03935801368749e-09,
+            "rms_error": 1.6558082100882552e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-smibcs/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/smibcs-3.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 9.091120911630668e-08,
+            "rms_error": 1.9017208567242835e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.8914555905146244e-07,
+            "rms_error": 9.632480794043267e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 6.03935801368749e-09,
+            "rms_error": 1.6558082100882552e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-smibcs/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/smibcs-4.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      },
+      {
+        "pass": true,
+        "criterion": "max error <= 1e-6 + 1e-4 * peak absolute native value",
+        "compared_points": 9995,
+        "regular_points": 10001,
+        "events_excluded_with_0.001s_margin": [
+          0.5000000000015028,
+          0.570000000001578
+        ],
+        "signals": {
+          "voltage": {
+            "max_abs_error": 9.091120911630668e-08,
+            "rms_error": 1.9017208567242835e-08,
+            "reference_peak": 1.047357159626681,
+            "absolute_limit": 0.00010573571596266812,
+            "pass": true
+          },
+          "rotorAngle": {
+            "max_abs_error": 2.8914555905146244e-07,
+            "rms_error": 9.632480794043267e-08,
+            "reference_peak": 2.010339297377166,
+            "absolute_limit": 0.00020203392973771662,
+            "pass": true
+          },
+          "speed": {
+            "max_abs_error": 6.03935801368749e-09,
+            "rms_error": 1.6558082100882552e-09,
+            "reference_peak": 1.008973563694382,
+            "absolute_limit": 0.0001018973563694382,
+            "pass": true
+          }
+        },
+        "raw_rows": 28932,
+        "post_sample_rows": 10001,
+        "result_sha256": "1269a742c2c82fd348e6db798a067ed46a05d23167001aa1901c114ea2f4eda4",
+        "command": [
+          "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-controls/accepted-smibcs/TestSMIBCS",
+          "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-repeat/smibcs-5.csv",
+          "-lv=LOG_STATS"
+        ],
+        "exit": 0
+      }
+    ]
+  },
+  "identical_within_each_case": {
+    "decay": true,
+    "smibcs": true
+  }
+}

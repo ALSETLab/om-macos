@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "csv_count": 39,
+  "byte_identical": true,
+  "files": [
+    {
+      "file": "ContinuousOutput-cs/fmpy/trajectory.csv",
+      "sha256": "f5a20d047730a671167a33bf2d57114e5afb10c24fb73b5e163d261c82e8107c"
+    },
+    {
+      "file": "ContinuousOutput-native/ContinuousOutput_res.csv",
+      "sha256": "d860043525a5c6552292bdeb44f8e7b2446674f7c4d2c5970f4feefa1804945a"
+    },
+    {
+      "file": "DiscreteConstant-cs/fmpy/trajectory.csv",
+      "sha256": "f75fc428f833b222b1a5db2eeab9b175e290b73337651fbad5a09d1517e3ec4f"
+    },
+    {
+      "file": "DiscreteConstant-native/DiscreteConstant_res.csv",
+      "sha256": "2702e52e3385f9ca01ebf25244cbcbfbccbcd903329f748b269533e9e2cf06d9"
+    },
+    {
+      "file": "DiscreteInput-cs/fmpy/trajectory.csv",
+      "sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "file": "DiscreteInput-native/DiscreteInput_res.csv",
+      "sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "file": "DiscreteStamp-cs/fmpy/trajectory.csv",
+      "sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "file": "DiscreteStamp-native/DiscreteStamp_res.csv",
+      "sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "file": "ImplicitInput-cs/fmpy/trajectory.csv",
+      "sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "file": "ImplicitInput-native/ImplicitInput_res.csv",
+      "sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "file": "ImplicitStamp-cs/fmpy/trajectory.csv",
+      "sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "file": "ImplicitStamp-native/ImplicitStamp_res.csv",
+      "sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "file": "IntegerCounter-cs/fmpy/trajectory.csv",
+      "sha256": "b446f6f7a8690fc7c9a23d79554d3394cf4ca20945f9ab4efdb330138e9b620a"
+    },
+    {
+      "file": "IntegerCounter-native/IntegerCounter_res.csv",
+      "sha256": "a45155d4bf67f308da5545ba92585729c85e8a46a4cd0cc41aa3c0d86be86486"
+    },
+    {
+      "file": "LocalInput-cs/fmpy/trajectory.csv",
+      "sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "file": "LocalInput-native/LocalInput_res.csv",
+      "sha256": "6f2016de84e479e2a207b1ab5cc03a9ff37c138a5daa8bbba2a3331836d74a06"
+    },
+    {
+      "file": "LocalStamp-cs/fmpy/trajectory.csv",
+      "sha256": "5d134d75ff0e3fe79ed894ced327130f24c989502206df4d80e5305bb7587e39"
+    },
+    {
+      "file": "LocalStamp-native/LocalStamp_res.csv",
+      "sha256": "1a27e566783895dc7a30902d3f0504efd60a779e2c798af2d46408310eef6993"
+    },
+    {
+      "file": "OutputStateConstant-cs/fmpy/trajectory.csv",
+      "sha256": "05934d24b3d4ea787262bf9a598ff6321a67732d2ddd02d23b29fefef221b632"
+    },
+    {
+      "file": "OutputStateConstant-native/OutputStateConstant_res.csv",
+      "sha256": "8b4444a9163eee55192ccd0d143975da222a8820243775e02290df362eeba9e4"
+    },
+    {
+      "file": "OutputStateInput-cs/fmpy/trajectory.csv",
+      "sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "file": "OutputStateInput-native/OutputStateInput_res.csv",
+      "sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "file": "OutputStateStamp-cs/fmpy/trajectory.csv",
+      "sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "file": "OutputStateStamp-native/OutputStateStamp_res.csv",
+      "sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    },
+    {
+      "file": "ParameterCapture-cs/fmpy/trajectory.csv",
+      "sha256": "37a3374e5e2a94f7c94e850e157fe5d896571a35389792060112d472e6ba3b7a"
+    },
+    {
+      "file": "ParameterCapture-native/ParameterCapture_res.csv",
+      "sha256": "68346184c606c281f7709264f89c6beba3d5cc80ea0ff166c386d3cbf4bb914a"
+    },
+    {
+      "file": "ResetLocalStamp-cs/fmpy/trajectory.csv",
+      "sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "file": "ResetLocalStamp-native/ResetLocalStamp_res.csv",
+      "sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "file": "ResetOutputStamp-cs/fmpy/trajectory.csv",
+      "sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "file": "ResetOutputStamp-cs-repeat/fmpy/trajectory.csv",
+      "sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "file": "ResetOutputStamp-native/ResetOutputStamp_res.csv",
+      "sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "file": "ResetStateStamp-cs/fmpy/trajectory.csv",
+      "sha256": "432afa6c83b90699eaf00f4f562af43f763d8ae073e619c783e9414d9577cd2b"
+    },
+    {
+      "file": "ResetStateStamp-native/ResetStateStamp_res.csv",
+      "sha256": "cfaeb6493af4fc0034d724f37ea8f076893f0dd181c463e726b84b5f6e0dff39"
+    },
+    {
+      "file": "ScheduledResetCS-cs/fmpy/trajectory.csv",
+      "sha256": "31f8659f2cd7ff88f253d78fb9184a5843dc5b04c0ba6a9565ec68818b905d52"
+    },
+    {
+      "file": "ScheduledResetCS-native/ScheduledResetCS_res.csv",
+      "sha256": "423903c88b9b2fa5307e36e181cc85936eca575afc6fdf9326ca4e37984c120f"
+    },
+    {
+      "file": "StateInput-cs/fmpy/trajectory.csv",
+      "sha256": "159196a585c0e289508d7ab317bde857b6124fcf1c10c60dc4984206964d1774"
+    },
+    {
+      "file": "StateInput-native/StateInput_res.csv",
+      "sha256": "6c5fcd4f1acd29525911b93d876cfc520355bc70aa032605d4f9077880ba6d6f"
+    },
+    {
+      "file": "StateStamp-cs/fmpy/trajectory.csv",
+      "sha256": "fd2fb1a1fdadd006cdc009a722a6cca941adfbc672a6d8ea7f3ff210120d5a25"
+    },
+    {
+      "file": "StateStamp-native/StateStamp_res.csv",
+      "sha256": "1cc78d0bbd72d27c930cb0849ff0de09ed849729a466164774a08d7e2bcc8e42"
+    }
+  ]
+}

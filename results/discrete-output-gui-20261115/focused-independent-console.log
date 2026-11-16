@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "script_sha256": "9db16cf31c150b3fe16ad396d6afbd0ea17b4575e47d2bc4d75ee2bebd3e56b9",
+  "reference_sha256": "679b6d4add4474f41cd5e7caddb3477c32efa86aa6ad3dc566e69cb733fe6434",
+  "summary_sha256": "4b8364856c2e550e4a1f10bda702fd15434fd9e428a27cb508b36b250c3031de",
+  "artifacts": 58,
+  "native_points": 339,
+  "fmi_points": 100,
+  "derivative_points": 45,
+  "mapping_checks": 39,
+  "workers": 20,
+  "max_abs": "1.729453023798255797935704161439215533073625E-11",
+  "max_derivative_abs": "3.00312013974977007443506177704030255398125E-11",
+  "pr22_native_identities": 19,
+  "pr22_cs_identities": 20,
+  "candidate_repeat_identity": true
+}

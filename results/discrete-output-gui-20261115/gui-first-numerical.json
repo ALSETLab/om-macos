@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "file": "PreviewDecay_gui1.csv",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "file": "PreviewDecay_gui2.csv",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    },
+    {
+      "file": "PreviewDecay_gui3.csv",
+      "points": 102,
+      "max_abs": 2.7320617101977973e-08,
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6"
+    }
+  ]
+}

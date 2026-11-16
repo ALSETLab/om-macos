@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "root": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/regression/cs-only",
+  "identical_within_each_host": {
+    "fmpy": true,
+    "modelica-fmi": true
+  }
+}

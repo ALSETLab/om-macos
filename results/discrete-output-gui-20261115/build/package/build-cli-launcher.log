@@ -1,0 +1,16 @@
+/Users/USER/Developer/om-macos-gui-20261115/native/om-launch.c:23:60: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]
+   23 |   if (snprintf(contents, sizeof(contents), "%s", resolved) >= sizeof(contents)) fail("Path length");
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~
+/Users/USER/Developer/om-macos-gui-20261115/native/om-launch.c:29:84: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]
+   29 |       snprintf(path, sizeof(path), "%s/bin:/usr/bin:/bin:/usr/sbin:/sbin", prefix) >= sizeof(path)) return 1;
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~
+/Users/USER/Developer/om-macos-gui-20261115/native/om-launch.c:28:115: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]
+   28 |       snprintf(libraries, sizeof(libraries), "%s/Resources/libraries:%s/.openmodelica/libraries", contents, home) >= sizeof(libraries) ||
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~
+/Users/USER/Developer/om-macos-gui-20261115/native/om-launch.c:27:70: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]
+   27 |   if (snprintf(prefix, sizeof(prefix), "%s/Resources/omc", contents) >= sizeof(prefix) ||
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~
+/Users/USER/Developer/om-macos-gui-20261115/native/om-launch.c:50:62: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]
+   50 |   if (snprintf(target, sizeof(target), "%s/bin/omc", prefix) >= sizeof(target)) return 1;
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~
+5 warnings generated.

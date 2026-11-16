@@ -1,0 +1,38 @@
+dyld[88110]: <C4A3DE31-E214-385B-8D8C-FDDD10DD4B6B> /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy/unpacked/binaries/darwin64/ContinuousOutput.dylib
+[OK] fmi2Instantiate: Trying to find simulation settings /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy/unpacked/resources/ContinuousOutput_flags.json.
+[OK] fmi2Instantiate: Found simulation settings /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/focused/ContinuousOutput-cs/fmpy/unpacked/resources/ContinuousOutput_flags.json.
+[OK] fmi2Instantiate: No states present, continuing without ODE solver.
+[OK] fmi2Instantiate: GUID={183f09c2-0faa-4522-8ef1-f6f533874a52}
+[OK] fmi2SetupExperiment: toleranceDefined=1 tolerance=1e-12 startTime=0 stopTimeDefined=1 stopTime=1.75
+[OK] fmi2EnterInitializationMode...
+[OK] fmi2ExitInitializationMode...
+[OK] fmi2ExitInitializationMode: succeed
+[OK] fmi2GetReal: #r3# = 0
+[OK] fmi2GetRealOutputDerivatives: #r3# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = 0.25
+[OK] fmi2GetRealOutputDerivatives: #r3# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = 0.75
+[OK] fmi2GetRealOutputDerivatives: #r3# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = 1.25
+[OK] fmi2GetRealOutputDerivatives: #r3# = 1
+[OK] internalEventUpdate: Start Event Update! Next Sample Event 0
+[OK] internalEventUpdate: newDiscreteStatesNeeded false
+[OK] internalEventUpdate: Checked for Sample Events! Next Sample Event 0
+[OK] fmi2CompletedIntegratorStep
+[OK] fmi2GetReal: #r3# = 1.75
+[OK] fmi2GetRealOutputDerivatives: #r3# = 1
+[OK] fmi2Terminate...
+[OK] fmi2FreeInstance...
+[OK] fmi2FreeInstance: Freeing solver data.

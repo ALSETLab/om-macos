@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "scope": "Exercise packaged native routes with a fresh HOME and denied old dependencies.\n\nUses the existing model/FMI recipes and numerical checks. This process sandbox\ntest is neither a new macOS account nor a pristine OS/second-machine test.\n",
+  "blocked_paths": [
+    "/opt/homebrew",
+    "/Users/USER/Developer/om-macos-gui-build-run-20261115-01",
+    "/Users/USER/.openmodelica",
+    "/Users/USER/.config/openmodelica",
+    "/Users/USER/Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview",
+    "/Users/USER/Developer/om-macos-rebuild-20261102-01",
+    "/Users/USER/Developer/om-macos-release-build-20261108-01",
+    "/Users/USER/Developer/om-macos-full-build-run-20261115-01",
+    "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/denial-control.txt"
+  ],
+  "environment": {
+    "HOME": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/home",
+    "TMPDIR": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/tmp/",
+    "PATH": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "OM_VALIDATION_PATH": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+    "DEVELOPER_DIR": "/Applications/Xcode.app/Contents/Developer",
+    "OPENMODELICAHOME": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+    "OPENMODELICALIBRARY": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries",
+    "CMAKE_GENERATOR": "Ninja",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "LANG": "en_US.UTF-8",
+    "XDG_CONFIG_HOME": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/home/.config"
+  },
+  "stages": [
+    {
+      "name": "version",
+      "command": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/MacOS/omc",
+        "--version"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "models",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/check-openipsl.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/models",
+        "--install",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "exit": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "me-export",
+      "command": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc/bin/omc",
+        "fmi-export.mos"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "native-reference",
+      "command": [
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/SMIB_native",
+        "-r=/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/native.csv",
+        "-lv=LOG_STATS"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "me-import-oms",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/check-fmi-repairs.py",
+        "--install",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+        "--fmu",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/OpenIPSL_SMIB_FMU.fmu",
+        "--native",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/native.csv",
+        "--output-directory",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-import"
+      ],
+      "exit": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "cs-build",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/build-cs-controls.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-controls",
+        "--install",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/omc",
+        "--libraries",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries",
+        "--modelica-fmi",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app/Contents/Resources/libraries/FMI",
+        "--openipsl-version",
+        "3.1.0"
+      ],
+      "exit": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "cs-repeat",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/Users/USER/Developer/om-macos-gui-20261115/scripts/check-cs-repairs.py",
+        "--root",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-controls",
+        "--reference",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/me-export/native.csv",
+        "--output",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/cs-repeat"
+      ],
+      "exit": 0,
+      "result": "PASS"
+    },
+    {
+      "name": "signature",
+      "command": [
+        "/usr/bin/codesign",
+        "--verify",
+        "--deep",
+        "--strict",
+        "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/Moved Preview/OpenModelica 1.27.2 Preview.app"
+      ],
+      "exit": 0
+    }
+  ],
+  "clean_machine_claim": false,
+  "not_exercised": [
+    "new macOS account/login session",
+    "clean OS/second host",
+    "GUI in sandbox",
+    "independent FMPy host",
+    "CS-only/coupled cases"
+  ],
+  "denial_control": {
+    "kind": "fresh-result-file",
+    "path": "/Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/denial-control.txt",
+    "exit": 1,
+    "stderr": "cat: /Users/USER/Developer/om-macos-gui-acceptance-20261115-01/isolation/denial-control.txt: Operation not permitted\n"
+  }
+}
