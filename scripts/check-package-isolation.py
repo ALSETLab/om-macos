@@ -18,6 +18,8 @@ def main():
     parser.add_argument('--root', type=Path, required=True)
     parser.add_argument('--developer-dir', type=Path, default=Path('/Applications/Xcode.app/Contents/Developer'),
                         help='Explicit developer toolchain profile; default retains validated full Xcode')
+    parser.add_argument('--deny-prefix', type=Path, action='append', default=[],
+                        help='Additional previous dependency root to deny (repeatable)')
     args = parser.parse_args()
     if not args.developer_dir.is_dir():
         parser.error('--developer-dir must identify an installed developer directory')
@@ -34,6 +36,11 @@ def main():
     blocked = [Path('/opt/homebrew'), old, Path.home()/'.openmodelica',
                Path.home()/'.config/openmodelica',
                Path.home()/'Library/Application Support/ALSETLab/OpenModelica-1.27.2-preview']
+    for value in args.deny_prefix:
+        path = value.expanduser().resolve()
+        if root.is_relative_to(path) or app.is_relative_to(path) or project.is_relative_to(path):
+            parser.error('Additional denial must not contain the candidate, outputs or recipe')
+        blocked.append(path)
     # Use a real readable file even when Homebrew has never been installed.
     canary = root/'denial-control.txt'
     canary.write_text('OpenModelica isolation control\n')
