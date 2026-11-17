@@ -73,7 +73,7 @@ def main():
     if any(files[path]['sha256'] != digest for path, digest in checksums.items()):
         raise RuntimeError('Manifest differs from tagged Git bytes')
     prefix = 'om-macos-' + args.ref + '/'
-    raw = git('archive', '--format=tar', '--prefix=' + prefix, commit)
+    raw = git('-c', 'tar.umask=0022', 'archive', '--format=tar', '--prefix=' + prefix, commit)
     seen = set()
     with tarfile.open(fileobj=io.BytesIO(raw), mode='r:') as archive:
         for member in archive.getmembers():
