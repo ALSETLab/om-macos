@@ -1,17 +1,22 @@
 # Draft cover note for the OpenModelica team
 
-Draft only. No message has been sent. Arrange repository access and use the final commit/archive identifier before sharing. The owner selected BSD-3-Clause for original ALSETLab material on 2026-11-04.
+Unsent draft. The repository is private; arrange recipient access or provide the verified tracked-tree archive before sending. Named handoff: `om-team-review-2026-11-16`; the accompanying receipt binds the exact commit, tree and archive SHA256. No binary is included.
 
 ---
 
-We have prepared a repository documenting a native Apple Silicon macOS build of OpenModelica v1.27.2. The build and its documented CLI, OMEdit, OpenIPSL and FMI acceptance routes were reproduced on an M2 Pro Mac mini and an M2 Max laptop. The repository includes exact source pins, build/dependency inventories, targeted patches, failed attempts and numerical evidence.
+Hi everyone,
 
-We would like to make this work available to the OpenModelica team as a starting point for evaluating native macOS support. The review guide separates candidate OpenModelica changes from Qt/OMSimulator/Modelica-FMI fixes and local model/export workarounds. The repository is a recovery and review package; a relocatable installer, full upstream regression coverage and a supported macOS version matrix remain to be developed.
+I've put together a repository with the recipes, patches and test results from our work on native Apple Silicon builds of OpenModelica v1.27.2. The aim is to make the work reproducible and give you concrete cases to review for macOS support.
 
-Please start with `docs/OM-TEAM-REVIEW.md`, then `docs/PATCH-REVIEW-INDEX.md` and `REBUILD.md`. The numerical/interactive baseline is commit `060d919c23b9b07a29e17f6bdddfc231fa7de508`; the accompanying handoff snapshot adds the review material. Historical M2 Pro evidence is preserved separately from the laptop results.
+The earlier CLI/OMEdit/OpenIPSL/FMI baseline was rebuilt on an M2 Pro Mac mini and an M2 Max laptop. We also tested a relocated preview on a separate Mini, including a Standard account. The latest addition is a small compiler repair for CS export of a model with a reinitialized continuous output and a sampled discrete Real output. It passed fresh full CLI and GUI builds, the focused 58-artifact matrix and the documented numerical/interactive checks. That latest candidate was tested on the original Mac and has its own app profile; it has not replaced the working app or been repeated on another Mac.
 
-It would be useful to agree on a target upstream branch, the preferred order for reviewing the small build/runtime fixes, and the macOS/Qt/CI profile the team would consider maintaining. The repository does not claim general FMI compliance or support beyond the documented tests. New stress-test research is currently paused.
+Please start with [the review guide](OM-TEAM-REVIEW.md), then [the patch index](PATCH-REVIEW-INDEX.md). They separate OpenModelica changes from Qt, OMSimulator and Modelica-FMI work, and point to the minimal reproducer and build instructions. Source pins, failed attempts and numerical evidence are included. The solver clock/root experiments still have unresolved failures and are kept separate from the compiler repair.
 
-Repository: https://github.com/ALSETLab/om-macos (private; access must be arranged before sending).
+It would help to agree on a target upstream branch, the order in which you'd like to review the patches, and a macOS/Qt/CI profile the team would consider maintaining. We haven't tested these changes against current upstream branches. This is a source and evidence handoff; it does not claim a pristine-machine rebuild, general FMI compliance or a supported signed installer.
 
-Original ALSETLab material is available under BSD-3-Clause. Upstream third-party licenses and notices are preserved; see `LICENSE-SCOPE.md` and `THIRD_PARTY_NOTICES.md` for the boundary of the grant.
+Repository: [ALSETLab/om-macos](https://github.com/ALSETLab/om-macos), handoff tag `om-team-review-2026-11-16`.
+
+Original ALSETLab contributions are available under BSD-3-Clause; third-party terms and authorship are retained. If there is a particular patch or test you would like us to prioritize, please let me know.
+
+Best,
+Luigi

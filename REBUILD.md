@@ -1,5 +1,7 @@
 # Recover the recorded installation
 
+For the separately tested discrete-output compiler candidate, follow [the full CLI recipe](docs/DISCRETE-OUTPUT-FULL-BUILD.md) or [full GUI candidate recipe](docs/DISCRETE-OUTPUT-GUI.md). These explicitly add the experimental patch and preserve the default baseline recipe below. Neither route replaces an existing installation.
+
 The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused in that run. The [M2 Max laptop continuation](results/M2MAX-LAPTOP-2026-11-03.txt) subsequently restored dependencies and passed the full documented CLI/GUI/OpenIPSL/FMI scope on2026-11-03–04; a pristine clean-machine test remains unclaimed. See [the handoff](docs/M2-LAPTOP-HANDOFF.md) for its original checklist and dated completion.
 
 Use a native ARM64 Mac, an unsynced build directory and a dedicated Bash session. These recipes recreate the recorded layout. Never run a checkout, patch or output-creation stage over an accepted directory. On the original Mac those directories already exist: choose a new root for a rebuild.

@@ -4,6 +4,8 @@ Rebuild recipes, targeted patches, model fixtures, and validation evidence from 
 
 Start with [REBUILD.md](REBUILD.md) to recover the installation and [the developer handoff](docs/UPSTREAM-HANDOFF.md) to review the defects and fixes. This repository is a private ALSETLab recovery and review checkpoint; it is not an official OpenModelica distribution.
 
+The source/evidence handoff is tagged `om-team-review-2026-11-16`; see [the frozen handoff record](docs/OM-TEAM-HANDOFF-20261116.md) and [audit](results/maintainer-handoff-20261116/README.md). External contact and access changes remain on hold.
+
 For the OpenModelica team, use the [maintainer review guide](docs/OM-TEAM-REVIEW.md), [patch review index](docs/PATCH-REVIEW-INDEX.md) and [project next steps](docs/PROJECT-NEXT-STEPS.md). They identify the tested baseline, reusable inputs, external-project changes and remaining requirements for supported macOS releases.
 
 For the named launcher and version-selectable acceptance command, see [daily use](docs/DAILY-USE.md). The separate [developer-preview packaging work](docs/NATIVE-PACKAGE.md) keeps relocation/signing requirements distinct from the validated installed-prefix baseline.
@@ -61,7 +63,7 @@ Homebrew binaries, Xcode, upstream source checkouts, compiled applications, FMUs
 
 The validated installed-prefix app depends on its local prefix and Homebrew libraries. That baseline app is not relocatable. A separate [developer-preview relocation result](results/daily-use-20261104/README.md) passes numerical/dependency/signature and same-host GUI checks, with release requirements still pending. Historical machine paths are normalized to `/Users/USER` and `/path/to/om-macos`; they are evidence labels, not commands to paste unchanged.
 
-Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 -c provenance/SHA256SUMS` to verify the checkpoint. See [provenance notes](provenance/README.md).
+Run `python3 scripts/verify-repository.py` for static checks and `shasum -a 256 -c provenance/SHA256SUMS.txt` to verify the checkpoint. See [provenance notes](provenance/README.md).
 
 ## Mini permissions correction, 2026-11-07
 
