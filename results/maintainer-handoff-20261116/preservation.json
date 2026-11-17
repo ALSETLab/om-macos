@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "base_commit": "b64cba74cdd824a91b0c4f3dd5901c8ef253520a",
+  "preexisting_files_compared_byte_for_byte": 5571,
+  "protected_directories": [
+    "results",
+    "research",
+    "models",
+    "patches",
+    "locks",
+    "LICENSES"
+  ],
+  "additional_file": "provenance/SHA256SUMS",
+  "unchanged": true,
+  "new_files_in_these_directories": "Separate handoff reports and exact pinned SUNDIALS notices only"
+}

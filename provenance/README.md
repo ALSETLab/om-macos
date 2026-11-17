@@ -1,6 +1,6 @@
 # Snapshot provenance
 
-`IMPORTED-FILES.json` identifies each imported file by a project-relative or build-root-relative origin, the original SHA256, and its SHA256 immediately after privacy normalization. `SHA256SUMS` records the final repository bytes (excluding itself and `.git`). Neither file claims that an edited script is byte-identical to the originally executed script.
+`IMPORTED-FILES.json` identifies each imported file by a project-relative or build-root-relative origin, the original SHA256, and its SHA256 immediately after privacy normalization. `SHA256SUMS.txt` is the active manifest of the current tracked repository bytes, excluding itself and `.git`. The older extensionless `SHA256SUMS` is retained as historical evidence and is not the current verification command. Neither file claims that an edited script is byte-identical to the originally executed script.
 
 Normalization replaces the original local home directory with `/Users/USER`, the project directory with `/path/to/om-macos`, and per-user macOS temporary directories with `/private/tmp/REDACTED`. Numeric CSV values and upstream commits are preserved. The original unredacted project and build evidence remain on the originating Mac.
 
@@ -103,3 +103,7 @@ The owner subsequently selected BSD-3-Clause on 2026-11-04 for original ALSETLab
 ## Fresh GUI/compiler preview, 2026-11-15–16
 
 `results/discrete-output-gui-20261115/` imports960 hash-bound text artifacts, including134 unchanged numerical CSVs. Complete fresh source/build receipts, the explicit experimental patch list, raw/relocated code identity, exact GUI process loads and all original/candidate payload/config checks are recorded. Text home/temp/upstream-CI paths are normalized; unrelated dyld/open-file noise is omitted with raw hashes retained. Both the initial passing local-path GUI verifier and portable passing rerun are preserved. Documentation/plot/export observations are direct computer-use evidence; screenshots and compiled binaries/FMUs remain external. All prior result/patch bytes and default accepted lists remain unchanged.
+
+## Maintainer snapshot, 2026-11-16–17
+
+[The handoff audit](../results/maintainer-handoff-20261116/README.md) records reachable-history scanning, exact pinned SUNDIALS notices and preservation of prior dated artifacts. The current manifest is `SHA256SUMS.txt`; the older extensionless manifest is retained unchanged. The final annotated tag, commit/tree, tracked-tree archive and checksums are bound by an external receipt generated with `scripts/freeze-review-snapshot.py`. No binary, screenshot, Git bundle, contact or access change is part of this preparation.

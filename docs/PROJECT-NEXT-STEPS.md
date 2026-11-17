@@ -1,6 +1,8 @@
 # Project next steps
 
-Updated 2026-11-12. The planned [elapsed-clock and compatibility tests](ELAPSED-CLOCK-CANDIDATE.md) are complete; the root-enabled precision limitation keeps the original full gate failed. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
+Updated 2026-11-16. The [full GUI compiler candidate](DISCRETE-OUTPUT-GUI.md) and [maintainer handoff preparation](OM-TEAM-HANDOFF-20261116.md) are complete within their recorded scopes. The next external step is to choose recipients and share the verified source/evidence snapshot or grant repository access; no contact or access change has been made. Current-candidate second-host/account testing, promotion, upstream porting and binary release work remain separate. No additional scientific test campaign is required before technical review.
+
+Previous overview, 2026-11-12. The planned [elapsed-clock and compatibility tests](ELAPSED-CLOCK-CANDIDATE.md) are complete; the root-enabled precision limitation keeps the original full gate failed. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.
 
 Original 2026-11-05 overview: The M2 Max rebuild, GUI acceptance, OpenIPSL 3.1.0 follow-up and documented numerical FMI routes are complete. Evidence baseline: `060d919c23b9b07a29e17f6bdddfc231fa7de508`. PR2 delivered daily-use/preview work to main at `2936995a5dd85f9c01c4a53e0456d12ec2e123e9`.
 

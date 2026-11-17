@@ -4,7 +4,7 @@ The repository owner selected **BSD-3-Clause** on 2026-11-04 for original ALSETL
 
 This grant covers ALSETLab's original contributions only. Third-party source, patch context, upstream-authored changes, generated wrappers/runtime material and externally derived models retain their respective upstream licenses and notices. A file's location under `scripts/`, `models/`, `patches/` or `results/` does not override that provenance. Where a file combines original and upstream material, the BSD grant does not replace the upstream terms.
 
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) identifies OpenModelica/OMSimulator, fmi4c, Modelica-FMI and Qt material and links the included notices. Keep upstream notices in separately recovered Modelica Standard Library and OpenIPSL sources. The Qt accessibility backport retains upstream authorship; it is not relicensed as original ALSETLab code. Diagnostic evidence and generated output do not establish new ownership over embedded upstream material.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) identifies OpenModelica/OMSimulator, fmi4c, Modelica-FMI, Qt and SUNDIALS diagnostic material and links the included notices. Keep upstream notices in separately recovered Modelica Standard Library and OpenIPSL sources. The Qt accessibility backport retains upstream authorship; it is not relicensed as original ALSETLab code. Diagnostic evidence and generated output do not establish new ownership over embedded upstream material.
 
 Historical reports, source hashes and executed snapshots remain unchanged. Earlier statements that the license was undecided describe the earlier checkpoint; this document records the subsequent selection. The current maintainer guide and cover-note draft use the selected license.
 

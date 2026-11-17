@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scanner_sha256": "05ed00110d66623048f33f14a29a53c9f5063b77cbe6b1f841ef9339a25537ff",
+  "checks": [
+    "deleted historical token detected",
+    "deleted historical personal path detected",
+    "deleted binary detected",
+    "historical sensitive filenames detected",
+    "annotated tag marker detected",
+    "clean HEAD did not hide historical findings"
+  ],
+  "expected_counts": {
+    "github-token": 1,
+    "personal-macos-path": 1,
+    "private-key": 1,
+    "non-utf8-object": 1,
+    "sensitive-or-packaged-path": 2
+  },
+  "actual_counts": {
+    "github-token": 1,
+    "non-utf8-object": 1,
+    "personal-macos-path": 1,
+    "private-key": 1,
+    "sensitive-or-packaged-path": 2
+  },
+  "fixture": "Synthetic throwaway repository; no real credentials or personal identities"
+}

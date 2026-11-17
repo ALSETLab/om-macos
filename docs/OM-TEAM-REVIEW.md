@@ -1,65 +1,64 @@
 # Native macOS: review guide for the OpenModelica team
 
-This repository provides a tested starting point for evaluating native Apple Silicon macOS support. It contains pinned build recipes, small source patches, model fixtures, failure records and numerical results. The objective is to let the OpenModelica team reproduce the work, decide which changes belong upstream, and identify the maintenance needed for a supported macOS build.
-
-OpenModelica **v1.27.2** was rebuilt on an M2 Pro Mac mini and an M2 Max laptop. Both ran the documented CLI, OMEdit, OpenIPSL and FMI acceptance routes. The tested systems use macOS/Xcode/SDK 27.2 and AppleClang 21; these results do not establish support for older macOS, Intel Macs or a universal binary. The laptop restored dependencies into a previously used system. Neither machine is described as pristine.
-
-The numerical and interactive baseline is commit `060d919c23b9b07a29e17f6bdddfc231fa7de508` on `validation/m2max-laptop-2026-11-03`, tagged `validated-m2max-2026-11-04`. Later handoff commits document that baseline; they do not represent another compiler build. The original same-host rebuild tag `rebuild-same-host-2026-11-02` and M2 Pro evidence are preserved.
+This repository is ready for technical review of a native Apple Silicon OpenModelica v1.27.2 build and a small compiler repair. It contains pinned recipes, patches, minimal models, failed attempts and numerical evidence. The named source/evidence handoff is `om-team-review-2026-11-16`; [the handoff record](OM-TEAM-HANDOFF-20261116.md) identifies its audit and verification procedure. It is not an official OpenModelica distribution or a binary release.
 
 ## Start here
 
-1. Read the [rebuild guide](../REBUILD.md) and [patch review index](PATCH-REVIEW-INDEX.md). The patch index separates OpenModelica candidates, external dependencies and generated-model workarounds.
-2. Inspect the [M2 Pro fresh rebuild](../results/FRESH-REBUILD-2026-11-02.txt), [M2 Max rebuild](../results/M2MAX-LAPTOP-2026-11-03.txt), and [OpenIPSL 3.1.0 follow-up](../results/openipsl-3.1.0-20261104/README.md). Each states its own scope and limitations.
-3. Verify the repository before executing its recipes:
+1. Review the [patch index](PATCH-REVIEW-INDEX.md), especially the separate experimental discrete-output compiler repair. Read [REBUILD.md](../REBUILD.md) for the baseline recipe and [GUI candidate reproduction](DISCRETE-OUTPUT-GUI.md) for the latest explicit candidate build.
+2. Read the [latest full GUI build and acceptance report](../results/discrete-output-gui-20261115/README.md). Use the table below to distinguish it from the earlier cross-Mac results and solver experiments.
+3. Verify the checkout before executing recipes:
 
    ```bash
    python3 scripts/verify-repository.py
-   shasum -a 256 -c provenance/SHA256SUMS
+   shasum -a 256 -c provenance/SHA256SUMS.txt
    ```
 
-4. Rebuild in a new, unsynced directory. Record the machine/toolchain first, preserve existing installations, and regenerate every FMU and imported wrapper. The dated reports and normalized wrapper snapshots are evidence, not portable installed inputs.
+4. Rebuild in a new, unsynced directory. Record the machine/toolchain and regenerate FMUs and imported wrappers. Archived wrapper snapshots are evidence, not portable installed inputs.
 
-The [recursive source pins](../research/SOURCE-PINS-v1.27.2.json) record the OpenModelica root and all eight gitlinks. The [laptop evidence directory](../results/m2max-laptop-20261103/) contains its starting inventory and recovered toolchain records. Homebrew packages are recorded but not reproducibly locked as historical bottles. A different SDK, Qt or package set is a new toolchain profile and needs validation.
+The [source pins](../research/SOURCE-PINS-v1.27.2.json) identify OpenModelica `4f2b2b1d9475214ff7fdcf234133226e426c3fb9` and all eight gitlinks. Homebrew versions are recorded, but historical bottles are not reproducibly locked. A different SDK, Qt or package set is a new profile requiring validation. The active checksum manifest is `provenance/SHA256SUMS.txt`; the older extensionless file is retained as historical evidence.
 
-## Suggested first review
+## Which result establishes what
 
-Begin with the three CLI build/loading patches: disabling the unused OMSICpp build, detecting explicit ARM64, and resolving installed FFI sibling libraries. Their scope is independent of the Qt and FMI repairs. Confirm each problem on an unmodified target revision, then reproduce its repaired behavior. Review the CMake bundle metadata and macOS graphics-backend change separately for OMEdit.
-
-After that, review the FMI Boolean ABI change and static zlib linkage together with the minimal import/decay fixtures and fresh SMIB reference. The accepted ME implementation is an isolated repaired prefix, not a general fix already integrated into OMEdit's importer. The two failed event-runtime experiments are explicitly excluded.
-
-Modelica-FMI ownership belongs to the separate `modelica/Modelica-FMI` project. The Qt accessibility change is a backport of a recorded upstream Qt commit, not a new OpenModelica algorithm. The ARM64 FMU directory duplication, Nordic44 tearing settings, CS-only state selection and coupled-export modifications remain scoped workarounds. They should not be combined into one OpenModelica patch.
-
-The [patch applicability report](../results/maintainer-review-20261104/patch-applicability.json) checks ten accepted source patches against pristine bytes from the recorded Git objects/source archives. This is an additional source check, not another build, numerical run or test against the current upstream branches. The four generated coupled patches must be regenerated by their runner; the two event experiments were not applied.
-
-## Evidence and acceptance boundaries
-
-| Area | Reproduced evidence | Boundary |
+| Checkpoint | Evidence | Boundary |
 | --- | --- | --- |
-| Native compiler/runtime | Build/install, analytical decay, MSL ChuaCircuit, FFI load and Mach-O dependency audits on both machines | No full upstream regression suite; Chua is a finite-trajectory check |
-| OMEdit | Edit/save, Documentation, selected-row accessibility, simulation, plotting, cold Finder relaunch | Qt private ABI remains pinned; 3D animation is untested |
-| OpenIPSL | SMIB, IEEE9, IEEE14 and Nordic44; pinned 3.2.0-dev on both machines, additional 3.1.0 on laptop | Same-compiler tolerance consistency; Nordic44 uses model-specific DAE/minimal tearing settings |
-| FMI2 ME | Fresh export, independent FMPy, five repaired imports and OMSimulator | Isolated Boolean/linkage/loader repairs; generic GUI import remains a gap |
-| FMI2 CS | Modelica-FMI owner tests, repeated decay/SMIB, genuine CS-only execution in two hosts and derivative checks | Model-specific state selection and ARM64 packaging adaptation |
-| Coupled CS | Two linear dependency cases, four communication steps, repeated host runs and analytical recurrence; GUI/CLI agreement | Export-local solver restart and initialization edits; no general nonlinear/event-rich coupling claim |
+| Original M2 Pro fresh rebuild, Nov2 | [Full recorded CLI/GUI/OpenIPSL/FMI chain](../results/FRESH-REBUILD-2026-11-02.txt); tag `rebuild-same-host-2026-11-02` | Fresh sources/build/cache; existing toolchain reused |
+| M2 Max laptop, Nov3–4 | [Rebuild and acceptance](../results/M2MAX-LAPTOP-2026-11-03.txt), [OpenIPSL 3.1.0 follow-up](../results/openipsl-3.1.0-20261104/README.md); commit `060d919c23b9b07a29e17f6bdddfc231fa7de508`, tag `validated-m2max-2026-11-04` | Earlier baseline reproduced on another Mac; dependencies restored on a previously used system |
+| Separate Mini preview/account checks, Nov5–8 | [Relocated numerical routes](../results/mini-relocated-20261105/README.md), [Cocoa repair](../results/qt-a11y-destroy-event-20261106/README.md), [Standard-account native/GUI acceptance](../results/mini-standard-account-20261108/README.md) | Older preview; first GUI failure and B retry preserved; toolchain already present |
+| Experimental compiler repair, Nov14 | [Paired control/candidate](../results/discrete-output-fix-20261114/README.md): control 55/58, candidate 58/58 artifacts | Incremental module build; separate compiler prefixes |
+| Fresh full CLI candidate, Nov15 | [Normal 4,861-step build and regressions](../results/discrete-output-full-build-20261115/README.md); commit `0f26973020385ca73d0fbc1b3e1f03f108a0b8ab` | Existing dependencies reused; no GUI build in this checkpoint |
+| Fresh full GUI candidate, Nov15–16 | [Normal 5,837-step build, relocated app and visible GUI acceptance](../results/discrete-output-gui-20261115/README.md); PR24, commit `b64cba74cdd824a91b0c4f3dd5901c8ef253520a` | Original M2 Pro owner account, macOS 27.2.1/SDK 27.2; existing Qt frameworks/toolchain reused; separate app profile |
 
-Detailed fixture, command and result links are in the [technical handoff](UPSTREAM-HANDOFF.md), [patch index](PATCH-REVIEW-INDEX.md) and dated reports. Single-FMU input-discontinuity and initialization stress research resumed on 2026-11-08; see [the scoped results](SCIENTIFIC-STRESS-TESTS.md). FMI3, broad FMI compliance, input interpolation and algebraic loops are not established by this work.
+The latest GUI candidate rebuilt the compiler/runtime, OMEdit, two-patch Cocoa plugin and existing ME/OMSimulator repair inputs. The repaired Modelica-FMI package was copied with verified hashes, not rebuilt in Rust. Relocation, deep ad-hoc signature, dependency/access audits and five Cocoa probes pass. Fresh-HOME process tests deny Homebrew and previous build roots; native four-model OpenIPSL 3.1.0 and the packaged FMI routes pass.
 
-## Work needed for supported macOS releases
+The focused compiler matrix passes 58 artifacts, 20 CS workers, 39 derivative-map checks and 45 continuous-output derivative values. Its 19 native and 20 CS CSVs match the earlier paired candidate and full CLI build exactly. Independent coupled verification covers 7,026 points. Visible OMEdit checks include Documentation, edit/save, repeated decay simulations/plots, result-tree operations, cold launch, and native simulation plus GUI FMI2 CS export of the unmodified `ResetOutputStamp` reproducer.
 
-These are proposed engineering steps for discussion, not completed results or commitments by the team:
+This candidate has a separate bundle ID/profile and does not replace the working app. Original app/configuration and candidate payloads remain unchanged after acceptance. Qt table-cache warnings remain. The latest candidate has not been retested on another Mac or in a new account; the earlier cross-Mac/account evidence cannot establish that result. Neither rebuild is a pristine-machine claim. Full upstream/Qt tests, Intel/universal binaries and broad macOS support remain untested.
 
-- Retest each candidate on the team's chosen release/development baseline and drop changes already fixed there. This repository does not assert current upstream patch status.
-- Integrate minimal regressions into the appropriate upstream test suites, including CMake options/ARM64 detection, installed FFI loading and Boolean round trips. Keep platform-independent ABI tests useful on other hosts.
-- Choose supported macOS/SDK/architecture and Qt versions; run native ARM64 CI with recorded dependencies and separate build, numerical and interactive checks.
-- Replace local repair steps with maintained build/install integration: static FMIL/zlib dependency propagation, generic FMU importer selection, and an agreed ARM64 FMU directory convention.
-- Build and validate a relocatable app/package with its dependency/license inventory, signing/notarization strategy and clean-user installation check. The accepted app still depends on its local prefix and Homebrew. An archive of this repository is source/evidence, not an installer.
+## Suggested review order
+
+Begin with the three CLI build/loading patches: OMSICpp configuration guard, ARM64 detection and installed FFI RPATH. Review CMake app metadata and macOS graphics selection separately. Reproduce each defect on the team's chosen target revision before porting: applicability to current upstream branches is untested.
+
+Review the **two-guard discrete-output compiler repair** as a separate compiler change. The minimal trigger combines a reinitialized continuous output state and a sampled discrete Real output. Native/ME worked while CS export failed state selection. The candidate excludes discrete outputs from derivative introduction and generated derivative-reference mapping, while preserving continuous-output derivatives. See the [patch index](PATCH-REVIEW-INDEX.md) for the fixture, tests and exact patch. It remains outside the default accepted patch lists despite the successful full builds.
+
+Then review the FMI Boolean ABI and static FMIL/zlib integration with the minimal import fixtures. The accepted ME implementation remains an isolated repaired prefix, not a generic importer fix. Modelica-FMI ownership belongs to `modelica/Modelica-FMI`. The Qt lifetime backport retains upstream authorship; the additional destruction-event guard is local. ARM64 FMU directory aliases, Nordic44 tearing, CS-only state selection and coupled-export edits remain scoped workarounds.
+
+The [Nov4 applicability report](../results/maintainer-review-20261104/patch-applicability.json) covers ten then-accepted source patches at their pins only. The later Qt guard and compiler repair have their own source/build evidence. Never apply all patch files as one batch.
+
+## Unresolved research and release work
+
+Scientific stress testing resumed on Nov8. [Its guide](SCIENTIFIC-STRESS-TESTS.md) and dated reports preserve failures as well as passes. In particular, the [tiny-step candidate](TINY-STEP-CANDIDATE.md) and [elapsed-clock root-enabled gate](ELAPSED-CLOCK-CANDIDATE.md) remain failed. [Clock-resolution probes](CLOCK-RESOLUTION-BOUNDARY.md) document further root/physical-time limitations. Those solver experiments were not promoted into the new compiler/app candidate. The two earlier event-runtime patches are also excluded.
+
+Technical review can begin with these explicit boundaries. Work toward a supported release remains separate:
+
+- Choose the upstream target, maintained macOS/SDK/Qt/architecture profile and native CI; integrate minimal regressions and run the appropriate upstream suites.
+- Replace isolated dependency/importer repairs with maintained build/install integration. FMI3, generic FMI compliance, broad nonlinear/event coupling, input interpolation, algebraic loops and 3D animation are not established.
+- Validate the current candidate on additional hosts/accounts before promotion. Earlier relocated preview/account passes are not current-candidate acceptance.
+- Complete binary dependency/notice/source obligations and the Developer ID/notarization/distribution plan. The existing ad-hoc relocated preview is not a signed, supported installer.
 
 ## Sharing and reuse
 
-The repository remains a private ALSETLab review checkpoint. No team invitation, upstream issue, PR or message has been sent. A [draft cover note](OM-TEAM-COVER-NOTE.md) is prepared for the user to review before contacting maintainers.
+The repository remains private. The [cover note](OM-TEAM-COVER-NOTE.md) is an unsent draft; no maintainers were contacted and no access or visibility was changed for this handoff. The preferred first artifact is a commit-pinned tracked-tree archive plus its SHA256, without Git metadata or external build products.
 
-Original ALSETLab material is offered under [BSD-3-Clause](../LICENSE), selected by the repository owner on 2026-11-04. See [license scope](../LICENSE-SCOPE.md). Existing [third-party notices](../THIRD_PARTY_NOTICES.md) and upstream ownership must be retained. The Qt commit retains its upstream authorship. The BSD grant does not replace third-party licenses or relicense upstream patch context/generated material.
+[The handoff audit](../results/maintainer-handoff-20261116/README.md) records the targeted reachable-history scan, snapshot checks and attribution inventory. No matching secret/private-path/binary findings were detected in the audited history. Git author metadata and upstream patch authorship are retained; scanners cannot guarantee the absence of all private information. Remote server-internal objects, GitHub conversations/attachments and external logs/apps are outside that audit.
 
-For an initial handoff, prefer a commit-pinned tracked-tree archive, plus its SHA256, over copying the local workspace or sharing unreviewed Git history. This repository's tracked content is checked for credentials and personal paths; full logs, binaries, source caches, screenshots and account settings stay outside it. The static scan is a targeted check, not a guarantee that every historical commit is sanitized. Review the chosen snapshot and recipients before granting access or changing visibility.
-
-The continuing project tasks, including the everyday launcher and version-selectable regression commands, are tracked in [next steps](PROJECT-NEXT-STEPS.md).
+Original ALSETLab contributions are [BSD-3-Clause](../LICENSE); [license scope](../LICENSE-SCOPE.md) and [third-party notices](../THIRD_PARTY_NOTICES.md) define the boundary. This does not relicense upstream code, patch context or generated material. Retain Qt authorship and the pinned SUNDIALS notices accompanying diagnostic excerpts. See [project next steps](PROJECT-NEXT-STEPS.md) for the continuing backlog.

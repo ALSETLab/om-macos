@@ -17,6 +17,14 @@ The OpenModelica root is `4f2b2b1d9475214ff7fdcf234133226e426c3fb9`. OMSimulator
 
 All six patches use paths relative to the OpenModelica root with `-p1`. The accepted ME helper applies the Boolean patch to a copied runtime directory with `-p5`; it replaces one archive member without applying the event experiments. That local archive repair is not a compiler-wide importer integration.
 
+## Separate compiler candidate: discrete Real output derivatives
+
+[The two-guard patch](../research/discrete-output-candidate.patch) targets the pinned OpenModelica root with `-p1`, changing derivative eligibility in `BackendDAEUtil.mo` and derivative-reference mapping in `CodegenFMU.tpl`. It is experimental and explicitly applied by the candidate recipe; it is **not** added to the default three CLI/five GUI patch lists.
+
+The minimal `ResetOutputStamp` fixture combines a reinitialized continuous output state and a sampled discrete Real output. Native/ME succeed while the unpatched CS exporter fails state selection. See the [reduction](DISCRETE-OUTPUT-EXPORT.md), [paired candidate/control](DISCRETE-OUTPUT-CANDIDATE.md) and [minimal model](../results/discrete-output-gui-20261115/gui-verified/ResetOutputStamp.mo). Simple discrete outputs alone were not the failure trigger.
+
+Review both guards together. Required checks preserve continuous-output derivatives while excluding discrete outputs, reproduce the original/minimal/repeat failures in the control, and cover the single-edit controls and historical fixtures. The [fresh CLI build](DISCRETE-OUTPUT-FULL-BUILD.md) and [fresh full GUI candidate](DISCRETE-OUTPUT-GUI.md) pass 58 focused artifacts, 20 CS workers, 39 maps and 45 derivative values with independent checks and unchanged trajectories. GUI native simulation and FMI2 CS export also pass. Current-upstream applicability, full compiler regression coverage and current-candidate second-host acceptance remain open. This patch does not change or promote the failed CVODE clock/root experiments.
+
 ## External projects and dependency integration
 
 | Change | Review destination/context | Reproduction |

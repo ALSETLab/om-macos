@@ -1,0 +1,65 @@
+{
+  "status": "PASS_FOR_RECORDED_ATTRIBUTION_CHECKS",
+  "base_commit": "b64cba74cdd824a91b0c4f3dd5901c8ef253520a",
+  "new_notice_sources": [
+    {
+      "source_gitlink": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+      "source_path": "sundials-5.4.0/LICENSE",
+      "destination": "LICENSES/SUNDIALS-5.4.0-LICENSE.txt",
+      "sha256": "fe9b98949f9ac131af1130eb3301b8433d23145367ccebaf23204f2322c4d882",
+      "exact_pinned_bytes": true
+    },
+    {
+      "source_gitlink": "dfc66f9ee9ab081c79a33bcb208e3b307f48f16f",
+      "source_path": "sundials-5.4.0/NOTICE",
+      "destination": "LICENSES/SUNDIALS-5.4.0-NOTICE.txt",
+      "sha256": "5cb9c6b0ca7c09b26fe2d1f9ef45231086c9ea2cdb32eb5f9dce7012e2364bc2",
+      "exact_pinned_bytes": true
+    }
+  ],
+  "qt_authorship_retained": true,
+  "prior_patches_and_dated_evidence_unchanged": true,
+  "scope": "Technical inventory for the source/evidence handoff, not binary distribution clearance or a new license grant.",
+  "limits": [
+    "External app/framework/crate/source archives are excluded",
+    "Full binary dependency/source/notice obligations remain separate"
+  ],
+  "notice_inventory": [
+    {
+      "path": "LICENSES/Modelica-FMI-BSD-2-Clause.txt",
+      "sha256": "d25839a15e169132de51b4176a066b06dcff0cb5a51aff27289b81dedbb81214"
+    },
+    {
+      "path": "LICENSES/OpenModelica-OSMC-License.txt",
+      "sha256": "0839c8f6294b5082f6d04374e8d67f54a94f91db0dd1d97a1f81339b7283ab76"
+    },
+    {
+      "path": "LICENSES/OpenModelica-Runtime-License.txt",
+      "sha256": "43735d6c2648f9020e809d295e4197289ab7cf66fdd2ec100e2de5178c78d61a"
+    },
+    {
+      "path": "LICENSES/Qt-GPL-2.0-only.txt",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "path": "LICENSES/Qt-GPL-3.0-only.txt",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "LICENSES/Qt-LGPL-3.0-only.txt",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "LICENSES/SUNDIALS-5.4.0-LICENSE.txt",
+      "sha256": "fe9b98949f9ac131af1130eb3301b8433d23145367ccebaf23204f2322c4d882"
+    },
+    {
+      "path": "LICENSES/SUNDIALS-5.4.0-NOTICE.txt",
+      "sha256": "5cb9c6b0ca7c09b26fe2d1f9ef45231086c9ea2cdb32eb5f9dce7012e2364bc2"
+    },
+    {
+      "path": "LICENSES/fmi4c-MIT.txt",
+      "sha256": "1789ebabe31787032382f197a3f8f7fd460499a7c02cbfd98f148f9aacffa96f"
+    }
+  ]
+}
