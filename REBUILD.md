@@ -1,5 +1,8 @@
 # Recover the recorded installation
 
+For the short copy-and-paste build path, start with [Build locally](docs/BUILD-LOCALLY.md).
+This document retains the detailed recovery, validation and optional FMI steps.
+
 For the separately tested discrete-output compiler candidate, follow [the full CLI recipe](docs/DISCRETE-OUTPUT-FULL-BUILD.md) or [full GUI candidate recipe](docs/DISCRETE-OUTPUT-GUI.md). These explicitly add the experimental patch and preserve the default baseline recipe below. Neither route replaces an existing installation.
 
 The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused in that run. The [M2 Max laptop continuation](results/M2MAX-LAPTOP-2026-11-03.txt) subsequently restored dependencies and passed the full documented CLI/GUI/OpenIPSL/FMI scope on2026-11-03–04; a pristine clean-machine test remains unclaimed. See [the handoff](docs/M2-LAPTOP-HANDOFF.md) for its original checklist and dated completion.

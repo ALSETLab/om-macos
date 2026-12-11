@@ -95,3 +95,9 @@ JSON-escaped/repeated separators and no longer exempt placeholder-prefix
 usernames. Run `python -I -B tests/test_privacy_scanners.py -v` for the actual
 current-file and deleted-history regressions. See the dated review response.
 Preserve earlier preview artifacts and regenerate receipts for revised bytes.
+
+Build-entry documentation, 2026-12-11: README is now a short landing page,
+with copy-and-paste baseline commands in `docs/BUILD-LOCALLY.md`. Prior README
+detail is retained in `docs/PROJECT-OVERVIEW.md`. The grouped blocks use existing
+helpers; shell syntax was checked, but no new Mac build is claimed. Toolchain
+setup, later Cocoa/compiler candidates, and broader validation remain explicit.
