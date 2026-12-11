@@ -8,7 +8,7 @@ route builds its own compiler; you do not need to build the CLI route first.
 ## Before running
 
 Use a native ARM64 Mac and a local, unsynced folder. Have the recorded toolchain
-installed first: **Xcode 27.2** at `/Applications/Xcode.app`, **SDK 27.2**,
+installed first: **macOS 27.2**, **Xcode 27.2** at `/Applications/Xcode.app`, **SDK 27.2**,
 **Corretto 11**, Homebrew at `/opt/homebrew`, and Homebrew Python.
 
 | Build | Required Homebrew formula names |
@@ -16,9 +16,9 @@ installed first: **Xcode 27.2** at `/Applications/Xcode.app`, **SDK 27.2**,
 | Both | `cmake ninja make ccache gettext boost pkgconf autoconf automake libtool` |
 | OMEdit additions | `qtbase qtwebengine qt5compat qtsvg qttools open-scene-graph molten-vk vulkan-headers` |
 
-Match the [recorded versions](../REBUILD.md#1-toolchain-and-cli) and
+Match the [recorded versions](../REBUILD.md) and
 [GUI inventory](../results/GUI-BUILD-MANIFEST.json) before building. In particular,
-the CLI inventory expects Boost 1.92.0, and the GUI repair requires **qtbase
+both CLI and GUI recipes expect Boost 1.92.0, and the GUI repair requires **qtbase
 6.12.0_2**. Installing today's Homebrew formulas does not guarantee those versions.
 Dependency installation/restoration is a prerequisite, not part of these blocks.
 For a different toolchain, use [the detailed guide](../REBUILD.md) and record a
@@ -48,13 +48,41 @@ root; keep failed attempts and their logs for diagnosis.
 ## OMEdit and compiler
 
 After prerequisites and preflight match, paste this block from the recipe root:
+It explicitly runs in Bash, including when your Terminal uses zsh.
 
 ```bash
-(
+env -u BASH_ENV /bin/bash <<'BUILD'
   set -euo pipefail
   : "${OM_BUILD_ROOT:?Run the setup exports first}"
+  : "${OM_JAVA_HOME:?Run the setup exports first}"
+  : "${SDKROOT:?Run the setup exports first}"
+  export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+  export HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_ANALYTICS=1
+  unset CPATH C_INCLUDE_PATH CPLUS_INCLUDE_PATH LIBRARY_PATH
+  unset DYLD_LIBRARY_PATH DYLD_FALLBACK_LIBRARY_PATH
+  unset CFLAGS CXXFLAGS CPPFLAGS LDFLAGS OBJCFLAGS OBJCXXFLAGS
+  unset CMAKE_PREFIX_PATH CMAKE_TOOLCHAIN_FILE CMAKE_OSX_SYSROOT
+  unset PKG_CONFIG_PATH PKG_CONFIG_LIBDIR CONDA_PREFIX
+  unset OPENMODELICAHOME MODELICAPATH OPENMODELICALIBRARY
+  export CC=/usr/bin/clang CXX=/usr/bin/clang++
+  export OBJC=/usr/bin/clang OBJCXX=/usr/bin/clang++
   test "$(uname -m)" = arm64
-  test "$(brew list --versions qtbase)" = "qtbase 6.12.0_2"
+  test "$(basename "$(readlink /opt/homebrew/opt/qtbase)")" = "6.12.0_2" || {
+    printf 'Select the recorded qtbase 6.12.0_2 keg before building.\n' >&2
+    exit 1
+  }
+  for formula in molten-vk vulkan-headers qttools qtwebengine qt5compat qtsvg open-scene-graph; do
+    test -d "/opt/homebrew/opt/$formula" || {
+      printf 'Missing prerequisite: %s\n' "$formula" >&2
+      exit 1
+    }
+  done
+  test -d /opt/homebrew/opt/molten-vk/include
+  test -d /opt/homebrew/opt/vulkan-headers/include
+  test -f /opt/homebrew/opt/boost/lib/cmake/Boost-1.92.0/BoostConfig.cmake
+  test -x "$OM_JAVA_HOME/bin/java"
+  test -x /opt/homebrew/bin/python3
+  test -x /opt/homebrew/opt/ninja/bin/ninja
 
   for stage in source configure build install smoke msl; do
     bash scripts/run-gui-trial.sh "$stage"
@@ -69,15 +97,19 @@ After prerequisites and preflight match, paste this block from the recipe root:
     'https://github.com/qt/qtbase/commit/b74d6cb3c5e8418602494ae549b60839d88ef858.patch' \
     --output "$qt_root/downloads/b74d6cb3c5e8418602494ae549b60839d88ef858.patch"
 
-  # The existing helper verifies both pinned SHA256 hashes before using them.
   python3 -I scripts/prepare-qt-cocoa-fix.py
   cmake -S "$qt_root" -B "$qt_root/build03" -G Ninja \
     -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qtbase \
-    -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=27.2
+    -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=27.2 \
+    -DCMAKE_OSX_SYSROOT="$SDKROOT" \
+    -DCMAKE_MAKE_PROGRAM=/opt/homebrew/opt/ninja/bin/ninja
   cmake --build "$qt_root/build03" --parallel 4
   python3 -I scripts/package-qt-cocoa-fix.py
-)
+BUILD
 ```
+
+The preparation helper verifies the two pinned SHA256 hashes. The checks above
+use the active Qt keg, so retaining older installed kegs does not cause a failure.
 
 When the block succeeds, launch the built app:
 
@@ -98,14 +130,14 @@ recipes; this block does not silently promote either.
 After the common setup, paste this block from the recipe root:
 
 ```bash
-(
+env -u BASH_ENV /bin/bash <<'BUILD'
   set -euo pipefail
   : "${OM_BUILD_ROOT:?Run the setup exports first}"
   for stage in inventory checkout patch configure build install smoke msl; do
     bash scripts/run-cli-trial.sh "$stage"
   done
   "$OM_BUILD_ROOT/install-cli-v1.27.2-apple-03/bin/omc" --version
-)
+BUILD
 ```
 
 Your compiler is at `$OM_BUILD_ROOT/install-cli-v1.27.2-apple-03/bin/omc`.

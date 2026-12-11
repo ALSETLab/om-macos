@@ -93,3 +93,24 @@ It creates only temporary fixtures and local Git history; it does not build or
 run OpenModelica. The earlier reviewer conclusions and audit reports retain
 their exact commit scope. This correction requires a fresh source preview and
 renewed history/hosting checks; it does not authorize publication or Mac testing.
+
+## Focused review of the local-build shortcuts
+
+Antigravity reviewed the documentation change at `32d0350` and raised one P1,
+two P2 and one P3 finding. Corrections in `docs/BUILD-LOCALLY.md` explicitly run
+the pasted blocks in a noninteractive Bash child with `BASH_ENV` removed, clear
+inherited Qt compiler/search/toolchain flags, pin Objective-C compilers/SDK/Ninja,
+check the active Qt keg rather than every installed keg, and check key GUI
+prerequisites before cloning/building. Recorded macOS/Boost requirements and
+the version-list link are clarified. The 29-line README remains unchanged.
+
+The shell concern is consistent with zsh's documented
+[interactive comment option](https://zsh.sourceforge.io/Doc/Release/Options.html).
+The inline comment was also moved into prose. Four Bash syntax checks and nine
+simulated control-flow/environment cases pass: both success paths, wrong active
+Qt, missing MoltenVK/Vulkan headers/Boost/Java, and a failing build stage for each
+route. Test doubles replace all build/download commands. These checks do not
+execute zsh or establish native macOS build/GUI acceptance. The independent
+review predates these corrections; no second approval of the revised blocks is
+claimed. Existing build helpers, scientific evidence and accepted patches are
+unchanged.

@@ -101,3 +101,8 @@ with copy-and-paste baseline commands in `docs/BUILD-LOCALLY.md`. Prior README
 detail is retained in `docs/PROJECT-OVERVIEW.md`. The grouped blocks use existing
 helpers; shell syntax was checked, but no new Mac build is claimed. Toolchain
 setup, later Cocoa/compiler candidates, and broader validation remain explicit.
+
+Focused build-guide review follow-up: pasted build blocks explicitly invoke
+Bash, isolate Qt compiler/search flags, check the active Qt keg and fail early
+on missing GUI prerequisites. Four syntax checks and nine mock control-flow
+cases pass; no native Mac build or second reviewer approval is claimed.
