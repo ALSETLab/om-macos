@@ -13,9 +13,9 @@ and the OMEdit launch command. Choose:
 - **[OMEdit + compiler](docs/BUILD-LOCALLY.md#omedit-and-compiler)** — graphical app.
 - **[Compiler only](docs/BUILD-LOCALLY.md#compiler-only)** — command-line tools.
 
-Start with the recorded Xcode, Homebrew and Java toolchain described there.
-The scripts build into a separate local folder; dependency installation is
-not automated. This repository provides source and recipes, not a Mac installer.
+**[New Mac? Run the dependency setup script first →](docs/CLEAN-MAC-SETUP.md)**
+It installs a pinned toolchain after macOS/Xcode setup; its first native run is
+pending. Build scripts use a separate local folder. No app installer is provided.
 
 ## More information
 

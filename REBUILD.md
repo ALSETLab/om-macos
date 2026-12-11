@@ -11,7 +11,7 @@ Use a native ARM64 Mac, an unsynced build directory and a dedicated Bash session
 
 The tested versions are macOS/SDK27.2, Xcode27.2, AppleClang21, CMake4.4.5, Ninja1.13.2, GNU Make4.4.1, ccache4.14.2, Boost1.92.0_1, gettext1.0, pkgconf3.0.10 and Corretto11.0.22. See the [CLI manifest](results/CLI-BUILD-MANIFEST.json) and [complete GUI dependency inventory](results/GUI-BUILD-MANIFEST.json). The recipes assume Homebrew at `/opt/homebrew` and Corretto at `/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home`.
 
-Homebrew is not version-locked by a Brewfile. Installing today's formulas can change the experiment. Restore the recorded versions or explicitly record a new toolchain profile and revalidate it. Exact source pins alone cannot guarantee identical binaries when the SDK, compiler or Homebrew bottles differ.
+The historical builds did not record a complete Homebrew lock. [Clean Mac setup](docs/CLEAN-MAC-SETUP.md) now provides a reconstructed installation script with pinned brew/core commits and direct dependency versions; its first native run is pending. Installing today's formulas can change the experiment. Restore the recorded versions or explicitly record a new toolchain profile and revalidate it. Exact source pins alone cannot guarantee identical binaries when the SDK, compiler or Homebrew bottles differ.
 
 ```bash
 cd /absolute/path/to/om-macos

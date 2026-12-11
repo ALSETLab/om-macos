@@ -106,3 +106,13 @@ Focused build-guide review follow-up: pasted build blocks explicitly invoke
 Bash, isolate Qt compiler/search flags, check the active Qt keg and fail early
 on missing GUI prerequisites. Four syntax checks and nine mock control-flow
 cases pass; no native Mac build or second reviewer approval is claimed.
+
+Clean-Mac setup preparation, 2026-12-11: `docs/CLEAN-MAC-SETUP.md` and
+`scripts/setup-macos.sh` add a reconstructed pinned Homebrew/core/Corretto
+installation profile. It refuses unmanaged Homebrew, checks the full bottle
+closure before formula installation, preserves attempt logs and does not build
+OpenModelica or reset a Mac. See `docs/MAC-SETUP-VALIDATION.md`: 13 Windows
+control-flow tests pass; native Homebrew/Ruby/install execution and the clean
+compiler/GUI rebuild remain pending. Preserve historical evidence and do not
+claim this new lock was captured from the original build. Setup selects libtool
+2.6.2 explicitly; the historical GUI inventory did not list it.

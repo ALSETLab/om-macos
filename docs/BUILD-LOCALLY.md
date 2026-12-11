@@ -7,6 +7,9 @@ route builds its own compiler; you do not need to build the CLI route first.
 
 ## Before running
 
+For a fresh Mini, follow [Clean Mac setup](CLEAN-MAC-SETUP.md) first. It provides
+the dependency installation script and the remaining macOS/Xcode owner steps.
+
 Use a native ARM64 Mac and a local, unsynced folder. Have the recorded toolchain
 installed first: **macOS 27.2**, **Xcode 27.2** at `/Applications/Xcode.app`, **SDK 27.2**,
 **Corretto 11**, Homebrew at `/opt/homebrew`, and Homebrew Python.
@@ -20,7 +23,7 @@ Match the [recorded versions](../REBUILD.md) and
 [GUI inventory](../results/GUI-BUILD-MANIFEST.json) before building. In particular,
 both CLI and GUI recipes expect Boost 1.92.0, and the GUI repair requires **qtbase
 6.12.0_2**. Installing today's Homebrew formulas does not guarantee those versions.
-Dependency installation/restoration is a prerequisite, not part of these blocks.
+Dependency installation is handled by the separate setup script, not these blocks.
 For a different toolchain, use [the detailed guide](../REBUILD.md) and record a
 new validation profile.
 
@@ -36,12 +39,13 @@ export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"
 export CC=/usr/bin/clang CXX=/usr/bin/clang++
 export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"
 export OM_BUILD_ROOT="$HOME/Developer/om-macos-build-$(date +%Y%m%d-%H%M%S)"
-export OM_JAVA_HOME="/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home"
+export OM_JAVA_HOME="${OM_JAVA_HOME:-/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home}"
 bash scripts/macos-preflight.sh
 ```
 
 If the recipes are already cloned, just enter that checkout and run the exports
-and preflight. Use the same Terminal session below. Adjust `OM_JAVA_HOME` if your
+and preflight. If you used the setup script, first source its `environment.sh`
+as instructed there. Use the same Terminal session below. Adjust `OM_JAVA_HOME` if your
 Corretto 11 installation is elsewhere. Each new attempt needs a fresh build
 root; keep failed attempts and their logs for diagnosis.
 
