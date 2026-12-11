@@ -33,6 +33,8 @@ repository does not imply upstream acceptance of its patches.
    artifact. Static checks cannot establish GUI or numerical acceptance.
 6. Refresh `provenance/SHA256SUMS.txt` for the complete tracked file set, excluding
    that manifest itself. Preserve the historical extensionless manifest.
+   Hash the staged Git blob bytes: a Windows working copy with `core.autocrlf`
+   enabled can have different line endings from the committed files.
 
 Original contributions use [BSD-3-Clause](LICENSE), subject to the
 [license scope](LICENSE-SCOPE.md). Keep third-party authorship and applicable

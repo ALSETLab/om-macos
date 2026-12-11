@@ -83,3 +83,9 @@ compiler/runtime promotion, further machine testing, and upstream contact.
 Do not change repository visibility or publish assets without the owner
 authorizing that final action. Windows static checks use an explicit Git Bash
 path via `scripts/verify-repository.py --bash`; they are not native Mac tests.
+
+Independent review follow-up, 2026-12-11: see `docs/REVIEW-RESPONSE-20261211.md`.
+Public source preparation now includes explicit LF export/audit text, final-state
+publication audits and tag hygiene, artifact-specific validation wording, and
+Windows-path checks. Preserve the first local preview as evidence and generate
+a new tag/export for the revised commit. No Mac rerun or visibility change.

@@ -9,8 +9,9 @@ application. Publication and upstream contact are separate owner decisions.
 - Native CLI and OMEdit builds and documented acceptance on M2 Pro and M2 Max,
   with exact scope in the [validation history](VALIDATION-HISTORY.md).
 - A later complete isolated GUI/compiler candidate on the original M2 Pro;
-  this candidate remains opt-in and has not inherited the older candidate's
-  second-host or Standard-account acceptance.
+  this candidate remains opt-in and has not inherited the earlier baseline's
+  M2 Max second-host acceptance or the earlier relocated preview's
+  Standard-account acceptance.
 - Original ALSETLab material licensed BSD-3-Clause, with
   [third-party notices](../THIRD_PARTY_NOTICES.md) and a separate
   [license scope](../LICENSE-SCOPE.md).
@@ -50,6 +51,11 @@ author identities remain normal attribution. GitHub issue/PR text, attachments,
 Actions artifacts, releases, wiki, and other hosting surfaces need separate
 inspection; they are not part of the Git-object scan.
 
+The current-file Markdown check uses filesystem existence; it does not validate
+fragment anchors or enforce case-sensitive Git paths on Windows. Review those
+separately. The [review response](REVIEW-RESPONSE-20261211.md) records independent
+link checks and the exact scope and provenance of the earlier hosting audits.
+
 For an exact annotated checkpoint, the existing exporter checks every tracked
 file against the active manifest, verifies archive bytes and file modes, and
 creates a source-only archive plus receipt in a **new external directory**:
@@ -68,15 +74,26 @@ preview tags and receipts are not a substitute for signing.
 1. Review the preparation diff and the local validation/audit report. Preserve
    historical evidence and failed gates. Resolve any exposure finding before
    publication; deleting a current file does not erase its Git history.
-2. Merge the reviewed preparation branch. Revalidate the final tree/manifest,
-   annotate the selected source checkpoint, and export it with the helper above.
-   A changed final commit needs its own receipt; do not reuse a preview receipt.
+2. Merge the reviewed preparation branch and fetch the updated branch, tags,
+   and all PR heads (including PR26). Revalidate the final tree/manifest, annotate
+   the selected source checkpoint, and export it into a fresh directory. Run
+   `audit-git-handoff.py` again with that final tag present, writing
+   `history-final.json` beside the receipt. Recheck current GitHub PR/review/comment
+   text and any new hosting artifacts before changing visibility. Inspect both
+   audit results; earlier reports do not cover later comments or commits.
+   A changed final commit needs its own tag, archive, receipt and audit.
 3. Obtain the owner's explicit approval for the final visibility change. This
    preparation does not change visibility, publish a release, or contact anyone.
-4. After approval, make the repository public and verify anonymous access to the
-   intended branch, documentation, license, and release assets. Use the draft
-   notes for a clearly labeled source/evidence prerelease if the owner chooses
-   to create one. Attach only the verified source archive, receipt, and checksums.
+4. After approval, push only the explicit final release tag; never use
+   `git push --tags` while local preview tags exist. Verify the remote tag resolves
+   to the receipt's commit. Make the repository public and verify anonymous access
+   to the intended branch, documentation and license. If the owner chooses a
+   GitHub prerelease, select that existing final tag and use a clearly labeled
+   source/evidence release body derived from the draft notes. Remove `Draft:` and
+   `not yet published` from that published body and give its publication date;
+   the dated in-repository draft remains a historical preparation record.
+   Attach only the verified source archive, receipt and checksums, then verify
+   anonymous access to the actual assets.
 
 ## Separate binary work
 

@@ -113,8 +113,8 @@ def main():
         'scope': 'Source/evidence only; no binary release, upstream acceptance, access change or external contact',
         'final_history_report': 'history-final.json (separate targeted reachable-history scan)',
     }
-    (output/'receipt.json').write_text(json.dumps(receipt, indent=2) + '\n')
-    (output/'SHA256SUMS').write_text(''.join(sha((output/name).read_bytes())+'  '+name+'\n' for name in [archive_name, 'receipt.json']))
+    (output/'receipt.json').write_text(json.dumps(receipt, indent=2) + '\n', encoding='utf-8', newline='\n')
+    (output/'SHA256SUMS').write_text(''.join(sha((output/name).read_bytes())+'  '+name+'\n' for name in [archive_name, 'receipt.json']), encoding='utf-8', newline='\n')
     print(json.dumps(receipt, indent=2))
 
 

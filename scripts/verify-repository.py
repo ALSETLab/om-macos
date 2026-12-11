@@ -28,6 +28,7 @@ def main():
         'AWS access key': re.compile(r'\b(?:AKIA|ASIA)[A-Z0-9]{16}\b'),
         'private key': re.compile(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----'),
         'personal home path': re.compile(r'/' + r'Users/(?!(?:USER|Shared)(?:/|\b)|\*)([^/\s"\\]+)'),
+        'personal Windows path': re.compile(r'[A-Za-z]:[/\\]Users[/\\](?!(?:USER|Public|runneradmin)(?:[/\\]|\b))[^/\\\s"\']+'),
     }
     for p in files:
         relative = p.relative_to(root).as_posix()

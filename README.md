@@ -34,7 +34,7 @@ synced folders; use fresh destinations to preserve working installations.
 | --- | --- |
 | Baseline, M2 Pro Mac mini | Fresh source/build/cache CLI and GUI rebuild, OpenIPSL and documented FMI routes, 2026-11-02: [report](results/FRESH-REBUILD-2026-11-02.txt) |
 | Baseline, M2 Max laptop | Second-machine rebuild, numerical routes and interactive OMEdit, 2026-11-03–04: [report](results/M2MAX-LAPTOP-2026-11-03.txt) |
-| Earlier relocated preview, M2 Pro Mini | Actual Standard-account acceptance after the recorded B retry, 2026-11-08: [report](results/mini-standard-account-20261108/README.md) |
+| Earlier relocated preview, separate-OS M2 Pro Mini | Baseline native/GUI Standard-account acceptance after the recorded B retry, 2026-11-08: [report](results/mini-standard-account-20261108/README.md) |
 | Isolated compiler/GUI candidate, original M2 Pro | Full build, 58 focused artifacts, broader numerical checks and actual GUI FMI2 CS export, 2026-11-15–16: [report](results/discrete-output-gui-20261115/README.md) |
 
 **OMEdit was built and exercised natively**, including editing/saving models,
@@ -77,7 +77,8 @@ A distributable app has separate [packaging](docs/NATIVE-PACKAGE.md),
 
 Historical records retain the decisions and limitations of their dates. The
 [validation history](docs/VALIDATION-HISTORY.md) provides the chronology; the
-[source release notes](docs/RELEASE-NOTES-20261211.md) summarize this checkpoint.
+[draft source release notes](docs/RELEASE-NOTES-20261211.md) summarize this checkpoint;
+the dated draft remains a preparation record after publication.
 
 ## License
 

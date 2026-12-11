@@ -1,0 +1,72 @@
+# Independent source-release review, 2026-12-11
+
+At the owner's request, Antigravity independently reviewed PR26 at
+`caf4b2d744aa6faac8ab997cd83d7440b5186ad5` against
+`dab7807bdb7a4377ddf172f41691f4fe896f57c2`, read-only. It reported three P2
+findings and three P3 improvements, no P1 source-publication blocker, and
+recommended source publication after fixes. It did not approve a binary release.
+
+## Response
+
+1. **Portable export text (P2):** confirmed that the first Windows preview wrote
+   CRLF receipt/checksum files. The exporter and history auditor now explicitly
+   write UTF-8 with LF. The old preview is retained; use a fresh reviewed export.
+   Linux execution was not part of this Windows check.
+2. **Publication procedure (P2):** the release guide now requires fresh final
+   refs, tag, history audit and GitHub text/artifact review, explicit final-tag
+   push and verification, and a finalized published release body. The linked
+   dated draft is explicitly retained as a preparation record.
+3. **Artifact attribution (P2):** the guide distinguishes the M2 Max installed
+   baseline from the older relocated preview's Standard-account acceptance.
+   The README specifies that account result's baseline native/GUI scope.
+4. **Historical privacy statement (P3):** the maintainer guide now dates its
+   handoff/privacy statements and points to the current publication procedure.
+5. **Audit provenance and exclusions (P3):** recorded below without rewriting
+   the original audit records. The seven source-kit rejection tests are rerun
+   with their output retained in the external review folder.
+6. **Windows checks (P3):** current-file checks now recognize personal Windows
+   paths, and the history Windows-path pattern accepts either separator.
+   Sixteen positive/negative pattern cases pass. The existing macOS-home pattern
+   already caught forward-slash Windows paths; the gap in the current-file
+   checker was backslash paths. Contribution guidance now specifies staged Git
+   blob bytes for checksums. Case-sensitive path/anchor checking remains a
+   separately documented review task rather than a new verifier feature.
+
+The reviewer independently confirmed exact preservation of the previous README
+apart from relocated links, all 843 local links and their existing anchors,
+prior evidence, snapshot hashes/modes, and the scoped Git-history scan. It could
+not run Bash in its sandbox (DLL initialization failure); the primary Windows
+session's direct Git Bash syntax checks pass. Live GitHub state and test
+execution were outside that independent review's checks. Review conclusions
+are not a claim of newly executed macOS build, GUI or scientific acceptance.
+
+## Provenance of the original hosting audits
+
+The reports in [the preparation record](../results/public-source-preparation-20261211/README.md)
+were produced on 2026-12-11 using Python and GitHub CLI 2.101.0. They did not
+record an exact audit timestamp; none is reconstructed here. Two local read-only
+helpers reused the `PATTERNS` mapping from `scripts/audit-git-handoff.py` at
+the original preparation commit `caf4b2d`:
+
+| Helper | SHA256 of the script used |
+| --- | --- |
+| `audit-hosting.py` | `45a5b6e3ea6c87bbc42c0ed2f89419dbc8a5fd34682c560bb9f4bbe159eaecbb` |
+| `audit-actions.py` | `6af936102b139c03e7dbb5d3a23bd95d1617b21bb229c212b8a4001af0b3f2d7` |
+
+Patterns: `github-token`, `aws-access-key`, `private-key`, `slack-token`,
+`google-api-key`, `jwt-shaped-value`, `credential-assignment`, `http-credentials`,
+`authorization-value`, `personal-macos-path`, `personal-windows-path`, and
+`lfs-pointer`. The hosting helper scanned title/body/name/description/path fields
+of the listed collections; it also counted attachment links. The Actions helper
+read each entry of the two artifact ZIPs and the existing run-log ZIP in memory,
+scanned UTF-8 text, and inventoried SARIF result entries. It did not execute or
+extract recovered content. Their original reports and helper copies are retained
+locally; the exact Git-pattern source remains available at the specified commit.
+
+Excluded hosting surfaces include PR/issue edit histories, Security/code-scanning/
+secret-scanning/Dependabot alert tabs, Actions caches, environments/deployments,
+repository description/topics/settings beyond the recorded feature flags, and
+attachment bytes. No attachment links were found in the examined text. Git
+server-internal/unreachable objects and unlisted external resources also remain
+excluded. These targeted scans cannot establish absence of every private fact
+or vulnerability. Repeat the final checks against the actual publication state.
