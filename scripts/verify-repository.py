@@ -3,6 +3,7 @@
 
 Does not import runners, install dependencies, build or run simulations.
 """
+import argparse
 import ast
 import json
 from pathlib import Path
@@ -13,6 +14,10 @@ from urllib.parse import unquote
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--bash', default='/bin/bash',
+                        help='Bash executable for syntax checks (use Git Bash on Windows)')
+    args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     files = sorted(p for p in root.rglob('*') if p.is_file()
                    and not {'.git', '__pycache__'}.intersection(p.relative_to(root).parts))
@@ -25,9 +30,9 @@ def main():
         'personal home path': re.compile(r'/' + r'Users/(?!(?:USER|Shared)(?:/|\b)|\*)([^/\s"\\]+)'),
     }
     for p in files:
-        relative = str(p.relative_to(root))
+        relative = p.relative_to(root).as_posix()
         try:
-            text = p.read_text()
+            text = p.read_text(encoding='utf-8')
         except UnicodeDecodeError:
             errors.append(f'{relative}: unexpected non-text file')
             continue
@@ -39,12 +44,12 @@ def main():
                 ast.parse(text, filename=relative)
                 counts['python'] += 1
             elif p.suffix == '.sh':
-                subprocess.run(['/bin/bash', '-n', str(p)], check=True, capture_output=True)
+                subprocess.run([args.bash, '-n', p.as_posix()], check=True, capture_output=True)
                 counts['shell'] += 1
             elif p.suffix == '.json':
                 json.loads(text)
                 counts['json'] += 1
-        except (SyntaxError, ValueError, subprocess.CalledProcessError) as error:
+        except (SyntaxError, ValueError, OSError, subprocess.CalledProcessError) as error:
             errors.append(f'{relative}: {type(error).__name__}')
         if p.suffix == '.md':
             for target in re.findall(r'\]\(([^)]+)\)', text):

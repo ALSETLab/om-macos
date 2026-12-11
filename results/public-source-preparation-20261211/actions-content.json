@@ -1,0 +1,64 @@
+{
+  "scope": "Existing CodeQL Actions artifact contents and run logs, read without extracting or executing",
+  "files": [
+    {
+      "kind": "artifact",
+      "id": "15254180929",
+      "name": "cpp.csra.sarif",
+      "bytes": 528401,
+      "sha256": "246a0917c65a827e544ca1e2c155ffcb4b6a4f02299a727b2179ece0b91d917a"
+    },
+    {
+      "kind": "artifact",
+      "id": "15253722866",
+      "name": "python.csra.sarif",
+      "bytes": 313765,
+      "sha256": "acfbbe9272c6b300982a0ee9824a51c8ff087dc2d49949ef1f5f3d1867bde8f3"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "0_Upload Results.txt",
+      "bytes": 11649,
+      "sha256": "6e2485d6ab4c688dd15b855e523410a214544fded6e43ce49e5d0223e842b7de"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "Upload Results/system.txt",
+      "bytes": 584,
+      "sha256": "37eb833891dbda388ea28736e33440454e197ab75aba6c11893c2407f09dbdd3"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "1_Analyze (c-cpp).txt",
+      "bytes": 112874,
+      "sha256": "657fb2e0777abcdc1ca3678106237a3034e3d174108d1e5a7b382244a290fd64"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "Analyze (c-cpp)/system.txt",
+      "bytes": 585,
+      "sha256": "7000c931eda8b794a8dccbe615e1f9f4c97caa0dd56559d0fba128f6f566e56a"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "2_Analyze (python).txt",
+      "bytes": 114157,
+      "sha256": "37d0c90b5620620ff63a9ad980ad4c71754a3f499d3ff581c8e6195f2e7bd67a"
+    },
+    {
+      "kind": "run-logs",
+      "id": "46121133967",
+      "name": "Analyze (python)/system.txt",
+      "bytes": 585,
+      "sha256": "a40967b5a94c62bc7e11c66615e2c378fea2a98fd2d2c3aed98df9287ea83b44"
+    }
+  ],
+  "findings": [],
+  "sarif_results": [],
+  "status": "NO_PATTERN_FINDINGS"
+}

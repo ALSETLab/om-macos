@@ -72,3 +72,14 @@ Fresh compiler continuation, 2026-11-15: docs/DISCRETE-OUTPUT-FULL-BUILD.md and 
 GUI/compiler integration, 2026-11-15–16: docs/DISCRETE-OUTPUT-GUI.md and results/discrete-output-gui-20261115/README.md record a separate fresh complete GUI/compiler plus Cocoa build and relocated preview acceptance. All5,837 build steps, six stages, focused58 artifacts/20 workers/45 derivatives, packaged native isolation, independent FMI/coupled routes and five Cocoa probes pass. Direct GUI Documentation/edit/save/three decay plots/result trees/cold launch and native ResetOutputStamp plus GUI FMI2 CS export pass; independent artifacts and actual loader binding agree. Original15,623 app entries/config and candidate payload/modes/signature are unchanged. Candidate has a separate profile/bundle ID; it does not replace the working app. Qt table-cache warnings remain. Existing Qt/toolchain reused; no new-account/second-host/full-Qt/generic FMI claim. Experimental patch stays outside default lists; prior clock/root and release/source/signing gates remain open. Next decide separate candidate promotion/transfer or upstream-review preparation; no upstream contact/access change is authorized. Preserve all earlier evidence.
 
 Maintainer handoff, 2026-11-16: docs/OM-TEAM-HANDOFF-20261116.md, the refreshed review guide/patch index and results/maintainer-handoff-20261116/ record source/evidence preparation through PR24. The active manifest is provenance/SHA256SUMS.txt; retain the older extensionless historical file. Keep the compiler repair explicit/experimental, prior root/clock failures and all dated evidence unchanged. The named private tag is om-team-review-2026-11-16; a tracked-tree archive and exact-commit receipt remain outside Git. No external contact, invitations, visibility changes, binary distribution, release signing or app replacement is authorized by this preparation. Current-candidate transfer/promotion and upstream submission remain separate from technical review readiness.
+
+## Public source preparation, 2026-12-11
+
+The current README is the public-facing entry point; its previous chronology is
+preserved in `docs/VALIDATION-HISTORY.md`. Follow `docs/PUBLIC-RELEASE.md` for
+source-only checks and publication sequencing. Preserve all prior evidence and
+accepted patch lists. A source/evidence publication is separate from app binaries,
+compiler/runtime promotion, further machine testing, and upstream contact.
+Do not change repository visibility or publish assets without the owner
+authorizing that final action. Windows static checks use an explicit Git Bash
+path via `scripts/verify-repository.py --bash`; they are not native Mac tests.
