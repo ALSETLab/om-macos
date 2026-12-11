@@ -23,7 +23,7 @@ PATTERNS = {
     'http-credentials': re.compile(r'https?://[^\s/@:]+:[^\s/@]+@'),
     'authorization-value': re.compile(r'(?i)\bAuthorization\s*[:=]\s*["\']?(?:Bearer|Basic)\s+[A-Za-z0-9+/_=-]{12,}'),
     'personal-macos-path': re.compile(r'/' + r'Users/(?!(?:USER|Shared|runner)(?:/|\b)|\*)([^/\s"\\]+)'),
-    'personal-windows-path': re.compile(r'[A-Za-z]:[/\\]Users[/\\](?!(?:USER|Public|runneradmin)(?:[/\\]|\b))[^/\\\s"\']+'),
+    'personal-windows-path': re.compile(r'''[A-Za-z]:[/\\]+Users[/\\]+(?!(?:USER|Public|runneradmin)(?:[/\\]|["']|$))[^/\\\s"']+'''),
     'lfs-pointer': re.compile(r'^version https://git-lfs.github.com/spec/v1$', re.M),
 }
 SENSITIVE_PATH = re.compile(r'(?:^|/)(?:\.env(?:\.[^/]*)?|id_(?:rsa|ed25519)|credentials|\.DS_Store|[^/]+\.(?:keychain(?:-db)?|p12|pfx|pem|dmg|app|png|jpe?g|mov|mp4|zip|tar|gz|bundle))$', re.I)

@@ -89,3 +89,9 @@ Public source preparation now includes explicit LF export/audit text, final-stat
 publication audits and tag hygiene, artifact-specific validation wording, and
 Windows-path checks. Preserve the first local preview as evidence and generate
 a new tag/export for the revised commit. No Mac rerun or visibility change.
+
+Copilot review follow-up, 2026-12-11: the Windows privacy patterns now detect
+JSON-escaped/repeated separators and no longer exempt placeholder-prefix
+usernames. Run `python -I -B tests/test_privacy_scanners.py -v` for the actual
+current-file and deleted-history regressions. See the dated review response.
+Preserve earlier preview artifacts and regenerate receipts for revised bytes.

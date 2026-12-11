@@ -70,3 +70,26 @@ attachment bytes. No attachment links were found in the examined text. Git
 server-internal/unreachable objects and unlisted external resources also remain
 excluded. These targeted scans cannot establish absence of every private fact
 or vulnerability. Repeat the final checks against the actual publication state.
+
+## Subsequent Copilot review
+
+The owner requested Copilot review of `fd1fb74`. Its
+[one medium-severity finding](https://github.com/ALSETLab/om-macos/pull/26#discussion_r4890880728)
+identified two gaps missed by the earlier pattern cases: JSON-escaped Windows
+separators and the word-boundary exemption for usernames such as `Public-Jane`
+and `Public.Jane`. Both misses were reproduced before correction.
+
+Both scanners now accept repeated/mixed separators and exempt only complete
+placeholder username components, including quoted root-only paths. The new
+`tests/test_privacy_scanners.py` exercises the actual command-line scanners:
+32 current-file cases cover raw, JSON-escaped and nested JSON text, mixed
+separators, placeholder prefixes and exact backslash placeholders. A real
+throwaway Git repository verifies five personal paths remain detectable after
+file deletion while three exact placeholders stay exempt. The history report
+must retain LF output. All four integration tests pass on Windows.
+
+Run this focused regression with `python -I -B tests/test_privacy_scanners.py -v`.
+It creates only temporary fixtures and local Git history; it does not build or
+run OpenModelica. The earlier reviewer conclusions and audit reports retain
+their exact commit scope. This correction requires a fresh source preview and
+renewed history/hosting checks; it does not authorize publication or Mac testing.
