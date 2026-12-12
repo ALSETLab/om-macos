@@ -1,5 +1,9 @@
 # Native macOS: review guide for the OpenModelica team
 
+Checkpoint note, 2026-12-11: the named handoff and privacy statements below
+describe the 2026-11-16 review checkpoint. For current source-publication scope
+and the final release procedure, see [the public release guide](PUBLIC-RELEASE.md).
+
 This repository is ready for technical review of a native Apple Silicon OpenModelica v1.27.2 build and a small compiler repair. It contains pinned recipes, patches, minimal models, failed attempts and numerical evidence. The named source/evidence handoff is `om-team-review-2026-11-16`; [the handoff record](OM-TEAM-HANDOFF-20261116.md) identifies its audit and verification procedure. It is not an official OpenModelica distribution or a binary release.
 
 ## Start here

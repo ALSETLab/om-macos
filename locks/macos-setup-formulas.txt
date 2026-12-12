@@ -1,0 +1,20 @@
+# profile formula version; GUI includes all common entries.
+common cmake 4.4.5
+common ninja 1.13.2
+common make 4.4.1
+common ccache 4.14.2
+common gettext 1.0
+common boost 1.92.0_1
+common pkgconf 3.0.10
+common autoconf 2.73
+common automake 1.19
+common libtool 2.6.2
+common python@3.15 3.15.2
+gui qtbase 6.12.0_2
+gui qtwebengine 6.11.2_1
+gui qt5compat 6.12.0_2
+gui qtsvg 6.12.0_1
+gui qttools 6.12.0_1
+gui open-scene-graph 3.6.5_2
+gui molten-vk 1.4.2
+gui vulkan-headers 1.4.363.0

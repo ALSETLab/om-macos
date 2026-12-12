@@ -1,0 +1,733 @@
+{
+  "schema": 1,
+  "collected_utc": "2026-12-12T17:27:05Z",
+  "tested_recipe_commit": "a730697ae6ebade4ff980a30eb4c6e977a9144f0",
+  "scope": "Read-only evidence collection; no install, build, simulation or GUI rerun",
+  "collector_sha256": "bdc2464e494d747f6ccde673a5e516802c4129cee92e600bc9a5f34222370534",
+  "recipe": {
+    "current_commit": "a730697ae6ebade4ff980a30eb4c6e977a9144f0",
+    "current_worktree_clean": true
+  },
+  "setup": {
+    "historical_inventory": {
+      "macos_version": "27.2",
+      "macos_build": "26B123",
+      "xcode_version": "27.2",
+      "xcode_build": "27B52",
+      "corretto_version": "11.0.22.7.1",
+      "formula_versions": [
+        {
+          "name": "autoconf",
+          "installed_versions": [
+            "2.73"
+          ]
+        },
+        {
+          "name": "automake",
+          "installed_versions": [
+            "1.19"
+          ]
+        },
+        {
+          "name": "blake3",
+          "installed_versions": [
+            "1.8.7"
+          ]
+        },
+        {
+          "name": "boost",
+          "installed_versions": [
+            "1.92.0_1"
+          ]
+        },
+        {
+          "name": "brotli",
+          "installed_versions": [
+            "1.2.1"
+          ]
+        },
+        {
+          "name": "ca-certificates",
+          "installed_versions": [
+            "2026-10-20"
+          ]
+        },
+        {
+          "name": "cairo",
+          "installed_versions": [
+            "1.18.6"
+          ]
+        },
+        {
+          "name": "ccache",
+          "installed_versions": [
+            "4.14.2"
+          ]
+        },
+        {
+          "name": "cmake",
+          "installed_versions": [
+            "4.4.5"
+          ]
+        },
+        {
+          "name": "dbus",
+          "installed_versions": [
+            "1.16.2_1"
+          ]
+        },
+        {
+          "name": "double-conversion",
+          "installed_versions": [
+            "3.4.0"
+          ]
+        },
+        {
+          "name": "fmt",
+          "installed_versions": [
+            "12.2.0"
+          ]
+        },
+        {
+          "name": "fontconfig",
+          "installed_versions": [
+            "2.18.3"
+          ]
+        },
+        {
+          "name": "freetype",
+          "installed_versions": [
+            "2.15.0"
+          ]
+        },
+        {
+          "name": "gettext",
+          "installed_versions": [
+            "1.0"
+          ]
+        },
+        {
+          "name": "glib",
+          "installed_versions": [
+            "2.90.1"
+          ]
+        },
+        {
+          "name": "graphite2",
+          "installed_versions": [
+            "1.3.15"
+          ]
+        },
+        {
+          "name": "gumbo-parser",
+          "installed_versions": [
+            "0.14.1"
+          ]
+        },
+        {
+          "name": "harfbuzz",
+          "installed_versions": [
+            "15.0.0_1"
+          ]
+        },
+        {
+          "name": "hiredis",
+          "installed_versions": [
+            "1.5.0"
+          ]
+        },
+        {
+          "name": "icu4c@79",
+          "installed_versions": [
+            "79.1"
+          ]
+        },
+        {
+          "name": "jpeg-turbo",
+          "installed_versions": [
+            "3.2.1"
+          ]
+        },
+        {
+          "name": "json-c",
+          "installed_versions": [
+            "0.19"
+          ]
+        },
+        {
+          "name": "libb2",
+          "installed_versions": [
+            "0.98.1"
+          ]
+        },
+        {
+          "name": "libpng",
+          "installed_versions": [
+            "1.6.59"
+          ]
+        },
+        {
+          "name": "libtool",
+          "installed_versions": [
+            "2.6.2"
+          ]
+        },
+        {
+          "name": "libunistring",
+          "installed_versions": [
+            "1.5"
+          ]
+        },
+        {
+          "name": "libx11",
+          "installed_versions": [
+            "1.8.14"
+          ]
+        },
+        {
+          "name": "libxau",
+          "installed_versions": [
+            "1.0.12"
+          ]
+        },
+        {
+          "name": "libxcb",
+          "installed_versions": [
+            "1.17.0"
+          ]
+        },
+        {
+          "name": "libxdmcp",
+          "installed_versions": [
+            "1.1.5"
+          ]
+        },
+        {
+          "name": "libxext",
+          "installed_versions": [
+            "1.3.7"
+          ]
+        },
+        {
+          "name": "libxrender",
+          "installed_versions": [
+            "0.9.13"
+          ]
+        },
+        {
+          "name": "litehtml",
+          "installed_versions": [
+            "0.10_1"
+          ]
+        },
+        {
+          "name": "lz4",
+          "installed_versions": [
+            "1.10.0"
+          ]
+        },
+        {
+          "name": "lzo",
+          "installed_versions": [
+            "2.10"
+          ]
+        },
+        {
+          "name": "m4",
+          "installed_versions": [
+            "1.4.21"
+          ]
+        },
+        {
+          "name": "make",
+          "installed_versions": [
+            "4.4.1"
+          ]
+        },
+        {
+          "name": "md4c",
+          "installed_versions": [
+            "0.6.0"
+          ]
+        },
+        {
+          "name": "molten-vk",
+          "installed_versions": [
+            "1.4.2"
+          ]
+        },
+        {
+          "name": "mpdecimal",
+          "installed_versions": [
+            "4.0.1"
+          ]
+        },
+        {
+          "name": "ninja",
+          "installed_versions": [
+            "1.13.2"
+          ]
+        },
+        {
+          "name": "open-scene-graph",
+          "installed_versions": [
+            "3.6.5_2"
+          ]
+        },
+        {
+          "name": "openssl@4",
+          "installed_versions": [
+            "4.1.0"
+          ]
+        },
+        {
+          "name": "pcre2",
+          "installed_versions": [
+            "10.49"
+          ]
+        },
+        {
+          "name": "pixman",
+          "installed_versions": [
+            "0.46.4"
+          ]
+        },
+        {
+          "name": "pkgconf",
+          "installed_versions": [
+            "3.0.10"
+          ]
+        },
+        {
+          "name": "python@3.15",
+          "installed_versions": [
+            "3.15.2"
+          ]
+        },
+        {
+          "name": "qt5compat",
+          "installed_versions": [
+            "6.12.0_2"
+          ]
+        },
+        {
+          "name": "qtbase",
+          "installed_versions": [
+            "6.12.0_2"
+          ]
+        },
+        {
+          "name": "qtdeclarative",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtpositioning",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtserialport",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtshadertools",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtsvg",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qttools",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtwebchannel",
+          "installed_versions": [
+            "6.12.0_1"
+          ]
+        },
+        {
+          "name": "qtwebengine",
+          "installed_versions": [
+            "6.11.2_1"
+          ]
+        },
+        {
+          "name": "readline",
+          "installed_versions": [
+            "8.3.6"
+          ]
+        },
+        {
+          "name": "sdl2-compat",
+          "installed_versions": [
+            "2.32.74"
+          ]
+        },
+        {
+          "name": "sdl3",
+          "installed_versions": [
+            "3.4.18"
+          ]
+        },
+        {
+          "name": "sqlite",
+          "installed_versions": [
+            "3.54.1"
+          ]
+        },
+        {
+          "name": "vulkan-headers",
+          "installed_versions": [
+            "1.4.363.0"
+          ]
+        },
+        {
+          "name": "xorgproto",
+          "installed_versions": [
+            "2026.1"
+          ]
+        },
+        {
+          "name": "xxhash",
+          "installed_versions": [
+            "0.8.4"
+          ]
+        },
+        {
+          "name": "xz",
+          "installed_versions": [
+            "5.8.4"
+          ]
+        },
+        {
+          "name": "zstd",
+          "installed_versions": [
+            "1.5.7_1"
+          ]
+        }
+      ]
+    },
+    "closure_records_checked": 67
+  },
+  "build": {
+    "historical_stage_exit_codes": {
+      "source": 0,
+      "configure": 0,
+      "build": 0,
+      "install": 0,
+      "smoke": 0,
+      "msl": 0
+    },
+    "last_ninja_progress": [
+      5837,
+      5837
+    ],
+    "guide_completed_ninja_totals": [
+      47,
+      5837
+    ],
+    "source_commit_matches": true,
+    "submodule_pins_match": true
+  },
+  "numerical": {
+    "decay": {
+      "historical_record": {
+        "rows": 102,
+        "final_time": 1.0,
+        "final_value": 0.3678794523833791,
+        "expected_value": 0.36787944117144233,
+        "absolute_error": 1.1211936767896447e-08,
+        "maximum_trajectory_error": 2.7320617101977973e-08,
+        "acceptance_absolute_tolerance": 0.0001,
+        "reported_status": "PASS"
+      },
+      "recomputed_csv": {
+        "model": "decay",
+        "rows": 102,
+        "final_time": 1.0,
+        "method": "collector_recomputed_existing_csv",
+        "status": "PASS",
+        "final_value": 0.3678794523833791,
+        "expected_value": 0.36787944117144233,
+        "absolute_error": 1.1211936767896447e-08,
+        "maximum_trajectory_error": 2.7320617101977973e-08,
+        "acceptance_absolute_tolerance": 0.0001
+      }
+    },
+    "msl": {
+      "historical_record": {
+        "rows": 1002,
+        "final_time": 100.0,
+        "reported_status": "PASS"
+      },
+      "recomputed_csv": {
+        "model": "msl",
+        "rows": 1002,
+        "final_time": 100.0,
+        "method": "collector_recomputed_existing_csv",
+        "status": "PASS",
+        "scope": "finite trajectory only; not a chaotic reference solution"
+      }
+    }
+  },
+  "qt": {
+    "plugin_sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+    "source_archive_sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+    "upstream_fix_patch_sha256": "e0158ec9584d0577896ae9112670c3d8212a71c34bf5b3e40969df4a0b424f24",
+    "upstream_fix_commit": "b74d6cb3c5e8418602494ae549b60839d88ef858"
+  },
+  "gui": {
+    "reported_observations": {
+      "documentation": true,
+      "edit_save": true,
+      "simulation": true,
+      "plotting": true
+    },
+    "observation_selection": "explicit_existing_report",
+    "scope": "records only; no GUI actions performed by collector",
+    "projected_reports": [
+      {
+        "reported_status": "PASS",
+        "image_count": 59,
+        "dependency_edge_count": 2206,
+        "problem_count": 0,
+        "input_id": "gui/report-001"
+      },
+      {
+        "input_id": "gui/report-002",
+        "reported_observations": {
+          "documentation": "PASS",
+          "edit_save": "PASS",
+          "simulation": "PASS",
+          "plotting": "PASS"
+        },
+        "selected_observation_authority": true
+      },
+      {
+        "rows": 102,
+        "final_time": 1.0,
+        "final_value": 0.3678794523833791,
+        "expected_value": 0.36787944117144233,
+        "absolute_error": 1.1211936767896447e-08,
+        "maximum_trajectory_error": 2.7320617101977973e-08,
+        "acceptance_absolute_tolerance": 0.0001,
+        "reported_status": "PASS",
+        "input_id": "gui/report-003"
+      }
+    ],
+    "recomputed_csv": {
+      "model": "decay",
+      "rows": 102,
+      "final_time": 1.0,
+      "method": "collector_recomputed_existing_csv",
+      "status": "PASS",
+      "final_value": 0.3678794523833791,
+      "expected_value": 0.36787944117144233,
+      "absolute_error": 1.1211936767896447e-08,
+      "maximum_trajectory_error": 2.7320617101977973e-08,
+      "acceptance_absolute_tolerance": 0.0001
+    }
+  },
+  "checks": {
+    "recipe/current_commit": true,
+    "recipe/current_worktree_clean": true,
+    "recipe/setup_recorded_commit": true,
+    "setup/exit_zero": true,
+    "setup/separate_gui_check": true,
+    "setup/formula_inventory_present": true,
+    "setup/recorded_host_versions": true,
+    "setup/bottle_gate_record": true,
+    "setup/closure_record_count": true,
+    "stage/source": true,
+    "stage/configure": true,
+    "stage/build": true,
+    "stage/install": true,
+    "stage/smoke": true,
+    "stage/msl": true,
+    "build/ninja_complete": true,
+    "build/compiler_version": true,
+    "build/eight_submodule_pins": true,
+    "build/source_commit": true,
+    "build/msl_revision": true,
+    "numerical/decay-csv": true,
+    "numerical/decay-historical_pass": true,
+    "numerical/decay-record_matches_csv": true,
+    "numerical/msl-csv": true,
+    "numerical/msl-historical_pass": true,
+    "numerical/msl-record_matches_csv": true,
+    "qt/private_abi": true,
+    "qt/plugin_bytes_match": true,
+    "qt/plugin_native_arm64": true,
+    "build/omedit_native_arm64": true,
+    "qt/local_plugin_first": true,
+    "gui/report-001/audit_report_pass": true,
+    "gui/decay-csv": true,
+    "gui/observation_record_complete": true
+  },
+  "issues": [],
+  "inputs": {
+    "setup/recipe-commit": {
+      "sha256": "621af09801c3fe0fba1ea38523b29bddc0cb386bbc82ed2d9f2beae1d2936de2",
+      "bytes": 41
+    },
+    "setup/exit-status": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "setup/check-gui": {
+      "sha256": "873e65c6654e06738d96b9d64ef209f3ae292041698a799073f5989433290f9b",
+      "bytes": 86
+    },
+    "setup/log": {
+      "sha256": "c661702353708491145a79523c296360680ecfbf862378c0bcc97dbeac1087a6",
+      "bytes": 75552
+    },
+    "setup/macos.txt": {
+      "sha256": "e5da02eb465e88c7c63b21a4b6156f58f079a4995f790b3b61c5d4ad6ac5258b",
+      "bytes": 64
+    },
+    "setup/xcode.txt": {
+      "sha256": "67c5b47bcf0e788aecae2f9b3af345813bdf7fe736faefb9666a7f4b2bf27ba7",
+      "bytes": 31
+    },
+    "setup/java.txt": {
+      "sha256": "26bf6a6a2c19489d35bb8f63a228eedd9235297a3719daf71e1374d6ea3bc66b",
+      "bytes": 192
+    },
+    "setup/formulas-after": {
+      "sha256": "a0670cf039527f70bde3923ad521ffa1702242b0ce3c1ad5114012ec49f458e3",
+      "bytes": 1054
+    },
+    "setup/formulas-before": {
+      "sha256": "f8a3448e376cb40f45ad4c9634f2ffd87b5f456d2f657ce9a66c22430f615a16",
+      "bytes": 324480
+    },
+    "stage/source": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "stage/configure": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "stage/build": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "stage/install": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "stage/smoke": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "stage/msl": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "build/ninja-log": {
+      "sha256": "e815a22bd9388b9917a852714a6e39865c7096684096e0c7cbfa733282017926",
+      "bytes": 2082889
+    },
+    "build/guide-log": {
+      "sha256": "7740d89af574e26d88829479085f5e18d5a40c29933f2e6f039d60c9471749c1",
+      "bytes": 2482641
+    },
+    "build/omc-version": {
+      "sha256": "80bc8b6372a2497914776b79e08bee9ee27682b196f9c009cbdaed541463bdaa",
+      "bytes": 14
+    },
+    "recipe/source-pins": {
+      "sha256": "03de486c5f9ea9aa41c6dbf57f8c4c69755254195e4743b22afcf42f75d8ad98",
+      "bytes": 5283
+    },
+    "build/submodules": {
+      "sha256": "e76d63d0f3c745f4d1689312c0457f73782825cffc8a9073d63c2f0663478311",
+      "bytes": 609
+    },
+    "build/applied-source-patch-record": {
+      "sha256": "17cf6cc136bac47c34f5af46db0cc02cedd9a9826113e36ffc4b9ea4f0cf43f3",
+      "bytes": 4714
+    },
+    "build/msl-revision": {
+      "sha256": "faecbcb493f27ae95cb25daa8097e2a288f9f104640f2b5685e42a6513298505",
+      "bytes": 41
+    },
+    "numerical/decay-record": {
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "bytes": 298
+    },
+    "numerical/decay-csv": {
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "bytes": 4505
+    },
+    "numerical/msl-record": {
+      "sha256": "a4b45ff485669656327e0c191c2ab12c74a77b5c0aedae3e28bff76605f29eab",
+      "bytes": 183
+    },
+    "numerical/msl-csv": {
+      "sha256": "e1885b3aabce8c0b08eb466aea816e28f92cfc9f8a38ad941762c239658c7f41",
+      "bytes": 758396
+    },
+    "qt/manifest": {
+      "sha256": "994e4faeac3327fd825d7f6c9647b5be98d53248c9b5b8d109ee12a6f9b4522b",
+      "bytes": 1795
+    },
+    "qt/built-plugin": {
+      "sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+      "bytes": 1337664
+    },
+    "qt/packaged-plugin": {
+      "sha256": "47c417dec5f2754f50d7d24e502c8bf4114407d898a84249f8b4297870fc1f2f",
+      "bytes": 1337664
+    },
+    "artifacts/omedit": {
+      "sha256": "68d8916caf6ba4c42f4b88b52991d7b55f41bc7fe28eedbc9adb059eff052128",
+      "bytes": 11487112
+    },
+    "artifacts/omc": {
+      "sha256": "772258c1890201906a4e7b6e6f7bd6f2c90c1b6910eb0b814a22e3ccc3cf451e",
+      "bytes": 33424
+    },
+    "qt/config": {
+      "sha256": "55b95b7751dbbefdc3b5d3f0c52ace8a35736ac4a24c603511384b4b214bd20d",
+      "bytes": 475
+    },
+    "gui/report-001": {
+      "sha256": "f09dc4323e439705439e5e360ab71ac47b3f82fe09764a1872edbd35d68c8b1d",
+      "bytes": 1028024
+    },
+    "gui/report-002": {
+      "sha256": "24948043bcbfd552f2c803772e8eab7bdc15882c7428b03fa763df15ad455291",
+      "bytes": 739
+    },
+    "gui/report-003": {
+      "sha256": "5bc9ba63e8b862ada4a094ce013909ef6dfaebf6a47de460ff8a50c70d22d593",
+      "bytes": 298
+    },
+    "gui/decay-csv": {
+      "sha256": "cd8e79ce67c8ff3989f3cc41af8dab6bcc12f4e5dba2503c82cc4df6381e2cc6",
+      "bytes": 4505
+    }
+  },
+  "status": "COLLECTED",
+  "limitations": [
+    "No independent observation of historical GUI actions",
+    "No full MSL, FMI/OpenIPSL, CLI-only profile, other-host or distribution coverage",
+    "Hashes bind received files; they are not signatures or proof of historical execution"
+  ]
+}

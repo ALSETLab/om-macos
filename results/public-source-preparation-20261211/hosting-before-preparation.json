@@ -1,0 +1,25 @@
+{
+  "status": "NO_PATTERN_FINDINGS",
+  "scope": "GitHub issue/PR titles and bodies, issue/review/commit comments, PR reviews, releases, Actions runs/artifact metadata. Attachment bytes and server-internal objects excluded.",
+  "repository": "ALSETLab/om-macos",
+  "private": true,
+  "features": {
+    "has_wiki": false,
+    "has_pages": false,
+    "has_discussions": false,
+    "has_issues": true
+  },
+  "counts": {
+    "issues_and_pull_requests": 25,
+    "issue_comments": 25,
+    "review_comments": 22,
+    "releases": 0,
+    "commit_comments": 0,
+    "pull_request_reviews": 6,
+    "actions/runs": 1,
+    "actions/artifacts": 2
+  },
+  "attachment_link_count": 0,
+  "attachment_link_sha256": [],
+  "findings": []
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "received_utc": "2026-12-12T17:31:36Z",
+  "package_collected_utc": "2026-12-12T17:27:05Z",
+  "tested_recipe_commit": "a730697ae6ebade4ff980a30eb4c6e977a9144f0",
+  "status": "RECEIVED_AND_VERIFIED",
+  "files": {
+    "evidence.json": {
+      "bytes": 18637,
+      "sha256": "bc2047b467e3fdc55688020e4ac588f182e4b68c616de537c0140bd5dc9c06ba"
+    },
+    "SUMMARY.md": {
+      "bytes": 535,
+      "sha256": "34835eee8d39eb18acc6a892051186057020c5dd10f07f78cf52cfa4a5a27f10"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 157,
+      "sha256": "3426f0431e770e5384297a908401c25e111b0dfd2156db92f82aca087e8dd94e"
+    }
+  },
+  "checks_passed": 34,
+  "checks_total": 34,
+  "input_hash_records": 36,
+  "issues": 0,
+  "verification": [
+    "Received file bytes match the Mac-reported SHA256 values and sizes",
+    "Package manifest matches evidence.json and SUMMARY.md",
+    "Dropbox connector listed all three files at matching sizes",
+    "Cloud-extracted JSON content matches received JSON; cloud-extracted manifest entries match",
+    "Collector hash matches the separate delivered collector",
+    "Declared checks, commit, formula count, numerical statuses and plugin hashes are consistent"
+  ],
+  "limitations": [
+    "Raw input logs and CSVs remain on the Mac; Windows did not rerun their calculations",
+    "GUI observations were transcribed from the Mac session record, not observed again during collection",
+    "Hashes establish consistency, not proof of historical execution or authenticity",
+    "No native install/build was rerun during collection or Windows receipt"
+  ]
+}

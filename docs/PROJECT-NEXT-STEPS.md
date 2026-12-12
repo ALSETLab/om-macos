@@ -1,5 +1,11 @@
 # Project next steps
 
+Updated 2026-12-11. Public source/evidence release preparation is described in
+[the release guide](PUBLIC-RELEASE.md). The front page now separates the accepted
+baseline from opt-in candidates and binary distribution work. Prior chronological
+entries below retain their dated scope. No new Mac test campaign, default patch
+promotion, visibility change, or upstream contact is part of this preparation.
+
 Updated 2026-11-16. The [full GUI compiler candidate](DISCRETE-OUTPUT-GUI.md) and [maintainer handoff preparation](OM-TEAM-HANDOFF-20261116.md) are complete within their recorded scopes. The next external step is to choose recipients and share the verified source/evidence snapshot or grant repository access; no contact or access change has been made. Current-candidate second-host/account testing, promotion, upstream porting and binary release work remain separate. No additional scientific test campaign is required before technical review.
 
 Previous overview, 2026-11-12. The planned [elapsed-clock and compatibility tests](ELAPSED-CLOCK-CANDIDATE.md) are complete; the root-enabled precision limitation keeps the original full gate failed. The latest Mini account result is in [Standard-account acceptance](../results/mini-standard-account-20261108/README.md). Historical paragraphs below retain their dated scope.

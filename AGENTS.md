@@ -72,3 +72,86 @@ Fresh compiler continuation, 2026-11-15: docs/DISCRETE-OUTPUT-FULL-BUILD.md and 
 GUI/compiler integration, 2026-11-15–16: docs/DISCRETE-OUTPUT-GUI.md and results/discrete-output-gui-20261115/README.md record a separate fresh complete GUI/compiler plus Cocoa build and relocated preview acceptance. All5,837 build steps, six stages, focused58 artifacts/20 workers/45 derivatives, packaged native isolation, independent FMI/coupled routes and five Cocoa probes pass. Direct GUI Documentation/edit/save/three decay plots/result trees/cold launch and native ResetOutputStamp plus GUI FMI2 CS export pass; independent artifacts and actual loader binding agree. Original15,623 app entries/config and candidate payload/modes/signature are unchanged. Candidate has a separate profile/bundle ID; it does not replace the working app. Qt table-cache warnings remain. Existing Qt/toolchain reused; no new-account/second-host/full-Qt/generic FMI claim. Experimental patch stays outside default lists; prior clock/root and release/source/signing gates remain open. Next decide separate candidate promotion/transfer or upstream-review preparation; no upstream contact/access change is authorized. Preserve all earlier evidence.
 
 Maintainer handoff, 2026-11-16: docs/OM-TEAM-HANDOFF-20261116.md, the refreshed review guide/patch index and results/maintainer-handoff-20261116/ record source/evidence preparation through PR24. The active manifest is provenance/SHA256SUMS.txt; retain the older extensionless historical file. Keep the compiler repair explicit/experimental, prior root/clock failures and all dated evidence unchanged. The named private tag is om-team-review-2026-11-16; a tracked-tree archive and exact-commit receipt remain outside Git. No external contact, invitations, visibility changes, binary distribution, release signing or app replacement is authorized by this preparation. Current-candidate transfer/promotion and upstream submission remain separate from technical review readiness.
+
+## Public source preparation, 2026-12-11
+
+The current README is the public-facing entry point; its previous chronology is
+preserved in `docs/VALIDATION-HISTORY.md`. Follow `docs/PUBLIC-RELEASE.md` for
+source-only checks and publication sequencing. Preserve all prior evidence and
+accepted patch lists. A source/evidence publication is separate from app binaries,
+compiler/runtime promotion, further machine testing, and upstream contact.
+Do not change repository visibility or publish assets without the owner
+authorizing that final action. Windows static checks use an explicit Git Bash
+path via `scripts/verify-repository.py --bash`; they are not native Mac tests.
+
+Independent review follow-up, 2026-12-11: see `docs/REVIEW-RESPONSE-20261211.md`.
+Public source preparation now includes explicit LF export/audit text, final-state
+publication audits and tag hygiene, artifact-specific validation wording, and
+Windows-path checks. Preserve the first local preview as evidence and generate
+a new tag/export for the revised commit. No Mac rerun or visibility change.
+
+Copilot review follow-up, 2026-12-11: the Windows privacy patterns now detect
+JSON-escaped/repeated separators and no longer exempt placeholder-prefix
+usernames. Run `python -I -B tests/test_privacy_scanners.py -v` for the actual
+current-file and deleted-history regressions. See the dated review response.
+Preserve earlier preview artifacts and regenerate receipts for revised bytes.
+
+Build-entry documentation, 2026-12-11: README is now a short landing page,
+with copy-and-paste baseline commands in `docs/BUILD-LOCALLY.md`. Prior README
+detail is retained in `docs/PROJECT-OVERVIEW.md`. The grouped blocks use existing
+helpers; shell syntax was checked, but no new Mac build is claimed. Toolchain
+setup, later Cocoa/compiler candidates, and broader validation remain explicit.
+
+Focused build-guide review follow-up: pasted build blocks explicitly invoke
+Bash, isolate Qt compiler/search flags, check the active Qt keg and fail early
+on missing GUI prerequisites. Four syntax checks and nine mock control-flow
+cases pass; no native Mac build or second reviewer approval is claimed.
+
+Clean-Mac setup preparation, 2026-12-11: `docs/CLEAN-MAC-SETUP.md` and
+`scripts/setup-macos.sh` add a reconstructed pinned Homebrew/core/Corretto
+installation profile. It refuses unmanaged Homebrew, checks the full bottle
+closure before formula installation, preserves attempt logs and does not build
+OpenModelica or reset a Mac. See `docs/MAC-SETUP-VALIDATION.md`: 13 Windows
+control-flow tests pass; native Homebrew/Ruby/install execution and the clean
+compiler/GUI rebuild remain pending. Preserve historical evidence and do not
+claim this new lock was captured from the original build. Setup selects libtool
+2.6.2 explicitly; the historical GUI inventory did not list it.
+
+Fresh-Mac report follow-up, 2026-12-12: the owner authorized the evidence and
+PR/documentation update plus a read-only collector and Mac-session handover.
+See docs/CLEAN-MAC-RESULT-20261211.md. The Mac report attributes successful
+GUI setup/build/acceptance to recipe a730697; detailed artifact collection is
+pending. Preserve earlier failures and keep reported results distinct from
+independently collected checks. Later docs/collector commits did not produce
+those binaries. Merging, visibility, binary publication and upstream contact
+remain pending owner approval.
+
+Evidence collector preparation, 2026-12-12: scripts/collect-clean-mac-evidence.py
+reads the completed a730697 GUI run without rebuilding or uploading. Keep that
+tested checkout unchanged and run a separate collector copy. It projects safe
+fields, binds input hashes, recomputes existing CSV checks and reports missing
+or failed evidence as INCOMPLETE. Sixteen synthetic tests pass; native collection
+and receipt remain pending. docs/COLLECT-CLEAN-MAC-EVIDENCE.md describes scope.
+
+Native evidence receipt, 2026-12-12: results/clean-mac-20261211/ preserves the
+three compact collection files plus Windows receipt. All file hashes/sizes and
+the manifest match; 34/34 checks, 36 input hashes and zero issues. CSV checks
+were recomputed on the Mac; GUI observations are transcribed historical records.
+Raw logs/CSVs remain on the Mac. Preserve a730697 as the tested recipe: later
+setup-resume changes must not inherit its native validation. No further Mac
+build is requested; keep both macOS installations and existing evidence.
+
+Setup review correction, 2026-12-12: Cursor found an early intent marker could
+adopt a later external Homebrew prefix. Paired completed-install ownership
+receipts now guard resume; 19 Windows/Git Bash tests pass. Legacy markers and
+partial/replaced prefixes fail closed for investigation, while read-only check
+remains available. See docs/REVIEW-RESPONSE-20261212.md. The revised setup has
+not been installed natively; preserve the distinct a730697 Mac acceptance.
+
+Review closure, 2026-12-12: Cursor's static follow-up at d7c2c38 confirms the
+ownership finding is fixed, with no collector/evidence-attribution finding.
+Its one low finding was stale pending-collection wording in CLEAN-MAC-SETUP;
+that sentence is corrected. Reviewer shell commands were unavailable; separate
+Windows runs establish 19 setup and 16 collector passes. Keep native scope at
+a730697. Owner-authorized cleanup removed 26 remote branches already contained
+in main; main/current PR26, tags and historical commits remain preserved.

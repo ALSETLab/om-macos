@@ -1,14 +1,17 @@
 # Recover the recorded installation
 
+For the short copy-and-paste build path, start with [Build locally](docs/BUILD-LOCALLY.md).
+This document retains the detailed recovery, validation and optional FMI steps.
+
 For the separately tested discrete-output compiler candidate, follow [the full CLI recipe](docs/DISCRETE-OUTPUT-FULL-BUILD.md) or [full GUI candidate recipe](docs/DISCRETE-OUTPUT-GUI.md). These explicitly add the experimental patch and preserve the default baseline recipe below. Neither route replaces an existing installation.
 
-The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused in that run. The [M2 Max laptop continuation](results/M2MAX-LAPTOP-2026-11-03.txt) subsequently restored dependencies and passed the full documented CLI/GUI/OpenIPSL/FMI scope on2026-11-03–04; a pristine clean-machine test remains unclaimed. See [the handoff](docs/M2-LAPTOP-HANDOFF.md) for its original checklist and dated completion.
+The full documented build/recovery chain passed on the original M2 Pro in fresh directories on 2026-11-02. See [the fresh rebuild report](results/FRESH-REBUILD-2026-11-02.txt). Existing Xcode/Homebrew were reused in that run. The [M2 Max laptop continuation](results/M2MAX-LAPTOP-2026-11-03.txt) subsequently restored dependencies and passed the full documented CLI/GUI/OpenIPSL/FMI scope on2026-11-03–04; those runs did not establish a pristine clean-machine test. A later [fresh-Mac GUI baseline](docs/CLEAN-MAC-RESULT-20261211.md) has a compact collection received and verified on 2026-12-12. See [the handoff](docs/M2-LAPTOP-HANDOFF.md) for its original checklist and dated completion.
 
 Use a native ARM64 Mac, an unsynced build directory and a dedicated Bash session. These recipes recreate the recorded layout. Never run a checkout, patch or output-creation stage over an accepted directory. On the original Mac those directories already exist: choose a new root for a rebuild.
 
 The tested versions are macOS/SDK27.2, Xcode27.2, AppleClang21, CMake4.4.5, Ninja1.13.2, GNU Make4.4.1, ccache4.14.2, Boost1.92.0_1, gettext1.0, pkgconf3.0.10 and Corretto11.0.22. See the [CLI manifest](results/CLI-BUILD-MANIFEST.json) and [complete GUI dependency inventory](results/GUI-BUILD-MANIFEST.json). The recipes assume Homebrew at `/opt/homebrew` and Corretto at `/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home`.
 
-Homebrew is not version-locked by a Brewfile. Installing today's formulas can change the experiment. Restore the recorded versions or explicitly record a new toolchain profile and revalidate it. Exact source pins alone cannot guarantee identical binaries when the SDK, compiler or Homebrew bottles differ.
+The historical builds did not record a complete Homebrew lock. [Clean Mac setup](docs/CLEAN-MAC-SETUP.md) now provides a reconstructed installation script with pinned brew/core commits and direct dependency versions; the Mac session reports a successful native GUI run, with [scope and evidence limits](docs/CLEAN-MAC-RESULT-20261211.md). Installing today's formulas can change the experiment. Restore the recorded versions or explicitly record a new toolchain profile and revalidate it. Exact source pins alone cannot guarantee identical binaries when the SDK, compiler or Homebrew bottles differ.
 
 ```bash
 cd /absolute/path/to/om-macos
