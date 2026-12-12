@@ -51,7 +51,8 @@ private; its raw account paths and logs are not included here.
 
 The results above are attributed to that Mac report. Detailed setup/build logs,
 CSVs and GUI artifacts remain on the Mac. A compact sanitized collection and
-artifact-hash verification are pending; Windows has not independently rerun or
+artifact-hash verification are pending; use the [read-only collector](COLLECT-CLEAN-MAC-EVIDENCE.md).
+Windows has not independently rerun or
 verified those raw numerical/GUI artifacts. Later documentation/collector
 commits must not be described as the commit that produced these binaries.
 

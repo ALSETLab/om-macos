@@ -125,3 +125,10 @@ pending. Preserve earlier failures and keep reported results distinct from
 independently collected checks. Later docs/collector commits did not produce
 those binaries. Merging, visibility, binary publication and upstream contact
 remain pending owner approval.
+
+Evidence collector preparation, 2026-12-12: scripts/collect-clean-mac-evidence.py
+reads the completed a730697 GUI run without rebuilding or uploading. Keep that
+tested checkout unchanged and run a separate collector copy. It projects safe
+fields, binds input hashes, recomputes existing CSV checks and reports missing
+or failed evidence as INCOMPLETE. Sixteen synthetic tests pass; native collection
+and receipt remain pending. docs/COLLECT-CLEAN-MAC-EVIDENCE.md describes scope.
