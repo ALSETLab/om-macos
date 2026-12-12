@@ -158,5 +158,6 @@ retrying; do not blindly rerun a whole block over an existing attempt.
 
 These are documentation shortcuts over existing build helpers. The Mac session
 reports that the GUI route passed on a fresh installation at commit `a730697`;
-see [the result and evidence limits](CLEAN-MAC-RESULT-20261211.md). Detailed
-evidence collection is pending. The separate CLI-only route was not rerun.
+see [the result and evidence limits](CLEAN-MAC-RESULT-20261211.md). The compact
+collection was received and verified on 2026-12-12. The separate CLI-only route
+was not rerun; later setup-resume changes have separate Windows test coverage.

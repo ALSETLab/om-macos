@@ -1,4 +1,4 @@
-# Clean-Mac GUI baseline — reported 2026-12-11
+# Clean-Mac GUI baseline — 2026-12-11, evidence received 2026-12-12
 
 The Mac session reports a successful fresh-install test of recipe commit
 `a730697ae6ebade4ff980a30eb4c6e977a9144f0` on an M2 Pro, native arm64,
@@ -49,12 +49,27 @@ Windows verified delivery of the final Mac status report dated
 matched its tested commit to PR26's head at review time. The source report is
 private; its raw account paths and logs are not included here.
 
-The results above are attributed to that Mac report. Detailed setup/build logs,
-CSVs and GUI artifacts remain on the Mac. A compact sanitized collection and
-artifact-hash verification are pending; use the [read-only collector](COLLECT-CLEAN-MAC-EVIDENCE.md).
-Windows has not independently rerun or
-verified those raw numerical/GUI artifacts. Later documentation/collector
-commits must not be described as the commit that produced these binaries.
+The [compact collection](../results/clean-mac-20261211/README.md) was received
+and verified on 2026-12-12. The separate [read-only collector](COLLECT-CLEAN-MAC-EVIDENCE.md)
+reported **COLLECTED**, 34/34 checks, 36 SHA256-bound inputs and zero issues.
+It verified the recorded setup/build stages and source pins, checked app/plugin
+architecture and packaged plugin bytes, and recomputed the existing Decay,
+MSL and GUI Decay CSV checks on the Mac. The tested checkout remained clean at
+`a730697ae6ebade4ff980a30eb4c6e977a9144f0`.
+
+Windows verified all three received files against the reported byte sizes,
+SHA256 values and manifest, compared cloud-extracted content, and checked the
+package's declared results for consistency. Detailed setup/build logs, CSVs
+and GUI artifacts remain on the Mac; Windows did not rerun their calculations
+or GUI actions. The four GUI observations were transcribed from the earlier
+session record into a collection supplement. They are historical observations,
+not an independent GUI rerun. Hashes establish consistency, not signatures or
+proof of historical execution.
+
+Later documentation, collector and setup-resume fixes did not produce these
+binaries. In particular, the ownership-receipt change described in
+[setup validation](MAC-SETUP-VALIDATION.md) has Windows control-flow coverage;
+this native result does not test that later code.
 
 The earlier [Windows setup validation](MAC-SETUP-VALIDATION.md) remains a
 historical record of checks performed before this native run.

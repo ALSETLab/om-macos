@@ -12,6 +12,28 @@ BASH = os.environ.get("OM_TEST_BASH") or shutil.which("bash")
 if os.name == "nt" and not os.environ.get("OM_TEST_BASH"):
     BASH = str(Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "Git/bin/bash.exe")
 
+# Simulate a successful official installer, then stop at the first pin fetch.
+# This exercises the real install/receipt sequence without touching Homebrew.
+BOOTSTRAP = '''
+setup_profile=gui
+setup_download() { :; }
+uuidgen() { printf '00000000-0000-4000-8000-000000000001\\n'; }
+setup_clean_env() {
+  test ! -e "$setup_root/managed-prefix.txt" || return 8
+  echo INSTALLER_CALLED
+  mkdir -p "$setup_prefix/bin" "$setup_prefix/.git" "$setup_prefix/Cellar"
+  printf '#!/bin/sh\\n' > "$setup_prefix/bin/brew"
+  chmod +x "$setup_prefix/bin/brew"
+}
+git() {
+  case "$3" in
+    diff) return 0 ;;
+    fetch) echo PIN_FETCH_FAILED >&2; return 9 ;;
+    *) echo UNEXPECTED_GIT >&2; return 8 ;;
+  esac
+}
+'''
+
 
 class SetupTests(unittest.TestCase):
     def run_shell(self, body):
@@ -101,13 +123,113 @@ setup_claim_prefix
         self.assert_failed(result, "Existing Homebrew detected")
         self.assertIn("PRESERVED", result.stdout)
 
-    def test_owned_prefix_can_resume(self):
+    def test_absent_prefix_preflight_does_not_claim_ownership(self):
         result = self.run_shell('''
 setup_claim_prefix
-mkdir -p "$setup_prefix"
-setup_claim_prefix
+test ! -e "$setup_root/managed-prefix.txt"
 ''')
         self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_completed_install_receipts_allow_pin_failure_resume(self):
+        result = self.run_shell(BOOTSTRAP + '''
+set +e
+(set -e; setup_install)
+first=$?
+set -e
+test "$first" = 9
+cmp "$setup_root/managed-prefix.txt" "$setup_prefix/.git/om-macos-setup-owner"
+setup_install
+''')
+        self.assert_failed(result, "PIN_FETCH_FAILED")
+        self.assertEqual(result.stdout.count("INSTALLER_CALLED"), 1)
+        self.assertEqual(result.stderr.count("PIN_FETCH_FAILED"), 2)
+
+    def test_download_failure_then_external_install_is_refused(self):
+        result = self.run_shell(BOOTSTRAP + '''
+setup_download() { echo DOWNLOAD_FAILED >&2; return 7; }
+set +e
+(set -e; setup_install)
+first=$?
+set -e
+test "$first" = 7
+test ! -e "$setup_root/managed-prefix.txt"
+mkdir -p "$setup_prefix/bin" "$setup_prefix/.git" "$setup_prefix/Cellar"
+printf existing > "$setup_prefix/sentinel"
+printf '#!/bin/sh\\n' > "$setup_prefix/bin/brew"
+chmod +x "$setup_prefix/bin/brew"
+trap 'test "$(cat "$setup_prefix/sentinel")" = existing && echo PRESERVED' EXIT
+setup_install
+''')
+        self.assert_failed(result, "Existing Homebrew detected")
+        self.assertIn("PRESERVED", result.stdout)
+        self.assertNotIn("INSTALLER_CALLED", result.stdout)
+        self.assertNotIn("PIN_FETCH_FAILED", result.stderr)
+
+    def test_failed_installer_partial_prefix_is_not_owned(self):
+        result = self.run_shell(BOOTSTRAP + '''
+setup_clean_env() {
+  echo INSTALLER_CALLED
+  mkdir -p "$setup_prefix"
+  printf partial > "$setup_prefix/sentinel"
+  return 7
+}
+set +e
+(set -e; setup_install)
+first=$?
+set -e
+test "$first" = 1
+test ! -e "$setup_root/managed-prefix.txt"
+trap 'test "$(cat "$setup_prefix/sentinel")" = partial && echo PRESERVED' EXIT
+setup_install
+''')
+        self.assert_failed(result, "Existing Homebrew detected")
+        self.assertIn("Homebrew installer did not complete", result.stderr)
+        self.assertIn("PRESERVED", result.stdout)
+        self.assertEqual(result.stdout.count("INSTALLER_CALLED"), 1)
+        self.assertNotIn("PIN_FETCH_FAILED", result.stderr)
+
+    def test_legacy_intent_marker_does_not_adopt_external_prefix(self):
+        result = self.run_shell(BOOTSTRAP + '''
+fingerprint="$(cat "$setup_project/locks/macos-setup.env" "$setup_project/locks/macos-setup-formulas.txt" | shasum -a 256 | cut -d ' ' -f 1)"
+printf '%s %s\\n' "$setup_prefix" "$fingerprint" > "$setup_root/managed-prefix.txt"
+mkdir -p "$setup_prefix/bin" "$setup_prefix/.git" "$setup_prefix/Cellar"
+printf existing > "$setup_prefix/sentinel"
+printf '#!/bin/sh\\n' > "$setup_prefix/bin/brew"
+chmod +x "$setup_prefix/bin/brew"
+trap 'test "$(cat "$setup_prefix/sentinel")" = existing && echo PRESERVED' EXIT
+setup_install
+''')
+        self.assert_failed(result, "Completed-install ownership receipt is missing or differs")
+        self.assertIn("PRESERVED", result.stdout)
+        self.assertNotIn("INSTALLER_CALLED", result.stdout)
+        self.assertNotIn("PIN_FETCH_FAILED", result.stderr)
+
+    def test_replaced_owned_prefix_is_not_adopted(self):
+        result = self.run_shell(BOOTSTRAP + '''
+set +e
+(set -e; setup_install)
+first=$?
+set -e
+test "$first" = 9
+mv "$setup_prefix" "$setup_prefix.previous"
+mkdir -p "$setup_prefix/.git" "$setup_prefix/bin"
+printf replacement > "$setup_prefix/sentinel"
+trap 'test "$(cat "$setup_prefix/sentinel")" = replacement && echo PRESERVED' EXIT
+setup_install
+''')
+        self.assert_failed(result, "Completed-install ownership receipt is missing or differs")
+        self.assertIn("PRESERVED", result.stdout)
+        self.assertEqual(result.stdout.count("INSTALLER_CALLED"), 1)
+        self.assertEqual(result.stderr.count("PIN_FETCH_FAILED"), 1)
+
+    def test_prefix_appearing_during_download_is_not_adopted(self):
+        result = self.run_shell(BOOTSTRAP + '''
+setup_download() { mkdir -p "$setup_prefix"; }
+setup_install
+''')
+        self.assert_failed(result, "Existing Homebrew detected")
+        self.assertNotIn("INSTALLER_CALLED", result.stdout)
+        self.assertNotIn("PIN_FETCH_FAILED", result.stderr)
 
     def test_changed_lock_claim_is_refused(self):
         result = self.run_shell('''

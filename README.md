@@ -15,8 +15,8 @@ and the OMEdit launch command. Choose:
 
 **[New Mac? Run the dependency setup script first →](docs/CLEAN-MAC-SETUP.md)**
 It installs a pinned toolchain after macOS/Xcode setup. A fresh-Mac GUI build
-[passed in the Mac report](docs/CLEAN-MAC-RESULT-20261211.md); detailed evidence
-collection is pending. Builds use a separate local folder; no app installer is provided.
+[passed with collected evidence](docs/CLEAN-MAC-RESULT-20261211.md).
+Builds use a separate local folder; no app installer is provided.
 
 ## More information
 

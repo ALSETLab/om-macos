@@ -52,7 +52,8 @@ local copy. No cloud credentials or upload dependencies are embedded in the
 collector. A separate owner-authorized handover can automate this transfer
 through the existing sync client or connected Dropbox tools.
 
-Windows synthetic tests exercise the collector's guards and extraction, not a
-native collection. The first actual collection remains pending until its output
-is received and checked. This workflow does not broaden the baseline's CLI-only,
-FMI/OpenIPSL, other-host or distribution claims.
+Windows synthetic tests exercise the collector's guards and extraction. The
+[first native collection](../results/clean-mac-20261211/README.md) was received
+on 2026-12-12: 34/34 checks, 36 input hashes, zero issues. Windows verified its
+manifest and received content. This workflow does not broaden the baseline's
+CLI-only, FMI/OpenIPSL, other-host or distribution claims.

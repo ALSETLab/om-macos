@@ -2,7 +2,7 @@
 
 **Historical Windows preparation record.** The later Mac session reports a
 successful native GUI setup/build. See [the dated result](CLEAN-MAC-RESULT-20261211.md)
-for its scope, interventions and pending detailed evidence collection. The
+for its scope, interventions and verified compact evidence collection. The
 statements below describe the earlier Windows session and are preserved.
 
 The new [setup script](../scripts/setup-macos.sh) and
@@ -49,3 +49,31 @@ Record the selected repository commit, setup logs/inventory, build stages and
 interactive OMEdit acceptance on the fresh Mini. Preserve failed attempts. A
 successful setup alone does not establish a clean compiler/GUI rebuild, exact
 historical binary reproduction, or coverage of the later experimental repairs.
+
+## Ownership correction — 2026-12-12
+
+Cursor's focused review found that the original setup wrote its ownership marker
+before invoking the Homebrew installer. After an early failure, a separate
+Homebrew installation with an empty Cellar could therefore be mistaken for a
+managed prefix on retry and have its Git pins changed.
+
+The corrected script writes a unique, paired ownership receipt only after the
+official installer returns success. Matching receipts must remain in the setup
+state and Homebrew's `.git` directory before any resumed install proceeds. The
+prefix is checked again after downloads, before the installer starts. A partial
+installation, replaced prefix, missing receipt, or old intent marker stops the
+attempt for investigation. Read-only `check` does not require these receipts.
+
+`python -I -B tests/test_macos_setup.py -v` passes **19 tests** on Windows with
+Git Bash, including the original download/cache, host, formula and metadata
+guards. New cases verify absence of a pre-install ownership claim, successful
+installer/pin-failure resumption without rerunning the installer, refusal and
+preservation of an external installation after download failure, refusal of a
+failed installer's partial prefix, legacy intent-marker refusal, replacement
+prefix refusal, and a prefix appearing during downloads. Bash syntax also
+passes. The installer, Git pin fetch and UUID generator use command doubles in
+these tests; no native installer or dependency command ran.
+
+The successful Mac build used recipe `a730697`, before this correction. Its
+checkout, installation and evidence remain unchanged. These tests establish
+the revised guard behavior, not a native Mac installation of the revised setup.

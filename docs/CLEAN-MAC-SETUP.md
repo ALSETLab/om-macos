@@ -60,12 +60,25 @@ locally. No credentials are saved by this script. No system Java or shell startu
 file is changed. The Homebrew prefix is `/opt/homebrew`; the isolated JDK,
 downloads, cache and logs are under `~/Developer/om-macos-setup`.
 
-The script refuses an existing Homebrew prefix unless it was created by this
-setup attempt. On a network/download failure, preserve the log and rerun the
-same command. Completed downloads are rechecked, installed formulas are reused,
-and each invocation gets a new log directory. A version/pin mismatch requires
-investigation; do not fix it by running `brew update`, deleting the state or
-forcing newer Qt into the profile.
+The script refuses an existing Homebrew prefix unless matching ownership
+receipts prove this setup completed its installer. The receipts are created
+only after the official installer succeeds, in the setup state directory and
+Homebrew's `.git` directory. A download failure before the prefix exists can be
+retried with the same command. After both receipts exist, later pin/download
+failures can also be retried: completed downloads are rechecked, installed
+formulas are reused, and each invocation gets a new log directory.
+
+If the installer stops after creating a partial prefix, or receipt creation is
+interrupted, the next invocation refuses that prefix. Preserve the logs and
+installation for investigation; the script does not adopt or remove it.
+Earlier script versions wrote an intent marker before installation. That marker
+alone is insufficient for the updated `install` command, including on the
+successfully tested `a730697` checkout; its read-only `check` remains available.
+A version/pin mismatch also requires investigation. Do not work around these
+guards by copying ownership receipts, deleting state, running `brew update`,
+or forcing newer Qt into the profile. The ownership correction has Windows
+regression coverage but has not been rerun as a native Mac installation; see
+[the dated validation addendum](MAC-SETUP-VALIDATION.md#ownership-correction--2026-12-12).
 
 ## 3. Check, then build
 

@@ -132,3 +132,18 @@ tested checkout unchanged and run a separate collector copy. It projects safe
 fields, binds input hashes, recomputes existing CSV checks and reports missing
 or failed evidence as INCOMPLETE. Sixteen synthetic tests pass; native collection
 and receipt remain pending. docs/COLLECT-CLEAN-MAC-EVIDENCE.md describes scope.
+
+Native evidence receipt, 2026-12-12: results/clean-mac-20261211/ preserves the
+three compact collection files plus Windows receipt. All file hashes/sizes and
+the manifest match; 34/34 checks, 36 input hashes and zero issues. CSV checks
+were recomputed on the Mac; GUI observations are transcribed historical records.
+Raw logs/CSVs remain on the Mac. Preserve a730697 as the tested recipe: later
+setup-resume changes must not inherit its native validation. No further Mac
+build is requested; keep both macOS installations and existing evidence.
+
+Setup review correction, 2026-12-12: Cursor found an early intent marker could
+adopt a later external Homebrew prefix. Paired completed-install ownership
+receipts now guard resume; 19 Windows/Git Bash tests pass. Legacy markers and
+partial/replaced prefixes fail closed for investigation, while read-only check
+remains available. See docs/REVIEW-RESPONSE-20261212.md. The revised setup has
+not been installed natively; preserve the distinct a730697 Mac acceptance.

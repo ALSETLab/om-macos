@@ -85,15 +85,43 @@ setup_ready_check() {
 }
 
 setup_claim_prefix() {
-  local fingerprint
+  local fingerprint receipt witness
   fingerprint="$(cat "$setup_project/locks/macos-setup.env" "$setup_project/locks/macos-setup-formulas.txt" | shasum -a 256 | cut -d ' ' -f 1)"
+  receipt="$setup_root/managed-prefix.txt"
+  witness="$setup_prefix/.git/om-macos-setup-owner"
   test ! -L "$setup_prefix" || setup_die 'Homebrew prefix is a symlink.'
-  if test -f "$setup_root/managed-prefix.txt"; then
-    test "$(cat "$setup_root/managed-prefix.txt")" = "$setup_prefix $fingerprint" || setup_die 'Setup lock changed; preserve this attempt and investigate.'
+  test ! -L "$receipt" || setup_die 'Homebrew ownership receipt is a symlink.'
+  if test -f "$receipt"; then
+    test "$(head -n 1 "$receipt")" = "$setup_prefix $fingerprint" || setup_die 'Setup lock changed; preserve this attempt and investigate.'
+    test -d "$setup_prefix/.git" && test ! -L "$setup_prefix/.git" &&
+      test -f "$witness" && test ! -L "$witness" && cmp -s "$receipt" "$witness" ||
+      setup_die 'Completed-install ownership receipt is missing or differs. Preserve this prefix and investigate; legacy or interrupted setup is not adopted automatically.'
+    test -x "$setup_prefix/bin/brew" || setup_die 'Managed Homebrew executable is missing; preserve this prefix and investigate.'
   else
     test ! -e "$setup_prefix" || setup_die 'Existing Homebrew detected. Use the fresh test OS; this script will not modify an unmanaged installation.'
-    printf '%s %s\n' "$setup_prefix" "$fingerprint" > "$setup_root/managed-prefix.txt"
+    test ! -e "$receipt" && test ! -e "$setup_root/pinned-homebrew.txt" ||
+      setup_die 'Setup state exists without a completed-install ownership receipt; preserve this attempt and investigate.'
   fi
+}
+
+setup_record_prefix() {
+  # Only called after the official installer returns success. Keep a paired,
+  # unique receipt inside .git so a later replacement prefix is not adopted.
+  local fingerprint receipt witness temporary token
+  receipt="$setup_root/managed-prefix.txt"
+  witness="$setup_prefix/.git/om-macos-setup-owner"
+  test -d "$setup_prefix" && test ! -L "$setup_prefix" &&
+    test -d "$setup_prefix/.git" && test ! -L "$setup_prefix/.git" &&
+    test -x "$setup_prefix/bin/brew" || setup_die 'Installer did not leave the expected Homebrew layout; preserve this attempt and investigate.'
+  test ! -e "$receipt" && test ! -L "$receipt" && test ! -e "$witness" && test ! -L "$witness" ||
+    setup_die 'Ownership state appeared during installation; preserve this attempt and investigate.'
+  fingerprint="$(cat "$setup_project/locks/macos-setup.env" "$setup_project/locks/macos-setup-formulas.txt" | shasum -a 256 | cut -d ' ' -f 1)"
+  token="$(uuidgen)"
+  test -n "$token" || setup_die 'Could not create the Homebrew ownership token.'
+  temporary="$(mktemp "$setup_root/managed-prefix.XXXXXX")"
+  printf '%s %s\n%s\n' "$setup_prefix" "$fingerprint" "$token" > "$temporary"
+  cp "$temporary" "$witness"
+  mv "$temporary" "$receipt"
 }
 
 setup_install() {
@@ -103,10 +131,15 @@ setup_install() {
   setup_download "https://raw.githubusercontent.com/Homebrew/install/$OM_SETUP_INSTALLER_COMMIT/install.sh" \
     "$OM_SETUP_INSTALLER_SHA256" "$setup_root/downloads/homebrew-install.sh"
   setup_download "$OM_SETUP_JAVA_URL" "$OM_SETUP_JAVA_SHA256" "$setup_root/downloads/corretto.tar.gz"
-  if test ! -x "$setup_prefix/bin/brew"; then
+  # Downloads may take time; recheck immediately before starting the installer.
+  setup_claim_prefix
+  if test ! -e "$setup_prefix"; then
     # Official interactive installer: the owner supplies any administrator password.
-    setup_clean_env /bin/bash "$setup_root/downloads/homebrew-install.sh"
+    setup_clean_env /bin/bash "$setup_root/downloads/homebrew-install.sh" ||
+      setup_die 'Homebrew installer did not complete. Preserve any partial prefix and the setup log.'
+    setup_record_prefix
   fi
+  setup_claim_prefix
   if test ! -f "$setup_root/pinned-homebrew.txt"; then
     test -z "$(find "$setup_prefix/Cellar" -mindepth 1 -maxdepth 1 -print 2>/dev/null)" || setup_die 'Unexpected installed formulas before pinning Homebrew.'
     git -C "$setup_prefix" diff --quiet || setup_die 'Homebrew has local changes.'
