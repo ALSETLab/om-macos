@@ -4,7 +4,8 @@ Use this page before [Build locally](BUILD-LOCALLY.md). The setup script install
 dependencies; it does not compile OpenModelica, erase a disk, or change an
 existing unmanaged Homebrew installation. The Mac session reports a successful
 fresh-Mac GUI setup/build; see [results and evidence limits](CLEAN-MAC-RESULT-20261211.md).
-The compact evidence collection is pending; the CLI-only route was not rerun.
+The compact evidence collection was received and verified on 2026-12-12;
+the CLI-only route was not rerun.
 
 ## 1. Prepare macOS and Xcode
 

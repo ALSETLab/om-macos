@@ -24,6 +24,17 @@ received file hashes, sizes, manifest, cloud-extracted content and internal
 consistency. Existing CSV checks were recomputed on the Mac. GUI observations
 remain transcriptions of the earlier session record; no GUI rerun is claimed.
 
-Follow-up review of the ownership correction, collector and evidence wording
-is pending. Earlier reviews apply only to their named commits. No merge,
-publication, upstream contact or Mac installation change follows from receipt.
+Cursor's follow-up at `d7c2c3891f07d6d22d11f05656c994ffb1c01485` confirmed the
+ownership finding is fixed and reported no collector false-pass, destructive
+write or evidence-attribution defect in its reviewed scope. It found one low
+documentation issue: the setup guide still called collection pending. That
+sentence now states the collection was received and verified on December 12;
+the separate CLI-only limitation remains.
+
+The reviewer inspected the scripts, tests, setup/build/collection guides and
+received evidence. Its command runner rejected shell invocations, so it did
+not run tests, recompute raw CSVs or hash the received files itself. The 19
+setup tests and 16 collector tests were run separately on Windows; the receipt
+records the actual file hash checks. No new native run is claimed. Earlier
+reviews apply only to their named commits. Merge, publication and upstream
+contact remain separate owner decisions.

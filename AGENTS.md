@@ -147,3 +147,11 @@ receipts now guard resume; 19 Windows/Git Bash tests pass. Legacy markers and
 partial/replaced prefixes fail closed for investigation, while read-only check
 remains available. See docs/REVIEW-RESPONSE-20261212.md. The revised setup has
 not been installed natively; preserve the distinct a730697 Mac acceptance.
+
+Review closure, 2026-12-12: Cursor's static follow-up at d7c2c38 confirms the
+ownership finding is fixed, with no collector/evidence-attribution finding.
+Its one low finding was stale pending-collection wording in CLEAN-MAC-SETUP;
+that sentence is corrected. Reviewer shell commands were unavailable; separate
+Windows runs establish 19 setup and 16 collector passes. Keep native scope at
+a730697. Owner-authorized cleanup removed 26 remote branches already contained
+in main; main/current PR26, tags and historical commits remain preserved.
