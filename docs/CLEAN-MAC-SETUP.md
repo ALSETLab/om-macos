@@ -2,8 +2,9 @@
 
 Use this page before [Build locally](BUILD-LOCALLY.md). The setup script installs
 dependencies; it does not compile OpenModelica, erase a disk, or change an
-existing unmanaged Homebrew installation. **Native execution of this new setup
-script is pending.** Treat the first Mini run as the clean-machine test.
+existing unmanaged Homebrew installation. The Mac session reports a successful
+fresh-Mac GUI setup/build; see [results and evidence limits](CLEAN-MAC-RESULT-20261211.md).
+The compact evidence collection is pending; the CLI-only route was not rerun.
 
 ## 1. Prepare macOS and Xcode
 
@@ -110,7 +111,8 @@ the pinned brew/core commits before installing any formula. It disables API-base
 formula resolution, automatic updates and cleanup for its commands, checks the
 dependency closure for ARM64 macOS 27/universal bottles, and fetches those bottles
 before installation. Homebrew verifies their hashes from the pinned formulas.
-Future server availability and the first native installation remain test gates.
+Future server availability remains a dependency; one successful native GUI
+installation is now reported in the result above.
 Do not use this deliberately frozen test environment as an automatically updated
 general-purpose package environment.
 

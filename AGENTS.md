@@ -116,3 +116,12 @@ control-flow tests pass; native Homebrew/Ruby/install execution and the clean
 compiler/GUI rebuild remain pending. Preserve historical evidence and do not
 claim this new lock was captured from the original build. Setup selects libtool
 2.6.2 explicitly; the historical GUI inventory did not list it.
+
+Fresh-Mac report follow-up, 2026-12-12: the owner authorized the evidence and
+PR/documentation update plus a read-only collector and Mac-session handover.
+See docs/CLEAN-MAC-RESULT-20261211.md. The Mac report attributes successful
+GUI setup/build/acceptance to recipe a730697; detailed artifact collection is
+pending. Preserve earlier failures and keep reported results distinct from
+independently collected checks. Later docs/collector commits did not produce
+those binaries. Merging, visibility, binary publication and upstream contact
+remain pending owner approval.

@@ -14,8 +14,9 @@ and the OMEdit launch command. Choose:
 - **[Compiler only](docs/BUILD-LOCALLY.md#compiler-only)** — command-line tools.
 
 **[New Mac? Run the dependency setup script first →](docs/CLEAN-MAC-SETUP.md)**
-It installs a pinned toolchain after macOS/Xcode setup; its first native run is
-pending. Build scripts use a separate local folder. No app installer is provided.
+It installs a pinned toolchain after macOS/Xcode setup. A fresh-Mac GUI build
+[passed in the Mac report](docs/CLEAN-MAC-RESULT-20261211.md); detailed evidence
+collection is pending. Builds use a separate local folder; no app installer is provided.
 
 ## More information
 

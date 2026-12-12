@@ -1,5 +1,10 @@
 # Dependency setup validation — 2026-12-11
 
+**Historical Windows preparation record.** The later Mac session reports a
+successful native GUI setup/build. See [the dated result](CLEAN-MAC-RESULT-20261211.md)
+for its scope, interventions and pending detailed evidence collection. The
+statements below describe the earlier Windows session and are preserved.
+
 The new [setup script](../scripts/setup-macos.sh) and
 [clean-Mac instructions](CLEAN-MAC-SETUP.md) prepare a dependency installation
 test. No Mac was reset, changed, or used to execute this script in this session.

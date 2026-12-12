@@ -156,6 +156,7 @@ The block stops at the first nonzero exit status. Inspect the terminal and
 Qt preparation/build output is shown in the terminal. Fix the cause before
 retrying; do not blindly rerun a whole block over an existing attempt.
 
-These are documentation shortcuts over existing build helpers. Their shell
-syntax and correspondence to the recorded recipes are checked; the newly
-grouped blocks have not been rerun on a Mac during release preparation.
+These are documentation shortcuts over existing build helpers. The Mac session
+reports that the GUI route passed on a fresh installation at commit `a730697`;
+see [the result and evidence limits](CLEAN-MAC-RESULT-20261211.md). Detailed
+evidence collection is pending. The separate CLI-only route was not rerun.
